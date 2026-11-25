@@ -572,11 +572,32 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-review-thread-common"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "hex",
+ "serde_json",
+ "sha2",
+]
+
+[[package]]
 name = "agentmesh-ops-run-controller-recipe"
 version = "0.1.0"
 dependencies = [
  "agentmesh-ops-kit",
  "serde_json",
+]
+
+[[package]]
+name = "agentmesh-ops-sweep-blocked-issues"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "regex",
+ "serde_json",
+ "sha2",
+ "time",
 ]
 
 [[package]]

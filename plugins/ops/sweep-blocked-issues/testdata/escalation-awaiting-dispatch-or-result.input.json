@@ -1,0 +1,17 @@
+{
+  "op": "escalation",
+  "state": {
+    "attempts": [
+      {
+        "signature": "sig",
+        "tier": 0,
+        "agent_id": "a",
+        "at": "2026-11-18T03:00:00+00:00",
+        "before_runs": []
+      }
+    ]
+  },
+  "runs": [],
+  "signature": "sig",
+  "now": "2026-11-18T04:00:00+00:00"
+}

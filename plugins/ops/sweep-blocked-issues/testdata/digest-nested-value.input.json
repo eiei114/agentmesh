@@ -1,0 +1,19 @@
+{
+  "op": "digest",
+  "value": {
+    "kind": "evidence_missing",
+    "task": "implementation",
+    "prs": [
+      "https://github.com/example/repo/pull/42"
+    ],
+    "nested": {
+      "b": [
+        1,
+        2,
+        3
+      ],
+      "a": null
+    },
+    "unicode": "証拠不足"
+  }
+}
