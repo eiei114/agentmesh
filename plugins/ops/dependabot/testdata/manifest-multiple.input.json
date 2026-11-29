@@ -1,0 +1,23 @@
+{
+  "op": "manifest_updates",
+  "before": {
+    "private": 1,
+    "devDependencies": {
+      "gamma": "2.1.0"
+    },
+    "dependencies": {
+      "alpha": "1.2.3",
+      "beta": "3.0.0"
+    }
+  },
+  "after": {
+    "private": true,
+    "dependencies": {
+      "beta": "3.1.0",
+      "alpha": "1.2.4"
+    },
+    "devDependencies": {
+      "gamma": "2.2.0"
+    }
+  }
+}

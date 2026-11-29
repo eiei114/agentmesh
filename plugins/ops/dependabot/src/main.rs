@@ -1,0 +1,34 @@
+use std::io::{self, Read, Write};
+use std::process::ExitCode;
+
+use agentmesh_ops_kit::{ErrorKind, OpsError, EXIT_FAILED, EXIT_INVALID_REQUEST};
+
+fn main() -> ExitCode {
+    // The generic kit runner loses member order and integer precision. Keep
+    // the kit's error shape and exit codes while handling raw JSON here.
+    let mut input = String::new();
+    let result = io::stdin()
+        .lock()
+        .read_to_string(&mut input)
+        .map_err(|err| OpsError::invalid_request(format!("cannot read stdin: {err}")))
+        .and_then(|_| agentmesh_ops_dependabot::handle(&input));
+    let (document, code) = match result {
+        Ok(document) => (document, 0),
+        Err(err) => {
+            eprintln!("{}", err.message);
+            let code = match err.kind {
+                ErrorKind::InvalidRequest => EXIT_INVALID_REQUEST,
+                ErrorKind::Failed => EXIT_FAILED,
+            };
+            (err.to_json().to_string(), code)
+        }
+    };
+    let mut out = io::stdout().lock();
+    if writeln!(out, "{document}")
+        .and_then(|()| out.flush())
+        .is_err()
+    {
+        return ExitCode::from(EXIT_FAILED);
+    }
+    ExitCode::from(code)
+}
