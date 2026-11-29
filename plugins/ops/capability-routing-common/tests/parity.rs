@@ -27,10 +27,27 @@ fn run_stdio(input: &[u8]) -> Output {
 
 #[test]
 fn stdio_returns_one_sorted_json_document() {
-    let output = run_stdio(include_bytes!("../testdata/rules-and-hints.input.json"));
-    let expected: Value =
-        serde_json::from_slice(include_bytes!("../testdata/rules-and-hints.expected.json"))
-            .unwrap();
+    assert_stdio_matches(
+        include_bytes!("../testdata/rules-and-hints.input.json"),
+        include_bytes!("../testdata/rules-and-hints.expected.json"),
+    );
+}
+
+#[test]
+fn stdio_matches_python_for_numeric_tokens() {
+    assert_stdio_matches(
+        include_bytes!("../testdata/explicit-numeric-tokens.input.json"),
+        include_bytes!("../testdata/explicit-numeric-tokens.expected.json"),
+    );
+    assert_stdio_matches(
+        include_bytes!("../testdata/rule-numeric-token.input.json"),
+        include_bytes!("../testdata/rule-numeric-token.expected.json"),
+    );
+}
+
+fn assert_stdio_matches(input: &[u8], expected: &[u8]) {
+    let output = run_stdio(input);
+    let expected: Value = serde_json::from_slice(expected).unwrap();
     assert!(output.status.success());
     assert!(output.stderr.is_empty());
     assert!(output.stdout.ends_with(b"\n"));

@@ -34,6 +34,25 @@ fn truthy(value: &Value) -> bool {
     }
 }
 
+fn python_float_text(value: f64) -> String {
+    // Find the shortest round-tripping digit count. Reformat at that precision
+    // to use ties-to-even, as Python does when two shortest decimals are equally close.
+    let shortest = format!("{value:e}");
+    let (mantissa, _) = shortest.split_once('e').expect("finite scientific format");
+    let precision = mantissa.split_once('.').map_or(0, |(_, tail)| tail.len());
+    let rounded = format!("{value:.precision$e}");
+    let (mantissa, exponent) = rounded.split_once('e').expect("finite scientific format");
+    let exponent: isize = exponent.parse().expect("numeric exponent");
+
+    if (-4..16).contains(&exponent) {
+        // Python keeps .0 for whole-valued floats in fixed notation.
+        let decimals = precision.saturating_add_signed(-exponent).max(1);
+        format!("{value:.decimals$}")
+    } else {
+        format!("{mantissa}e{exponent:+03}")
+    }
+}
+
 // Python str() for normalized scalar tokens. Containers are not match tokens.
 fn scalar_text(value: &Value) -> Option<String> {
     Some(match value {
@@ -41,6 +60,7 @@ fn scalar_text(value: &Value) -> Option<String> {
         Value::Null => "None".into(),
         Value::Bool(true) => "True".into(),
         Value::Bool(false) => "False".into(),
+        Value::Number(number) if number.is_f64() => python_float_text(number.as_f64()?),
         Value::Number(number) => number.to_string(),
         _ => return None,
     })

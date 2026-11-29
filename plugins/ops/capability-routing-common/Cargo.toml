@@ -12,4 +12,5 @@ workspace = true
 
 [dependencies]
 agentmesh-ops-kit = { path = "../kit" }
-serde_json.workspace = true
+# Decode finite decimal inputs to the same binary64 values as the Python oracle.
+serde_json = { workspace = true, features = ["float_roundtrip"] }
