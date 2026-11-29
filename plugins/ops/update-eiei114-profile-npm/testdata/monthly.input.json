@@ -1,0 +1,10 @@
+{
+  "as_of": "2026-11-29",
+  "maintainer": "demo-maintainer",
+  "top_n": 10,
+  "period": "last-month",
+  "rows": [
+    {"name": "second~tool_1.0", "description": "Passed first by the caller", "downloads": 8000, "published": true},
+    {"name": "@demo/café+more%", "description": "Synthetic URL-encoding case", "downloads": 9223372036854775807, "published": true}
+  ]
+}
