@@ -4,8 +4,8 @@ use std::process::ExitCode;
 use agentmesh_ops_kit::{ErrorKind, OpsError, EXIT_FAILED, EXIT_INVALID_REQUEST};
 
 fn main() -> ExitCode {
-    // The generic kit runner loses input order and cannot emit big integers
-    // exactly. Keep its validation, error shape, and exit codes at this edge.
+    // The generic kit runner loses member order and integer precision. Keep
+    // the kit's error shape and exit codes while handling raw JSON here.
     let mut input = String::new();
     let result = io::stdin()
         .lock()

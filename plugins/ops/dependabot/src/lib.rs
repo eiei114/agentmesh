@@ -5,9 +5,9 @@ mod wire;
 
 use std::cmp::Ordering;
 
-use agentmesh_ops_kit::{parse_request, OpsError};
-use serde_json::{json, Map, Number, Value};
-use wire::Fields;
+use agentmesh_ops_kit::OpsError;
+use serde_json::{json, Value};
+use wire::{Number, Object, Value as Input};
 
 pub const GROUPS: [&str; 3] = ["dependencies", "devDependencies", "optionalDependencies"];
 pub const SDK_NAMES: [&str; 4] = [
@@ -20,8 +20,12 @@ pub const SDK_NAMES: [&str; 4] = [
 /// Return the range prefix and three normalized decimal components. Compare
 /// components by digit count, then lexically, rather than imposing a u64 limit.
 pub fn version(value: &Value) -> Result<(&str, [String; 3]), &'static str> {
+    version_text(value.as_str())
+}
+
+fn version_text(text: Option<&str>) -> Result<(&str, [String; 3]), &'static str> {
     const INVALID: &str = "unsupported_version_range";
-    let text = value.as_str().ok_or(INVALID)?;
+    let text = text.ok_or(INVALID)?;
     let (prefix, body) = if text.starts_with(['^', '~']) {
         text.split_at(1)
     } else {
@@ -60,71 +64,21 @@ fn compare_versions(a: &[String; 3], b: &[String; 3]) -> Ordering {
         .unwrap_or(Ordering::Equal)
 }
 
-// Python compares JSON numbers by value, including bools (a subclass of int).
-fn numeric(value: &Value) -> Option<Number> {
-    match value {
-        Value::Number(n) => Some(n.clone()),
-        Value::Bool(b) => Some(Number::from(u8::from(*b))),
-        _ => None,
-    }
-}
-
-fn numeric_equal(a: &Number, b: &Number) -> bool {
-    fn integer(n: &Number) -> Option<i128> {
-        n.as_i64()
-            .map(i128::from)
-            .or_else(|| n.as_u64().map(i128::from))
-    }
-    match (integer(a), integer(b)) {
-        (Some(a), Some(b)) => a == b,
-        (None, None) => a == b,
-        (Some(i), None) | (None, Some(i)) => {
-            let f = if a.is_f64() { a } else { b }.as_f64().expect("JSON float");
-            f.fract() == 0.0
-                && (if f == 0.0 {
-                    i == 0
-                } else {
-                    format!("{f:.0}") == i.to_string()
-                })
-        }
-    }
-}
-
-fn equal(a: &Value, b: &Value) -> bool {
-    match (a, b) {
-        (Value::Array(a), Value::Array(b)) => {
-            a.len() == b.len() && a.iter().zip(b).all(|(a, b)| equal(a, b))
-        }
-        (Value::Object(a), Value::Object(b)) => equal_except(a, b, &[]),
-        _ => match (numeric(a), numeric(b)) {
-            (Some(a), Some(b)) => numeric_equal(&a, &b),
-            _ => a == b,
-        },
-    }
-}
-
-fn equal_except(a: &Map<String, Value>, b: &Map<String, Value>, ignored: &[&str]) -> bool {
-    a.iter()
-        .filter(|(k, _)| !ignored.contains(&k.as_str()))
-        .all(|(k, v)| b.get(k).is_some_and(|other| equal(v, other)))
-        && b.keys()
-            .all(|k| ignored.contains(&k.as_str()) || a.contains_key(k))
-}
-
 fn dependency_update(
     group: &str,
     name: &str,
-    old: &Value,
-    new: &Value,
+    old: &Input<'_>,
+    new: &Input<'_>,
 ) -> Result<Option<Value>, &'static str> {
-    if equal(old, new) {
+    if old.equal(new) {
         return Ok(None);
     }
     if SDK_NAMES.contains(&name) {
         return Err("pi_sdk_owned_by_template_wave");
     }
-    let (prefix, a) = version(old)?;
-    let (new_prefix, b) = version(new)?;
+    let (old, new) = (old.as_str(), new.as_str());
+    let (prefix, a) = version_text(old)?;
+    let (new_prefix, b) = version_text(new)?;
     if prefix != new_prefix || !compare_versions(&b, &a).is_gt() || a[0] != b[0] {
         return Err("major_downgrade_or_range_change");
     }
@@ -136,47 +90,31 @@ fn dependency_update(
     ))
 }
 
-fn manifest_updates(
-    before: &Value,
-    after: &Value,
-    raw_before: &str,
-) -> Result<Vec<Value>, &'static str> {
+fn manifest_updates(before: &Input<'_>, after: &Input<'_>) -> Result<Vec<Value>, &'static str> {
     let (Some(before), Some(after)) = (before.as_object(), after.as_object()) else {
         return Err("manifest_schema_invalid");
     };
-    if !equal_except(before, after, &GROUPS) {
+    if !before.equal_except(after, &GROUPS) {
         return Err("non_dependency_manifest_change");
     }
     let mut updates = Vec::new();
-    let empty = Value::Object(Map::new());
-    let fields = Fields::read(raw_before);
+    let empty = Input::Object(Object::default());
     for group in GROUPS {
         let old = before.get(group).unwrap_or(&empty);
         let new = after.get(group).unwrap_or(&empty);
         let (Some(old), Some(new)) = (old.as_object(), new.as_object()) else {
             return Err("dependency_added_or_removed");
         };
-        if old.len() != new.len() || old.keys().any(|key| !new.contains_key(key)) {
+        if !old.same_keys(new) {
             return Err("dependency_added_or_removed");
         }
-        for (name, _) in Fields::read(fields.get(group)).iter() {
-            if let Some(update) = dependency_update(group, name, &old[name], &new[name])? {
+        for (name, value) in old.iter() {
+            if let Some(update) = dependency_update(group, name, value, new.get(name).unwrap())? {
                 updates.push(update);
             }
         }
     }
     Ok(updates)
-}
-
-fn truthy(value: &Value) -> bool {
-    match value {
-        Value::Null => false,
-        Value::Bool(b) => *b,
-        Value::Number(n) => n.as_f64() != Some(0.0),
-        Value::String(s) => !s.is_empty(),
-        Value::Array(a) => !a.is_empty(),
-        Value::Object(o) => !o.is_empty(),
-    }
 }
 
 fn valid_name_part(part: &str) -> bool {
@@ -186,21 +124,18 @@ fn valid_name_part(part: &str) -> bool {
             .all(|c| matches!(c, b'a'..=b'z' | b'0'..=b'9' | b'_' | b'.' | b'-'))
 }
 
-fn validate_resolution(
-    entry: &Map<String, Value>,
-    name: &str,
-    leaf: &str,
-) -> Result<(), &'static str> {
-    let version = entry["version"]
-        .as_str()
+fn validate_resolution(entry: &Object<'_>, name: &str, leaf: &str) -> Result<(), &'static str> {
+    let version = entry
+        .get("version")
+        .and_then(Input::as_str)
         .ok_or("unsupported_version_range")?;
     let expected = format!("https://registry.npmjs.org/{name}/-/{leaf}-{version}.tgz");
-    if entry.get("resolved").and_then(Value::as_str) != Some(expected.as_str()) {
+    if entry.get("resolved").and_then(Input::as_str) != Some(expected.as_str()) {
         return Err("lock_tarball_not_canonical_npm_registry");
     }
     let Some(encoded) = entry
         .get("integrity")
-        .and_then(Value::as_str)
+        .and_then(Input::as_str)
         .and_then(|s| s.strip_prefix("sha512-"))
     else {
         return Err("lock_integrity_missing");
@@ -218,48 +153,42 @@ fn validate_resolution(
     Ok(())
 }
 
-fn lock_updates(
-    before: &Value,
-    after: &Value,
-    raw_before: &str,
-) -> Result<Vec<Value>, &'static str> {
+fn lock_updates(before: &Input<'_>, after: &Input<'_>) -> Result<Vec<Value>, &'static str> {
     const SCHEMA: &str = "unsupported_npm_lock_schema";
     let before = before.as_object().ok_or(SCHEMA)?;
     let after = after.as_object().ok_or(SCHEMA)?;
-    let package_map = |root: &Map<String, Value>| {
+    let is_v3 = |root: &Object<'_>| {
         root.get("lockfileVersion")
-            .is_some_and(|v| equal(v, &json!(3)))
+            .is_some_and(|v| v.equal(&Input::Number(Number::Integer("3"))))
     };
-    if !package_map(before) || !package_map(after) {
+    if !is_v3(before) || !is_v3(after) {
         return Err(SCHEMA);
     }
     let old = before
         .get("packages")
-        .and_then(Value::as_object)
+        .and_then(Input::as_object)
         .ok_or(SCHEMA)?;
     let new = after
         .get("packages")
-        .and_then(Value::as_object)
+        .and_then(Input::as_object)
         .ok_or(SCHEMA)?;
-    if !equal_except(before, after, &["packages"]) {
+    if !before.equal_except(after, &["packages"]) {
         return Err("lock_root_metadata_changed");
     }
-    if old.len() != new.len() || old.keys().any(|key| !new.contains_key(key)) {
+    if !old.same_keys(new) {
         return Err("lock_dependency_graph_changed");
     }
     let mut updates = Vec::new();
-    let packages = Fields::read(Fields::read(raw_before).get("packages"));
-    for (path, raw_entry) in packages.iter() {
-        let a = &old[path];
-        let b = &new[path];
-        if equal(a, b) {
+    for (path, a) in old.iter() {
+        let b = new.get(path).unwrap();
+        if a.equal(b) {
             continue;
         }
         let (Some(old_entry), Some(new_entry)) = (a.as_object(), b.as_object()) else {
             return Err("lock_workspace_metadata_changed");
         };
         let Some((_, name)) = path.rsplit_once("node_modules/") else {
-            for mut update in manifest_updates(a, b, raw_entry)? {
+            for mut update in manifest_updates(a, b)? {
                 update["path"] = json!(path);
                 updates.push(update);
             }
@@ -277,12 +206,17 @@ fn lock_updates(
         if !valid_name_part(leaf) {
             return Err("lock_package_name_invalid");
         }
-        let update = dependency_update("resolved_lock", name, &a["version"], &b["version"])?
-            .ok_or("lock_integrity_changed_without_version")?;
-        if !equal_except(old_entry, new_entry, &["version", "resolved", "integrity"])
-            || [a, b]
+        let update = dependency_update(
+            "resolved_lock",
+            name,
+            old_entry.get("version").unwrap_or(&Input::Null),
+            new_entry.get("version").unwrap_or(&Input::Null),
+        )?
+        .ok_or("lock_integrity_changed_without_version")?;
+        if !old_entry.equal_except(new_entry, &["version", "resolved", "integrity"])
+            || [old_entry, new_entry]
                 .iter()
-                .any(|entry| truthy(&entry["hasInstallScript"]))
+                .any(|entry| entry.get("hasInstallScript").is_some_and(Input::truthy))
         {
             return Err("lock_package_metadata_or_install_script_changed");
         }
@@ -295,29 +229,30 @@ fn lock_updates(
     Ok(updates)
 }
 
-/// Dispatch one JSON request and return a JSON document on success. Take the
-/// original text so the first rejection and update order match Python dicts.
+/// Dispatch one JSON request without losing member order or integer precision.
 pub fn handle(input: &str) -> Result<String, OpsError> {
-    let request = parse_request(input)?;
+    let request = Input::parse(input)
+        .map_err(|err| OpsError::invalid_request(format!("request is not JSON: {err}")))?;
     let required = |key| {
         request
-            .get(key)
+            .as_object()
+            .and_then(|object| object.get(key))
             .ok_or_else(|| OpsError::invalid_request(format!("missing {key}")))
     };
     match required("op")?.as_str() {
         Some("version") => {
-            let (prefix, parts) = version(required("value")?).map_err(OpsError::failed)?;
+            let (prefix, parts) =
+                version_text(required("value")?.as_str()).map_err(OpsError::failed)?;
             // The prefix is one of "", "^", "~"; parts are normalized ASCII
             // decimals. Emit them as integer tokens, never via u64 or f64.
             Ok(format!("[\"{prefix}\",[{}]]", parts.join(",")))
         }
         Some(op @ ("manifest_updates" | "lock_updates")) => {
             let (before, after) = (required("before")?, required("after")?);
-            let raw_before = Fields::read(input).get("before");
             let result = if op == "manifest_updates" {
-                manifest_updates(before, after, raw_before)
+                manifest_updates(before, after)
             } else {
-                lock_updates(before, after, raw_before)
+                lock_updates(before, after)
             };
             result
                 .map(|updates| Value::Array(updates).to_string())

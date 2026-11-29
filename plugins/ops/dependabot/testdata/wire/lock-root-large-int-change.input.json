@@ -1,0 +1,5 @@
+{
+  "op": "lock_updates",
+  "before": {"lockfileVersion": 3, "config": [18446744073709551616], "packages": {}},
+  "after": {"lockfileVersion": 3, "config": [18446744073709551617], "packages": {}}
+}
