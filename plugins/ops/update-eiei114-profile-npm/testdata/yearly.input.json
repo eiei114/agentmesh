@@ -1,0 +1,12 @@
+{
+  "as_of": "2024-02-29",
+  "maintainer": "demo-maintainer",
+  "top_n": 1,
+  "period": "last-year",
+  "rows": [
+    {"name": "@demo/tool", "description": "Build tools", "downloads": 1234567, "published": true},
+    {"name": "retired", "description": "Not published", "downloads": 42, "published": false},
+    {"name": "quiet", "description": "No downloads yet", "downloads": 0, "published": true},
+    {"name": "unknown", "description": "Count unavailable", "downloads": null, "published": true}
+  ]
+}
