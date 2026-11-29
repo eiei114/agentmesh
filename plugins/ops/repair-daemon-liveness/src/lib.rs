@@ -2,12 +2,15 @@
 //! whether to start a daemon.
 
 use std::{
+    borrow::Cow,
     collections::{BTreeMap, HashMap},
     fmt::Write as _,
 };
 
 use agentmesh_ops_kit::OpsError;
 use serde_json::{json, value::RawValue, Deserializer, Value};
+
+mod python_printable;
 
 /// Decode the result of `daemon status --output json`.
 pub fn daemon_status(exit_code: i64, stdout: &str, stderr: &str) -> Value {
@@ -31,7 +34,8 @@ pub fn daemon_status(exit_code: i64, stdout: &str, stderr: &str) -> Value {
             .collect();
         return unknown(&reason);
     }
-    let payload = match serde_json::from_str::<Value>(stdout) {
+    let stdout = normalize_integer_zero(stdout);
+    let payload = match serde_json::from_str::<Value>(&stdout) {
         Ok(Value::Object(payload)) => payload,
         Ok(_) => return unknown("daemon_status_not_object"),
         Err(_) => return unknown("daemon_status_unparsable"),
@@ -42,7 +46,7 @@ pub fn daemon_status(exit_code: i64, stdout: &str, stderr: &str) -> Value {
             // Only the diagnostic string needs source order. Keep the regular
             // Value parser and its validation for the rest of the payload.
             let raw: BTreeMap<String, &RawValue> =
-                serde_json::from_str(stdout).expect("validated daemon payload");
+                serde_json::from_str(&stdout).expect("validated daemon payload");
             python_repr(value, raw["status"].get())
         }
         _ => "unknown".to_owned(),
@@ -57,6 +61,40 @@ pub fn daemon_status(exit_code: i64, stdout: &str, stderr: &str) -> Value {
         "profile": payload.get("profile"),
         "verified": matches!(status.as_str(), "running" | "online") && positive_int,
     })
+}
+
+// Python decodes the JSON token -0 as integer zero; serde_json treats it as
+// negative floating-point zero. Replace just its sign with JSON whitespace,
+// leaving strings and floating-point spellings untouched.
+fn normalize_integer_zero(input: &str) -> Cow<'_, str> {
+    if !input.contains("-0") {
+        return Cow::Borrowed(input);
+    }
+
+    let bytes = input.as_bytes();
+    let mut normalized = Cow::Borrowed(input);
+    let mut in_string = false;
+    let mut escaped = false;
+    let is_space = |b| matches!(b, b' ' | b'\t' | b'\r' | b'\n');
+    for (i, &byte) in bytes.iter().enumerate() {
+        if escaped {
+            escaped = false;
+        } else if in_string && byte == b'\\' {
+            escaped = true;
+        } else if byte == b'"' {
+            in_string = !in_string;
+        } else if !in_string
+            && byte == b'-'
+            && bytes.get(i + 1) == Some(&b'0')
+            && (i == 0 || is_space(bytes[i - 1]) || matches!(bytes[i - 1], b'[' | b',' | b':'))
+            && bytes
+                .get(i + 2)
+                .is_none_or(|&next| is_space(next) || matches!(next, b']' | b'}' | b','))
+        {
+            normalized.to_mut().replace_range(i..i + 1, " ");
+        }
+    }
+    normalized
 }
 
 /// Decode the informational `runtime list --output json` result.
@@ -215,12 +253,14 @@ fn quote_string(text: &str) -> String {
                 result.push('\\');
                 result.push(c);
             }
-            c if (c.is_control() || c.is_whitespace()) && c != ' ' => {
+            c if !python_printable::is_printable(c) => {
                 let n = u32::from(c);
                 if n <= 0xff {
                     let _ = write!(result, "\\x{n:02x}");
-                } else {
+                } else if n <= 0xffff {
                     let _ = write!(result, "\\u{n:04x}");
+                } else {
+                    let _ = write!(result, "\\U{n:08x}");
                 }
             }
             c => result.push(c),

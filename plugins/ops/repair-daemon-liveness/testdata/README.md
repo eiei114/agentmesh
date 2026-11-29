@@ -27,6 +27,16 @@ empty runtime lists. The daemon decision values are case-sensitive; runtime
 status counting is case-insensitive and counts skipped rows toward `total`.
 Object-valued daemon status labels preserve Python's key insertion order,
 including nested objects and duplicate keys (first position, last value).
+Nested strings use Python repr escapes for nonprintable Unicode. The signed
+integer token `-0` decodes to `0`; floating-point spellings like `-0.0` retain
+their type and sign. The printable table is pinned to the oracle's CPython
+3.14 / Unicode 16.0.0 classifications; regenerate it offline, without adding
+a runtime dependency, with:
+
+```sh
+python -B plugins/ops/repair-daemon-liveness/testdata/generate_printable.py
+```
+
 Neither implementation is exercised against a real host by these tests.
 
 The Rust decoder uses `serde_json` for normal CLI JSON. Python-only JSON
