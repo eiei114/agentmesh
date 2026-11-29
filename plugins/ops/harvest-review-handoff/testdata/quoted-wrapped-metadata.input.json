@@ -1,0 +1,11 @@
+{
+  "operation": "should_skip_handoff_check",
+  "issue": {
+    "id": "synthetic-01",
+    "issue": {
+      "metadata": "{\"review_handoff_quality\": \"\\\"complete\\\"\", \"verification_scenario_quality\": \"\\\"manual_not_needed_declared\\\"\", \"review_handoff_checked_at\": \"\\\"2026-07-06T00:00:00.12Z\\\"\", \"pr_head_sha\": \"abc123\", \"review_handoff_pr_head_sha\": \"\\\"abc123\\\"\"}"
+    }
+  },
+  "now": "2026-07-06T05:00:00Z",
+  "current_pr_head_sha": ""
+}
