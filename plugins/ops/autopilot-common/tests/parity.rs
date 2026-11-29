@@ -35,6 +35,37 @@ fn binary_matches_python() {
         assert!(output.stdout.ends_with(b"\n"), "{}", case.name);
         let actual: Value = serde_json::from_slice(&output.stdout).unwrap();
         assert_eq!(actual, case.expected, "{}", case.name);
+        if case.name == "lookup-negative-zero-float" {
+            // Value equality distinguishes int from float, but not the sign of float zero.
+            assert_eq!(output.stdout, b"-0.0\n");
+        }
+    }
+}
+
+#[test]
+fn over_depth_packed_json_preserves_fallbacks() {
+    // Python accepts these, but serde_json deliberately bounds recursion to 127
+    // nested containers, including the root of each packed string.
+    let arrays = |depth: usize| format!("{}0{}", "[".repeat(depth), "]".repeat(depth));
+    let too_deep = arrays(128);
+    let packed_map = format!(r#"{{"k":{}}}"#, arrays(127));
+    for (input, expected) in [
+        (
+            json!({"op": "parse_metadata_value", "value": too_deep}),
+            json!(too_deep),
+        ),
+        (
+            json!({"op": "metadata", "issue": {"metadata": packed_map}, "key": "k", "default": false}),
+            json!(false),
+        ),
+    ] {
+        assert_eq!(handle(input.clone()).unwrap(), expected);
+        let output = stdio(&serde_json::to_vec(&input).unwrap());
+        assert!(output.status.success(), "{output:?}");
+        assert_eq!(
+            serde_json::from_slice::<Value>(&output.stdout).unwrap(),
+            expected
+        );
     }
 }
 

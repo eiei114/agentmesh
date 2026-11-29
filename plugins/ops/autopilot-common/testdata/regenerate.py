@@ -19,6 +19,9 @@ def cases():
         "null-string": " null ",
         "blank": "\t\u001c\u3000",
         "malformed": '  {"broken": }  ',
+        "negative-zero": r'[-0, -0.0, -0e0, {"-0": -0}, "雪: \"[-0]\" \\", -0 ]',
+        "negative-zero-malformed": '  [-00]  ',
+        "depth-limit": '[' * 127 + '0' + ']' * 127,
         "native-array": ["true", "{}"],
     }.items():
         yield f"parse-{name}", "parse_metadata_value", {"value": value}
@@ -40,6 +43,12 @@ def cases():
     yield "lookup-raw-default", "metadata", {"issue": {}, "key": "missing", "default": " false "}
     yield "lookup-no-outer-fallback", "metadata", {"issue": {"metadata": native, "issue": {}}, "key": "label"}
     yield "lookup-present-null", "metadata", {"issue": {"metadata": native}, "key": "null", "default": True}
+    for name, value in {"negative-zero-int": "-0", "negative-zero-float": "-0.0"}.items():
+        yield f"lookup-{name}", "metadata", {"issue": {"metadata": '{"k": ' + value + '}'}, "key": "k"}
+    at_map_limit = '[' * 126 + '0' + ']' * 126
+    yield "lookup-depth-limit", "metadata", {
+        "issue": {"metadata": '{"k":' + at_map_limit + '}'}, "key": "k", "default": False,
+    }
 
     for name, value in {
         "null": None,

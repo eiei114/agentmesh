@@ -1,5 +1,7 @@
 //! Offline metadata helpers ported from `autopilot_common.py`.
 
+use std::borrow::Cow;
+
 use agentmesh_ops_kit::OpsError;
 use serde::Deserialize;
 use serde_json::{json, Map, Value};
@@ -11,7 +13,49 @@ fn strip(text: &str) -> &str {
     text.trim_matches(|ch: char| ch.is_whitespace() || ('\u{1c}'..='\u{1f}').contains(&ch))
 }
 
+fn is_json_space(byte: u8) -> bool {
+    matches!(byte, b' ' | b'\t' | b'\r' | b'\n')
+}
+
+// Python decodes the integer token -0 as integer 0; serde_json decodes it as a float.
+// Replace just the sign with JSON whitespace so token boundaries stay intact. Leave
+// string contents, fractional/exponent forms, and malformed numbers to the parser.
+fn normalize_integer_negative_zero(text: &str) -> Cow<'_, str> {
+    let bytes = text.as_bytes();
+    let mut normalized = None;
+    let mut quoted = false;
+    let mut escaped = false;
+    for (index, &byte) in bytes.iter().enumerate() {
+        if quoted {
+            if escaped {
+                escaped = false;
+            } else if byte == b'\\' {
+                escaped = true;
+            } else if byte == b'"' {
+                quoted = false;
+            }
+        } else if byte == b'"' {
+            quoted = true;
+        } else if byte == b'-'
+            && bytes.get(index + 1) == Some(&b'0')
+            && (index == 0
+                || matches!(bytes[index - 1], b'[' | b':' | b',')
+                || is_json_space(bytes[index - 1]))
+            && bytes
+                .get(index + 2)
+                .is_none_or(|&next| matches!(next, b']' | b'}' | b',') || is_json_space(next))
+        {
+            normalized
+                .get_or_insert_with(|| text.to_owned())
+                .replace_range(index..index + 1, " ");
+        }
+    }
+    normalized.map_or(Cow::Borrowed(text), Cow::Owned)
+}
+
 /// Decode one layer of packed metadata. Keep nonblank plain and malformed strings as-is.
+/// Packed JSON with more than 127 nested arrays/objects also falls back to the original
+/// string, preserving serde_json's recursion limit even when Python would decode it.
 pub fn parse_metadata_value(value: Value) -> Value {
     let Value::String(text) = &value else {
         return value;
@@ -24,7 +68,7 @@ pub fn parse_metadata_value(value: Value) -> Value {
         _ if trimmed.starts_with(['[', '{'])
             || (trimmed.starts_with('"') && trimmed.ends_with('"')) =>
         {
-            serde_json::from_str(trimmed).unwrap_or(value)
+            serde_json::from_str(&normalize_integer_negative_zero(trimmed)).unwrap_or(value)
         }
         _ => value,
     }
