@@ -1,0 +1,72 @@
+{
+  "starved": [
+    {
+      "key": "would-focus",
+      "project_id": "F",
+      "import_enabled": true,
+      "focus": false,
+      "queued": 0,
+      "seeds": 3,
+      "brief": null
+    },
+    {
+      "key": "would-pace",
+      "project_id": "P",
+      "import_enabled": true,
+      "pending_local": null,
+      "focus": false,
+      "queued": 0,
+      "seeds": 3,
+      "brief": null
+    }
+  ],
+  "deferred": [],
+  "skipped": [
+    {
+      "key": "no-id",
+      "reason": "no_multica_project_id"
+    },
+    {
+      "key": "disabled",
+      "reason": "import_disabled"
+    },
+    {
+      "key": "missing",
+      "reason": "workspace_missing"
+    },
+    {
+      "key": "cancelled",
+      "reason": "cancelled"
+    },
+    {
+      "key": "superseded",
+      "reason": "context_superseded"
+    },
+    {
+      "key": "retired",
+      "reason": "context_retired"
+    },
+    {
+      "key": "archived",
+      "reason": "context_archived"
+    },
+    {
+      "key": "deprecated",
+      "reason": "context_deprecated"
+    },
+    {
+      "key": "frozen",
+      "reason": "context_frozen"
+    },
+    {
+      "key": "context-cancelled",
+      "reason": "context_cancelled"
+    },
+    {
+      "key": "completed",
+      "reason": "context_completed"
+    }
+  ],
+  "starved_total": 2,
+  "seeds_total": 6
+}

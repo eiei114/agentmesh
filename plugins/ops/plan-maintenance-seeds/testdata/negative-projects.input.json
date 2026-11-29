@@ -1,0 +1,10 @@
+{
+  "projects": [
+    {"key": "same", "project_id": "A", "import_enabled": true},
+    {"key": "same", "project_id": "B", "import_enabled": true},
+    {"key": "later", "project_id": "C", "import_enabled": true, "pending_local": 1}
+  ],
+  "issues": [],
+  "policy": {},
+  "max_projects": -1
+}
