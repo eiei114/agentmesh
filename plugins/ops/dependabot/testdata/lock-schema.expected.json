@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "unsupported_npm_lock_schema"
+  }
+}
