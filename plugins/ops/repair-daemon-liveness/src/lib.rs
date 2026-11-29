@@ -1,10 +1,13 @@
 //! Decode synthetic CLI results. Neither decoder runs a command or decides
 //! whether to start a daemon.
 
-use std::fmt::Write as _;
+use std::{
+    collections::{BTreeMap, HashMap},
+    fmt::Write as _,
+};
 
 use agentmesh_ops_kit::OpsError;
-use serde_json::{json, Value};
+use serde_json::{json, value::RawValue, Deserializer, Value};
 
 /// Decode the result of `daemon status --output json`.
 pub fn daemon_status(exit_code: i64, stdout: &str, stderr: &str) -> Value {
@@ -35,7 +38,13 @@ pub fn daemon_status(exit_code: i64, stdout: &str, stderr: &str) -> Value {
     };
     let status = match payload.get("status") {
         Some(Value::String(text)) if !text.is_empty() => text.clone(),
-        Some(value) if truthy(value) => python_repr(value),
+        Some(value) if truthy(value) => {
+            // Only the diagnostic string needs source order. Keep the regular
+            // Value parser and its validation for the rest of the payload.
+            let raw: BTreeMap<String, &RawValue> =
+                serde_json::from_str(stdout).expect("validated daemon payload");
+            python_repr(value, raw["status"].get())
+        }
         _ => "unknown".to_owned(),
     };
     let pid = payload.get("pid").unwrap_or(&Value::Null);
@@ -114,7 +123,7 @@ fn truthy(value: &Value) -> bool {
 
 // A truthy non-string daemon status is echoed in Python's display form. This
 // never makes it eligible for verification; it is only a diagnostic label.
-fn python_repr(value: &Value) -> String {
+fn python_repr(value: &Value, raw: &str) -> String {
     match value {
         Value::Null => "None".to_owned(),
         Value::Bool(true) => "True".to_owned(),
@@ -134,17 +143,60 @@ fn python_repr(value: &Value) -> String {
         },
         Value::String(text) => quote_string(text),
         Value::Array(items) => {
-            let parts: Vec<_> = items.iter().map(python_repr).collect();
+            let raw_items: Vec<&RawValue> =
+                serde_json::from_str(raw).expect("validated status array");
+            let parts: Vec<_> = items
+                .iter()
+                .zip(raw_items)
+                .map(|(item, raw)| python_repr(item, raw.get()))
+                .collect();
             format!("[{}]", parts.join(", "))
         }
         Value::Object(fields) => {
-            let parts: Vec<_> = fields
-                .iter()
-                .map(|(key, item)| format!("{}: {}", quote_string(key), python_repr(item)))
+            let parts: Vec<_> = source_order_fields(raw)
+                .into_iter()
+                .map(|(key, raw)| {
+                    format!(
+                        "{}: {}",
+                        quote_string(&key),
+                        python_repr(&fields[&key], raw)
+                    )
+                })
                 .collect();
             format!("{{{}}}", parts.join(", "))
         }
     }
+}
+
+// The JSON was already validated. Let serde_json read each token (including
+// nested values and escaped keys); only step over the object delimiters here.
+fn source_order_fields(raw: &str) -> Vec<(String, &str)> {
+    fn prefix(input: &str) -> (&str, &str) {
+        let mut values = Deserializer::from_str(input).into_iter::<&RawValue>();
+        let value = values.next().expect("JSON token").expect("validated JSON");
+        (value.get(), input[values.byte_offset()..].trim_start())
+    }
+
+    let mut fields: Vec<(String, &str)> = Vec::new();
+    let mut slots = HashMap::new();
+    let mut rest = raw.strip_prefix('{').expect("status object").trim_start();
+    while !rest.starts_with('}') {
+        let (key, after_key) = prefix(rest);
+        let key: String = serde_json::from_str(key).expect("validated object key");
+        let (value, after_value) = prefix(after_key.strip_prefix(':').expect("object colon"));
+        // Python replaces a duplicate's value without moving its first slot.
+        let slot = *slots.entry(key.clone()).or_insert(fields.len());
+        if slot == fields.len() {
+            fields.push((key, value));
+        } else {
+            fields[slot].1 = value;
+        }
+        rest = after_value
+            .strip_prefix(',')
+            .unwrap_or(after_value)
+            .trim_start();
+    }
+    fields
 }
 
 fn quote_string(text: &str) -> String {

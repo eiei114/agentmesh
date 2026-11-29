@@ -25,10 +25,11 @@ boolean-as-int rule), optional fields, failure reason precedence and Unicode
 truncation, malformed JSON and valid JSON of the wrong shape, and mixed and
 empty runtime lists. The daemon decision values are case-sensitive; runtime
 status counting is case-insensitive and counts skipped rows toward `total`.
+Object-valued daemon status labels preserve Python's key insertion order,
+including nested objects and duplicate keys (first position, last value).
 Neither implementation is exercised against a real host by these tests.
 
 The Rust decoder uses `serde_json` for normal CLI JSON. Python-only JSON
 extensions (e.g., `NaN`) and numbers beyond the parser's representable range
 are not an interoperability guarantee. Object-valued daemon `status` is a
-diagnostic label, not a valid CLI status; its rendered keys use the Rust JSON
-map's iteration order rather than guaranteeing Python insertion order.
+diagnostic label, not a valid CLI status.
