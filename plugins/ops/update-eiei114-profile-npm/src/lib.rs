@@ -26,8 +26,9 @@ struct Request {
 
 /// Render a JSON request to a Markdown string, without collecting or sorting rows.
 pub fn handle(request: Value) -> Result<Value, OpsError> {
+    // Serde's type errors may quote the rejected input value.
     let request: Request = serde_json::from_value(request)
-        .map_err(|err| OpsError::invalid_request(format!("invalid render request: {err}")))?;
+        .map_err(|_| OpsError::invalid_request("invalid render request"))?;
     let date = Date::parse(&request.as_of, format_description!("[year]-[month]-[day]"));
     if !request.as_of.starts_with(|ch: char| ch.is_ascii_digit())
         || request.as_of.len() != 10

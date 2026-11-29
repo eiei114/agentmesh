@@ -61,3 +61,23 @@ fn stdio_rejects_invalid_requests() {
         assert_eq!(document["error"]["kind"], "invalid_request");
     }
 }
+
+#[test]
+fn stdio_does_not_echo_rejected_values() {
+    let mut input: Value =
+        serde_json::from_str(include_str!("../testdata/yearly.input.json")).unwrap();
+    let rejected_value = "test-only-top-n-value";
+    input["top_n"] = json!(rejected_value);
+
+    let output = run_stdio(&serde_json::to_vec(&input).unwrap());
+    assert_eq!(output.status.code(), Some(2));
+    let document: Value = serde_json::from_slice(&output.stdout).unwrap();
+    assert_eq!(document["error"]["kind"], "invalid_request");
+    let stdout_contains_value = String::from_utf8_lossy(&output.stdout).contains(rejected_value);
+    let stderr_contains_value = String::from_utf8_lossy(&output.stderr).contains(rejected_value);
+    assert_eq!(
+        (stdout_contains_value, stderr_contains_value),
+        (false, false),
+        "rejected value echoed (stdout, stderr)"
+    );
+}
