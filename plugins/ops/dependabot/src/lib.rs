@@ -1,11 +1,13 @@
 //! Offline classification of already-loaded npm manifests and v3 lockfiles.
 
 mod decimal;
+mod wire;
 
 use std::cmp::Ordering;
 
-use agentmesh_ops_kit::OpsError;
+use agentmesh_ops_kit::{parse_request, OpsError};
 use serde_json::{json, Map, Number, Value};
+use wire::Fields;
 
 pub const GROUPS: [&str; 3] = ["dependencies", "devDependencies", "optionalDependencies"];
 pub const SDK_NAMES: [&str; 4] = [
@@ -134,7 +136,11 @@ fn dependency_update(
     ))
 }
 
-pub fn manifest_updates(before: &Value, after: &Value) -> Result<Vec<Value>, &'static str> {
+fn manifest_updates(
+    before: &Value,
+    after: &Value,
+    raw_before: &str,
+) -> Result<Vec<Value>, &'static str> {
     let (Some(before), Some(after)) = (before.as_object(), after.as_object()) else {
         return Err("manifest_schema_invalid");
     };
@@ -143,17 +149,18 @@ pub fn manifest_updates(before: &Value, after: &Value) -> Result<Vec<Value>, &'s
     }
     let mut updates = Vec::new();
     let empty = Value::Object(Map::new());
+    let fields = Fields::read(raw_before);
     for group in GROUPS {
         let old = before.get(group).unwrap_or(&empty);
         let new = after.get(group).unwrap_or(&empty);
         let (Some(old), Some(new)) = (old.as_object(), new.as_object()) else {
             return Err("dependency_added_or_removed");
         };
-        if old.keys().ne(new.keys()) {
+        if old.len() != new.len() || old.keys().any(|key| !new.contains_key(key)) {
             return Err("dependency_added_or_removed");
         }
-        for (name, value) in old {
-            if let Some(update) = dependency_update(group, name, value, &new[name])? {
+        for (name, _) in Fields::read(fields.get(group)).iter() {
+            if let Some(update) = dependency_update(group, name, &old[name], &new[name])? {
                 updates.push(update);
             }
         }
@@ -211,7 +218,11 @@ fn validate_resolution(
     Ok(())
 }
 
-pub fn lock_updates(before: &Value, after: &Value) -> Result<Vec<Value>, &'static str> {
+fn lock_updates(
+    before: &Value,
+    after: &Value,
+    raw_before: &str,
+) -> Result<Vec<Value>, &'static str> {
     const SCHEMA: &str = "unsupported_npm_lock_schema";
     let before = before.as_object().ok_or(SCHEMA)?;
     let after = after.as_object().ok_or(SCHEMA)?;
@@ -233,11 +244,13 @@ pub fn lock_updates(before: &Value, after: &Value) -> Result<Vec<Value>, &'stati
     if !equal_except(before, after, &["packages"]) {
         return Err("lock_root_metadata_changed");
     }
-    if old.keys().ne(new.keys()) {
+    if old.len() != new.len() || old.keys().any(|key| !new.contains_key(key)) {
         return Err("lock_dependency_graph_changed");
     }
     let mut updates = Vec::new();
-    for (path, a) in old {
+    let packages = Fields::read(Fields::read(raw_before).get("packages"));
+    for (path, raw_entry) in packages.iter() {
+        let a = &old[path];
         let b = &new[path];
         if equal(a, b) {
             continue;
@@ -246,7 +259,7 @@ pub fn lock_updates(before: &Value, after: &Value) -> Result<Vec<Value>, &'stati
             return Err("lock_workspace_metadata_changed");
         };
         let Some((_, name)) = path.rsplit_once("node_modules/") else {
-            for mut update in manifest_updates(a, b)? {
+            for mut update in manifest_updates(a, b, raw_entry)? {
                 update["path"] = json!(path);
                 updates.push(update);
             }
@@ -282,8 +295,10 @@ pub fn lock_updates(before: &Value, after: &Value) -> Result<Vec<Value>, &'stati
     Ok(updates)
 }
 
-/// Dispatch one of the three Python functions, with named arguments.
-pub fn handle(request: Value) -> Result<Value, OpsError> {
+/// Dispatch one JSON request and return a JSON document on success. Take the
+/// original text so the first rejection and update order match Python dicts.
+pub fn handle(input: &str) -> Result<String, OpsError> {
+    let request = parse_request(input)?;
     let required = |key| {
         request
             .get(key)
@@ -292,22 +307,21 @@ pub fn handle(request: Value) -> Result<Value, OpsError> {
     match required("op")?.as_str() {
         Some("version") => {
             let (prefix, parts) = version(required("value")?).map_err(OpsError::failed)?;
-            let [major, minor, patch] = parts;
-            let integer = |s: String| {
-                s.parse::<u64>()
-                    .map_err(|_| OpsError::failed("version_component_out_of_json_range"))
-            };
-            let parts = [integer(major)?, integer(minor)?, integer(patch)?];
-            Ok(json!([prefix, parts]))
+            // The prefix is one of "", "^", "~"; parts are normalized ASCII
+            // decimals. Emit them as integer tokens, never via u64 or f64.
+            Ok(format!("[\"{prefix}\",[{}]]", parts.join(",")))
         }
         Some(op @ ("manifest_updates" | "lock_updates")) => {
             let (before, after) = (required("before")?, required("after")?);
+            let raw_before = Fields::read(input).get("before");
             let result = if op == "manifest_updates" {
-                manifest_updates(before, after)
+                manifest_updates(before, after, raw_before)
             } else {
-                lock_updates(before, after)
+                lock_updates(before, after, raw_before)
             };
-            result.map(Value::Array).map_err(OpsError::failed)
+            result
+                .map(|updates| Value::Array(updates).to_string())
+                .map_err(OpsError::failed)
         }
         _ => Err(OpsError::invalid_request("unknown op")),
     }

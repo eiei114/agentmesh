@@ -1,0 +1,5 @@
+{
+  "op": "manifest_updates",
+  "before": {"dependencies": {"z": "^0.1.0", "a": "^1.0.0"}},
+  "after": {"dependencies": {"z": "^0.2.0", "a": "^2.0.0"}}
+}

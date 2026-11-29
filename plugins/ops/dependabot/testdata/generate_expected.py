@@ -15,7 +15,7 @@ def main(scripts_dir: Path) -> None:
         "manifest_updates": manifest_updates,
         "lock_updates": lock_updates,
     }
-    for path in sorted(Path(__file__).parent.glob("*.input.json")):
+    for path in sorted(Path(__file__).parent.rglob("*.input.json")):
         args = json.loads(path.read_text(encoding="utf-8"))
         oracle = operations[args.pop("op")]
         try:

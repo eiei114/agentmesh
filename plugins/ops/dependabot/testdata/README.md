@@ -18,18 +18,16 @@ arguments for `lock_updates`). Source `ValueError` messages are returned as
 kit `failed` errors. Malformed JSON and missing or unknown operations are
 kit `invalid_request` errors. A non-object lock root is rejected with
 `unsupported_npm_lock_schema`; Python's `lock_updates` assumes object roots.
-Classification compares version components without a `u64` ceiling. The
-standalone `version` JSON response rejects a component above `u64::MAX` with
-`version_component_out_of_json_range`: the kit's `serde_json::Value` cannot
-return such an integer exactly without changing workspace-wide JSON features.
+The stdio adapter uses kit validation, errors and exit codes. It retains the
+order of keys in the original `before` dependency and package maps and emits
+`version` components as exact JSON integers, without changing shared JSON
+map or number behavior.
 
-For exact shadow comparisons, serialize dependency maps in `before` and
-`before.packages` in lexical key order on the Python side (e.g. use a shared
-`json.dumps(request, sort_keys=True)` input). The kit's JSON representation
-orders keys lexically, while Python walks those maps in insertion order.
-Otherwise an unsorted input can reorder the update array or select a different
-first rejection when multiple entries are invalid. The fixtures put the
-traversed Python `before` keys in the same order as the kit.
+The top-level fixtures run through kit `check_parity` and the binary. The
+fixtures under `wire/` exercise input order and exact integer output, which
+cannot be checked by kit's parsed `Value` interface. The binary test feeds
+the original fixture bytes and checks successful `version` integer tokens
+directly against the Python output to catch any loss of precision.
 
 `integrity` is checked for SHA-512 digest encoding and length, not against
 downloaded tarball bytes. This port never fetches or applies updates.
