@@ -1,0 +1,23 @@
+{
+  "projects": [
+    {"key": "zulu", "project_id": "Z", "import_enabled": true, "priority": "HIGH"},
+    {"key": "focused", "project_id": "F", "import_enabled": true, "priority": "low", "pending_local": 2, "vault_dir": "Synthetic/Focused"},
+    {"key": "paced", "project_id": "P", "import_enabled": true, "pending_local": 3},
+    {"key": "claimed", "project_id": "C", "import_enabled": true},
+    {"key": "stocked", "project_id": "S", "import_enabled": true, "pending_local": 2},
+    {"key": "alpha", "project_id": "A", "import_enabled": true, "priority": "high"},
+    {"key": "lower-priority", "project_id": "L", "import_enabled": true, "priority": "medium"},
+    {"key": "more-need", "project_id": "N", "import_enabled": true, "priority": "low"},
+    {"key": "fewer-seeds", "project_id": "U", "import_enabled": true, "priority": "urgent", "pending_local": 1}
+  ],
+  "issues": [
+    {"project_id": "A", "assignee_type": "member", "metadata": {"work_owner": "ai"}},
+    {"project_id": "A", "assignee_type": "agent", "metadata": {"work_owner": "human"}},
+    {"project_id": "F", "assignee_type": "member"},
+    {"project_id": "S", "assignee_type": null, "metadata": "not an object", "status": "todo"}
+  ],
+  "policy": {"enabled": true, "focus": [{"project_id": "F"}, {}, {"project_id": null}], "paced": [{"project_id": "P"}]},
+  "claimed": ["P", "claimed", "stocked"],
+  "supply": {"more-need": {"depth": 8, "seeds_max": 5, "brief": "Docs/synthetic-plan.md"}},
+  "max_projects": 4
+}

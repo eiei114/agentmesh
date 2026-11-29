@@ -1,0 +1,20 @@
+{
+  "projects": [
+    {"key": "would-pace", "project_id": "P", "import_enabled": true, "pending_local": null},
+    {"key": "would-focus", "project_id": "F", "import_enabled": true},
+    {"key": "no-id", "project_id": null, "import_enabled": false},
+    {"key": "disabled", "project_id": "D", "import_enabled": false, "workspace_exists": false},
+    {"key": "missing", "project_id": "M", "import_enabled": true, "workspace_exists": false, "status": "cancelled"},
+    {"key": "cancelled", "project_id": "C", "import_enabled": true, "status": "cancelled", "context_status": "archived"},
+    {"key": "superseded", "project_id": "R1", "import_enabled": true, "context_status": "superseded"},
+    {"key": "retired", "project_id": "R2", "import_enabled": true, "context_status": "retired"},
+    {"key": "archived", "project_id": "R3", "import_enabled": true, "context_status": "archived"},
+    {"key": "deprecated", "project_id": "R4", "import_enabled": true, "context_status": "deprecated"},
+    {"key": "frozen", "project_id": "R5", "import_enabled": true, "context_status": "frozen"},
+    {"key": "context-cancelled", "project_id": "R6", "import_enabled": true, "context_status": "cancelled"},
+    {"key": "completed", "project_id": "R7", "import_enabled": true, "context_status": "completed"}
+  ],
+  "issues": [],
+  "policy": {"enabled": false, "focus": [{"project_id": "F"}], "paced": [{"project_id": "P"}]},
+  "max_projects": 10
+}
