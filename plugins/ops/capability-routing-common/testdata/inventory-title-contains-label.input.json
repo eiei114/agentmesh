@@ -1,0 +1,9 @@
+{
+  "issue": {"title": "  SAMPLE STATUS CHECK: morning  "},
+  "registry": {"autopilot_inventory": [
+    null,
+    {"match_title": "", "required_capabilities": "browser_ui"},
+    {"match_title": "Status Check", "required_capabilities": ["text_only_control"]},
+    {"match_title": "Sample Status Check: morning", "required_capabilities": ["external_research"]}
+  ]}
+}

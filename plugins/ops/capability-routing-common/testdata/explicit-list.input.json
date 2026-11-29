@@ -1,0 +1,8 @@
+{
+  "issue": {
+    "title": "Sample dogfood",
+    "description": "Capture an MP4",
+    "metadata": {"required_capabilities": ["text_only_control", "", "external_research", "text_only_control"], "pr_required": true}
+  },
+  "registry": {"autopilot_inventory": [{"match_title": "Sample dogfood", "required_capabilities": "browser_ui"}]}
+}
