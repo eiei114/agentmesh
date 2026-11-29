@@ -1,0 +1,6 @@
+{
+  "operation": "daemon_status",
+  "exit_code": 7,
+  "stdout": " stdout fallback ",
+  "stderr": ""
+}
