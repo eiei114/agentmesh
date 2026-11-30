@@ -6,6 +6,8 @@ use agentmesh_ops_autopilot_common::metadata;
 use agentmesh_ops_kit::OpsError;
 use serde_json::{Map, Value};
 
+mod python_word;
+
 const FLAGS: &[(&str, &str)] = &[
     ("production_allowed", "protected:production_allowed"),
     ("release_allowed", "protected:release_allowed"),
@@ -100,7 +102,7 @@ fn protected_title(title: &str) -> bool {
             title.strip_prefix(verb).is_some_and(|rest| {
                 rest.chars()
                     .next()
-                    .is_none_or(|ch| ch != '_' && !ch.is_alphanumeric())
+                    .is_none_or(|ch| !python_word::is_word(ch))
             })
         })
 }
