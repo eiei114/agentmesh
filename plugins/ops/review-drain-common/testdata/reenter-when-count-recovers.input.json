@@ -1,0 +1,17 @@
+{
+  "operation": "evaluate",
+  "count": 45,
+  "policy": {
+    "enabled": true,
+    "enter_at": 40,
+    "exit_at": 30,
+    "stall_alert_hours": 24,
+    "sentinel_boost": true
+  },
+  "state": {
+    "active": false,
+    "low": 39,
+    "low_at": "2026-11-07T02:00:00+00:00"
+  },
+  "now": "2026-11-08T02:00:00+00:00"
+}
