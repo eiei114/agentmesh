@@ -1,0 +1,7 @@
+{
+  "ok": true,
+  "health": "coalesced",
+  "reason": "previous_tick_finished_recently",
+  "previous_finished_at": "2026-11-05T06:59:00+00:00",
+  "todo_started": 0
+}
