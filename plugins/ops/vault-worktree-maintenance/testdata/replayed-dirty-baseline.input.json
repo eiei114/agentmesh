@@ -1,0 +1,9 @@
+{
+  "subject": "chore(agent): baseline — uncommitted work from the local directory",
+  "tree": "fixture-tree-b",
+  "parents": [
+    "fixture-parent-a"
+  ],
+  "parent_is_ancestor": true,
+  "parent_tree": "fixture-tree-b"
+}
