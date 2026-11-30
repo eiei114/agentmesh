@@ -1,0 +1,8 @@
+{
+  "operation": "resolve_policy",
+  "policy": {
+    "enabled": true,
+    "enter_at": 30,
+    "exit_at": 30
+  }
+}

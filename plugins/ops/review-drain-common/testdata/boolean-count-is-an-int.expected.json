@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "enter_at": 2,
+  "exit_at": 1,
+  "count": true,
+  "active": false,
+  "reason": "below_enter"
+}
