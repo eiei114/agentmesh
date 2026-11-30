@@ -1,0 +1,33 @@
+{
+  "available": true,
+  "policy": {
+    "schema_version": 1,
+    "template_id": "synthetic-template",
+    "top_n": 8,
+    "per_lane_cap": 2,
+    "global_free_cap": 6,
+    "name_prefix": "OpenCode Free Runner "
+  },
+  "lanes": [
+    {
+      "id": "lane-bravo",
+      "model": "opencode/bravo-free",
+      "name": "OpenCode Free Runner bravo",
+      "state": "active",
+      "rank": 1,
+      "exhausted": false
+    },
+    {
+      "id": "lane-alpha",
+      "model": "opencode/alpha-free",
+      "name": "OpenCode Free Runner alpha",
+      "state": "active",
+      "rank": 9007199254740993,
+      "exhausted": false
+    }
+  ],
+  "active_lane_names": [
+    "OpenCode Free Runner bravo",
+    "OpenCode Free Runner alpha"
+  ]
+}
