@@ -518,6 +518,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-vault-worktree-maintenance"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
 name = "agentmesh-ops-windows-subprocess"
 version = "0.1.0"
 dependencies = [
