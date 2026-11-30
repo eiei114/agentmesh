@@ -1,0 +1,1 @@
+{"latest_run": null, "output_excerpt": "", "root_cause": "statusだけがin_progressへ進み、担当agent割り当てとrun起動が成立していない。Todo Runner/assignee同期の開始失敗。"}

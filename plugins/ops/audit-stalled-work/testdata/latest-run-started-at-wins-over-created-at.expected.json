@@ -1,0 +1,1 @@
+{"latest_run": {"created_at": "2026-11-18T02:00:00Z", "id": "r-2", "started_at": "2026-11-18T02:00:00Z", "status": "failed"}, "output_excerpt": "", "root_cause": "assigned todoのrunが終端済みだが、done/in_review/blocked/todo戻しへの整理が未実行。"}

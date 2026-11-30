@@ -1,0 +1,1 @@
+{"latest_run": {"id": "r-1", "result": {"output": "Cursor bridge terminated with exit code 1", "stderr": "no handoff"}, "status": "completed"}, "output_excerpt": "Cursor bridge terminated with exit code 1 no handoff", "root_cause": "Cursor bridgeがexit 1で応答前に落ちた。Multica上はcompleted扱いだが、PR/evidence/handoffが出ていないため実作業は完了していない。"}
