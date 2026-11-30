@@ -1,0 +1,27 @@
+{
+  "applied_comments": 0,
+  "applied_reconciliation": 0,
+  "applied_reroutes": 0,
+  "execution_lane_alert": false,
+  "execution_lane_blocker": {},
+  "finding_codes": [
+    "repo_main_behind",
+    "missing_pr_binding",
+    "pinned_cli_invalid",
+    null,
+    "report_value_rejected"
+  ],
+  "metrics_records": [
+    {
+      "applied": false
+    },
+    {
+      "applied": false
+    }
+  ],
+  "needs_ai": false,
+  "ok": true,
+  "reason": "completed",
+  "schema_version": 1,
+  "stalled_count": 3
+}
