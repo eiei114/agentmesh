@@ -1,0 +1,1 @@
+{"latest_run": {"id": "r-1", "started_at": "2026-11-01T06:00:00Z", "status": "failed"}, "output_excerpt": "", "root_cause": "担当agentは付いているが長時間runが動いていない。agent task起動待ちまたは開始失敗の可能性。"}

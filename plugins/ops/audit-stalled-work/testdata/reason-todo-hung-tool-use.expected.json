@@ -1,0 +1,1 @@
+{"latest_run": {"id": "r-1", "started_at": "2026-11-18T06:00:00Z", "status": "running"}, "output_excerpt": "", "root_cause": "runはrunningだが、最後のrun messageがtool_useのままtool_resultへ戻っていない。shell/tool実行がハングした可能性が高い。"}

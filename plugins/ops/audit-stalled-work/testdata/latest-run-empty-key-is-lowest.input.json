@@ -1,0 +1,21 @@
+{
+  "issue": {
+    "assignee_id": "agent-a",
+    "id": "i-1",
+    "identifier": "DOT-1",
+    "status": "todo",
+    "title": "t"
+  },
+  "reason": "todo_has_running_run",
+  "runs": [
+    {
+      "id": "r-1",
+      "status": "queued"
+    },
+    {
+      "id": "r-2",
+      "started_at": "2026-11-18T02:00:00Z",
+      "status": "running"
+    }
+  ]
+}

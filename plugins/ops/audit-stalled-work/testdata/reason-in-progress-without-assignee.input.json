@@ -1,0 +1,10 @@
+{
+  "issue": {
+    "id": "i-2",
+    "identifier": "DOT-2",
+    "status": "in_progress",
+    "title": "t"
+  },
+  "reason": "in_progress_without_assignee",
+  "runs": []
+}
