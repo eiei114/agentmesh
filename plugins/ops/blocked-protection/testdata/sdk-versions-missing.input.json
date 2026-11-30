@@ -1,0 +1,10 @@
+{
+  "status": "blocked",
+  "assignee_type": "agent",
+  "title": "Release samples",
+  "metadata": {
+    "work_owner": "ai",
+    "sdk_wave_id": "sample-wave",
+    "sdk_versions": "{}"
+  }
+}

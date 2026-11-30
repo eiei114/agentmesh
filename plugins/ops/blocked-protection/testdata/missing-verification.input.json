@@ -1,0 +1,10 @@
+{
+  "status": "blocked",
+  "assignee_type": "agent",
+  "title": "Inspect sample issue",
+  "metadata": {
+    "work_owner": "\"multica\"",
+    "blocked_reason": "missing_verification",
+    "waiting_on": "missing_verification"
+  }
+}
