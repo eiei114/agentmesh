@@ -1,0 +1,12 @@
+{
+  "status": "blocked",
+  "assignee_type": "agent",
+  "title": "Inspect sample issue",
+  "metadata": {
+    "work_owner": "ai",
+    "dedupe_key": "maintenance-quality-patrol:sample",
+    "verification_owner": "agent",
+    "pr_required": 1,
+    "routed_agent": "sample-agent"
+  }
+}
