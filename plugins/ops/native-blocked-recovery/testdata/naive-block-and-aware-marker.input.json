@@ -1,0 +1,30 @@
+{
+  "timeline": [
+    {
+      "id": "block-1",
+      "actor_type": "agent",
+      "created_at": "2026-11-17T12:00:00",
+      "details": {
+        "from": "started_2",
+        "to": "blocked"
+      }
+    },
+    {
+      "id": "handoff-1",
+      "actor_type": "member",
+      "created_at": "2026-11-18T13:00:00+00:00",
+      "details": {
+        "from": "blocked",
+        "to": "todo"
+      }
+    }
+  ],
+  "comments": [
+    {
+      "id": "c1",
+      "author_type": "member",
+      "created_at": "2026-11-18T12:30:00+00:00",
+      "content": "NATIVE_RECOVERY_RESUME {\"cycle\": 1, \"block_event\": \"block-1\", \"permitted_repairs\": 2}"
+    }
+  ]
+}
