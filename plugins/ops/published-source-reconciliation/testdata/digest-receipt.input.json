@@ -1,0 +1,16 @@
+{
+  "operation": "digest",
+  "value": {
+    "schema_version": 1,
+    "kind": "consumed_publication",
+    "source_id": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+    "project_id": "project-synthetic",
+    "pr_url": "https://github.com/example/demo/pull/1",
+    "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "merge_commit": "cccccccccccccccccccccccccccccccccccccccc",
+    "repo_node_id": "R_demo",
+    "approval_ref": "owner-approved-synthetic",
+    "publication_verified": true,
+    "reconciliation_only": true
+  }
+}
