@@ -1,0 +1,12 @@
+[
+  "issue",
+  "metadata",
+  "set",
+  "issue-01",
+  "--key",
+  "todo_runner_ignore_terminal_run_id",
+  "--value",
+  "run-01",
+  "--type",
+  "string"
+]

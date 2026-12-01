@@ -1,0 +1,17 @@
+{
+  "operation": "latest_failure",
+  "runs": [
+    {
+      "id": "run-01",
+      "status": "failed",
+      "completed_at": "2026-12-01T03:00:00Z",
+      "error": "402 Payment Required",
+      "infra_failure": true
+    },
+    {
+      "id": "run-02",
+      "status": "completed",
+      "infra_failure": false
+    }
+  ]
+}

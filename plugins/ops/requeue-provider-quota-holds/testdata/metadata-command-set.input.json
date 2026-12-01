@@ -1,0 +1,8 @@
+{
+  "operation": "metadata_command",
+  "ref": "issue-01",
+  "step": {
+    "set": "todo_runner_ignore_terminal_run_id",
+    "value": "run-01"
+  }
+}

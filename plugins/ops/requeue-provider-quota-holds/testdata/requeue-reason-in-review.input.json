@@ -1,0 +1,36 @@
+{
+  "operation": "requeue_reason",
+  "issue": {
+    "id": "issue-01",
+    "identifier": "SYN-1",
+    "status": "in_review",
+    "assignee_type": "agent",
+    "assignee_id": "agent-01",
+    "metadata": {
+      "work_owner": "ai",
+      "blocked_reason": "provider returned 402"
+    },
+    "labels": [
+      {
+        "id": "label-01",
+        "name": "provider-quota-hold"
+      }
+    ]
+  },
+  "failed": {
+    "id": "run-01",
+    "status": "failed",
+    "completed_at": "2026-12-01T03:00:00Z",
+    "error": "402 Payment Required",
+    "infra_failure": true
+  },
+  "tasks": [
+    {
+      "id": "task-02",
+      "status": "completed",
+      "completed_at": "2026-12-01T03:50:00Z",
+      "infra_failure": false
+    }
+  ],
+  "now": "2026-12-01T04:00:00Z"
+}
