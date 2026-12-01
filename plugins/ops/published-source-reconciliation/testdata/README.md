@@ -63,6 +63,16 @@ ledger reasons appear among the expected files.
   `ledger-owner-host`, `ledger-owner-path`, `ledger-owner-continuity-flag`,
   `ledger-owner-schema`, `ledger-readonly`, `ledger-invalid-line`,
   `ledger-naive-timestamp`, `ledger-sha-shape`, `ledger-missing-issue`.
+- Ledger row timestamp: `ledger-impossible-date` (February 30),
+  `ledger-common-year-leap-day` (2025-02-29), `ledger-day-in-30-day-month`
+  (2026-04-31) are invalid because `fromisoformat` is a `ValueError`;
+  `ledger-leap-day-valid` (2024-02-29) and `ledger-uppercase-z-offset` pass;
+  `ledger-lowercase-z-offset` is invalid, because Python only replaces the
+  uppercase `Z`.
+- Blank text: `receipt-approval-ref-control-blank` (`U+001C`/`U+001F` only, so
+  `str.strip()` is empty and the receipt is a mismatch),
+  `scope-control-padded-flag` (the same whitespace set lets
+  `parse_metadata_value` read `\u001ctrue` as `True`).
 - Helpers: `digest-key-order`, `digest-receipt`, `all-merged-empty`,
   `all-merged-open`, `all-merged-mixed`, and `ledger-operation-conflict` for the
   `ledger_reason` operation.

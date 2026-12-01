@@ -70,9 +70,21 @@ cargo run -q -p agentmesh-ops-published-source-reconciliation \
 - A ledger row timestamp must be offset-bearing, because Python treats
   `datetime.fromisoformat(...).tzinfo is None` as an invalid row. The accepted
   form is the one the ledger writes,
-  `YYYY-MM-DD[T ]HH:MM[:SS[.ffffff]]` plus `Z` or `±HH[:MM[:SS]]` / `±HHMM[SS]`;
-  the basic `YYYYMMDDT...` form and non-`T`/space separators that
-  `fromisoformat` also takes are out of scope and read as invalid.
+  `YYYY-MM-DD[T ]HH:MM[:SS[.ffffff]]` plus `Z` or `±HH[:MM[:SS]]` / `±HHMM[SS]`.
+  The day must exist in that month (`2026-02-30` and `2025-02-29` are invalid,
+  `2024-02-29` is not), and only the uppercase `Z` counts: Python replaces just
+  `"Z"`, so a lowercase `z` is a `ValueError` and an invalid row.
+- Forms `fromisoformat` also takes but the ledger never writes read as invalid
+  here, which refuses rather than allows: the basic `20261026T100000+0000`
+  form, an ISO week date, any single-character date/time separator other than
+  `T`, `t` or a space (`2026-10-26X10:00:00+00:00`), an hour-only time
+  (`T10+00:00`), `24:00:00`, an offset minute of `60`, an offset with more than
+  six digits, and a comma fraction (`10:00:00,5`). A trailing blank after the
+  offset is rejected on both sides.
+- Blank-text checks use Python's whitespace set. `str.isspace()` is the Unicode
+  `White_Space` property plus `U+001C`-`U+001F`, so `approval_ref` holding only
+  `\u001c` or `\u001f` is blank, and `parse_metadata_value` strips those
+  characters before it reads `true`/`false`/JSON.
 - `digest` matches Python for the strings, integers, booleans, `null` and
   ordinary magnitudes a receipt carries. Float formatting and integer
   magnitudes beyond 64 bits differ from Python; neither appears in a receipt.

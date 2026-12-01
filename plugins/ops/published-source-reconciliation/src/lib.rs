@@ -213,12 +213,24 @@ fn numeric_eq(left: &Value, right: &Value) -> bool {
     }
 }
 
+// Python `str.isspace()` is the Unicode `White_Space` property plus the ASCII
+// information separators `U+001C`-`U+001F`; `char::is_whitespace` covers only
+// the former, so a plain `trim` would read a control-only string as non-blank.
+fn python_isspace(character: char) -> bool {
+    character.is_whitespace() || ('\u{1c}'..='\u{1f}').contains(&character)
+}
+
+// Python `text.strip()`: trim exactly the characters `str.isspace()` accepts.
+fn python_strip(text: &str) -> &str {
+    text.trim_matches(python_isspace)
+}
+
 // Python `parse_metadata_value`.
 fn parse_metadata_value(value: &Value) -> Value {
     let Value::String(text) = value else {
         return value.clone();
     };
-    let trimmed = text.trim();
+    let trimmed = python_strip(text);
     if trimmed.is_empty() {
         return Value::String(trimmed.to_owned());
     }
@@ -353,7 +365,28 @@ fn take_literal(bytes: &[u8], cursor: &mut usize, expected: u8) -> Option<()> {
 // The ledger row timestamp must be an offset-bearing ISO 8601 value, because
 // `datetime.fromisoformat(...).tzinfo is None` makes the row invalid. This
 // accepts the extended form the ledger writes: `YYYY-MM-DD[T ]HH:MM[:SS[.ffffff]]`
-// followed by `Z` or a `+HH:MM[:SS]` / `+HHMM` / `+HH` offset.
+// followed by `Z` or a `+HH:MM[:SS]` / `+HHMM` / `+HH` offset, and it rejects the
+// same days Python rejects: a 31st in a 30-day month and a February 29th in a
+// common year are `canonical_delivery_ledger_invalid`, never a pass. Only the
+// uppercase `Z` counts, because Python only replaces `"Z"` before
+// `fromisoformat` and a lowercase `z` raises. Forms `fromisoformat` also takes
+// but the ledger never writes (basic `YYYYMMDDT...`, week dates, an hour-only
+// time, `24:00`, a separator other than `T`/`t`/space, an offset minute of `60`,
+// a comma fraction) stay out of scope and read as invalid, which refuses rather
+// than allows.
+const fn is_leap_year(year: u32) -> bool {
+    year.is_multiple_of(4) && (!year.is_multiple_of(100) || year.is_multiple_of(400))
+}
+
+const fn days_in_month(year: u32, month: u32) -> u32 {
+    match month {
+        1 | 3 | 5 | 7 | 8 | 10 | 12 => 31,
+        4 | 6 | 9 | 11 => 30,
+        _ if is_leap_year(year) => 29,
+        _ => 28,
+    }
+}
+
 fn ledger_timestamp_ok(text: &str) -> bool {
     offset_timestamp(text.as_bytes()).is_some()
 }
@@ -371,7 +404,7 @@ fn offset_timestamp(bytes: &[u8]) -> Option<()> {
     }
     take_literal(bytes, &mut cursor, b'-')?;
     let day = take_digits(bytes, &mut cursor, 2)?;
-    if !(1..=31).contains(&day) {
+    if day == 0 || day > days_in_month(year, month) {
         return None;
     }
     match bytes.get(cursor)? {
@@ -405,7 +438,7 @@ fn offset_timestamp(bytes: &[u8]) -> Option<()> {
         }
     }
     match bytes.get(cursor)? {
-        b'Z' | b'z' => cursor += 1,
+        b'Z' => cursor += 1,
         b'+' | b'-' => {
             cursor += 1;
             let offset_hour = take_digits(bytes, &mut cursor, 2)?;
@@ -586,7 +619,7 @@ pub fn guard_reason(
         )
         || document.get("publication_verified") != Some(&Value::Bool(true))
         || document.get("reconciliation_only") != Some(&Value::Bool(true))
-        || !matches!(document.get("approval_ref"), Some(Value::String(text)) if !text.trim().is_empty())
+        || !matches!(document.get("approval_ref"), Some(Value::String(text)) if !python_strip(text).is_empty())
         || !pattern_matches(document.get("head").unwrap_or(&Value::Null), is_sha)
         || !pattern_matches(document.get("merge_commit").unwrap_or(&Value::Null), is_sha)
     {

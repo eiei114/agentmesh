@@ -290,6 +290,37 @@ guard_case("ledger-invalid-line", ledger_text=LEDGER + "invalid\n")
 guard_case("ledger-naive-timestamp",
            ledger_text=json.dumps(dict(ROW, at="2026-10-26T10:00:00")) + "\n")
 
+# A timestamp the calendar does not have is `fromisoformat` ValueError in Python,
+# so the row is invalid; a leap day in a leap year stays valid.
+guard_case("ledger-impossible-date",
+           ledger_text=json.dumps(dict(ROW, at="2026-02-30T10:00:00+00:00")) + "\n")
+
+guard_case("ledger-common-year-leap-day",
+           ledger_text=json.dumps(dict(ROW, at="2025-02-29T10:00:00+00:00")) + "\n")
+
+guard_case("ledger-day-in-30-day-month",
+           ledger_text=json.dumps(dict(ROW, at="2026-04-31T10:00:00+00:00")) + "\n")
+
+guard_case("ledger-leap-day-valid",
+           ledger_text=json.dumps(dict(ROW, at="2024-02-29T10:00:00+00:00")) + "\n")
+
+# Python only replaces the uppercase `Z` before `fromisoformat`.
+guard_case("ledger-lowercase-z-offset",
+           ledger_text=json.dumps(dict(ROW, at="2026-10-26T10:00:00z")) + "\n")
+
+guard_case("ledger-uppercase-z-offset",
+           ledger_text=json.dumps(dict(ROW, at="2026-10-26T10:00:00Z")) + "\n")
+
+# `str.isspace()` also sees the ASCII information separators U+001C-U+001F.
+blank_ref = "\u001c\u001f"
+guard_case("receipt-approval-ref-control-blank",
+           receipt=dict(RECEIPT, approval_ref=blank_ref),
+           issue=issue_with(**{P.RECEIPT_KEY: P.digest(dict(RECEIPT, approval_ref=blank_ref))}))
+
+# `parse_metadata_value` strips with the same whitespace set before it parses.
+guard_case("scope-control-padded-flag",
+           issue=issue_with(delivery_review_only="\u001ctrue"))
+
 guard_case("ledger-sha-shape", ledger_text=json.dumps(dict(ROW, sha="xyz")) + "\n")
 
 guard_case("ledger-missing-issue", ledger_text=json.dumps(dict(ROW, issue_id="")) + "\n")
