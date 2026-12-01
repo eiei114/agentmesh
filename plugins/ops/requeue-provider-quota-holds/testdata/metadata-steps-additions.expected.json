@@ -1,0 +1,23 @@
+[
+  {
+    "delete": "blocked_reason"
+  },
+  {
+    "delete": "waiting_on"
+  },
+  {
+    "delete": "todo_runner_no_action_until"
+  },
+  {
+    "set": "previous_blocked_reason",
+    "value": "provider returned 402"
+  },
+  {
+    "set": "todo_runner_ignore_terminal_run_id",
+    "value": "run-01"
+  },
+  {
+    "set": "requeue_note",
+    "value": "Provider recovered; retry after infrastructure failure run-01"
+  }
+]
