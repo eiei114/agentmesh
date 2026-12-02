@@ -1,0 +1,28 @@
+{
+  "op": "recovery_health",
+  "issues": [],
+  "journal": {
+    "entries": [
+      {
+        "stem": "cursor",
+        "text": "{\"offset\":2}"
+      },
+      {
+        "stem": "latest",
+        "text": "{}"
+      },
+      {
+        "stem": "SYN-key",
+        "text": "{\"phase\":\"prepared\",\"source_key\":\"SYN-1\"}"
+      },
+      {
+        "stem": "SYN-plain",
+        "text": "{\"phase\":\"prepared\"}"
+      },
+      {
+        "stem": "SYN-queued",
+        "text": "{\"phase\":\"queued\",\"source_key\":\"SYN-2\"}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "action": "attention_required",
+  "child": "SYN-REPAIR",
+  "reason": "continuation_native_run_unverified",
+  "source": "SYN-SOURCE"
+}
