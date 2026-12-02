@@ -1,0 +1,8 @@
+{
+  "op": "calendar_summary",
+  "since": "2026-11-12T00:00:00Z",
+  "files": {
+    "2026-11-12.md": "scheduled_at:: 2026-11-12T00:00:00Z\nai_status:: done\n",
+    "2026-11-11.md": "scheduled_at:: 2026-11-11T23:59:59Z\nai_status:: done\n"
+  }
+}

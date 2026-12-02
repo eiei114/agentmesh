@@ -1,0 +1,16 @@
+[
+  {
+    "code": "assignee_name_resolution_failed",
+    "severity": "warning",
+    "path": "a-controller.err",
+    "detail": "First Agent",
+    "next_action": "controllerはslug/display nameを正規化するか、agent IDでassignする。"
+  },
+  {
+    "code": "assignee_name_resolution_failed",
+    "severity": "warning",
+    "path": "b-controller.err",
+    "detail": "Second Agent",
+    "next_action": "controllerはslug/display nameを正規化するか、agent IDでassignする。"
+  }
+]

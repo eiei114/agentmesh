@@ -1,0 +1,32 @@
+[
+  {
+    "identifier": "SYN-1",
+    "status": "todo",
+    "title": "CodeRabbit one",
+    "metadata": {}
+  },
+  {
+    "identifier": "SYN-2",
+    "status": "backlog",
+    "title": "CodeRabbit two",
+    "metadata": {}
+  },
+  {
+    "identifier": "SYN-3",
+    "status": "in_progress",
+    "title": "CodeRabbit three",
+    "metadata": {}
+  },
+  {
+    "identifier": "SYN-4",
+    "status": "in_review",
+    "title": "CodeRabbit four",
+    "metadata": {}
+  },
+  {
+    "identifier": "SYN-5",
+    "status": "blocked",
+    "title": "CodeRabbit five",
+    "metadata": {}
+  }
+]

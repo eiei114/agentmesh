@@ -1,0 +1,12 @@
+{
+  "op": "issue_has_project_binding",
+  "issue": {
+    "project_id": "",
+    "projectId": null,
+    "project": {},
+    "metadata": {
+      "project_id": "",
+      "project_key": null
+    }
+  }
+}

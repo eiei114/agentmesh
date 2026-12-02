@@ -1,0 +1,4 @@
+{
+  "op": "parse_dataview_fields",
+  "text": "scheduled_at:: 2026-11-12T06:00:00Z\nai_status:: done\nskip_reason::  重複\nplain line without a field\n- bullet:: keeps the dash\nempty value::\n:: no field name\nschedule d_at:: 2026-11-13T06:00:00Z\n"
+}

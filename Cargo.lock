@@ -673,6 +673,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-workflow-health-audit"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-autopilot-common",
+ "agentmesh-ops-kit",
+ "agentmesh-ops-workflow-finding-state-common",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
 name = "agentmesh-production-authority"
 version = "0.1.0"
 dependencies = [

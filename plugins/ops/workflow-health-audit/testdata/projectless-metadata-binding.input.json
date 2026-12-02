@@ -1,0 +1,13 @@
+{
+  "op": "projectless_review_issues",
+  "issues": [
+    {
+      "identifier": "SYN-1",
+      "status": "backlog",
+      "title": "CodeRabbit triage",
+      "metadata": {
+        "project_key": "agentmesh"
+      }
+    }
+  ]
+}
