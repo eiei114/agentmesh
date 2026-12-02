@@ -1,0 +1,11 @@
+{
+  "root": "/synthetic/vault",
+  "dry_run": false,
+  "apply": true,
+  "push": false,
+  "trigger": "",
+  "record_feedback": true,
+  "push_now": false,
+  "paths": null,
+  "co_author": ""
+}

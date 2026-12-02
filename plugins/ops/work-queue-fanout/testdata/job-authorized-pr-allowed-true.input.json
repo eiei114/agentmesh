@@ -1,0 +1,45 @@
+{
+  "op": "job_authorized",
+  "job": {
+    "id": "job-1",
+    "identifier": "DOT-100",
+    "title": "Queue worker",
+    "description": "Bounded body",
+    "project_id": "project-1",
+    "parent_issue_id": null,
+    "assignee_id": "synthetic-reviewer-agent",
+    "assignee_type": "agent",
+    "status": "in_progress",
+    "metadata": {
+      "work_owner": "ai",
+      "scheduled_task_family": "parallel-queue-worker-v1",
+      "source_issue_id": "source-1",
+      "pr_allowed": true,
+      "pr_required": false
+    }
+  },
+  "record": {
+    "schema_version": 1,
+    "phase": "dispatched",
+    "job_id": "job-1",
+    "candidate": {
+      "role": "review",
+      "source_id": "source-1",
+      "source_key": "DOT-1",
+      "project_id": "project-1",
+      "url": "https://example.invalid/example/repo-1/pull/1",
+      "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "fingerprint": null,
+      "review_input_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "ready": true
+    },
+    "agent_id": "synthetic-reviewer-agent",
+    "scope": {
+      "id": "job-1",
+      "title": "Queue worker",
+      "description": "Bounded body",
+      "project_id": "project-1",
+      "parent_issue_id": null
+    }
+  }
+}

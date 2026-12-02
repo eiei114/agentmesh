@@ -1,0 +1,9 @@
+{
+  "op": "dependency_ready",
+  "issue": {
+    "metadata": {
+      "blocked_by_issue_ids": "[]"
+    }
+  },
+  "dependencies": {}
+}

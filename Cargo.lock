@@ -295,6 +295,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-blocked-recovery-common"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+]
+
+[[package]]
 name = "agentmesh-ops-daily-delivery-common"
 version = "0.1.0"
 dependencies = [
@@ -554,6 +562,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-vault-split-commit"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+]
+
+[[package]]
 name = "agentmesh-ops-vault-split-plan"
 version = "0.1.0"
 dependencies = [
@@ -586,6 +602,16 @@ version = "0.1.0"
 dependencies = [
  "agentmesh-ops-kit",
  "serde_json",
+]
+
+[[package]]
+name = "agentmesh-ops-work-queue-fanout"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "hex",
+ "serde_json",
+ "sha2",
 ]
 
 [[package]]

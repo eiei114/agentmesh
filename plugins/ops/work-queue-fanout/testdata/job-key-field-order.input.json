@@ -1,0 +1,13 @@
+{
+  "op": "job_key",
+  "row": {
+    "review_input_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "fingerprint": null,
+    "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "url": "https://example.invalid/example/repo-1/pull/1",
+    "project_id": "project-1",
+    "source_id": "source-1",
+    "source_key": "DOT-1",
+    "role": "review"
+  }
+}

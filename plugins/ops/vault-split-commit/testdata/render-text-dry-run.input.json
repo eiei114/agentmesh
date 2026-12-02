@@ -1,0 +1,36 @@
+{
+  "op": "render_text",
+  "result": {
+    "branch": "main",
+    "required_branch": "main",
+    "dry_run": true,
+    "trigger": null,
+    "agents_md_sanitize": null,
+    "buckets": [
+      {
+        "id": "structure",
+        "files": [
+          "notes/alpha.md"
+        ],
+        "file_count": 1,
+        "message": "docs(structure): refresh structure notes (2026-01-02)"
+      }
+    ],
+    "excluded": [
+      "notes/.scratch-draft.md"
+    ],
+    "commits": [
+      {
+        "message": "docs(structure): refresh structure notes (2026-01-02)"
+      }
+    ],
+    "commit_count": 1,
+    "skipped_buckets": [],
+    "pushed": false,
+    "push_deferred": false,
+    "push_target": null,
+    "skipped_reason": null,
+    "error": null,
+    "vault_root": "/synthetic/vault"
+  }
+}

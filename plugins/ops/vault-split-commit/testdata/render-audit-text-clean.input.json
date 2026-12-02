@@ -1,0 +1,8 @@
+{
+  "op": "render_audit_text",
+  "payload": {
+    "stale": false,
+    "eligible_path_count": 0,
+    "stale_paths": []
+  }
+}
