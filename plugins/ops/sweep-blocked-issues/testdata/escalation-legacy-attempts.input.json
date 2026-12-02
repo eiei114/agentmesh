@@ -1,0 +1,10 @@
+{
+  "op": "escalation",
+  "state": {
+    "legacy_attempts": 7,
+    "attempts": []
+  },
+  "runs": [],
+  "signature": "sig",
+  "now": "2026-11-18T04:00:00+00:00"
+}

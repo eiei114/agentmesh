@@ -1,0 +1,19 @@
+[package]
+name = "agentmesh-ops-sweep-blocked-issues"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+rust-version.workspace = true
+description = "Blocked-sweep classification, escalation and human-gate decisions (unstable)"
+
+[lints]
+workspace = true
+
+[dependencies]
+agentmesh-ops-kit = { path = "../kit" }
+regex = "1"
+serde_json = { workspace = true, features = ["float_roundtrip"] }
+sha2.workspace = true
+# Only for the calendar arithmetic behind Python's `datetime.isoformat()`.
+time.workspace = true
