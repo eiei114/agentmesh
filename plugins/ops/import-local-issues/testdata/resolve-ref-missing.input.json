@@ -1,0 +1,7 @@
+{
+  "op": "resolve_ref",
+  "mapping": {
+    "a/b": "marker"
+  },
+  "ref": "zzz.md"
+}

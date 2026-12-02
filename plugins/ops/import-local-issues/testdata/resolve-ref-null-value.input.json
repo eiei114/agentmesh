@@ -1,0 +1,7 @@
+{
+  "op": "resolve_ref",
+  "mapping": {
+    "a": null
+  },
+  "ref": "a.md"
+}

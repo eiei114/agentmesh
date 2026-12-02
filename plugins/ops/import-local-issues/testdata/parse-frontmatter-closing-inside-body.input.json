@@ -1,0 +1,4 @@
+{
+  "op": "parse_frontmatter",
+  "text": "---\ntitle: Example\n---\nfirst\n---\nsecond\n"
+}

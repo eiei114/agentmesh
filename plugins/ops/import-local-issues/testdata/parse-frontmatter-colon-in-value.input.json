@@ -1,0 +1,4 @@
+{
+  "op": "parse_frontmatter",
+  "text": "---\nsource_prd: \"Docs/a: b.md\"\nnote: x:y:z\n---\nbody\n"
+}

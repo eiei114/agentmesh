@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "unterminated YAML frontmatter"
+  }
+}

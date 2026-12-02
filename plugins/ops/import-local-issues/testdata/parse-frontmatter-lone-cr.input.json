@@ -1,0 +1,4 @@
+{
+  "op": "parse_frontmatter",
+  "text": "---\ntitle: Example\rready_for_multica: true\n---\nbody\n"
+}

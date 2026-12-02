@@ -1,0 +1,10 @@
+{
+  "source_kind": "local_markdown_issue",
+  "source_path": "issues/minimal.md",
+  "source_hash": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+  "task_spec_hash": "null",
+  "dedupe_key": "example:issues/minimal.md",
+  "seeded_from": "local_issue_import_seeder",
+  "blocked_by_local": [],
+  "unblocks_local": []
+}

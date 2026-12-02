@@ -1,0 +1,39 @@
+{
+  "source_kind": "local_markdown_issue",
+  "source_path": "issues/example.md",
+  "source_prd": "Docs/plan.md",
+  "source_design": "CONTEXT.md",
+  "source_hash": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+  "task_spec_hash": "sha256:b75d8e81b9af3a6e82a667ca35481f86debc4f24644ced8841e4d41ec1795cd5",
+  "dedupe_key": "example:issues/example.md",
+  "seeded_from": "local_issue_import_seeder",
+  "issue_type": "AFK",
+  "sequence_index": 1,
+  "sequence_total": 1,
+  "blocked_by_local": [
+    "a.md"
+  ],
+  "unblocks_local": [
+    "b.md"
+  ],
+  "work_owner": "ai",
+  "pr_required": true,
+  "pr_allowed": true,
+  "release_allowed": false,
+  "production_allowed": false,
+  "version_bump_required": false,
+  "version_bump_type": "none",
+  "version_bump_reason": "Maintenance only.",
+  "package_publish_expected": false,
+  "inventory_category": "port",
+  "pr_mode": "stacked",
+  "parallel_safe": true,
+  "stack_tool": "gh-stack",
+  "source_roadmap": "ROADMAP.md",
+  "blocked_by_issue_ids": [
+    "issue-2"
+  ],
+  "blocked_by_issue_keys": [
+    "DOT-2"
+  ]
+}

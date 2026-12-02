@@ -355,6 +355,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-import-local-issues"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+ "sha2",
+]
+
+[[package]]
 name = "agentmesh-ops-kit"
 version = "0.1.0"
 dependencies = [

@@ -1,0 +1,11 @@
+{
+  "frontmatter": {
+    "title": "Example",
+    "ready_for_multica": true
+  },
+  "lines": [
+    "title: Example",
+    "ready_for_multica: true"
+  ],
+  "body": "# Example\n\n## Notes\nDone.\n"
+}
