@@ -1,0 +1,20 @@
+{
+  "op": "eligible",
+  "issue": {
+    "id": "id-synthetic",
+    "identifier": "SYN-1",
+    "project_id": "project-synthetic",
+    "status": "backlog",
+    "title": "Verify the adapter contract",
+    "assignee_type": "agent",
+    "assignee_id": "agent-synthetic-a",
+    "updated_at": "2026-11-11T06:00:00+00:00",
+    "last_activity_at": "2026-11-11T06:00:00+00:00",
+    "metadata": {
+      "work_owner": "ai",
+      "blocked_reason": "同input再送/新子/本人task/公開/doneなし。human review化は誤り"
+    }
+  },
+  "now": "2026-11-12T06:00:00+00:00",
+  "stale_hours": 6
+}
