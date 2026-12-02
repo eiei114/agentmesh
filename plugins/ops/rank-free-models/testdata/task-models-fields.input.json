@@ -1,0 +1,16 @@
+{
+  "operation": "task_models",
+  "task": {
+    "model": "delta",
+    "model_id": "vendor/epsilon",
+    "usage": [
+      {
+        "model": "vendor/epsilon"
+      },
+      {
+        "model": "zeta",
+        "provider": "acme"
+      }
+    ]
+  }
+}
