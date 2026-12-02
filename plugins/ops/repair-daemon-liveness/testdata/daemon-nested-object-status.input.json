@@ -1,0 +1,6 @@
+{
+  "operation": "daemon_status",
+  "exit_code": 0,
+  "stdout": "{\"status\":\"running\",\"pid\":42,\"status\": [ { \"z\" : -1 , \"a\" : [ {\"b\":true,\"a\":null} ], \"\\u007a\": 3 } ] }",
+  "stderr": ""
+}

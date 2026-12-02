@@ -1,0 +1,9 @@
+{
+  "projects": [
+    {"key": "second", "project_id": "S", "import_enabled": true},
+    {"key": "first", "project_id": "F", "import_enabled": true}
+  ],
+  "issues": [],
+  "policy": {},
+  "max_projects": 0
+}

@@ -1,0 +1,7 @@
+{
+  "daemon_id": "test-daemon",
+  "pid": 42,
+  "profile": "test-profile",
+  "status": "running",
+  "verified": true
+}

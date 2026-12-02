@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "enter_at": 40,
+  "exit_at": 30,
+  "count": 40,
+  "active": true,
+  "reason": "at_or_above_enter",
+  "entered_at": "2026-11-07T01:00:00+00:00",
+  "low": 40,
+  "low_at": "2026-11-07T01:00:00+00:00",
+  "stalled": false,
+  "sentinel_boost": true
+}

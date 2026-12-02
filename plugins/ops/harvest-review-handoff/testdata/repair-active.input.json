@@ -1,0 +1,13 @@
+{
+  "operation": "should_skip_handoff_check",
+  "issue": {
+    "identifier": "SYNTH-51",
+    "metadata": {
+      "review_handoff_quality": "missing",
+      "verification_scenario_quality": "missing",
+      "review_handoff_checked_at": "2026-07-06T00:00:00Z",
+      "review_handoff_repair_needed": true
+    }
+  },
+  "now": "2026-07-06T05:59:59.999999Z"
+}

@@ -1,0 +1,8 @@
+{
+  "status": "blocked",
+  "assignee_type": "agent",
+  "title": "DEPLOY",
+  "metadata": {
+    "work_owner": "ai"
+  }
+}

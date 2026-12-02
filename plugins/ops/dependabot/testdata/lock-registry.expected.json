@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "lock_tarball_not_canonical_npm_registry"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "key": "pi-example",
+  "project_id": "proj-1",
+  "repo": "owner/example",
+  "package": "pi-example",
+  "main_version": "0.1.1",
+  "npm_version": "0.1.4",
+  "release_tag": "v0.1.4",
+  "state": "npm_ahead",
+  "reason": "npm 0.1.4 is ahead of main 0.1.1; publication happened without a matching main version",
+  "auto_release_trigger": "workflow_dispatch",
+  "dispatch_workflow": "auto-release.yml",
+  "dispatch_note": "",
+  "errors": []
+}

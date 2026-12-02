@@ -1,0 +1,4 @@
+{
+  "operation": "parse_projects",
+  "text": "## Projects\n\n| project_key | multica_project_id | project_name | repo/workspace | status | priority |\n|---|---|---|---|---|---|\n| pi-example | `proj-1` | pi-example Maintenance | `https://github.com/owner/example` | in_progress | high |\n| pi-bare | `proj-2` | pi-bare | `C:/workspace/pi-bare` | planned | low |\n| pi-none | `proj-3` | pi-none | None | in_progress | high |\n|  | `proj-4` | no key | `owner/no-key` | in_progress | low |\n\n## Local Issue Import mapping\n\n| project_key | obsidian_project_path |\n|---|---|\n| pi-out | `4_Project/OSS/pi-out` |\n"
+}

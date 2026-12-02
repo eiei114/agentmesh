@@ -1,0 +1,23 @@
+[
+  {
+    "key": "pi-example",
+    "project_id": "proj-1",
+    "workspace_path": "https://github.com/owner/example",
+    "status": "in_progress",
+    "repo": "owner/example"
+  },
+  {
+    "key": "pi-bare",
+    "project_id": "proj-2",
+    "workspace_path": "C:/workspace/pi-bare",
+    "status": "planned",
+    "repo": null
+  },
+  {
+    "key": "pi-none",
+    "project_id": "proj-3",
+    "workspace_path": "None",
+    "status": "in_progress",
+    "repo": null
+  }
+]

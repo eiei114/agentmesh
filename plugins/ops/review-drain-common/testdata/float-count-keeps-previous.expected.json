@@ -1,0 +1,11 @@
+{
+  "entered_at": "2026-11-07T01:00:00+00:00",
+  "low": 60,
+  "low_at": "2026-11-07T01:00:00+00:00",
+  "enabled": true,
+  "enter_at": 40,
+  "exit_at": 30,
+  "count": 60.0,
+  "active": true,
+  "reason": "count_unknown_keep_previous"
+}

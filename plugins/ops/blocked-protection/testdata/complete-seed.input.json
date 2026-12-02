@@ -1,0 +1,14 @@
+{
+  "status": "blocked",
+  "assignee_type": "agent",
+  "title": "Inspect sample issue",
+  "metadata": {
+    "work_owner": "ai",
+    "dedupe_key": "blocked-oss-repair:sample",
+    "verification_owner": "agent",
+    "pr_required": "true",
+    "routed_agent": "sample-agent",
+    "sdk_wave_id": "sample-wave",
+    "sdk_versions": "[\"1.0\"]"
+  }
+}

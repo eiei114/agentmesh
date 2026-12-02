@@ -1,0 +1,5 @@
+{
+  "op": "lock_updates",
+  "before": {"lockfileVersion": 3, "packages": {"node_modules/a": {"version": "1.0.0", "config": {"id": 18446744073709551616}}}},
+  "after": {"lockfileVersion": 3, "packages": {"node_modules/a": {"version": "1.0.1", "config": {"id": 18446744073709551617}}}}
+}

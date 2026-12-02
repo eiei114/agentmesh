@@ -1,0 +1,15 @@
+{
+  "key": "pi-example",
+  "project_id": "proj-1",
+  "repo": "owner/example",
+  "package": "pi-example",
+  "main_version": "0.1.4",
+  "npm_version": "0.1.4",
+  "release_tag": "v0.1.4",
+  "state": "push_trigger",
+  "reason": "release workflow still publishes on merge; the push trigger must be removed by a code change this lane does not own",
+  "auto_release_trigger": "push,workflow_dispatch",
+  "dispatch_workflow": "auto-release.yml",
+  "dispatch_note": "",
+  "errors": []
+}

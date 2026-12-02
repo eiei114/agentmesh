@@ -1,0 +1,6 @@
+{
+  "operation": "daemon_status",
+  "exit_code": 1,
+  "stdout": "stdout fallback not selected",
+  "stderr": " \t\r\n"
+}

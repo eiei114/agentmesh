@@ -1,0 +1,12 @@
+{
+  "operation": "latest_failure",
+  "runs": [
+    {
+      "id": "run-01",
+      "status": "failed",
+      "completed_at": "2026-12-01T03:00:00Z",
+      "error": "disk full",
+      "infra_failure": false
+    }
+  ]
+}

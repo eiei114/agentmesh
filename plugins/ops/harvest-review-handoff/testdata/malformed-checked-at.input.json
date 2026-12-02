@@ -1,0 +1,13 @@
+{
+  "operation": "should_skip_handoff_check",
+  "issue": {
+    "identifier": "SYNTH-51",
+    "metadata": {
+      "review_handoff_quality": "good",
+      "verification_scenario_quality": "good",
+      "review_handoff_checked_at": "not a timestamp",
+      "pr_head_sha": "abc123"
+    }
+  },
+  "now": "2026-07-06T05:00:00Z"
+}

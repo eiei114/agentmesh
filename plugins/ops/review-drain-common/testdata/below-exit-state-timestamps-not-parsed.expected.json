@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "enter_at": 40,
+  "exit_at": 30,
+  "count": 29,
+  "active": false,
+  "reason": "below_exit"
+}

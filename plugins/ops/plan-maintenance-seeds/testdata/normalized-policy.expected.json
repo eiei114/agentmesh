@@ -1,0 +1,50 @@
+{
+  "starved": [
+    {
+      "key": "focused",
+      "project_id": "F",
+      "import_enabled": true,
+      "pending_local": 5,
+      "focus": true,
+      "queued": 5,
+      "seeds": 2,
+      "brief": null
+    },
+    {
+      "key": "deep-not-stocked",
+      "project_id": "D",
+      "import_enabled": true,
+      "pending_local": 6,
+      "focus": false,
+      "queued": 8,
+      "seeds": 4,
+      "brief": null
+    },
+    {
+      "key": "plain",
+      "project_id": "A",
+      "import_enabled": true,
+      "focus": false,
+      "queued": 0,
+      "seeds": 3,
+      "brief": null
+    }
+  ],
+  "deferred": [],
+  "skipped": [
+    {
+      "key": "paced",
+      "reason": "paced"
+    },
+    {
+      "key": "claimed",
+      "reason": "claimed_by_recent_run"
+    },
+    {
+      "key": "shallow-stocked",
+      "reason": "stocked"
+    }
+  ],
+  "starved_total": 3,
+  "seeds_total": 9
+}

@@ -1,0 +1,4 @@
+{
+  "operation": "auto_release_trigger",
+  "workflow": "on:\n  push:\n  workflow_dispatch:\n"
+}

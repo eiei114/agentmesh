@@ -1,0 +1,4 @@
+{
+  "operation": "extract_github_repo",
+  "value": "`https://github.com/owner/example`"
+}

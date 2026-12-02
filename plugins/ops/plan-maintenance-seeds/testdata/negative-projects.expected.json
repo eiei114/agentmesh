@@ -1,0 +1,28 @@
+{
+  "starved": [
+    {
+      "key": "same",
+      "project_id": "A",
+      "import_enabled": true,
+      "focus": false,
+      "queued": 0,
+      "seeds": 3,
+      "brief": null
+    },
+    {
+      "key": "same",
+      "project_id": "B",
+      "import_enabled": true,
+      "focus": false,
+      "queued": 0,
+      "seeds": 3,
+      "brief": null
+    }
+  ],
+  "deferred": [
+    "later"
+  ],
+  "skipped": [],
+  "starved_total": 3,
+  "seeds_total": 6
+}

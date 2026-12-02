@@ -1,0 +1,7 @@
+{
+  "id": "run-01",
+  "status": "error",
+  "completed_at": "2026-12-01T03:00:00Z",
+  "error": "503 Service Unavailable",
+  "infra_failure": true
+}

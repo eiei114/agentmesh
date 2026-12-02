@@ -1,0 +1,7 @@
+{
+  "enabled": false,
+  "enter_at": null,
+  "exit_at": null,
+  "stall_alert_hours": 24,
+  "sentinel_boost": true
+}

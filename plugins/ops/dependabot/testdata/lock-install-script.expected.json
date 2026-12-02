@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "lock_package_metadata_or_install_script_changed"
+  }
+}
