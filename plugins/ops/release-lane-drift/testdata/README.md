@@ -53,6 +53,9 @@ pair, and the extra tests assert that every `evaluate` state, every
 - `parse_projects`: `parse-projects-registry` (separator row, a row without
   `project_key`, a `None` workspace, a GitHub URL workspace and a bare local
   path workspace, with the second registry section ignored),
+  `parse-projects-duplicate-header` (a repeated header column keeps the last
+  value, as Python's `dict(zip(header, row))` does, including a row dropped by
+  an empty duplicate `project_key` and an empty duplicate `repo/workspace`),
   `parse-projects-no-projects-section`.
 - `parse_semver`: `parse-semver-stable`, `parse-semver-leading-zero`,
   `parse-semver-prerelease`, `parse-semver-whitespace`, `parse-semver-empty`,

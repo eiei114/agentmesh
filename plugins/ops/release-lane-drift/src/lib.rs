@@ -337,9 +337,12 @@ pub fn parse_projects(text: &str) -> Vec<Project> {
             continue;
         };
         let record: Vec<(&String, &String)> = header.iter().zip(row.iter()).collect();
+        // Python builds `dict(zip(header, row))`, so a repeated column name keeps
+        // the last column present in the row, not the first.
         let lookup = |name: &str| {
             record
                 .iter()
+                .rev()
                 .find(|(key, _)| key.as_str() == name)
                 .map_or("", |(_, value)| value.as_str())
         };

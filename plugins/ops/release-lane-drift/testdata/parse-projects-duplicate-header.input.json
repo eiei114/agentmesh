@@ -1,0 +1,4 @@
+{
+  "operation": "parse_projects",
+  "text": "## Projects\n\n| project_key | multica_project_id | project_key | repo/workspace | status | repo/workspace |\n|---|---|---|---|---|---|\n| first_key | proj-1 | last_key | owner/first | planned | `owner/last` |\n| dropped_key | proj-2 |  | owner/second | planned | owner/second-two |\n| kept_key | proj-3 | kept_key | owner/third | planned |  |\n"
+}
