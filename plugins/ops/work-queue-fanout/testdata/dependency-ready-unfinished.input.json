@@ -1,0 +1,19 @@
+{
+  "op": "dependency_ready",
+  "issue": {
+    "metadata": {
+      "blocked_by_issue_ids": [
+        "dep-1",
+        "dep-2"
+      ]
+    }
+  },
+  "dependencies": {
+    "dep-1": {
+      "status": "done"
+    },
+    "dep-2": {
+      "status": "todo"
+    }
+  }
+}

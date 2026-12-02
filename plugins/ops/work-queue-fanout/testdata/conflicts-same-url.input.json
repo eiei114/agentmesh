@@ -1,0 +1,25 @@
+{
+  "op": "conflicts",
+  "left": {
+    "role": "review",
+    "source_id": "source-1",
+    "source_key": "DOT-1",
+    "project_id": "project-1",
+    "url": "https://example.invalid/example/repo-1/pull/1",
+    "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "fingerprint": null,
+    "review_input_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "ready": true
+  },
+  "right": {
+    "role": "review",
+    "source_id": "source-2",
+    "source_key": "DOT-2",
+    "project_id": "project-9",
+    "url": "https://example.invalid/example/repo-2/pull/1",
+    "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "fingerprint": null,
+    "review_input_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "ready": true
+  }
+}
