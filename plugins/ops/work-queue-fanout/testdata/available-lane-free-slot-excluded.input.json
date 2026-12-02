@@ -1,0 +1,16 @@
+{
+  "op": "available_lane",
+  "choices": [
+    "OpenCode Free Implementation Runner"
+  ],
+  "capacities": {
+    "OpenCode Free Implementation Runner": 5
+  },
+  "counts": {},
+  "implementation_lanes": [
+    "OpenCode Free Implementation Runner"
+  ],
+  "free_lanes": [
+    "OpenCode Free Implementation Runner"
+  ]
+}

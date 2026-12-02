@@ -1,0 +1,13 @@
+[
+  {
+    "role": "review",
+    "source_id": "source-4",
+    "source_key": "DOT-4",
+    "project_id": "project-4",
+    "url": "https://example.invalid/example/repo-4/pull/1",
+    "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "fingerprint": null,
+    "review_input_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "ready": true
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "op": "dependency_ready",
+  "issue": {
+    "metadata": {
+      "blocked_by_local": [
+        "local-1"
+      ]
+    }
+  },
+  "dependencies": {}
+}

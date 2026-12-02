@@ -1,0 +1,15 @@
+{
+  "op": "dependency_ready",
+  "issue": {
+    "metadata": {
+      "blocked_by_issue_ids": {
+        "bad": "shape"
+      }
+    }
+  },
+  "dependencies": {
+    "dep-1": {
+      "status": "done"
+    }
+  }
+}

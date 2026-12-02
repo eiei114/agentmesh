@@ -1,0 +1,7 @@
+{
+  "id": "job-1",
+  "title": "Queue worker",
+  "description": "Bounded body",
+  "project_id": "project-1",
+  "parent_issue_id": "parent-7"
+}
