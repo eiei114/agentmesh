@@ -4,7 +4,7 @@ use std::io::Write;
 use std::path::{Path, PathBuf};
 use std::process::{Command, Output, Stdio};
 
-use agentmesh_ops_blocked_recovery_common::handle;
+use agentmesh_ops_blocked_recovery_common::{assessment_context, handle, handle_json};
 use agentmesh_ops_kit::{check_parity, load_parity_cases, EXIT_INVALID_REQUEST};
 use serde_json::{value::RawValue, Value};
 
@@ -15,6 +15,47 @@ fn testdata() -> PathBuf {
 #[test]
 fn matches_python_fixtures() {
     check_parity(&testdata(), handle).unwrap();
+}
+
+/// The value Python returns for `original_required_capabilities.value`, read
+/// from the JSON text so a rounded `f64` cannot compare equal.
+fn capability_value(context: &str) -> String {
+    let context: BTreeMap<String, &RawValue> = serde_json::from_str(context).unwrap();
+    let capabilities: BTreeMap<String, &RawValue> =
+        serde_json::from_str(context["original_required_capabilities"].get()).unwrap();
+    capabilities["value"].get().to_owned()
+}
+
+#[test]
+fn library_returns_the_python_integer_unchanged() {
+    // `check_parity` compares parsed Values, so it cannot see this difference:
+    // the public reader has to be probed on its own, as the reviewer did.
+    for (name, expected) in [
+        ("large-integer-serialized-context", "18446744073709551617"),
+        (
+            "wide-integer-serialized-context",
+            "123456789012345678901234567890",
+        ),
+    ] {
+        let request: Value = serde_json::from_slice(
+            &fs::read(testdata().join(format!("{name}.input.json"))).unwrap(),
+        )
+        .unwrap();
+        let context = assessment_context(&request["issue"]).expect(name);
+        assert_eq!(capability_value(context.as_str()), expected, "{name}");
+    }
+}
+
+#[test]
+fn raw_reader_returns_the_python_integer_unchanged() {
+    for (name, expected) in [
+        ("large-integer-context", "18446744073709551617"),
+        ("large-integer-serialized-context", "18446744073709551617"),
+    ] {
+        let input = fs::read_to_string(testdata().join(format!("{name}.input.json"))).unwrap();
+        let context = handle_json(&input).unwrap();
+        assert_eq!(capability_value(context.as_str()), expected, "{name}");
+    }
 }
 
 fn stdio(input: &[u8]) -> Output {
@@ -47,19 +88,20 @@ fn binary_returns_one_result_per_request() {
 
 #[test]
 fn binary_preserves_large_integer_on_the_wire() {
-    for name in ["large-integer-context", "large-integer-serialized-context"] {
+    for (name, expected) in [
+        ("large-integer-context", "18446744073709551617"),
+        ("large-integer-serialized-context", "18446744073709551617"),
+        (
+            "wide-integer-serialized-context",
+            "123456789012345678901234567890",
+        ),
+    ] {
         let input = fs::read(testdata().join(format!("{name}.input.json"))).unwrap();
         let output = stdio(&input);
         assert!(output.status.success(), "{name}: {output:?}");
         // Comparing parsed Values alone can hide the same rounding on both sides.
-        let context: BTreeMap<String, &RawValue> = serde_json::from_slice(&output.stdout).unwrap();
-        let capabilities: BTreeMap<String, &RawValue> =
-            serde_json::from_str(context["original_required_capabilities"].get()).unwrap();
-        assert_eq!(
-            capabilities["value"].get(),
-            "18446744073709551617",
-            "{name}"
-        );
+        let context = std::str::from_utf8(&output.stdout).unwrap();
+        assert_eq!(capability_value(context), expected, "{name}");
     }
 }
 
