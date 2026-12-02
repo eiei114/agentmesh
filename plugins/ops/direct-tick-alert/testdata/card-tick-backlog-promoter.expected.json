@@ -1,0 +1,5 @@
+[
+  "【要確認】backlog-promoter tick が止まっています（stale）",
+  "backlog-promoter tick が stale です（連続失敗 0 回、最終 tick 2026-11-18T09:00:00+00:00）。理由: -。backlog から todo への昇格が止まります（todo の起動と review は別 tick が続けます）。 制御側の内部作業で、AI が自分で直す。",
+  "backlog-promoter tick が stale です（連続失敗 0 回、最終 tick 2026-11-18T09:00:00+00:00）。理由: -。backlog から todo への昇格が止まります（todo の起動と review は別 tick が続けます）。 制御側の内部作業で、AI が自分で直す。\n\n確認: `python -X utf8 4_Project/Multica-Agent-Strategy/Scripts/direct-tick-status.py`\n次の一手: タスクの状態と PC のセッションを確認する。\n自分で直す: (1) `direct-tick-status.py` と ledger の last_failure で原因を特定する。(2) leaf の不具合ならスクリプトをテスト付きで直す。(3) scheduled task が消えた・止まった場合は `pwsh -File 4_Project/Multica-Agent-Strategy/Scripts/register-direct-controller-tasks.ps1` で登録し直す。(4) 次の tick が healthy になったことを確認する。本人に渡すのは secret・課金・物理マシンの操作が要るときだけ。\n\nこのカードは `alert-direct-tick-health.py` が作成し、tick が healthy に戻ると自動で閉じます。\n\n```json\n{\n  \"consecutive_failures\": 0,\n  \"controller\": \"backlog-promoter\",\n  \"last_failure\": null,\n  \"last_tick\": \"2026-11-18T09:00:00+00:00\",\n  \"verdict\": \"stale\"\n}\n```\n"
+]

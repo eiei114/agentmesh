@@ -1,0 +1,9 @@
+{
+  "controller": "work-flow",
+  "verdict": "healthy",
+  "consecutive_failures": 0,
+  "last_tick": null,
+  "last_failure": {
+    "reason": "0 分間 todo 起動も fanout dispatch も、作業中の agent もない"
+  }
+}

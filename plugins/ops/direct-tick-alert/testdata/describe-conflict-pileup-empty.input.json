@@ -1,0 +1,8 @@
+{
+  "operation": "describe_gap",
+  "gap": {
+    "conflicting": [],
+    "kind": "conflict_pileup",
+    "repo": "o/r"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "operation": "coverage_row",
+  "now": "2026-11-18T12:00:00+00:00",
+  "audit": {
+    "checked_at": "2026-11-18T11:00:00+00:00",
+    "gaps": [],
+    "streak": 4
+  }
+}
