@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "invalid_request",
+    "message": "Specify --dry-run, --apply, or --audit-stale"
+  }
+}

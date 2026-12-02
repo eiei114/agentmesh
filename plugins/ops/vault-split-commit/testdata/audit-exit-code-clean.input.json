@@ -1,0 +1,8 @@
+{
+  "op": "audit_exit_code",
+  "payload": {
+    "stale": false,
+    "eligible_path_count": 0,
+    "stale_paths": []
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "op": "render_audit_text",
+  "payload": {
+    "stale": true,
+    "eligible_path_count": 2,
+    "stale_paths": [
+      {
+        "path": "notes/alpha.md",
+        "age_hours": 30
+      },
+      {
+        "path": "notes/beta.md",
+        "age_hours": 26.5
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "root": "/synthetic/vault",
+  "dry_run": false,
+  "apply": true,
+  "push": false,
+  "trigger": "tick",
+  "record_feedback": true,
+  "push_now": false,
+  "paths": [
+    "notes/alpha.md"
+  ],
+  "co_author": ""
+}

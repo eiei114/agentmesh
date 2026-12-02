@@ -1,0 +1,8 @@
+{
+  "op": "plan_invocation",
+  "args": [
+    "--dry-run",
+    "--root",
+    "   "
+  ]
+}

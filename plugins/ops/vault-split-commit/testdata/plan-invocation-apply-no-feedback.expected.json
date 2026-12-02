@@ -1,0 +1,11 @@
+{
+  "root": null,
+  "dry_run": false,
+  "apply": true,
+  "push": false,
+  "trigger": "",
+  "record_feedback": false,
+  "push_now": false,
+  "paths": null,
+  "co_author": ""
+}

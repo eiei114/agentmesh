@@ -1,0 +1,11 @@
+{
+  "op": "exit_code",
+  "result": {
+    "branch": "main",
+    "buckets": [],
+    "commits": [],
+    "pushed": false,
+    "skipped_reason": "bucket_count differs from the plan",
+    "error": null
+  }
+}

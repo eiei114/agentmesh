@@ -1,0 +1,11 @@
+{
+  "op": "exit_code",
+  "result": {
+    "branch": "main",
+    "buckets": [],
+    "commits": [],
+    "pushed": false,
+    "skipped_reason": "refusing to run on a dev branch",
+    "error": null
+  }
+}

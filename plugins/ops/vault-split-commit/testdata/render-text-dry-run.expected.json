@@ -1,0 +1,4 @@
+{
+  "stdout": "branch: main\nbuckets: 1\n- structure (1 files) -> docs(structure): refresh structure notes (2026-01-02)\nexcluded: notes/.scratch-draft.md\ncommits:\n  (dry-run) docs(structure): refresh structure notes (2026-01-02)\n",
+  "stderr": ""
+}
