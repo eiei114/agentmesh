@@ -1,0 +1,8 @@
+{
+  "operation": "prior_finding_state",
+  "since": "2026-07-15T00:00:00+00:00",
+  "event_lines": [
+    "{\"ts\": \"2026-07-00T24:00:00+00:00\", \"controller\": \"workflow-health-audit\", \"finding_fingerprints\": [{\"fingerprint\": \"dayzero\", \"code\": \"dayzero_code\", \"finding_state\": \"new\"}]}",
+    "{\"ts\": \"2026-07-31T00:00:00+00:00\", \"controller\": \"workflow-health-audit\", \"finding_fingerprints\": [{\"fingerprint\": \"kept\", \"code\": \"kept_code\", \"finding_state\": \"new\"}]}"
+  ]
+}

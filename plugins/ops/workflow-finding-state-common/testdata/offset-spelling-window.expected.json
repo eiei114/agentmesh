@@ -1,0 +1,17 @@
+{
+  "mixed": {
+    "code": "mixed_code",
+    "finding_state": "new",
+    "fingerprint": "mixed"
+  },
+  "plainoff": {
+    "code": "plainoff_code",
+    "finding_state": "new",
+    "fingerprint": "plainoff"
+  },
+  "taboff": {
+    "code": "taboff_code",
+    "finding_state": "acknowledged",
+    "fingerprint": "taboff"
+  }
+}
