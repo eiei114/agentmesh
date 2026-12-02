@@ -1,0 +1,43 @@
+{
+  "op": "escalation",
+  "state": {
+    "attempts": [
+      {
+        "signature": "sig",
+        "tier": 2,
+        "agent_id": "strong",
+        "at": "2026-11-17T16:00:00+00:00",
+        "before_runs": []
+      },
+      {
+        "signature": "sig",
+        "tier": 2,
+        "agent_id": "strong",
+        "at": "2026-11-17T20:00:00+00:00",
+        "before_runs": [
+          "r1"
+        ]
+      }
+    ]
+  },
+  "runs": [
+    {
+      "id": "r1",
+      "agent_id": "strong",
+      "status": "failed",
+      "error": "402 insufficient_balance",
+      "created_at": "2026-11-17T18:00:59Z",
+      "completed_at": "2026-11-17T18:00:00Z"
+    },
+    {
+      "id": "r2",
+      "agent_id": "strong",
+      "status": "failed",
+      "error": "402 insufficient_balance",
+      "created_at": "2026-11-17T22:00:59Z",
+      "completed_at": "2026-11-17T22:00:00Z"
+    }
+  ],
+  "signature": "sig",
+  "now": "2026-11-18T04:00:00+00:00"
+}

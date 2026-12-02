@@ -1,0 +1,20 @@
+{
+  "op": "human_gate",
+  "issue": {
+    "id": "i1",
+    "identifier": "DOT-i1",
+    "title": "TestFlight アカウント登録",
+    "description": "Acceptance: tests pass.",
+    "project_id": "legacy",
+    "status": "blocked",
+    "assignee_id": "free",
+    "assignee_type": "agent",
+    "metadata": {
+      "work_owner": "ai",
+      "task_kind": "implementation",
+      "next_owner_action": "Run existing regression and fix this one failure.",
+      "blocked_reason": "証拠不足E: admission/lease evidence missing; no publish or paid activation."
+    }
+  },
+  "comments": []
+}

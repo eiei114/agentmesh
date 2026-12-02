@@ -580,6 +580,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-sweep-blocked-issues"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "regex",
+ "serde_json",
+ "sha2",
+ "time",
+]
+
+[[package]]
 name = "agentmesh-ops-update-eiei114-profile-npm"
 version = "0.1.0"
 dependencies = [
