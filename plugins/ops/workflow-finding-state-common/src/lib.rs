@@ -81,11 +81,21 @@ fn parse_iso_datetime(text: &str) -> Option<(i128, Option<i128>)> {
         let (hour, minute, second, micros, offset_micros) =
             parse_isoformat_time(bytes, time_start, end)?;
         let (year, month, day, seconds_of_day) = if hour == 24 {
+            // Python rolls the read date forward only for a real month and a
+            // day the month contains; every other `24:00` value reaches the
+            // constructor as hour 24, which it rejects.
+            if !(1..=12).contains(&month) {
+                return None;
+            }
+            let last_day = days_in_month(year, month);
+            if day > last_day {
+                return None;
+            }
             // Python reads exactly `24:00:00` as the next midnight.
             if minute != 0 || second != 0 || micros != 0 {
                 return None;
             }
-            let (year, month, day) = next_day(year, month, day)?;
+            let (year, month, day) = next_midnight(year, month, day, last_day);
             (year, month, day, 0)
         } else {
             if hour > 23 || minute > 59 || second > 59 {
@@ -97,6 +107,7 @@ fn parse_iso_datetime(text: &str) -> Option<(i128, Option<i128>)> {
     } else {
         (year, month, day, 0, 0, None)
     };
+    check_date_args(year, month, day)?;
     let wall_micros = i128::from(days_from_civil(year, month, day)) * MICROS_PER_DAY
         + i128::from(seconds_of_day) * MICROS_PER_SECOND
         + i128::from(micros);
@@ -198,7 +209,8 @@ fn parse_isoformat_date(bytes: &[u8], end: usize) -> Option<(i64, i64, i64)> {
     if position != end {
         return None;
     }
-    check_date_args(year, month, day)?;
+    // The calendar date is returned unchecked: Python validates it after the
+    // `24:00` rollover, which needs the raw day.
     Some((year, month, day))
 }
 
@@ -351,14 +363,20 @@ fn check_date_args(year: i64, month: i64, day: i64) -> Option<()> {
         .then_some(())
 }
 
-fn next_day(year: i64, month: i64, day: i64) -> Option<(i64, i64, i64)> {
-    if day < days_in_month(year, month) {
-        return Some((year, month, day + 1));
+/// Python's `24:00` rollover for an in-range month and a day the month holds.
+fn next_midnight(year: i64, month: i64, day: i64, last_day: i64) -> (i64, i64, i64) {
+    let mut day = day + 1;
+    let mut month = month;
+    let mut year = year;
+    if day > last_day {
+        day = 1;
+        month += 1;
+        if month > 12 {
+            month = 1;
+            year += 1;
+        }
     }
-    if month < 12 {
-        return Some((year, month + 1, 1));
-    }
-    (year < 9999).then_some((year + 1, 1, 1))
+    (year, month, day)
 }
 
 fn is_digit(byte: u8) -> bool {
@@ -711,6 +729,18 @@ mod tests {
             ("2026-08-02T12\t+09", "2026-08-02T03:00:00+00:00"),
             ("2026-08-02T12:00:00\n+09:00", "2026-08-02T03:00:00+00:00"),
             ("2026-08-02T24:00+09:00", "2026-08-02T15:00:00+00:00"),
+            // Python rolls `24:00` over before it validates the day, so a zero
+            // day advances and the month's last day advances the month.
+            ("2026-07-00T24:00:00+00:00", "2026-07-01T00:00:00+00:00"),
+            ("2026-08-00T24:00:00+00:00", "2026-08-01T00:00:00+00:00"),
+            ("20260700T240000+0900", "2026-06-30T15:00:00+00:00"),
+            ("2026-01-31T24:00:00+00:00", "2026-02-01T00:00:00+00:00"),
+            ("2026-02-28T24:00:00+00:00", "2026-03-01T00:00:00+00:00"),
+            ("2024-02-29T24:00:00+00:00", "2024-03-01T00:00:00+00:00"),
+            ("2026-12-31T24:00:00+00:00", "2027-01-01T00:00:00+00:00"),
+            // The rollover happens before the year is validated, so year 0's
+            // last day becomes the first representable day.
+            ("0000-12-31T24:00:00+00:00", "0001-01-01T00:00:00+00:00"),
             // Any single character separates the date from the time, digits too.
             ("2026-08-02200+09:00", "2026-08-01T15:00:00+00:00"),
             (
@@ -733,6 +763,20 @@ mod tests {
             "2026-13-02T12:00:00+09:00",
             "2026-02-30T12:00:00+09:00",
             "2026-08-02T12:00:00+24:00",
+            // The day is validated after the `24:00` rollover, so a day past
+            // the month's length stays invalid.
+            "2026-01-32T24:00:00+00:00",
+            "2026-02-29T24:00:00+00:00",
+            // The year and month are validated after the rollover: an
+            // out-of-range month never rolls, and year 0 without a rollover
+            // into year 1 stays invalid.
+            "2026-13-28T24:00:00+00:00",
+            "2026-00-28T24:00:00+00:00",
+            "0000-01-31T24:00:00+00:00",
+            "9999-12-31T24:00:00+00:00",
+            // `24:00` carries no minutes, seconds, or microseconds.
+            "2026-08-02T24:00:01+00:00",
+            "2026-08-02T24:01:00+00:00",
             // Separators are all-or-none in the date, time, and offset.
             "2026-0802",
             "202608-02",

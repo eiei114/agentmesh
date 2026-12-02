@@ -13,7 +13,14 @@ cases cover malformed timestamps and JSONL, Python's short timezone offset,
 basic date/time spelling, space separator, hour 24 (with and without seconds),
 second-qualified and negative offsets, comma fractions, fraction truncation to
 microseconds, unrelated controllers, and duplicate fingerprints where the last
-matching event wins. The timestamp cases also pin the rest of Python's ISO
+matching event wins. The hour-24 cases also pin Python's rollover order: a zero
+day or a month's last day advances before the day is validated
+(`2026-07-00T24:00:00+00:00`, `20260700T240000+0900`), a day past the month's
+length and an out-of-range month are rejected (`2026-01-32T24:00:00+00:00`,
+`2026-13-28T24:00:00+00:00`), and the last representable year rolls past
+Python's range (`9999-12-31T24:00:00+00:00`). `day-zero-hour-24-window` folds
+an event whose `24:00` timestamp Python rolls into the day before the `since`
+bound, which the window then excludes. The timestamp cases also pin the rest of Python's ISO
 grammar: one whitespace character (space, tab, newline) in front of an offset,
 any single character between date and time including a digit, all-or-none
 separators in the date, time and offset, ISO week dates (including a week 53
