@@ -70,6 +70,11 @@ from `workflow_dispatch`.
 other tables by `key`, keeps the report order for the in-sync and not-evaluated
 sections, and emits Python's `or "none"` and `str(None)` spellings.
 
+`parse_projects` resolves a repeated column name the way Python's
+`dict(zip(header, row))` does: the last matching column in the row wins, so a
+registry section that names `project_key` or `repo/workspace` twice reads the
+same value in both implementations.
+
 ## Ported differences
 
 Python stays authoritative; these input shapes are out of scope rather than
