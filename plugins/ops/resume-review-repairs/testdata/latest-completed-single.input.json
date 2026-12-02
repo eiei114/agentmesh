@@ -1,0 +1,10 @@
+{
+  "op": "latest_completed",
+  "rows": [
+    {
+      "status": "completed",
+      "started_at": "2026-03-01T00:00:00Z",
+      "id": "0f0e0d0c-0b0a-4908-8706-050403020100"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "op": "latest_completed",
+  "rows": [
+    {
+      "status": "completed",
+      "started_at": "2026-03-01T00:00:00Z",
+      "id": "repair-1"
+    }
+  ]
+}

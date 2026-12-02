@@ -1,0 +1,18 @@
+[package]
+name = "agentmesh-ops-resume-review-repairs"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+rust-version.workspace = true
+description = "Read-only review-repair continuation planning and recovery health"
+
+[lints]
+workspace = true
+
+[dependencies]
+agentmesh-ops-kit = { path = "../kit" }
+serde_json.workspace = true
+# Only for the process local offset Python applies to a timestamp that carries
+# none; the ISO parsing itself is integer arithmetic in `src/lib.rs`.
+time.workspace = true

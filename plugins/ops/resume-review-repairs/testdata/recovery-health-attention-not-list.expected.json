@@ -1,0 +1,12 @@
+{
+  "findings": [
+    {
+      "code": "repair_continuation_inventory_unknown",
+      "detail": "private recovery journal unreadable",
+      "next_action": "復旧journalの整合性を確認し、writeは停止する。",
+      "severity": "warning"
+    }
+  ],
+  "pending_unknown": 0,
+  "source_count": 0
+}

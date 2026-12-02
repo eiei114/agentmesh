@@ -492,6 +492,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-resume-review-repairs"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+ "time",
+]
+
+[[package]]
 name = "agentmesh-ops-review-completion-common"
 version = "0.1.0"
 dependencies = [

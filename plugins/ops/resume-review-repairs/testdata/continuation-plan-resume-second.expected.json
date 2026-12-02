@@ -1,0 +1,7 @@
+{
+  "action": "resume_existing_repair",
+  "attempt": 2,
+  "child": "SYN-REPAIR",
+  "reason": "handoff_incomplete",
+  "source": "SYN-SOURCE"
+}
