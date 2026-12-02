@@ -12,6 +12,8 @@ workspace = true
 
 [dependencies]
 agentmesh-ops-kit = { path = "../kit" }
-chrono.workspace = true
 serde_json.workspace = true
 sha2.workspace = true
+# Only for the process local offset Python applies to a timestamp that carries
+# none; the ISO parsing itself is integer arithmetic in `src/lib.rs`.
+time.workspace = true

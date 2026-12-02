@@ -5,156 +5,251 @@
 
 use std::collections::BTreeMap;
 
-use chrono::{DateTime, Local, NaiveDate, NaiveDateTime, TimeZone, Timelike, Utc};
 use serde_json::{json, Map, Value};
 use sha2::{Digest, Sha256};
 
 use agentmesh_ops_kit::OpsError;
 
+const MICROS_PER_SECOND: i128 = 1_000_000;
+const MICROS_PER_DAY: i128 = 86_400 * MICROS_PER_SECOND;
+const SECONDS_PER_DAY: i64 = 86_400;
+
+/// An instant on the timeline Python's `datetime` uses, stored as
+/// microseconds since the Unix epoch. Ordering follows the instant, so an
+/// event timestamp and a `since` bound compare like aware datetimes.
+#[derive(Clone, Copy, Debug, Eq, Ord, PartialEq, PartialOrd)]
+pub struct EventTime {
+    micros: i128,
+}
+
+impl EventTime {
+    /// Microseconds since 1970-01-01T00:00:00Z.
+    #[must_use]
+    pub fn micros(self) -> i128 {
+        self.micros
+    }
+}
+
 /// Parse an ISO event timestamp and convert it to UTC, matching the Python
 /// helper's `datetime.fromisoformat(...).astimezone(timezone.utc)` behavior.
-pub fn parse_event_dt(value: Option<&str>) -> Option<DateTime<Utc>> {
+///
+/// The accepted spellings are the ones `datetime.fromisoformat` accepts: the
+/// extended and basic date forms, any single separator character, optional
+/// minutes and seconds, a `,` or `.` fraction truncated to microseconds, and
+/// `Z`, `+HH`, `+HHMM`, `+HH:MM` or second-qualified offsets. A value without
+/// an offset is read in the process local time zone, as Python's
+/// `astimezone()` does; where the platform cannot report that offset the value
+/// is read as UTC.
+pub fn parse_event_dt(value: Option<&str>) -> Option<EventTime> {
     let value = value.filter(|value| !value.is_empty())?;
-    let normalized = normalize_python_fraction(&normalize_python_offset(&normalize_separator(
-        &value.replace('Z', "+00:00"),
-    )));
-
-    let parsed = parse_aware_datetime(&normalized)
-        .or_else(|| parse_naive_datetime(&normalized).and_then(local_to_utc))?;
-    let micros = parsed.timestamp_subsec_micros();
-    parsed.with_nanosecond(micros * 1_000)
-}
-
-fn parse_aware_datetime(value: &str) -> Option<DateTime<Utc>> {
-    if let Ok(parsed) = DateTime::parse_from_rfc3339(value) {
-        return Some(parsed.with_timezone(&Utc));
-    }
-
-    let normalized = normalize_separator(value);
-    [
-        "%Y-%m-%dT%H:%M:%S%.f%:z",
-        "%Y-%m-%dT%H:%M:%S%:z",
-        "%Y-%m-%dT%H:%M%:z",
-        "%Y-%m-%dT%H:%M:%S%.f%z",
-        "%Y-%m-%dT%H:%M:%S%z",
-        "%Y-%m-%dT%H:%M%z",
-        "%Y%m%dT%H:%M:%S%.f%:z",
-        "%Y%m%dT%H:%M:%S%:z",
-        "%Y%m%dT%H:%M%:z",
-        "%Y%m%dT%H%M%S%.f%:z",
-        "%Y%m%dT%H%M%S%:z",
-        "%Y%m%dT%H%M%:z",
-        "%Y%m%dT%H:%M:%S%.f%z",
-        "%Y%m%dT%H:%M:%S%z",
-        "%Y%m%dT%H:%M%z",
-        "%Y%m%dT%H%M%S%.f%z",
-        "%Y%m%dT%H%M%S%z",
-        "%Y%m%dT%H%M%z",
-    ]
-    .iter()
-    .find_map(|format| {
-        DateTime::parse_from_str(&normalized, format)
-            .ok()
-            .map(|parsed| parsed.with_timezone(&Utc))
+    let text = value.replace('Z', "+00:00");
+    let (local_micros, offset_micros) = parse_iso_datetime(&text)?;
+    let offset_micros = offset_micros.unwrap_or_else(local_offset_micros);
+    Some(EventTime {
+        micros: local_micros - offset_micros,
     })
 }
 
-fn parse_naive_datetime(value: &str) -> Option<NaiveDateTime> {
-    let normalized = normalize_separator(value);
-    [
-        "%Y-%m-%dT%H:%M:%S%.f",
-        "%Y-%m-%dT%H:%M:%S",
-        "%Y-%m-%dT%H:%M",
-        "%Y%m%dT%H:%M:%S%.f",
-        "%Y%m%dT%H:%M:%S",
-        "%Y%m%dT%H:%M",
-        "%Y%m%dT%H%M%S%.f",
-        "%Y%m%dT%H%M%S",
-        "%Y%m%dT%H%M",
-    ]
-    .iter()
-    .find_map(|format| NaiveDateTime::parse_from_str(&normalized, format).ok())
-    .or_else(|| {
-        NaiveDate::parse_from_str(&normalized, "%Y-%m-%d")
-            .ok()
-            .and_then(|date| date.and_hms_opt(0, 0, 0))
-    })
-    .or_else(|| {
-        NaiveDate::parse_from_str(&normalized, "%Y%m%d")
-            .ok()
-            .and_then(|date| date.and_hms_opt(0, 0, 0))
+/// The process time zone offset, as Python reads a naive timestamp.
+/// `time` can only answer this soundly on some platforms; elsewhere the value
+/// is read as UTC.
+fn local_offset_micros() -> i128 {
+    time::UtcOffset::current_local_offset().map_or(0, |offset| {
+        i128::from(offset.whole_seconds()) * MICROS_PER_SECOND
     })
 }
 
-fn normalize_separator(value: &str) -> String {
-    if value.len() > 10 && value.is_char_boundary(10) {
-        let (date, rest) = value.split_at(10);
-        if date.as_bytes().get(4) == Some(&b'-') && date.as_bytes().get(7) == Some(&b'-') {
-            return format!("{date}T{}", rest.chars().skip(1).collect::<String>());
-        }
+/// Local microseconds for the wall-clock text and, when it carries one, its
+/// offset in microseconds.
+fn parse_iso_datetime(text: &str) -> Option<(i128, Option<i128>)> {
+    let (year, rest) = take_digits(text, 4)?;
+    let rest = rest.strip_prefix('-').unwrap_or(rest);
+    let (month, rest) = take_digits(rest, 2)?;
+    let rest = rest.strip_prefix('-').unwrap_or(rest);
+    let (day, rest) = take_digits(rest, 2)?;
+    if year < 1 || !(1..=12).contains(&month) || day < 1 || day > days_in_month(year, month) {
+        return None;
     }
-    if value.len() > 8 && value.is_char_boundary(8) {
-        let (date, rest) = value.split_at(8);
-        if date.bytes().all(|byte| byte.is_ascii_digit()) {
-            return format!("{date}T{}", rest.chars().skip(1).collect::<String>());
-        }
-    }
-    value.to_owned()
-}
-
-fn normalize_python_fraction(value: &str) -> String {
-    let bytes = value.as_bytes();
-    let (prefix_end, fraction_start) =
-        if bytes.len() > 20 && matches!(bytes.get(19), Some(b'.' | b',')) {
-            (19, 20)
-        } else if bytes.len() > 16 && matches!(bytes.get(15), Some(b'.' | b',')) {
-            (15, 16)
-        } else {
-            return value.to_owned();
-        };
-    let fraction_end = bytes[fraction_start..]
-        .iter()
-        .position(|byte| !byte.is_ascii_digit())
-        .map_or(bytes.len(), |offset| fraction_start + offset);
-    if fraction_end == fraction_start {
-        return value.to_owned();
-    }
-    let retained_end = fraction_start + (fraction_end - fraction_start).min(6);
-    format!(
-        "{}.{}{}",
-        &value[..prefix_end],
-        &value[fraction_start..retained_end],
-        &value[fraction_end..]
-    )
-}
-
-fn normalize_python_offset(value: &str) -> String {
-    let Some(separator) = value.find('T') else {
-        return value.to_owned();
-    };
-    let Some(offset_start) = value[separator..]
-        .rfind(['+', '-'])
-        .map(|offset| separator + offset)
-    else {
-        return value.to_owned();
-    };
-    let offset = &value[offset_start..];
-    if offset.len() == 3
-        && offset.as_bytes()[1..]
-            .iter()
-            .all(|byte| byte.is_ascii_digit())
-    {
-        format!("{}{}:00", &value[..offset_start], offset)
+    let (seconds_of_day, micros, offset_micros) = if rest.is_empty() {
+        (0, 0, None)
     } else {
-        value.to_owned()
+        let mut chars = rest.chars();
+        // Python accepts any single non-digit character between date and time.
+        if chars.next()?.is_ascii_digit() {
+            return None;
+        }
+        let time_text = chars.as_str();
+        let (time_text, offset_text) = match time_text.find(['+', '-']) {
+            Some(index) => (&time_text[..index], Some(&time_text[index..])),
+            None => (time_text, None),
+        };
+        let (seconds_of_day, micros) = parse_time_of_day(time_text)?;
+        let offset_micros = match offset_text {
+            Some(offset_text) => Some(parse_offset(offset_text)?),
+            None => None,
+        };
+        (seconds_of_day, micros, offset_micros)
+    };
+    let days = days_from_civil(year, month, day);
+    let local_micros = i128::from(days) * MICROS_PER_DAY
+        + i128::from(seconds_of_day) * MICROS_PER_SECOND
+        + i128::from(micros);
+    Some((local_micros, offset_micros))
+}
+
+/// Seconds after local midnight and microseconds after the second.
+fn parse_time_of_day(text: &str) -> Option<(i64, i64)> {
+    let (hour, rest) = take_digits(text, 2)?;
+    let mut minute = 0_i64;
+    let mut second = 0_i64;
+    let mut micros = 0_i64;
+    let mut remaining = rest;
+    if let Some((value, after)) = take_component(remaining) {
+        minute = value;
+        remaining = after;
+        if let Some((value, after)) = take_component(remaining) {
+            second = value;
+            remaining = after;
+            micros = take_fraction(remaining)?;
+            remaining = strip_fraction(remaining);
+        }
+    }
+    if !remaining.is_empty() {
+        return None;
+    }
+    // Python reads exactly `24:00:00` as the next midnight.
+    let midnight_24 = hour == 24 && minute == 0 && second == 0 && micros == 0;
+    if hour > 24 || (hour == 24 && !midnight_24) || minute > 59 || second > 59 {
+        return None;
+    }
+    let seconds_of_day = if midnight_24 {
+        SECONDS_PER_DAY
+    } else {
+        hour * 3600 + minute * 60 + second
+    };
+    Some((seconds_of_day, micros))
+}
+
+/// The next `MM`/`SS` component. A leading `:` is optional on every component,
+/// as Python's parser consumes it when present.
+fn take_component(text: &str) -> Option<(i64, &str)> {
+    let text = text.strip_prefix(':').unwrap_or(text);
+    let (value, rest) = take_digits(text, 2)?;
+    Some((value, rest))
+}
+
+/// Microseconds named by an optional `,`/`.` fraction, padded or truncated to
+/// six digits. `None` only when a fraction marker has no digits.
+fn take_fraction(text: &str) -> Option<i64> {
+    if !(text.starts_with(',') || text.starts_with('.')) {
+        return Some(0);
+    }
+    let after = &text[1..];
+    let digits = after.bytes().take_while(u8::is_ascii_digit).count();
+    if digits == 0 {
+        return None;
+    }
+    let mut padded: String = after[..digits].chars().take(6).collect();
+    while padded.len() < 6 {
+        padded.push('0');
+    }
+    padded.parse().ok()
+}
+
+fn strip_fraction(text: &str) -> &str {
+    if !(text.starts_with(',') || text.starts_with('.')) {
+        return text;
+    }
+    let after = &text[1..];
+    let digits = after.bytes().take_while(u8::is_ascii_digit).count();
+    &after[digits..]
+}
+
+/// `[+-]HH[:[MM[:[SS[.ffffff]]]]]` after the time, in microseconds. Python
+/// validates only that the whole offset stays inside one day.
+fn parse_offset(text: &str) -> Option<i128> {
+    let sign = match text.as_bytes().first()? {
+        b'+' => 1_i128,
+        b'-' => -1_i128,
+        _ => return None,
+    };
+    let (hours, rest) = take_digits(&text[1..], 2)?;
+    let mut remaining = rest;
+    let mut minutes = 0_i64;
+    let mut seconds = 0_i64;
+    let mut micros = 0_i64;
+    if let Some((value, after)) = take_component(remaining) {
+        minutes = value;
+        remaining = after;
+        if let Some((value, after)) = take_component(remaining) {
+            seconds = value;
+            micros = take_fraction(after)?;
+            remaining = strip_fraction(after);
+        }
+    }
+    if !remaining.is_empty() {
+        return None;
+    }
+    let total = i128::from(hours) * 3600 * MICROS_PER_SECOND
+        + i128::from(minutes) * 60 * MICROS_PER_SECOND
+        + i128::from(seconds) * MICROS_PER_SECOND
+        + i128::from(micros);
+    if total >= MICROS_PER_DAY {
+        return None;
+    }
+    Some(total * sign)
+}
+
+/// Days since 1970-01-01 for a proleptic Gregorian date.
+fn days_from_civil(year: i64, month: i64, day: i64) -> i64 {
+    let year = if month <= 2 { year - 1 } else { year };
+    let era = year.div_euclid(400);
+    let year_of_era = year.rem_euclid(400);
+    let month_index = (month + 9) % 12;
+    let day_of_year = (153 * month_index + 2) / 5 + day - 1;
+    let day_of_era = year_of_era * 365 + year_of_era / 4 - year_of_era / 100 + day_of_year;
+    era * 146_097 + day_of_era - 719_468
+}
+
+/// Proleptic Gregorian date for days since 1970-01-01.
+fn civil_from_days(days: i128) -> (i128, i128, i128) {
+    let days = days + 719_468;
+    let era = days.div_euclid(146_097);
+    let day_of_era = days.rem_euclid(146_097);
+    let year_of_era =
+        (day_of_era - day_of_era / 1460 + day_of_era / 36_524 - day_of_era / 146_096) / 365;
+    let day_of_year = day_of_era - (365 * year_of_era + year_of_era / 4 - year_of_era / 100);
+    let month_index = (5 * day_of_year + 2) / 153;
+    let day = day_of_year - (153 * month_index + 2) / 5 + 1;
+    let month = if month_index < 10 {
+        month_index + 3
+    } else {
+        month_index - 9
+    };
+    let year = year_of_era + era * 400 + i128::from(month <= 2);
+    (year, month, day)
+}
+
+fn is_leap(year: i64) -> bool {
+    (year % 4 == 0 && year % 100 != 0) || year % 400 == 0
+}
+
+fn days_in_month(year: i64, month: i64) -> i64 {
+    match month {
+        1 | 3 | 5 | 7 | 8 | 10 | 12 => 31,
+        4 | 6 | 9 | 11 => 30,
+        _ if is_leap(year) => 29,
+        _ => 28,
     }
 }
 
-fn local_to_utc(value: NaiveDateTime) -> Option<DateTime<Utc>> {
-    Local
-        .from_local_datetime(&value)
-        .earliest()
-        .map(|parsed| parsed.with_timezone(&Utc))
+/// Exactly `len` ASCII digits at the start of `text`.
+fn take_digits(text: &str, len: usize) -> Option<(i64, &str)> {
+    let head = text.get(..len)?;
+    if !head.bytes().all(|byte| byte.is_ascii_digit()) {
+        return None;
+    }
+    Some((head.parse().ok()?, &text[len..]))
 }
 
 /// Return the SHA-256 identity for the Python-stable `code` and `path` fields.
@@ -209,9 +304,19 @@ fn python_json(value: &Value) -> String {
     }
 }
 
-fn python_isoformat(value: DateTime<Utc>) -> String {
-    let mut formatted = value.format("%Y-%m-%dT%H:%M:%S").to_string();
-    let micros = value.timestamp_subsec_micros();
+/// Python `datetime.isoformat()` of the UTC instant.
+fn python_isoformat(value: EventTime) -> String {
+    let days = value.micros.div_euclid(MICROS_PER_DAY);
+    let in_day = value.micros.rem_euclid(MICROS_PER_DAY);
+    let (year, month, day) = civil_from_days(days);
+    let seconds = in_day / MICROS_PER_SECOND;
+    let micros = in_day % MICROS_PER_SECOND;
+    let mut formatted = format!(
+        "{year:04}-{month:02}-{day:02}T{:02}:{:02}:{:02}",
+        seconds / 3600,
+        (seconds % 3600) / 60,
+        seconds % 60
+    );
     if micros != 0 {
         formatted.push_str(&format!(".{micros:06}"));
     }
@@ -252,10 +357,7 @@ fn is_truthy(value: &Value) -> bool {
 /// Fold caller-supplied synthetic JSONL records into the latest state for each
 /// fingerprint. The caller supplies records in the same order that sorted
 /// Python event files and their lines would be read.
-pub fn prior_finding_state(
-    since: DateTime<Utc>,
-    event_lines: &[String],
-) -> BTreeMap<String, Value> {
+pub fn prior_finding_state(since: EventTime, event_lines: &[String]) -> BTreeMap<String, Value> {
     let mut state = BTreeMap::new();
     for line in event_lines {
         let Ok(event) = serde_json::from_str::<Value>(line) else {
@@ -419,6 +521,38 @@ mod tests {
         );
         assert!(parse_event_dt(Some("not-a-date")).is_none());
         assert!(parse_event_dt(None).is_none());
+    }
+
+    #[test]
+    fn parse_event_dt_accepts_python_spellings_and_rejects_invalid_dates() {
+        for (text, expected) in [
+            ("20260802T120000+0900", "2026-08-02T03:00:00+00:00"),
+            ("20260802T1200+0900", "2026-08-02T03:00:00+00:00"),
+            ("2026-08-02T12:00:00+09", "2026-08-02T03:00:00+00:00"),
+            ("2026-08-02 12:00:00+09:00", "2026-08-02T03:00:00+00:00"),
+            ("2026-08-02T24:00:00+09:00", "2026-08-02T15:00:00+00:00"),
+            ("2026-08-02T12:00:00+09:00:30", "2026-08-02T02:59:30+00:00"),
+            (
+                "2026-08-02T12:00:00,5+09:00",
+                "2026-08-02T03:00:00.500000+00:00",
+            ),
+        ] {
+            assert_eq!(
+                python_isoformat(parse_event_dt(Some(text)).expect(text)),
+                expected,
+                "{text}"
+            );
+        }
+        for text in [
+            "2026-08-02T25:00:00+09:00",
+            "2026-13-02T12:00:00+09:00",
+            "2026-02-30T12:00:00+09:00",
+            "2026-08-02T12:00:00+24:00",
+        ] {
+            assert!(parse_event_dt(Some(text)).is_none(), "{text}");
+        }
+        // Python reads an offset-free value in the process time zone.
+        assert!(parse_event_dt(Some("2026-08-02T12:00:00")).is_some());
     }
 
     #[test]
