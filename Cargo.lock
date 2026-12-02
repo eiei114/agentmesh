@@ -561,6 +561,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-run-review-sentinel-tick"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+]
+
+[[package]]
 name = "agentmesh-ops-update-eiei114-profile-npm"
 version = "0.1.0"
 dependencies = [
