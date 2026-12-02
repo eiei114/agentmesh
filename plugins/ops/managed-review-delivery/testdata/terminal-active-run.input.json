@@ -1,0 +1,19 @@
+{
+  "child": {
+    "id": "01a10000-0000-7000-8000-0000000000c1",
+    "metadata": {
+      "dedupe_key": "managed-review-fix:01a10000-0000-7000-8000-000000000001:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "work_owner": "ai"
+    },
+    "status": "blocked"
+  },
+  "current_heads": [
+    "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  ],
+  "op": "repair_child_superseded_terminal",
+  "runs": [
+    {
+      "status": "running"
+    }
+  ]
+}

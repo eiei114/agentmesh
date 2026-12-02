@@ -1,0 +1,20 @@
+{
+  "closing_only": true,
+  "issue": {
+    "metadata": {
+      "delivery_review_only": true
+    }
+  },
+  "op": "delivery_guard_reason",
+  "prs": [
+    {
+      "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "link_state": "merged",
+      "state": "MERGED"
+    }
+  ],
+  "published_receipt_guard": {
+    "all_merged": true,
+    "guard_reason": null
+  }
+}

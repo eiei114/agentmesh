@@ -1,0 +1,14 @@
+{
+  "op": "pr_reason",
+  "view": {
+    "mergeStateStatus": "DIRTY",
+    "mergeable": "UNKNOWN",
+    "state": "OPEN",
+    "statusCheckRollup": [
+      {
+        "context": "CI",
+        "state": "SUCCESS"
+      }
+    ]
+  }
+}

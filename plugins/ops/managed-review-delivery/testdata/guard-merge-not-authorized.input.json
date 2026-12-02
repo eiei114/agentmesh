@@ -1,0 +1,13 @@
+{
+  "issue": {
+    "metadata": {
+      "merge_authorized": false
+    }
+  },
+  "op": "delivery_guard_reason",
+  "prs": [
+    {
+      "head": "cccccccccccccccccccccccccccccccccccccccc"
+    }
+  ]
+}

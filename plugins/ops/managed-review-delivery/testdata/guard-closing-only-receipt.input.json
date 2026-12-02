@@ -1,0 +1,20 @@
+{
+  "closing_only": true,
+  "issue": {
+    "metadata": {
+      "consumed_publication_receipt_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  "op": "delivery_guard_reason",
+  "prs": [
+    {
+      "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "link_state": "merged",
+      "state": "MERGED"
+    }
+  ],
+  "published_receipt_guard": {
+    "all_merged": true,
+    "guard_reason": "consumed_publication_quality_unverified"
+  }
+}
