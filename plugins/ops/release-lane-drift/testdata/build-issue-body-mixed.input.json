@@ -1,0 +1,84 @@
+{
+  "operation": "build_issue_body",
+  "reports": [
+    {
+      "key": "pi-baton",
+      "project_id": "proj-1",
+      "repo": "owner/pi-baton",
+      "package": "pi-baton",
+      "auto_release_trigger": "workflow_dispatch",
+      "dispatch_workflow": "auto-release.yml",
+      "main_version": "0.9.1",
+      "npm_version": "0.8.6",
+      "release_tag": "v0.8.6",
+      "state": "ahead_of_npm",
+      "reason": "main 0.9.1 is ahead of npm 0.8.6"
+    },
+    {
+      "key": "pi-note",
+      "project_id": "proj-1",
+      "repo": "owner/pi-note",
+      "package": "pi-note",
+      "auto_release_trigger": "workflow_run",
+      "dispatch_workflow": "release-request.yml",
+      "main_version": "1.0.0",
+      "npm_version": "0.9.9",
+      "release_tag": "v0.9.9",
+      "state": "ahead_of_npm",
+      "reason": "main 1.0.0 is ahead of npm 0.9.9 and release tag v0.9.9",
+      "dispatch_note": "workflow_run gate; dispatch release-request.yml instead"
+    },
+    {
+      "key": "pi-missing",
+      "project_id": "proj-1",
+      "repo": "owner/pi-missing",
+      "package": "pi-missing",
+      "auto_release_trigger": "workflow_dispatch",
+      "dispatch_workflow": "auto-release.yml",
+      "main_version": "0.3.1",
+      "npm_version": "0.3.1",
+      "release_tag": null,
+      "state": "missing_tag",
+      "reason": "npm 0.3.1 is published but no release tag matches"
+    },
+    {
+      "key": "pi-fff",
+      "project_id": "proj-1",
+      "repo": "owner/pi-fff",
+      "package": "pi-fff",
+      "auto_release_trigger": "missing",
+      "dispatch_workflow": null,
+      "main_version": "0.1.18",
+      "npm_version": "0.1.14",
+      "release_tag": "v0.1.14",
+      "state": "no_release_workflow",
+      "reason": "no auto-release workflow on main; publication needs a workflow added first, which this lane does not authorize"
+    },
+    {
+      "key": "pi-aaa",
+      "project_id": "proj-1",
+      "repo": "owner/pi-aaa",
+      "package": "pi-aaa",
+      "auto_release_trigger": "push",
+      "dispatch_workflow": null,
+      "main_version": "2.0.0",
+      "npm_version": "1.9.9",
+      "release_tag": "v1.9.9",
+      "state": "push_trigger",
+      "reason": "release workflow still publishes on merge; the push trigger must be removed by a code change this lane does not own"
+    },
+    {
+      "key": "pi-doctor",
+      "project_id": "proj-1",
+      "repo": "owner/pi-doctor",
+      "package": "pi-doctor",
+      "auto_release_trigger": "workflow_dispatch",
+      "dispatch_workflow": "auto-release.yml",
+      "main_version": "0.1.1",
+      "npm_version": "0.1.4",
+      "release_tag": "v0.1.4",
+      "state": "npm_ahead",
+      "reason": "npm 0.1.4 is ahead of main 0.1.1; publication happened without a matching main version"
+    }
+  ]
+}
