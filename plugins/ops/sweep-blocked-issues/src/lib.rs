@@ -743,7 +743,9 @@ fn member_directive(comments: &Value) -> Result<Value, OpsError> {
         return Ok(Value::Null);
     }
     for (status, head) in MEMBER_DIRECTIVES {
-        let pattern = format!("{head}{DIRECTIVE_TAIL}$");
+        // Python compiles both heads with `re.I`, so the flag must also cover the
+        // `ok` / `please` words inside `_DIRECTIVE_TAIL`.
+        let pattern = format!("(?i){head}{DIRECTIVE_TAIL}$");
         let Ok(pattern) = Regex::new(&pattern) else {
             return Err(failed("member directive pattern is invalid"));
         };

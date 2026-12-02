@@ -30,7 +30,8 @@ The corpus reuses the vault's `Scripts/test-blocked-sweep.py` cases where they
 cover the same helper: the six-step escalation ladder, the
 `awaiting_dispatch_or_result` hold, the six-hour cooldown, the carried
 `legacy_attempts` budget, the latest-member-directive rule with its prose and
-length exclusions, and the review-repair child shapes. It adds the remaining
+length exclusions plus its case-insensitive `re.I` directive heads (`DONE`,
+`Cancel`, `CLOSE`, `Done!`), and the review-repair child shapes. It adds the remaining
 acceptance cases: every escalation tier transition, publication gate kinds and
 both authorization wordings, each explicit human gate kind plus the title and
 blocked-reason regexes, the device-summary exclusion, all four owner-question
