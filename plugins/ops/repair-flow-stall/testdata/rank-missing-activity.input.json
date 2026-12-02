@@ -1,0 +1,21 @@
+{
+  "op": "rank",
+  "issues": [
+    {
+      "id": "id-a",
+      "identifier": "SYN-20",
+      "title": "No timestamp",
+      "metadata": {}
+    },
+    {
+      "id": "id-b",
+      "identifier": "SYN-21",
+      "title": "Stale activity",
+      "metadata": {
+        "pr_url": "https://example.invalid/pull/2"
+      },
+      "last_activity_at": "2026-11-12T01:00:00Z"
+    }
+  ],
+  "open_ids": []
+}

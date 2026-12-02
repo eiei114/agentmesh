@@ -1,0 +1,6 @@
+{
+  "stalled": true,
+  "minutes_without_work": 120,
+  "last_work_at": null,
+  "ticks_in_window": 1
+}

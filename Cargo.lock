@@ -483,6 +483,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-repair-flow-stall"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-autopilot-common",
+ "agentmesh-ops-kit",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
 name = "agentmesh-ops-requeue-provider-quota-holds"
 version = "0.1.0"
 dependencies = [
