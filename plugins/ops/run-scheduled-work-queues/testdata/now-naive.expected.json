@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "invalid_request",
+    "message": "scheduled_tick_now_must_be_aware"
+  }
+}

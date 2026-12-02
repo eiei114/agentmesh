@@ -1,0 +1,16 @@
+[package]
+name = "agentmesh-ops-run-scheduled-work-queues"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+rust-version.workspace = true
+description = "Offline coalescing decision for the scheduled work-queue tick (unstable)"
+
+[lints]
+workspace = true
+
+[dependencies]
+agentmesh-ops-kit = { path = "../kit" }
+serde_json.workspace = true
+time.workspace = true
