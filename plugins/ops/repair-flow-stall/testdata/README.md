@@ -62,7 +62,9 @@ ids and policy lanes in the fixtures are synthetic.
   `policy-max-attempts-zero` (each ceiling);
   `policy-int-literal` (`int()` on a bad literal);
   `policy-window-stall`, `policy-window-hold` (`:window`),
-  `policy-window-type` (Python's `TypeError` text); `policy-coerced-numbers`
+  `policy-window-missing-stall`, `policy-window-missing-hold` (an absent key
+  compares as `0`, so it also returns `:window`), `policy-window-type`
+  (Python's `TypeError` text); `policy-coerced-numbers`
   (a string, a float and a bool are accepted through `int()`).
 - `ledger_rows`: `ledger-two-months` (the window reaches two months, a third
   month holding an in-window row is not read, an offset row keeps its offset),

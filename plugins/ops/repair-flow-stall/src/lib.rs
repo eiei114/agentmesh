@@ -97,10 +97,11 @@ pub fn load_policy(policy: &Value) -> Result<Value, OpsError> {
             return Err(invalid(&format!("invalid_flow_stall_policy:{key}")));
         }
     }
-    // Python compares these with `<` before `int()` is involved, so a value that
-    // is not a number raises instead of returning a reason.
+    // `policy.get(key, 0) < floor`: a missing key compares as `0` and returns the
+    // window reason, while a present value that is not a number raises because
+    // Python reaches `<` before `int()`.
     for (key, floor) in [("stall_minutes", 30.0), ("stale_hold_hours", 2.0)] {
-        let value = number_of(document.get(key).unwrap_or(&Value::Null))?;
+        let value = document.get(key).map_or(Ok(0.0), number_of)?;
         if value < floor {
             return Err(invalid("invalid_flow_stall_policy:window"));
         }
