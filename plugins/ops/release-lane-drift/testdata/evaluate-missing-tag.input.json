@@ -1,0 +1,15 @@
+{
+  "operation": "evaluate",
+  "report": {
+    "key": "pi-example",
+    "project_id": "proj-1",
+    "repo": "owner/example",
+    "package": "pi-example",
+    "auto_release_trigger": "workflow_dispatch",
+    "dispatch_workflow": "auto-release.yml",
+    "main_version": "0.3.1",
+    "npm_version": "0.3.1",
+    "release_tag": null
+  },
+  "offline": false
+}

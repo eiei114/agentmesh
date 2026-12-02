@@ -1,0 +1,15 @@
+{
+  "key": "pi-example",
+  "project_id": "proj-1",
+  "repo": "owner/example",
+  "package": "pi-example",
+  "main_version": "0.1.18",
+  "npm_version": "0.1.14",
+  "release_tag": "v0.1.14",
+  "state": "no_release_workflow",
+  "reason": "no auto-release workflow on main; publication needs a workflow added first, which this lane does not authorize",
+  "auto_release_trigger": "none",
+  "dispatch_workflow": null,
+  "dispatch_note": "",
+  "errors": []
+}

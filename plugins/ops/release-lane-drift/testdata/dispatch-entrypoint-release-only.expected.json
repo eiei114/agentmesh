@@ -1,0 +1,4 @@
+{
+  "workflow": null,
+  "note": "release workflow is not reachable from workflow_dispatch"
+}

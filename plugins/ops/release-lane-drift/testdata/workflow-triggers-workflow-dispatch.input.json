@@ -1,0 +1,4 @@
+{
+  "operation": "workflow_triggers",
+  "raw": "on:\n  workflow_dispatch:\n"
+}

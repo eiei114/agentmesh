@@ -1,0 +1,4 @@
+{
+  "workflow": "release-request.yml",
+  "note": "workflow_run gate; dispatch release-request.yml instead"
+}
