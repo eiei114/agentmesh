@@ -1,0 +1,27 @@
+{
+  "frontmatter": {
+    "title": "Example: bounded",
+    "ready_for_multica": true,
+    "blocked_by": [
+      "first",
+      "second",
+      -7
+    ],
+    "sequence_index": 3,
+    "empty_list": []
+  },
+  "lines": [
+    "title: \"Example: bounded\"",
+    "# a comment line",
+    "",
+    "this line has no colon",
+    "ready_for_multica: true",
+    "blocked_by:",
+    "  - first",
+    "  - 'second'",
+    "  - -7",
+    "sequence_index: 3",
+    "empty_list: []"
+  ],
+  "body": "# Example\n\n## Parent\nParent link\n## What to build\nImplement a bounded feature.\n### Details\nKeep nested implementation requirements.\n## Acceptance criteria\n- [ ] Result is correct.\n## Blocked by\nNone\n## User stories covered\nA user can use it.\n## Notes\nProgress and logs.\n"
+}

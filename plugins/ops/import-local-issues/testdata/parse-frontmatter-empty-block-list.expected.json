@@ -1,0 +1,14 @@
+{
+  "frontmatter": {
+    "blocked_by": [],
+    "unblocks": [
+      "later"
+    ]
+  },
+  "lines": [
+    "blocked_by:",
+    "unblocks:",
+    "  - later"
+  ],
+  "body": "body\n"
+}

@@ -1,0 +1,35 @@
+{
+  "op": "issue_metadata",
+  "issue": {
+    "path": "issues/example.md",
+    "rel_path": "issues/example.md",
+    "frontmatter": {
+      "title": "Example",
+      "project_key": "example",
+      "issue_type": "AFK",
+      "source_prd": "Docs/plan.md",
+      "source_design": "CONTEXT.md",
+      "sequence_index": 1,
+      "sequence_total": 1,
+      "blocked_by": [],
+      "pr_required": true,
+      "pr_allowed": true,
+      "release_allowed": false,
+      "production_allowed": false,
+      "version_bump_required": false,
+      "version_bump_type": "none",
+      "version_bump_reason": "Maintenance only.",
+      "package_publish_expected": false,
+      "work_owner": "ai",
+      "ready_for_multica": true,
+      "status": "ready",
+      "source_roadmap": ""
+    },
+    "body": "# Example\n\n## Parent\nParent link\n## What to build\nImplement a bounded feature.\n### Details\nKeep nested implementation requirements.\n## Acceptance criteria\n- [ ] Result is correct.\n## Blocked by\nNone\n## User stories covered\nA user can use it.\n## Notes\nProgress and logs.\n",
+    "normalized_source": "# Example\n\n## Parent\nParent link\n## What to build\nImplement a bounded feature.\n### Details\nKeep nested implementation requirements.\n## Acceptance criteria\n- [ ] Result is correct.\n## Blocked by\nNone\n## User stories covered\nA user can use it.\n## Notes\nProgress and logs.\n",
+    "source_hash": "sha256:0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "blocked_by_issue_ids": [],
+  "blocked_by_issue_keys": [],
+  "task_spec_hash": "sha256:b75d8e81b9af3a6e82a667ca35481f86debc4f24644ced8841e4d41ec1795cd5"
+}

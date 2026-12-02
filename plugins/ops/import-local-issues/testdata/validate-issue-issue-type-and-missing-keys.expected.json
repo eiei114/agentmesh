@@ -1,0 +1,6 @@
+[
+  "issue_type must be AFK or HITL",
+  "missing frontmatter: source_prd",
+  "missing frontmatter: source_design",
+  "missing frontmatter: version_bump_reason"
+]

@@ -1,0 +1,10 @@
+{
+  "op": "resolve_ref",
+  "mapping": {
+    "a/b": {
+      "multica_issue": "DOT-9",
+      "multica_issue_id": "issue-9"
+    }
+  },
+  "ref": "a/b.md"
+}
