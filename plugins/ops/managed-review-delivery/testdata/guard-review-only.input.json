@@ -1,0 +1,9 @@
+{
+  "issue": {
+    "metadata": {
+      "delivery_review_only": true
+    }
+  },
+  "op": "delivery_guard_reason",
+  "prs": []
+}

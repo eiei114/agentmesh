@@ -1,0 +1,19 @@
+[package]
+name = "agentmesh-ops-managed-review-delivery"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+rust-version.workspace = true
+description = "Offline managed review and merge predicates over supplied evidence"
+
+[lints]
+workspace = true
+
+[dependencies]
+agentmesh-ops-kit = { path = "../kit" }
+# Issue metadata decoding, the AI-ownership gate and Python's ISO stamp reading
+# are already ported there; this crate reads the same values.
+agentmesh-ops-resume-review-repairs = { path = "../resume-review-repairs" }
+serde.workspace = true
+serde_json.workspace = true

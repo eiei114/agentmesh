@@ -397,6 +397,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-managed-review-delivery"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "agentmesh-ops-resume-review-repairs",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
 name = "agentmesh-ops-native-blocked-recovery"
 version = "0.1.0"
 dependencies = [

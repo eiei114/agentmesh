@@ -1,0 +1,10 @@
+{
+  "op": "checks_reason",
+  "rollup": [
+    {
+      "conclusion": "MYSTERY",
+      "name": "CI",
+      "status": "COMPLETED"
+    }
+  ]
+}

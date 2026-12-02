@@ -1,0 +1,9 @@
+{
+  "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "issue": {
+    "metadata": {
+      "delivery_publication_hold_head": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    }
+  },
+  "op": "publication_hold_reason"
+}
