@@ -1,0 +1,237 @@
+{
+  "operation": "render_summary",
+  "data": {
+    "schema_version": 2,
+    "ranking_method": "external-benchmarks-v2",
+    "date": "2026-12-01",
+    "created_at": "2026-12-01T00:00:00+00:00",
+    "models": [
+      {
+        "model": "opencode/example-alpha",
+        "metadata": {
+          "id": "example-alpha",
+          "family": "example",
+          "release_date": "2026-11-01",
+          "tool_call": true,
+          "cost": {
+            "input": 0,
+            "output": 0
+          },
+          "limit": {
+            "context": 200000,
+            "output": 32000
+          }
+        },
+        "gates": {
+          "free": true,
+          "available": true,
+          "not_deprecated": true,
+          "tool_metadata": true,
+          "not_exhausted": true
+        },
+        "ranking_method": "external-benchmarks-v2",
+        "availability_evidence": "catalog+opencode-models; inference not probed",
+        "benchmark": {
+          "status": "unmatched",
+          "identity": null,
+          "sources": {
+            "epoch_mirrorcode": {
+              "status": "no_alias",
+              "entry_id": null,
+              "raw": null,
+              "percentile": null,
+              "normalized": null,
+              "source": "epoch",
+              "stale": false,
+              "evidence_kind": "independent"
+            },
+            "epoch_swe_verified": {
+              "status": "no_alias",
+              "entry_id": null,
+              "raw": null,
+              "percentile": null,
+              "normalized": null,
+              "source": "epoch",
+              "stale": false,
+              "evidence_kind": "independent"
+            },
+            "aider_polyglot": {
+              "status": "no_alias",
+              "entry_id": null,
+              "raw": null,
+              "percentile": null,
+              "normalized": null,
+              "source": "aider",
+              "stale": false,
+              "evidence_kind": "independent"
+            },
+            "arena_agent": {
+              "status": "no_alias",
+              "entry_id": null,
+              "raw": null,
+              "percentile": null,
+              "normalized": null,
+              "source": "arena_agent",
+              "stale": false,
+              "evidence_kind": "independent"
+            },
+            "arena_webdev": {
+              "status": "no_alias",
+              "entry_id": null,
+              "raw": null,
+              "percentile": null,
+              "normalized": null,
+              "source": "arena_webdev",
+              "stale": false,
+              "evidence_kind": "independent"
+            },
+            "epoch_gpqa": {
+              "status": "no_alias",
+              "entry_id": null,
+              "raw": null,
+              "percentile": null,
+              "normalized": null,
+              "source": "epoch",
+              "stale": false,
+              "evidence_kind": "independent"
+            },
+            "vendor_deepswe": {
+              "status": "no_alias",
+              "entry_id": null,
+              "raw": null,
+              "percentile": null,
+              "normalized": null,
+              "source": "llm_stats",
+              "stale": false,
+              "evidence_kind": "vendor-reported"
+            },
+            "vendor_swe_verified": {
+              "status": "no_alias",
+              "entry_id": null,
+              "raw": null,
+              "percentile": null,
+              "normalized": null,
+              "source": "llm_stats",
+              "stale": false,
+              "evidence_kind": "vendor-reported"
+            },
+            "hf_lightning_swe": {
+              "status": "no_alias",
+              "entry_id": null,
+              "raw": null,
+              "percentile": null,
+              "normalized": null,
+              "source": "hf_lightning",
+              "stale": false,
+              "evidence_kind": "vendor-reported"
+            }
+          },
+          "quality": 0.25
+        },
+        "real_runs": {
+          "completed": 2,
+          "failed_non_infra": 3,
+          "infra": 0
+        },
+        "score": 35.5
+      }
+    ],
+    "free_models": [
+      "opencode/example-alpha"
+    ],
+    "catalog_url": "https://example.invalid/catalog.json",
+    "catalog_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "signal_errors": [],
+    "benchmark_sources": {
+      "epoch": {
+        "url": "https://example.invalid/source",
+        "credit": "Epoch synthetic (CC BY 4.0): https://example.invalid/credit",
+        "metrics": {},
+        "evidence_kind": "independent",
+        "stale": false,
+        "fetched_at": null,
+        "age_seconds": null,
+        "status": "unavailable",
+        "error": "URLError"
+      },
+      "aider": {
+        "url": "https://example.invalid/source",
+        "credit": "Aider synthetic (Apache-2.0): https://example.invalid/credit",
+        "metrics": {},
+        "evidence_kind": "independent",
+        "stale": false,
+        "fetched_at": null,
+        "age_seconds": null,
+        "status": "unavailable",
+        "error": "URLError"
+      },
+      "arena_agent": {
+        "url": "https://example.invalid/source",
+        "credit": "Arena Agent synthetic (CC BY 4.0): https://example.invalid/credit",
+        "metrics": {},
+        "evidence_kind": "independent",
+        "stale": false,
+        "fetched_at": null,
+        "age_seconds": null,
+        "status": "unavailable",
+        "error": "URLError"
+      },
+      "arena_webdev": {
+        "url": "https://example.invalid/source",
+        "credit": "Arena WebDev synthetic (CC BY 4.0): https://example.invalid/credit",
+        "metrics": {},
+        "evidence_kind": "independent",
+        "stale": false,
+        "fetched_at": null,
+        "age_seconds": null,
+        "status": "unavailable",
+        "error": "URLError"
+      },
+      "llm_stats": {
+        "url": "https://example.invalid/source",
+        "credit": "LLM Stats synthetic, vendor-reported: https://example.invalid/credit",
+        "metrics": {},
+        "evidence_kind": "independent",
+        "stale": false,
+        "fetched_at": null,
+        "age_seconds": null,
+        "status": "unavailable",
+        "error": "URLError"
+      },
+      "hf_lightning": {
+        "url": "https://example.invalid/source",
+        "credit": "NVIDIA synthetic, vendor-reported (OpenMDW-1.1): https://example.invalid/credit",
+        "metrics": {},
+        "evidence_kind": "independent",
+        "stale": false,
+        "fetched_at": null,
+        "age_seconds": null,
+        "status": "unavailable",
+        "error": "URLError"
+      }
+    },
+    "exhausted_models": {},
+    "benchmark_weights": {
+      "epoch_mirrorcode": 0.2,
+      "epoch_swe_verified": 0.15,
+      "aider_polyglot": 0.1,
+      "arena_agent": 0.25,
+      "arena_webdev": 0.2,
+      "epoch_gpqa": 0.05,
+      "vendor_deepswe": 0.03,
+      "vendor_swe_verified": 0.01,
+      "hf_lightning_swe": 0.01
+    },
+    "missing_benchmark_prior": 0.25,
+    "model_inference_calls": 0,
+    "coverage_note": "Independent coding/agentic matches among eligible models: 1/2. Vendor-reported scores have only 5% weight and differing harnesses. Missing evidence uses the prior. When external scores tie, order uses real successful runs, then context, then ID; context/ID order is NOT evidence-based model quality. Models with only missing data or vendor reports have no independent coding-quality evidence. Artificial Analysis removed: no API, scraping or AA-derived metrics.",
+    "benchmark_mode": "ALL BENCHMARK SOURCES UNAVAILABLE: conservative prior + real runs + metadata only",
+    "concurrency": {
+      "workers": 2,
+      "platform": "synthetic",
+      "note": "Compatibility flag; no model inference workers are launched."
+    },
+    "assignment_plan": [],
+    "dry_run": []
+  }
+}
