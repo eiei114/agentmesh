@@ -1,0 +1,4 @@
+{
+  "stdout": "branch: main\nbuckets: 1\n- docs-root (1 files) -> docs: update shared docs (2026-01-02)\ncommits:\n  3333333 docs: update shared docs (2026-01-02)\npush_deferred: true (interval guard; commits local)\n",
+  "stderr": ""
+}

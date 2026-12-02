@@ -1,0 +1,4 @@
+{
+  "stdout": "branch: main\nbuckets: 0\n",
+  "stderr": "error: vault root is not a git repository\n"
+}

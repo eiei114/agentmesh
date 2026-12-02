@@ -1,0 +1,5 @@
+{
+  "op": "persist_request",
+  "root": "/synthetic/vault",
+  "applied": true
+}
