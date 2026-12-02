@@ -1,0 +1,14 @@
+{
+  "controller": "review-coverage",
+  "verdict": "failing",
+  "consecutive_failures": 0,
+  "last_tick": "2026-11-18T11:00:00+00:00",
+  "gaps": [
+    {
+      "kind": "merge_stalled",
+      "last_merge": null,
+      "open": 3,
+      "repo": "o/r"
+    }
+  ]
+}

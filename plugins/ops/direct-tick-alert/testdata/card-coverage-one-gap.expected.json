@@ -1,0 +1,5 @@
+[
+  "【要確認】review されない PR・merge 停滞が 1 件あります",
+  "tick は healthy だが、PR の review・merge が進まない状態が 2 回続いている。制御側の内部作業で、人手の判断は要らない。例: o/r: open PR 2 本、最後の merge 2026-11-18T07:00:00+00:00",
+  "tick は healthy だが、PR の review・merge が進まない状態が 2 回続いている。制御側の内部作業で、人手の判断は要らない。例: o/r: open PR 2 本、最後の merge 2026-11-18T07:00:00+00:00\n\n- o/r: open PR 2 本、最後の merge 2026-11-18T07:00:00+00:00\n\n次の一手: `~/.multica/daily-delivery/review-coverage/latest.json` の gaps を見て、PR が review されない原因（delivery の対象外判定・契約 metadata の欠落・conflict の連鎖・review lane の停止）を特定し、制御側を直す。対象外のままでよい PR なら、その PR を閉じるか issue の扱いを決める。\n\nこのカードは `alert-direct-tick-health.py` が作成し、gaps が0件になると自動で閉じます。\n"
+]

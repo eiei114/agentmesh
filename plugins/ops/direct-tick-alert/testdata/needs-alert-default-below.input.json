@@ -1,0 +1,8 @@
+{
+  "operation": "needs_alert",
+  "row": {
+    "controller": "review-sentinel",
+    "verdict": "failing",
+    "consecutive_failures": 2
+  }
+}

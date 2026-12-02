@@ -1,0 +1,11 @@
+{
+  "operation": "card_text",
+  "row": {
+    "consecutive_failures": 0,
+    "controller": "backlog-promoter",
+    "last_failure": null,
+    "last_tick": "2026-11-18T09:00:00+00:00",
+    "verdict": "stale"
+  },
+  "next_action": "タスクの状態と PC のセッションを確認する。"
+}

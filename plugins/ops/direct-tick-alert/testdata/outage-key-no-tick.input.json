@@ -1,0 +1,7 @@
+{
+  "operation": "outage_key",
+  "row": {
+    "controller": "work-flow",
+    "last_tick": null
+  }
+}

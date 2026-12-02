@@ -1,0 +1,5 @@
+{
+  "controller": "review-coverage",
+  "verdict": "degraded",
+  "consecutive_failures": 0
+}

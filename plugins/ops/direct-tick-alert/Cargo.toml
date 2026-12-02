@@ -1,0 +1,16 @@
+[package]
+name = "agentmesh-ops-direct-tick-alert"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+rust-version.workspace = true
+description = "Read-only direct-tick alert classification and card text"
+
+[lints]
+workspace = true
+
+[dependencies]
+agentmesh-ops-kit = { path = "../kit" }
+agentmesh-ops-repair-flow-stall = { path = "../repair-flow-stall" }
+serde_json.workspace = true
