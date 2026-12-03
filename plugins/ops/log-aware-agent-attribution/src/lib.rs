@@ -662,10 +662,9 @@ pub fn attribute_sessions_to_agent_tasks(
         let left = unmatched_keys[*left];
         let right = unmatched_keys[*right];
         right
-            .1
-            .partial_cmp(&left.1)
-            .unwrap_or(Ordering::Equal)
-            .then_with(|| right.0.cmp(&left.0))
+            .0
+            .cmp(&left.0)
+            .then_with(|| right.1.partial_cmp(&left.1).unwrap_or(Ordering::Equal))
     });
     let unmatched: Vec<Map<String, Value>> = order
         .into_iter()

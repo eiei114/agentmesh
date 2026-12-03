@@ -41,6 +41,7 @@ fn fixtures_cover_listed_boundary_cases() {
         "attribution-unknown-provider-and-model",
         "attribution-top-n-truncates-summary",
         "attribution-unmatched-top-sessions",
+        "attribution-unmatched-token-primary-order",
         "attribution-empty-records",
         "attribution-malformed-token-total",
     ] {
@@ -136,6 +137,57 @@ fn unmatched_sessions_rank_by_tokens_then_cost() {
     assert_eq!(
         expected["unmatched_top_sessions"].as_array().map(Vec::len),
         Some(2)
+    );
+}
+
+#[test]
+fn unmatched_sessions_rank_by_tokens_before_cost() {
+    // Tokens are the primary key, exactly as Python sorts the tuple
+    // `(total_tokens, estimated_cost_usd)` with `reverse=True`: a session with
+    // far fewer tokens never outranks one with more, however expensive it is,
+    // and a token tie is broken by the higher cost.
+    let input: serde_json::Value = serde_json::from_str(
+        &std::fs::read_to_string(
+            testdata().join("attribution-unmatched-token-primary-order.input.json"),
+        )
+        .expect("fixture input must load"),
+    )
+    .expect("fixture input must be JSON");
+    let actual = handle(input).expect("fixture must be a valid request");
+    let rows = actual["unmatched_top_sessions"]
+        .as_array()
+        .expect("unmatched rows must be a list");
+    let files: Vec<&str> = rows
+        .iter()
+        .map(|row| {
+            row["session_file"]
+                .as_str()
+                .expect("session_file must be a string")
+        })
+        .collect();
+    assert_eq!(
+        files,
+        vec![
+            "sessions/20260830T010000-aa11bc.jsonl",
+            "sessions/20260830T020000-bb22cd.jsonl",
+            "sessions/20260830T030000-cc33de.jsonl",
+        ]
+    );
+    assert_eq!(rows[0]["total_tokens"], json!(5000));
+    assert_eq!(rows[0]["estimated_cost_usd"], json!(0.001));
+    assert_eq!(rows[1]["total_tokens"], json!(1000));
+    assert_eq!(rows[1]["estimated_cost_usd"], json!(0.01));
+    assert_eq!(rows[2]["total_tokens"], json!(1000));
+    assert_eq!(rows[2]["estimated_cost_usd"], json!(0.005));
+    // The most expensive unmatched session (0.9 for 100 tokens) is cut by
+    // `top_n`, and the document totals still count all four sessions.
+    assert!(!files.contains(&"sessions/20260830T040000-dd44ef.jsonl"));
+    assert_eq!(actual["unmatched_session_count"], json!(4));
+    assert_eq!(actual["unmatched_tokens"], json!(7100));
+    // The fixture's Python expectation is the same ordering.
+    assert_eq!(
+        actual["unmatched_top_sessions"],
+        expected_of("attribution-unmatched-token-primary-order")["unmatched_top_sessions"]
     );
 }
 

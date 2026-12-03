@@ -48,6 +48,9 @@ collection replaced by supplied `task_records`, plus:
 - unmatched sessions ranked by tokens then cost, including a zero-token session
   whose compact row drops every empty field, and a document whose cost status
   is `partial`;
+- unmatched sessions whose token and cost orders disagree (the cheapest session
+  has the most tokens, the most expensive has the fewest), so the token-primary
+  key and its cost tie-break show up in the retained `top_n` rows;
 - empty `session_records` and `task_records`, which keep Python's integer `0`
   for `known_cost_usd`;
 - a non-integer `total_tokens`, which Python rejects and the port reports as
