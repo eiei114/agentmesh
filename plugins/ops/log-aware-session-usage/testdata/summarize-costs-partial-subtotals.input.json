@@ -1,0 +1,15 @@
+{
+  "op": "summarize_costs",
+  "rows": [
+    {
+      "estimated_cost_usd": 0.5
+    },
+    {
+      "cost_status": "partial",
+      "known_cost_usd": 0.25
+    },
+    {
+      "cost_status": "partial"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "op": "extract_session_usage",
+  "session_file": "20260802T010000-ab12cd.jsonl",
+  "size_bytes": 371,
+  "lines": [
+    "{\"message\":{\"role\":\"assistant\",\"provider\":\"openai\",\"model\":\"gpt-4.1\",\"usage\":{\"input\":1200,\"output\":300,\"cacheRead\":100,\"cacheWrite\":0,\"totalTokens\":1500,\"cost\":{\"total\":0.012}}}}",
+    "{\"message\":{\"role\":\"assistant\",\"provider\":\"anthropic\",\"model\":\"claude-sonnet-4\",\"usage\":{\"input\":800,\"output\":200,\"totalTokens\":1000,\"cost\":{\"total\":0.008}}}}",
+    "{\"not\":\"a-message\"}",
+    "{broken json"
+  ]
+}

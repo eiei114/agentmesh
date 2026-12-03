@@ -1,0 +1,4 @@
+{
+  "op": "parse_session_timestamp",
+  "path": "session-ab12cd.jsonl"
+}

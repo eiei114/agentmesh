@@ -1,0 +1,6 @@
+{
+  "op": "extract_session_usage",
+  "session_file": "20260803T030000-aa11bb.jsonl",
+  "exists": false,
+  "size_bytes": 0
+}
