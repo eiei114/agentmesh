@@ -1,0 +1,33 @@
+{
+  "op": "analyze_daemon_health",
+  "lines": [
+    "2026-07-05T10:00:00Z heartbeat ok",
+    "2026-07-05T10:00:01Z heartbeat ok",
+    "2026-07-05T10:00:02Z heartbeat ok",
+    "2026-07-05T10:00:03Z heartbeat ok",
+    "2026-07-05T10:00:04Z heartbeat ok",
+    "2026-07-05T10:00:05Z heartbeat ok",
+    "2026-07-05T10:00:06Z heartbeat ok",
+    "2026-07-05T10:00:07Z heartbeat ok",
+    "2026-07-05T10:00:08Z heartbeat ok",
+    "2026-07-05T10:00:09Z heartbeat ok",
+    "2026-07-05T10:00:10Z heartbeat ok",
+    "2026-07-05T10:00:11Z heartbeat ok",
+    "2026-07-05T10:00:12Z heartbeat ok",
+    "2026-07-05T10:00:13Z heartbeat ok",
+    "2026-07-05T10:00:14Z heartbeat ok",
+    "2026-07-05T10:00:15Z heartbeat ok",
+    "2026-07-05T10:00:16Z heartbeat ok",
+    "2026-07-05T10:00:17Z heartbeat ok",
+    "2026-07-05T10:00:18Z heartbeat ok",
+    "2026-07-05T10:00:19Z heartbeat ok"
+  ],
+  "log_bytes_scanned": 679,
+  "daemon_status": "running",
+  "runtime_online": [
+    {
+      "id": "rt-1",
+      "status": "online"
+    }
+  ]
+}

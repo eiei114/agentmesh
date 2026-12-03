@@ -1,0 +1,31 @@
+{
+  "daemon_status": "running",
+  "online_runtime_count": 1,
+  "log_counts": {
+    "error": 1
+  },
+  "heartbeat_noise": false,
+  "sample_lines": {},
+  "log_scope": "bounded_tail_unscoped",
+  "since": null,
+  "until": null,
+  "undated_line_count": 1,
+  "out_of_window_line_count": 0,
+  "log_bytes_scanned": 79,
+  "log_scan_truncated": false,
+  "scoped_line_count": 0,
+  "time_scope_status": "unscoped",
+  "findings": [
+    {
+      "code": "daemon_error_noise",
+      "severity": "warning",
+      "detail": {
+        "error_count": 1
+      },
+      "downgraded": false,
+      "suggested_action": "Investigate scoped daemon errors; online remote runtimes do not dismiss local errors."
+    }
+  ],
+  "false_positive_patterns": [],
+  "warnings": []
+}

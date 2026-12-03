@@ -1,0 +1,18 @@
+{
+  "op": "analyze_daemon_health",
+  "lines": [
+    "2026-07-05T10:06:00Z heartbeat ok"
+  ],
+  "log_bytes_scanned": 33,
+  "since": "2026-07-05T10:00:00+00:00",
+  "warnings": [
+    "daemon_log_read_failed:daemon-retired.log:unreadable"
+  ],
+  "daemon_status": "running",
+  "runtime_online": [
+    {
+      "id": "rt-1",
+      "status": "online"
+    }
+  ]
+}

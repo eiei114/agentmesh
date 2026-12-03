@@ -1,0 +1,4 @@
+{
+  "op": "daemon_line_timestamp",
+  "line": "{\"level\":\"info\",\"message\":\"heartbeat ok\"}"
+}

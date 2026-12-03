@@ -1,0 +1,18 @@
+{
+  "op": "analyze_daemon_health",
+  "lines": [
+    "2026-07-05T10:00:00Z INF started"
+  ],
+  "log_bytes_scanned": 32,
+  "daemon_status": "stopped",
+  "runtime_online": [
+    {
+      "id": "rt-1",
+      "status": "offline"
+    },
+    {
+      "id": "rt-2",
+      "status": "online"
+    }
+  ]
+}
