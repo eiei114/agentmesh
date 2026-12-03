@@ -1,0 +1,9 @@
+[
+  {
+    "code": "assignee_name_resolution_failed",
+    "severity": "warning",
+    "path": "controller.err",
+    "detail": "unknown assignee",
+    "next_action": "controllerはslug/display nameを正規化するか、agent IDでassignする。"
+  }
+]

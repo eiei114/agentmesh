@@ -1,0 +1,10 @@
+{
+  "op": "issue_has_project_binding",
+  "issue": {
+    "identifier": "SYN-1",
+    "project": {
+      "id": "proj-beta",
+      "name": "Beta"
+    }
+  }
+}

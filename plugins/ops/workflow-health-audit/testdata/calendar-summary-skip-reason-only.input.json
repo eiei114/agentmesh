@@ -1,0 +1,7 @@
+{
+  "op": "calendar_summary",
+  "since": "2026-11-05T00:00:00Z",
+  "files": {
+    "2026-11-06.md": "skip_reason:: vault_busy\n"
+  }
+}

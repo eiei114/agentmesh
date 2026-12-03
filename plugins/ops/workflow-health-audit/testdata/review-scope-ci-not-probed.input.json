@@ -1,0 +1,17 @@
+{
+  "op": "review_scope_findings",
+  "managed_ids": [
+    "proj-managed"
+  ],
+  "issues": [
+    {
+      "identifier": "SYN-30",
+      "status": "in_review",
+      "project_id": "proj-managed",
+      "metadata": {
+        "pr_url": "https://github.com/eiei114/example-repo/pull/1"
+      }
+    }
+  ],
+  "ci": {}
+}

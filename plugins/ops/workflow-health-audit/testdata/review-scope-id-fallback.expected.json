@@ -1,0 +1,11 @@
+[
+  {
+    "code": "in_review_outside_managed_scope",
+    "severity": "warning",
+    "detail": [
+      "proj-foreign-a <- synthetic-uuid-1"
+    ],
+    "count": 1,
+    "next_action": "Either register the project in Registry/managed-projects.md with an allowed status and an /OSS/ workspace, or record it as human-owned. Until then the delivery lane excludes its PRs silently."
+  }
+]

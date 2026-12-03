@@ -1,0 +1,16 @@
+{
+  "op": "review_scope_findings",
+  "managed_ids": [],
+  "issues": [
+    {
+      "identifier": "SYN-31",
+      "status": "in_review",
+      "metadata": {
+        "pr_url": "https://github.com/eiei114/Example-Repo/pull/2"
+      }
+    }
+  ],
+  "ci": {
+    "eiei114/example-repo": false
+  }
+}
