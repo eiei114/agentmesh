@@ -1,0 +1,68 @@
+{
+  "op": "attribute_sessions_to_agent_tasks",
+  "session_records": [
+    {
+      "session_id": "20260829T010000-bc23de",
+      "session_file": "sessions/20260829T010000-bc23de.jsonl",
+      "size_bytes": 302,
+      "line_count": 2,
+      "malformed_line_count": 0,
+      "usage_message_count": 1,
+      "missing_usage": false,
+      "input_tokens": 400,
+      "output_tokens": 100,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "total_tokens": 500,
+      "estimated_cost_usd": 0.05,
+      "known_cost_usd": 0.05,
+      "unknown_cost_record_count": 0,
+      "cost_status": "known",
+      "model_provider": "fixture-provider",
+      "model_name": "fixture-model-2",
+      "session_uuid": "session-fixture-2",
+      "session_cwd": "C:\\Synthetic\\dot-9002-bc23de\\workdir",
+      "issue_key": "DOT-9002",
+      "thinking_level": null,
+      "usage_by_model": [
+        {
+          "provider": "fixture-provider",
+          "model": "fixture-model-2",
+          "usage_message_count": 1,
+          "input_tokens": 400,
+          "output_tokens": 100,
+          "cache_read_tokens": 0,
+          "cache_write_tokens": 0,
+          "total_tokens": 500,
+          "estimated_cost_usd": 0.05,
+          "known_cost_usd": 0.05,
+          "unknown_cost_record_count": 0,
+          "cost_status": "known"
+        }
+      ],
+      "warnings": [],
+      "tool_loop_indicators": []
+    }
+  ],
+  "task_records": [
+    {
+      "agent_name": "Agent Beta",
+      "task_id": "task-dup-1",
+      "status": "failed",
+      "kind": "direct",
+      "completed_at": "2026-08-29T00:00:00Z",
+      "session_file": "sessions/20260829T010000-bc23de.jsonl"
+    },
+    {
+      "agent_name": "Agent Alpha",
+      "task_id": "task-dup-2",
+      "status": "completed",
+      "kind": "direct",
+      "completed_at": "2026-08-29T02:00:00Z",
+      "session_file": "sessions/20260829T010000-bc23de.jsonl"
+    }
+  ],
+  "python_session_lines": {
+    "sessions/20260829T010000-bc23de.jsonl": "{\"type\":\"session\",\"id\":\"session-fixture-2\",\"cwd\":\"C:\\\\Synthetic\\\\dot-9002-bc23de\\\\workdir\"}\n{\"type\":\"message\",\"message\":{\"role\":\"assistant\",\"provider\":\"fixture-provider\",\"model\":\"fixture-model-2\",\"usage\":{\"input\":400,\"output\":100,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":500,\"cost\":{\"total\":0.05}}}}\n"
+  }
+}

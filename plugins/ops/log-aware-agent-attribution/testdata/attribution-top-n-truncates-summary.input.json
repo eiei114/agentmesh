@@ -1,0 +1,157 @@
+{
+  "op": "attribute_sessions_to_agent_tasks",
+  "session_records": [
+    {
+      "session_id": "20260829T000000-ab12cd",
+      "session_file": "sessions/20260829T000000-ab12cd.jsonl",
+      "size_bytes": 474,
+      "line_count": 4,
+      "malformed_line_count": 0,
+      "usage_message_count": 1,
+      "missing_usage": false,
+      "input_tokens": 1800,
+      "output_tokens": 200,
+      "cache_read_tokens": 100,
+      "cache_write_tokens": 0,
+      "total_tokens": 2000,
+      "estimated_cost_usd": 0.025,
+      "known_cost_usd": 0.025,
+      "unknown_cost_record_count": 0,
+      "cost_status": "known",
+      "model_provider": "fixture-provider",
+      "model_name": "fixture-model-1",
+      "session_uuid": "session-fixture-1",
+      "session_cwd": "C:\\Synthetic\\dot-9001-ab12cd\\workdir",
+      "issue_key": "DOT-9001",
+      "thinking_level": "medium",
+      "usage_by_model": [
+        {
+          "provider": "fixture-provider",
+          "model": "fixture-model-1",
+          "usage_message_count": 1,
+          "input_tokens": 1800,
+          "output_tokens": 200,
+          "cache_read_tokens": 100,
+          "cache_write_tokens": 0,
+          "total_tokens": 2000,
+          "estimated_cost_usd": 0.025,
+          "known_cost_usd": 0.025,
+          "unknown_cost_record_count": 0,
+          "cost_status": "known"
+        }
+      ],
+      "warnings": [],
+      "tool_loop_indicators": []
+    },
+    {
+      "session_id": "20260829T010000-bc23de",
+      "session_file": "sessions/20260829T010000-bc23de.jsonl",
+      "size_bytes": 302,
+      "line_count": 2,
+      "malformed_line_count": 0,
+      "usage_message_count": 1,
+      "missing_usage": false,
+      "input_tokens": 400,
+      "output_tokens": 100,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "total_tokens": 500,
+      "estimated_cost_usd": 0.05,
+      "known_cost_usd": 0.05,
+      "unknown_cost_record_count": 0,
+      "cost_status": "known",
+      "model_provider": "fixture-provider",
+      "model_name": "fixture-model-2",
+      "session_uuid": "session-fixture-2",
+      "session_cwd": "C:\\Synthetic\\dot-9002-bc23de\\workdir",
+      "issue_key": "DOT-9002",
+      "thinking_level": null,
+      "usage_by_model": [
+        {
+          "provider": "fixture-provider",
+          "model": "fixture-model-2",
+          "usage_message_count": 1,
+          "input_tokens": 400,
+          "output_tokens": 100,
+          "cache_read_tokens": 0,
+          "cache_write_tokens": 0,
+          "total_tokens": 500,
+          "estimated_cost_usd": 0.05,
+          "known_cost_usd": 0.05,
+          "unknown_cost_record_count": 0,
+          "cost_status": "known"
+        }
+      ],
+      "warnings": [],
+      "tool_loop_indicators": []
+    },
+    {
+      "session_id": "20260829T020000-cd34ef",
+      "session_file": "sessions/20260829T020000-cd34ef.jsonl",
+      "size_bytes": 255,
+      "line_count": 2,
+      "malformed_line_count": 0,
+      "usage_message_count": 1,
+      "missing_usage": false,
+      "input_tokens": 1500,
+      "output_tokens": 0,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "total_tokens": 1500,
+      "estimated_cost_usd": 0.005,
+      "known_cost_usd": 0.005,
+      "unknown_cost_record_count": 0,
+      "cost_status": "known",
+      "model_provider": "fixture-provider",
+      "model_name": "fixture-model-2",
+      "session_uuid": "session-fixture-3",
+      "session_cwd": null,
+      "issue_key": null,
+      "thinking_level": null,
+      "usage_by_model": [
+        {
+          "provider": "fixture-provider",
+          "model": "fixture-model-2",
+          "usage_message_count": 1,
+          "input_tokens": 1500,
+          "output_tokens": 0,
+          "cache_read_tokens": 0,
+          "cache_write_tokens": 0,
+          "total_tokens": 1500,
+          "estimated_cost_usd": 0.005,
+          "known_cost_usd": 0.005,
+          "unknown_cost_record_count": 0,
+          "cost_status": "known"
+        }
+      ],
+      "warnings": [],
+      "tool_loop_indicators": []
+    }
+  ],
+  "task_records": [
+    {
+      "agent_name": "Agent One",
+      "task_id": "task-1",
+      "status": "completed",
+      "session_file": "sessions/20260829T000000-ab12cd.jsonl"
+    },
+    {
+      "agent_name": "Agent Two",
+      "task_id": "task-2",
+      "status": "completed",
+      "session_file": "sessions/20260829T010000-bc23de.jsonl"
+    },
+    {
+      "agent_name": "Agent Three",
+      "task_id": "task-3",
+      "status": "completed",
+      "session_file": "sessions/20260829T020000-cd34ef.jsonl"
+    }
+  ],
+  "top_n": 1,
+  "python_session_lines": {
+    "sessions/20260829T000000-ab12cd.jsonl": "{\"type\":\"session\",\"id\":\"session-fixture-1\",\"timestamp\":\"2026-08-29T00:00:00Z\",\"cwd\":\"C:\\\\Synthetic\\\\dot-9001-ab12cd\\\\workdir\"}\n{\"type\":\"model_change\",\"provider\":\"fixture-provider\",\"modelId\":\"fixture-model-1\"}\n{\"type\":\"thinking_level_change\",\"level\":\"medium\"}\n{\"type\":\"message\",\"message\":{\"role\":\"assistant\",\"provider\":\"fixture-provider\",\"model\":\"fixture-model-1\",\"usage\":{\"input\":1800,\"output\":200,\"cacheRead\":100,\"cacheWrite\":0,\"totalTokens\":2000,\"cost\":{\"total\":0.025}}}}\n",
+    "sessions/20260829T010000-bc23de.jsonl": "{\"type\":\"session\",\"id\":\"session-fixture-2\",\"cwd\":\"C:\\\\Synthetic\\\\dot-9002-bc23de\\\\workdir\"}\n{\"type\":\"message\",\"message\":{\"role\":\"assistant\",\"provider\":\"fixture-provider\",\"model\":\"fixture-model-2\",\"usage\":{\"input\":400,\"output\":100,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":500,\"cost\":{\"total\":0.05}}}}\n",
+    "sessions/20260829T020000-cd34ef.jsonl": "{\"type\":\"session\",\"id\":\"session-fixture-3\"}\n{\"type\":\"message\",\"message\":{\"role\":\"assistant\",\"provider\":\"fixture-provider\",\"model\":\"fixture-model-2\",\"usage\":{\"input\":1500,\"output\":0,\"cacheRead\":0,\"cacheWrite\":0,\"totalTokens\":1500,\"cost\":{\"total\":0.005}}}}\n"
+  }
+}
