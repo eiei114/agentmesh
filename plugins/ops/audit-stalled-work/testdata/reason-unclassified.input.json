@@ -1,0 +1,16 @@
+{
+  "issue": {
+    "assignee_id": "agent-a",
+    "id": "i-1",
+    "identifier": "DOT-1",
+    "status": "todo",
+    "title": "t"
+  },
+  "reason": "something_else",
+  "runs": [
+    {
+      "id": "r-1",
+      "status": "running"
+    }
+  ]
+}

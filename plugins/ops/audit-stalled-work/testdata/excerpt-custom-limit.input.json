@@ -1,0 +1,20 @@
+{
+  "issue": {
+    "assignee_id": "agent-a",
+    "id": "i-1",
+    "identifier": "DOT-1",
+    "status": "todo",
+    "title": "t"
+  },
+  "limit": 10,
+  "reason": "in_progress_latest_run_completed_no_status_transition",
+  "runs": [
+    {
+      "id": "r-1",
+      "result": {
+        "output": "0123456789ab"
+      },
+      "status": "completed"
+    }
+  ]
+}
