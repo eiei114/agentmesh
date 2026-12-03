@@ -6,7 +6,8 @@
 //! fixtures generated from the Python implementation in the vault.
 //!
 //! This crate is owned by the coordinator lane. Port PRs depend on it with
-//! `agentmesh-ops-kit = { path = "../kit" }` and do not change it.
+//! `agentmesh-ops-kit = { path = "../kit" }`; changes here stay additive, keep
+//! every existing caller's behaviour, and need the owner's recorded decision.
 
 use std::fmt;
 use std::fs;
@@ -115,9 +116,32 @@ pub fn run_stdio<F>(handler: F) -> ExitCode
 where
     F: FnOnce(Value) -> Result<Value, OpsError>,
 {
+    run_stdio_with(|input| parse_request(input).and_then(handler))
+}
+
+/// Run a port handler that decodes the request text itself.
+///
+/// Output, error and exit-code behaviour is [`run_stdio`]'s; only the request
+/// decoding differs. Use it when the port must read the request text to keep
+/// Python's semantics, such as comparing integers that cannot survive a
+/// round-trip through [`Value`]. Otherwise call [`run_stdio`].
+pub fn run_stdio_text<F>(handler: F) -> ExitCode
+where
+    F: FnOnce(&str) -> Result<Value, OpsError>,
+{
+    run_stdio_with(handler)
+}
+
+fn run_stdio_with<F>(handler: F) -> ExitCode
+where
+    F: FnOnce(&str) -> Result<Value, OpsError>,
+{
     let mut input = String::new();
     let (document, code) = match io::stdin().lock().read_to_string(&mut input) {
-        Ok(_) => respond(&input, handler),
+        Ok(_) => match handler(&input) {
+            Ok(result) => (result, 0),
+            Err(err) => (err.to_json(), err.kind.exit_code()),
+        },
         Err(err) => {
             let err = OpsError::invalid_request(format!("cannot read stdin: {err}"));
             (err.to_json(), err.kind.exit_code())
