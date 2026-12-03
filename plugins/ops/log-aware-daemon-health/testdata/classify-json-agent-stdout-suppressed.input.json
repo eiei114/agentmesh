@@ -1,0 +1,4 @@
+{
+  "op": "classify_daemon_line",
+  "line": "{\"msg\":\"agent stdout: ping ok\"}"
+}

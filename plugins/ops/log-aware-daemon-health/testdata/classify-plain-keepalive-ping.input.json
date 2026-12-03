@@ -1,0 +1,4 @@
+{
+  "op": "classify_daemon_line",
+  "line": "keepalive ping sent"
+}

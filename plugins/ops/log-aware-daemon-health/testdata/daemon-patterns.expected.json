@@ -1,0 +1,19 @@
+{
+  "heartbeat": [
+    "heartbeat",
+    "ping",
+    "keep-?alive"
+  ],
+  "reconnect": [
+    "reconnect",
+    "connection (?:lost|reset|closed)"
+  ],
+  "error": [
+    "\\berror\\b",
+    "\\bfatal\\b",
+    "\\bpanic\\b"
+  ],
+  "warning": [
+    "\\bwarn(?:ing)?\\b"
+  ]
+}

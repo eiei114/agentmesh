@@ -1,0 +1,21 @@
+{
+  "daemon_status": "running",
+  "online_runtime_count": 1,
+  "log_counts": {},
+  "heartbeat_noise": false,
+  "sample_lines": {},
+  "log_scope": "timestamp_window",
+  "since": "2026-07-05T10:05:00+00:00",
+  "until": null,
+  "undated_line_count": 1,
+  "out_of_window_line_count": 0,
+  "log_bytes_scanned": 12,
+  "log_scan_truncated": false,
+  "scoped_line_count": 0,
+  "time_scope_status": "unknown",
+  "findings": [],
+  "false_positive_patterns": [],
+  "warnings": [
+    "undated_daemon_lines_excluded_from_time_window"
+  ]
+}

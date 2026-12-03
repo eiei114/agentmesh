@@ -1,0 +1,6 @@
+{
+  "op": "analyze_daemon_health",
+  "lines": [],
+  "log_bytes_scanned": 0,
+  "since": "yesterday"
+}

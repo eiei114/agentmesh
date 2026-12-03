@@ -1,0 +1,14 @@
+{
+  "op": "analyze_daemon_health",
+  "lines": [
+    "{\"time\":\"2026-07-05T10:00:00\",\"level\":\"error\",\"message\":\"daemon socket failed\"}"
+  ],
+  "log_bytes_scanned": 79,
+  "daemon_status": "running",
+  "runtime_online": [
+    {
+      "id": "rt-1",
+      "status": "online"
+    }
+  ]
+}

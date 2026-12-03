@@ -1,0 +1,16 @@
+{
+  "op": "analyze_daemon_health",
+  "lines": [
+    "heartbeat ok",
+    "2026-07-05T10:06:00Z heartbeat ok"
+  ],
+  "log_bytes_scanned": 46,
+  "since": "2026-07-05T10:05:00+00:00",
+  "daemon_status": "running",
+  "runtime_online": [
+    {
+      "id": "rt-1",
+      "status": "online"
+    }
+  ]
+}
