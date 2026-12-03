@@ -1,0 +1,14 @@
+{
+  "op": "summarize_costs",
+  "rows": [
+    {
+      "estimated_cost_usd": 0.1
+    },
+    {
+      "estimated_cost_usd": 0.2
+    },
+    {
+      "estimated_cost_usd": 0.0000004
+    }
+  ]
+}

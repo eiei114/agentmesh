@@ -1,0 +1,6 @@
+{
+  "op": "extract_session_usage",
+  "session_file": "20260805T050000-cc33dd.jsonl",
+  "size_bytes": 376,
+  "read_error": "simulated read failure"
+}

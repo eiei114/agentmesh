@@ -1,0 +1,15 @@
+[package]
+name = "agentmesh-ops-log-aware-session-usage"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+rust-version.workspace = true
+description = "Log-aware session usage and cost totals port (unstable)"
+
+[lints]
+workspace = true
+
+[dependencies]
+agentmesh-ops-kit = { path = "../kit" }
+serde_json.workspace = true

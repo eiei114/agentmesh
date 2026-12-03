@@ -1,0 +1,11 @@
+{
+  "op": "extract_session_usage",
+  "session_file": "20260810T100000-bb88cc.jsonl",
+  "size_bytes": 536,
+  "lines": [
+    "{\"message\":{\"provider\":\"anthropic\",\"model\":\"claude-sonnet-4\",\"usage\":{\"input\":400,\"output\":100,\"totalTokens\":500,\"cost\":{\"total\":0.0000006}}}}",
+    "{\"message\":{\"provider\":\"example-a\",\"model\":\"alpha-1\",\"usage\":{\"input\":250,\"output\":50,\"totalTokens\":300,\"cost\":{\"total\":0.0025}}}}",
+    "{\"message\":{\"provider\":\"example-b\",\"model\":\"beta-1\",\"usage\":{\"input\":250,\"output\":50,\"totalTokens\":300,\"cost\":{\"total\":0.0025}}}}",
+    "{\"message\":{\"provider\":\"openai\",\"model\":\"gpt-4.1\",\"usage\":{\"input\":800,\"output\":200,\"totalTokens\":1000,\"cost\":{\"total\":0.0000004}}}}"
+  ]
+}

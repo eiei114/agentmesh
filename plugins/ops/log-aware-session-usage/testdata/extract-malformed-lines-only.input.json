@@ -1,0 +1,6 @@
+{
+  "op": "extract_session_usage",
+  "session_file": "20260806T060000-dd44ee.jsonl",
+  "size_bytes": 28,
+  "text": "{broken json\nnot json either"
+}

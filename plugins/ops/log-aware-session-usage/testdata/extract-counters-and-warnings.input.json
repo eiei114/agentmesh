@@ -1,0 +1,13 @@
+{
+  "op": "extract_session_usage",
+  "session_file": "20260812T120000-dd00ee.jsonl",
+  "size_bytes": 502,
+  "lines": [
+    "",
+    "{\"type\":\"session\",\"id\":\"session-uuid-2\",\"cwd\":\"C:\\\\workspaces\\\\workspace-2\\\\dot-4649-b4fa1b\\\\workdir\"}",
+    "{\"type\":\"model_change\",\"provider\":\"openai\",\"modelId\":\"gpt-4.1\"}",
+    "   ",
+    "{\"type\":\"message\",\"message\":{\"role\":\"assistant\",\"usage\":{\"input\":100,\"output\":20,\"cacheRead\":10,\"cacheWrite\":5,\"totalTokens\":120,\"metering_status\":\"priced\",\"cost\":{\"total\":0.0}}}}",
+    "{\"type\":\"message\",\"message\":{\"role\":\"assistant\",\"usage\":{\"input\":50,\"output\":10,\"totalTokens\":60,\"metering_status\":\"unpriced\",\"cost\":{\"total\":0.25}}}}"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "op": "extract_session_usage",
+  "session_file": "20260829T000000-ef56ab.jsonl",
+  "size_bytes": 458,
+  "lines": [
+    "{\"type\":\"session\",\"id\":\"session-uuid-1\",\"timestamp\":\"2026-08-29T00:00:00Z\",\"cwd\":\"C:\\\\workspaces\\\\workspace-1\\\\dot-1639-a1b2c3\\\\workdir\"}",
+    "{\"type\":\"model_change\",\"provider\":\"cursor\",\"modelId\":\"composer-2.5\"}",
+    "{\"type\":\"thinking_level_change\",\"level\":\"medium\"}",
+    "{\"type\":\"message\",\"message\":{\"role\":\"assistant\",\"provider\":\"cursor\",\"model\":\"composer-2.5\",\"usage\":{\"input\":1800,\"output\":200,\"cacheRead\":100,\"cacheWrite\":0,\"totalTokens\":2000,\"cost\":{\"total\":0.025}}}}"
+  ]
+}

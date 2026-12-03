@@ -1,0 +1,6 @@
+{
+  "op": "extract_session_usage",
+  "session_file": "20260807T070000-ee55ff.jsonl",
+  "size_bytes": 21,
+  "text": "[1, 2]\n42\n\"text\"\nnull"
+}

@@ -1,0 +1,6 @@
+{
+  "op": "extract_session_usage",
+  "session_file": "20260804T040000-bb22cc.jsonl",
+  "size_bytes": 0,
+  "stat_error": "simulated stat failure"
+}

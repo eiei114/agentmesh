@@ -1,0 +1,9 @@
+{
+  "op": "extract_session_usage",
+  "session_file": "20260802T020000-cd34ef.jsonl",
+  "size_bytes": 139,
+  "lines": [
+    "{\"message\":{\"role\":\"assistant\",\"provider\":\"openai\",\"model\":\"gpt-4.1\",\"content\":\"still running\"}}",
+    "{\"message\":{\"role\":\"tool\",\"content\":\"ok\"}}"
+  ]
+}
