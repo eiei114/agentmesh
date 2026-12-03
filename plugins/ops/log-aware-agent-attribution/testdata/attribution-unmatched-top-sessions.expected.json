@@ -1,0 +1,71 @@
+{
+  "session_count": 4,
+  "matched_session_count": 1,
+  "matched_session_rate": 0.25,
+  "total_tokens": 3500,
+  "matched_tokens": 500,
+  "matched_token_rate": 0.1429,
+  "estimated_cost_usd": null,
+  "known_cost_usd": 0.075,
+  "unknown_cost_record_count": 1,
+  "cost_status": "partial",
+  "matched_cost_usd": 0.05,
+  "matched_cost_rate": null,
+  "unmatched_session_count": 3,
+  "unmatched_tokens": 3000,
+  "unmatched_cost_usd": null,
+  "duplicate_session_task_links": 0,
+  "window_error_code_counts": {},
+  "agent_summary": [
+    {
+      "agent": "Agent Matched",
+      "session_count": 1,
+      "sessions_missing_usage": 0,
+      "mapped_task_count": 1,
+      "mapped_completion_count": 1,
+      "mapped_status_counts": {
+        "completed": 1
+      },
+      "window_task_count": 0,
+      "window_task_status_counts": {},
+      "window_task_kind_counts": {},
+      "window_error_code_counts": {},
+      "window_failure_count": 0,
+      "window_cancelled_count": 0,
+      "window_failure_rate": 0.0,
+      "total_tokens": 500,
+      "estimated_cost_usd": 0.05,
+      "known_cost_usd": 0.05,
+      "unknown_cost_record_count": 0,
+      "cost_status": "known",
+      "cost_share": null,
+      "tokens_per_mapped_completion": 500,
+      "cost_per_mapped_completion_usd": 0.05,
+      "top_providers": {
+        "fixture-provider": 500
+      },
+      "top_models": {
+        "fixture-provider/fixture-model-2": 500
+      }
+    }
+  ],
+  "unmatched_top_sessions": [
+    {
+      "session_id": "20260829T030000-de45f0",
+      "session_file": "sessions/20260829T030000-de45f0.jsonl",
+      "total_tokens": 1500,
+      "estimated_cost_usd": 0.02,
+      "model_provider": "fixture-provider",
+      "model_name": "fixture-model-3"
+    },
+    {
+      "session_id": "20260829T020000-cd34ef",
+      "session_file": "sessions/20260829T020000-cd34ef.jsonl",
+      "total_tokens": 1500,
+      "estimated_cost_usd": 0.005,
+      "model_provider": "fixture-provider",
+      "model_name": "fixture-model-2"
+    }
+  ],
+  "raw_conversation_fields_collected": false
+}

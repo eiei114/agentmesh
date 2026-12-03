@@ -1,0 +1,12 @@
+{
+  "op": "attribute_sessions_to_agent_tasks",
+  "session_records": [
+    {
+      "session_file": "sessions/20260829T000000-ab12cd.jsonl",
+      "total_tokens": [
+        1
+      ]
+    }
+  ],
+  "task_records": []
+}

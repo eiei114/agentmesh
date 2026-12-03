@@ -1,0 +1,53 @@
+{
+  "session_count": 0,
+  "matched_session_count": 0,
+  "matched_session_rate": 0.0,
+  "total_tokens": 0,
+  "matched_tokens": 0,
+  "matched_token_rate": 0.0,
+  "estimated_cost_usd": null,
+  "known_cost_usd": 0,
+  "unknown_cost_record_count": 0,
+  "cost_status": "unknown",
+  "matched_cost_usd": null,
+  "matched_cost_rate": null,
+  "unmatched_session_count": 0,
+  "unmatched_tokens": 0,
+  "unmatched_cost_usd": null,
+  "duplicate_session_task_links": 0,
+  "window_error_code_counts": {},
+  "agent_summary": [
+    {
+      "agent": "Agent Idle",
+      "session_count": 0,
+      "sessions_missing_usage": 0,
+      "mapped_task_count": 0,
+      "mapped_completion_count": 0,
+      "mapped_status_counts": {},
+      "window_task_count": 2,
+      "window_task_status_counts": {
+        "cancelled": 1,
+        "unknown": 1
+      },
+      "window_task_kind_counts": {
+        "unknown": 2
+      },
+      "window_error_code_counts": {},
+      "window_failure_count": 0,
+      "window_cancelled_count": 1,
+      "window_failure_rate": 0.0,
+      "total_tokens": 0,
+      "estimated_cost_usd": null,
+      "known_cost_usd": 0,
+      "unknown_cost_record_count": 0,
+      "cost_status": "unknown",
+      "cost_share": null,
+      "tokens_per_mapped_completion": null,
+      "cost_per_mapped_completion_usd": null,
+      "top_providers": {},
+      "top_models": {}
+    }
+  ],
+  "unmatched_top_sessions": [],
+  "raw_conversation_fields_collected": false
+}

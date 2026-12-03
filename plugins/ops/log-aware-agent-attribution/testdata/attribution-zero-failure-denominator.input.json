@@ -1,0 +1,17 @@
+{
+  "op": "attribute_sessions_to_agent_tasks",
+  "session_records": [],
+  "task_records": [
+    {
+      "agent_name": "Agent Idle",
+      "task_id": "task-i1",
+      "status": "cancelled",
+      "in_window": true
+    },
+    {
+      "agent_name": "Agent Idle",
+      "task_id": "task-i2",
+      "in_window": true
+    }
+  ]
+}
