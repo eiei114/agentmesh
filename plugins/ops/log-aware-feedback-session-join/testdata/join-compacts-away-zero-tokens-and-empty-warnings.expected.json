@@ -1,0 +1,31 @@
+{
+  "joined_count": 1,
+  "joined_session_count": 1,
+  "join_method_counts": {
+    "session_file": 1
+  },
+  "joined_records": [
+    {
+      "join_method": "session_file",
+      "controller": "session-inventory",
+      "result_type": "no_action",
+      "session_file": "sessions/20260802T030000-ab77gh.jsonl",
+      "session_id": "20260802T030000-ab77gh"
+    }
+  ],
+  "top_token_events": [
+    {
+      "join_method": "session_file",
+      "controller": "session-inventory",
+      "result_type": "no_action",
+      "session_file": "sessions/20260802T030000-ab77gh.jsonl",
+      "session_id": "20260802T030000-ab77gh"
+    }
+  ],
+  "orphan_sessions": [],
+  "orphan_session_count": 0,
+  "matched_session_paths": [
+    "sessions/20260802t030000-ab77gh.jsonl"
+  ],
+  "missing_session_warnings": []
+}

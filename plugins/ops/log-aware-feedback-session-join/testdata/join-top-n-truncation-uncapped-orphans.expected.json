@@ -1,0 +1,91 @@
+{
+  "joined_count": 4,
+  "joined_session_count": 4,
+  "join_method_counts": {
+    "session_file": 4
+  },
+  "joined_records": [
+    {
+      "join_method": "session_file",
+      "controller": "todo-runner",
+      "session_file": "sessions/s1.jsonl",
+      "session_id": "s1",
+      "event_total_tokens": 10,
+      "local_total_tokens": 100,
+      "local_estimated_cost_usd": 0.01
+    },
+    {
+      "join_method": "session_file",
+      "controller": "todo-runner",
+      "session_file": "sessions/s2.jsonl",
+      "session_id": "s2",
+      "event_total_tokens": 20,
+      "local_total_tokens": 300,
+      "local_estimated_cost_usd": 0.03
+    },
+    {
+      "join_method": "session_file",
+      "controller": "todo-runner",
+      "session_file": "sessions/s3.jsonl",
+      "session_id": "s3",
+      "event_total_tokens": 30,
+      "local_total_tokens": 200,
+      "local_estimated_cost_usd": 0.02
+    },
+    {
+      "join_method": "session_file",
+      "controller": "todo-runner",
+      "session_file": "sessions/s4.jsonl",
+      "session_id": "s4",
+      "event_total_tokens": 40,
+      "local_total_tokens": 400,
+      "local_estimated_cost_usd": 0.04
+    }
+  ],
+  "top_token_events": [
+    {
+      "join_method": "session_file",
+      "controller": "todo-runner",
+      "session_file": "sessions/s4.jsonl",
+      "session_id": "s4",
+      "event_total_tokens": 40,
+      "local_total_tokens": 400,
+      "local_estimated_cost_usd": 0.04
+    },
+    {
+      "join_method": "session_file",
+      "controller": "todo-runner",
+      "session_file": "sessions/s2.jsonl",
+      "session_id": "s2",
+      "event_total_tokens": 20,
+      "local_total_tokens": 300,
+      "local_estimated_cost_usd": 0.03
+    }
+  ],
+  "orphan_sessions": [
+    {
+      "session_id": "o1",
+      "session_file": "sessions/o1.jsonl",
+      "total_tokens": 50,
+      "estimated_cost_usd": 0.005,
+      "warnings": [
+        "orphan_warning",
+        "orphan_warning"
+      ]
+    },
+    {
+      "session_id": "o2",
+      "session_file": "sessions/o2.jsonl",
+      "total_tokens": 60,
+      "estimated_cost_usd": 0.006
+    }
+  ],
+  "orphan_session_count": 3,
+  "matched_session_paths": [
+    "sessions/s1.jsonl",
+    "sessions/s2.jsonl",
+    "sessions/s3.jsonl",
+    "sessions/s4.jsonl"
+  ],
+  "missing_session_warnings": []
+}

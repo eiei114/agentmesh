@@ -1,0 +1,11 @@
+{
+  "op": "compact_joined_record",
+  "event": {
+    "controller": "coderabbit-monitor",
+    "total_tokens": 100,
+    "estimated_cost_usd": 0,
+    "metering_status": "unpriced"
+  },
+  "session": null,
+  "join_method": "issue_key_context"
+}

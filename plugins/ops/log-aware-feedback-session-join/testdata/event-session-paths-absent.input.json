@@ -1,0 +1,6 @@
+{
+  "op": "event_session_paths",
+  "event": {
+    "session_file": ""
+  }
+}
