@@ -1,0 +1,8 @@
+{
+  "op": "join_sessions_with_feedback",
+  "session_records": [
+    5
+  ],
+  "events": [],
+  "top_n": 5
+}

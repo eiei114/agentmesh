@@ -1,0 +1,39 @@
+{
+  "joined_count": 2,
+  "joined_session_count": 0,
+  "join_method_counts": {
+    "same_scope_context": 2
+  },
+  "joined_records": [
+    {
+      "join_method": "same_scope_context",
+      "controller": "review-feedback-harvester",
+      "same_scope_key": "review-feedback-harvester:https://github.com/example/repo/pull/3",
+      "result_type": "clean_handoff"
+    },
+    {
+      "join_method": "same_scope_context",
+      "controller": "review-feedback-harvester",
+      "same_scope_key": "review-feedback-harvester:https://github.com/example/repo/pull/3",
+      "result_type": "clean_handoff"
+    }
+  ],
+  "top_token_events": [
+    {
+      "join_method": "same_scope_context",
+      "controller": "review-feedback-harvester",
+      "same_scope_key": "review-feedback-harvester:https://github.com/example/repo/pull/3",
+      "result_type": "clean_handoff"
+    },
+    {
+      "join_method": "same_scope_context",
+      "controller": "review-feedback-harvester",
+      "same_scope_key": "review-feedback-harvester:https://github.com/example/repo/pull/3",
+      "result_type": "clean_handoff"
+    }
+  ],
+  "orphan_sessions": [],
+  "orphan_session_count": 0,
+  "matched_session_paths": [],
+  "missing_session_warnings": []
+}

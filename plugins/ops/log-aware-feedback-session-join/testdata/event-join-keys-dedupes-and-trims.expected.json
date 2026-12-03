@@ -1,0 +1,18 @@
+{
+  "issue_keys": [
+    "DOT-9",
+    "DOT-10",
+    "DOT-11",
+    "DOT-12"
+  ],
+  "run_ids": [
+    "run-1"
+  ],
+  "pr_urls": [
+    "https://github.com/example/repo/pull/7"
+  ],
+  "same_scope_keys": [
+    "scope-a",
+    "scope-b"
+  ]
+}

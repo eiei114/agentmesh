@@ -380,6 +380,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-log-aware-feedback-session-join"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+]
+
+[[package]]
 name = "agentmesh-ops-log-aware-session-usage"
 version = "0.1.0"
 dependencies = [

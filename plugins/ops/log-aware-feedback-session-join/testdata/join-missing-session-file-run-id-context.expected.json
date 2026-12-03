@@ -1,0 +1,43 @@
+{
+  "joined_count": 2,
+  "joined_session_count": 0,
+  "join_method_counts": {
+    "run_id_context": 2
+  },
+  "joined_records": [
+    {
+      "join_method": "run_id_context",
+      "controller": "todo-runner",
+      "result_type": "selected",
+      "run_id": "run-1"
+    },
+    {
+      "join_method": "run_id_context",
+      "controller": "todo-runner",
+      "result_type": "selected",
+      "run_id": "run-1",
+      "session_file": "sessions/absent-run.jsonl"
+    }
+  ],
+  "top_token_events": [
+    {
+      "join_method": "run_id_context",
+      "controller": "todo-runner",
+      "result_type": "selected",
+      "run_id": "run-1"
+    },
+    {
+      "join_method": "run_id_context",
+      "controller": "todo-runner",
+      "result_type": "selected",
+      "run_id": "run-1",
+      "session_file": "sessions/absent-run.jsonl"
+    }
+  ],
+  "orphan_sessions": [],
+  "orphan_session_count": 0,
+  "matched_session_paths": [],
+  "missing_session_warnings": [
+    "missing_session_file:sessions/absent-run.jsonl"
+  ]
+}

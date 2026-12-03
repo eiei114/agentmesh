@@ -1,0 +1,30 @@
+{
+  "op": "event_join_keys",
+  "event": {
+    "issue_key": " DOT-9 ",
+    "issue_identifier": "DOT-9",
+    "selected_issue_keys": [
+      "DOT-10",
+      " DOT-10 ",
+      ""
+    ],
+    "duplicate_issue_keys": [
+      "DOT-11"
+    ],
+    "no_action_issue_keys": null,
+    "rerouted_issue_keys": [
+      "DOT-12"
+    ],
+    "run_id": " run-1 ",
+    "pr_url": null,
+    "pr_urls": [
+      "https://github.com/example/repo/pull/7",
+      "https://github.com/example/repo/pull/7"
+    ],
+    "same_scope_key": "scope-a",
+    "same_scope_keys": [
+      "scope-b",
+      "scope-a"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "op": "join_sessions_with_feedback",
+  "session_records": [],
+  "events": [
+    {
+      "controller": "coderabbit-monitor",
+      "issue_key": "DOT-201",
+      "pr_url": "https://github.com/example/repo/pull/2",
+      "result_type": "no_action",
+      "reason": "no_candidate"
+    }
+  ],
+  "top_n": 5
+}

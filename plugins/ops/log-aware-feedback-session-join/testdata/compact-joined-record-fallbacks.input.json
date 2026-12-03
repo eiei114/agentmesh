@@ -1,0 +1,27 @@
+{
+  "op": "compact_joined_record",
+  "event": {
+    "source": "scheduler",
+    "agent_selected": "Example Builder A",
+    "feedback_code": "rerouted",
+    "run_id": "run-9",
+    "pr_url": "https://github.com/example/repo/pull/9",
+    "same_scope_key": "scope-x",
+    "total_tokens": 1200,
+    "estimated_cost_usd": 0.05,
+    "cost_status": "known"
+  },
+  "session": {
+    "session_id": "sess-1",
+    "session_file": "sessions/sess-1.jsonl",
+    "total_tokens": 4000,
+    "estimated_cost_usd": 0.5,
+    "cost_status": "known",
+    "warnings": [
+      "w1",
+      "w1",
+      "w2"
+    ]
+  },
+  "join_method": "issue_key_workdir"
+}
