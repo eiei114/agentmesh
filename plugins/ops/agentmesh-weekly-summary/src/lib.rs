@@ -177,6 +177,18 @@ impl Date {
         days
     }
 
+    /// Days since 1970-01-01.
+    fn days_since_epoch(self) -> i64 {
+        days_from_civil(self.year, self.month, self.day)
+    }
+
+    /// The date `days` days after 1970-01-01, or `None` outside Python's
+    /// `date` range (`0001-01-01`..=`9999-12-31`).
+    fn from_days_since_epoch(days: i64) -> Option<Self> {
+        let (year, month, day) = civil_from_days(days);
+        Self::new(year, month, day)
+    }
+
     /// ISO weekday, Monday = 1 … Sunday = 7.
     fn iso_weekday(self) -> i64 {
         // 1970-01-01 was a Thursday.
@@ -229,41 +241,84 @@ fn days_from_civil(year: i32, month: u8, day: u8) -> i64 {
     era * 146_097 + day_of_era - 719_468
 }
 
+/// The inverse of `days_from_civil`, Howard Hinnant's civil calendar algorithm.
+fn civil_from_days(days: i64) -> (i32, u8, u8) {
+    let days = days + 719_468;
+    let era = if days >= 0 { days } else { days - 146_096 } / 146_097;
+    let day_of_era = days - era * 146_097;
+    let year_of_era =
+        (day_of_era - day_of_era / 1_460 + day_of_era / 36_524 - day_of_era / 146_096) / 365;
+    let year = year_of_era + era * 400;
+    let day_of_year = day_of_era - (365 * year_of_era + year_of_era / 4 - year_of_era / 100);
+    let month_index = (5 * day_of_year + 2) / 153;
+    let day = day_of_year - (153 * month_index + 2) / 5 + 1;
+    let month = if month_index < 10 {
+        month_index + 3
+    } else {
+        month_index - 9
+    };
+    let year = if month <= 2 { year + 1 } else { year };
+    (
+        i32::try_from(year).unwrap_or(i32::MAX),
+        u8::try_from(month).unwrap_or(0),
+        u8::try_from(day).unwrap_or(0),
+    )
+}
+
 /// A parsed timestamp: the calendar date plus the written time of day.
 ///
 /// `parse_ts` in Python returns a `datetime`; only `date()` is consumed by the
-/// aggregate, so both are kept here and the parity fixtures compare `date()`.
+/// aggregate, so the date is what the parity fixtures compare.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub struct Timestamp {
-    /// The date as written, in the timestamp's own offset.
+    /// The date as written, in the timestamp's own offset. A written hour of 24
+    /// rolls it forward one day, as Python's constructor does.
     pub date: Date,
-    /// Hour, 0-23.
+    /// Hour, 0-23 after the 24:00 roll.
     pub hour: u8,
     /// Minute, 0-59.
     pub minute: u8,
     /// Second, 0-59.
     pub second: u8,
-    /// Microseconds, 0-999_999.
+    /// Microseconds, 0-999_999: Python keeps the first six fractional digits.
     pub microsecond: u32,
-    /// UTC offset in seconds when the text carried one.
-    pub offset_seconds: Option<i32>,
+    /// The written UTC offset in microseconds, when the text carried one.
+    pub offset_microseconds: Option<i64>,
 }
 
-/// Python's `parse_ts`: rewrite a trailing `Z`, parse, and fall back to `None`.
+/// Python's `parse_ts`: strip, rewrite a trailing `Z`, parse, else `None`.
 ///
-/// An empty text is `None` (Python's `if not value`), and so is any text
-/// `datetime.fromisoformat` rejects. Accepted forms are the extended ISO ones a
-/// ledger writes: `YYYY-MM-DD`, an optional `T`/`t`/space separator, `HH:MM`,
-/// optional `:SS` and fractional seconds, and an optional `Z` or `±HH[:]MM`
-/// offset.
+/// The accepted grammar is `datetime.fromisoformat`'s for a timestamp:
+///
+/// - a calendar date, extended (`YYYY-MM-DD`) or basic (`YYYYMMDD`), or an ISO
+///   week date (`YYYY-Www[-D]`, `YYYYWww[D]`);
+/// - one separator character of any kind before the time;
+/// - a time in `HH`, `HH:MM[:SS[.ffffff]]` (extended) or `HHMM[SS[.ffffff]]`
+///   (basic) form, with `.` or `,` before the fraction;
+/// - an optional `±HH`, `±HHMM`, `±HH:MM`, `±HHMMSS` or `±HH:MM:SS` offset with
+///   the same optional fraction, under 24 hours in absolute value.
+///
+/// A written hour of 24 rolls the date forward one day and requires a zero
+/// minute, second and microsecond. An empty text, an ordinal date (`YYYY-DDD`,
+/// which `fromisoformat` also rejects) and any other shape are `None`, which is
+/// the caller's "no timestamp".
 #[must_use]
 pub fn parse_ts(text: &str) -> Option<Timestamp> {
     let text = text.trim();
-    if text.is_empty() || !text.is_ascii() {
+    if text.is_empty() {
         return None;
     }
-    let date = Date::from_iso(text.get(..10)?)?;
-    let mut rest = text.get(10..)?;
+    // Python rewrites a trailing `Z` before parsing, so `2026-12-01Z` reaches
+    // the parser as `2026-12-01+00:00`: a separator plus a zero time.
+    let rewritten;
+    let text = match text.strip_suffix('Z') {
+        Some(head) => {
+            rewritten = format!("{head}+00:00");
+            rewritten.as_str()
+        }
+        None => text,
+    };
+    let (date, rest) = parse_iso_date(text)?;
     if rest.is_empty() {
         return Some(Timestamp {
             date,
@@ -271,18 +326,25 @@ pub fn parse_ts(text: &str) -> Option<Timestamp> {
             minute: 0,
             second: 0,
             microsecond: 0,
-            offset_seconds: None,
+            offset_microseconds: None,
         });
     }
-    if !matches!(rest.as_bytes()[0], b'T' | b't' | b' ') {
-        return None;
-    }
-    rest = &rest[1..];
-    let (hour, minute, second, microsecond, tail) = parse_time(rest)?;
-    let offset_seconds = if tail.is_empty() {
+    // `fromisoformat` skips exactly one separator character of any kind.
+    let separator = rest.chars().next()?;
+    let time_text = &rest[separator.len_utf8()..];
+    let (hour, minute, second, microsecond, tail) = parse_time(time_text)?;
+    let offset_microseconds = if tail.is_empty() {
         None
     } else {
         Some(parse_offset(tail)?)
+    };
+    let (date, hour) = if hour == 24 {
+        if minute != 0 || second != 0 || microsecond != 0 {
+            return None;
+        }
+        (Date::from_days_since_epoch(date.days_since_epoch() + 1)?, 0)
+    } else {
+        (date, hour)
     };
     Some(Timestamp {
         date,
@@ -290,48 +352,132 @@ pub fn parse_ts(text: &str) -> Option<Timestamp> {
         minute,
         second,
         microsecond,
-        offset_seconds,
+        offset_microseconds,
     })
 }
 
+/// Parse the date prefix of a timestamp, returning it with the remaining text.
+///
+/// `date.fromisoformat`'s shapes only: extended or basic calendar dates and ISO
+/// week dates. An ordinal date (`YYYY-DDD`) is not an accepted shape there
+/// either.
+fn parse_iso_date(text: &str) -> Option<(Date, &str)> {
+    let bytes = text.as_bytes();
+    if bytes.len() < 7 {
+        return None;
+    }
+    let year = i32::try_from(parse_digits(bytes.get(..4)?)?).ok()?;
+    let extended = bytes.get(4) == Some(&b'-');
+    let mut index = if extended { 5 } else { 4 };
+    if bytes.get(index) == Some(&b'W') {
+        index += 1;
+        let week = parse_digits(bytes.get(index..index + 2)?)?;
+        index += 2;
+        let mut weekday = 1_u8;
+        // The extended week date keeps a `-` before the weekday; the basic one
+        // attaches the digit directly.
+        let has_weekday = if extended {
+            if bytes.get(index) == Some(&b'-') {
+                index += 1;
+                true
+            } else {
+                false
+            }
+        } else {
+            bytes.get(index).is_some_and(u8::is_ascii_digit)
+        };
+        if has_weekday {
+            weekday = u8::try_from(parse_digits(bytes.get(index..index + 1)?)?).ok()?;
+            index += 1;
+        }
+        return Some((date_from_iso_week(year, week, weekday)?, text.get(index..)?));
+    }
+    let month = u8::try_from(parse_digits(bytes.get(index..index + 2)?)?).ok()?;
+    index += 2;
+    if extended {
+        if bytes.get(index) != Some(&b'-') {
+            return None;
+        }
+        index += 1;
+    }
+    let day = u8::try_from(parse_digits(bytes.get(index..index + 2)?)?).ok()?;
+    index += 2;
+    Some((Date::new(year, month, day)?, text.get(index..)?))
+}
+
+/// `date.fromisocalendar`: the date of an ISO week and weekday.
+fn date_from_iso_week(year: i32, week: u32, weekday: u8) -> Option<Date> {
+    let weeks = 52 + u32::from(is_long_year(year));
+    if !(1..=weeks).contains(&week) || !(1..=7).contains(&weekday) {
+        return None;
+    }
+    // ISO week 1 holds January 4th, so its Monday is that day's Monday.
+    let january_fourth = Date::new(year, 1, 4)?;
+    let first_monday = january_fourth.days_since_epoch() - (january_fourth.iso_weekday() - 1);
+    let offset = first_monday + i64::from(week - 1) * 7 + i64::from(weekday - 1);
+    Date::from_days_since_epoch(offset)
+}
+
+/// Parse `HH`, `HH:MM[:SS[.ffffff]]` or `HHMM[SS[.ffffff]]`.
+///
+/// The separator style is decided by the minute: once a `:` appears before it,
+/// the second needs one too, and when it does not, a `:` there is rejected —
+/// the two rules `datetime.fromisoformat` applies. A minute, a second and an
+/// offset may each be absent, so `09`, `09:00+05:30` and `090000` are all
+/// times.
 fn parse_time(text: &str) -> Option<(u8, u8, u8, u32, &str)> {
     let bytes = text.as_bytes();
-    if bytes.len() < 5 {
+    let hour = parse_digits(bytes.get(..2)?)?;
+    if hour > 24 {
         return None;
     }
-    let hour = u8::try_from(parse_digits(&bytes[0..2])?).ok()?;
-    if bytes[2] != b':' || hour > 23 {
-        return None;
-    }
-    let minute = u8::try_from(parse_digits(&bytes[3..5])?).ok()?;
+    let hour = u8::try_from(hour).ok()?;
+    let mut index = 2;
+    let extended = match bytes.get(index) {
+        None => return Some((hour, 0, 0, 0, "")),
+        Some(b':') => {
+            index += 1;
+            true
+        }
+        Some(byte) if byte.is_ascii_digit() => false,
+        // Not a minute: the hour stands alone and the rest is the offset.
+        Some(_) => return Some((hour, 0, 0, 0, text.get(index..)?)),
+    };
+    let minute = u8::try_from(parse_digits(bytes.get(index..index + 2)?)?).ok()?;
     if minute > 59 {
         return None;
     }
-    let mut index = 5;
-    let mut second = 0_u8;
-    let mut microsecond = 0_u32;
-    if index < bytes.len() && bytes[index] == b':' {
-        index += 1;
-        if index + 2 > bytes.len() {
-            return None;
-        }
-        second = u8::try_from(parse_digits(&bytes[index..index + 2])?).ok()?;
-        if second > 59 {
-            return None;
-        }
-        index += 2;
-        if index < bytes.len() && bytes[index] == b'.' {
+    index += 2;
+    let has_seconds = if extended {
+        if bytes.get(index) == Some(&b':') {
             index += 1;
-            let start = index;
-            while index < bytes.len() && bytes[index].is_ascii_digit() {
-                index += 1;
-            }
-            let digits = text.get(start..index)?;
-            if digits.is_empty() {
-                return None;
-            }
-            microsecond = fraction_to_microseconds(digits);
+            true
+        } else {
+            false
         }
+    } else {
+        bytes.get(index).is_some_and(u8::is_ascii_digit)
+    };
+    if !has_seconds {
+        return Some((hour, minute, 0, 0, text.get(index..)?));
+    }
+    let second = u8::try_from(parse_digits(bytes.get(index..index + 2)?)?).ok()?;
+    if second > 59 {
+        return None;
+    }
+    index += 2;
+    let mut microsecond = 0;
+    if matches!(bytes.get(index), Some(b'.' | b',')) {
+        index += 1;
+        let start = index;
+        while bytes.get(index).is_some_and(u8::is_ascii_digit) {
+            index += 1;
+        }
+        let digits = text.get(start..index)?;
+        if digits.is_empty() {
+            return None;
+        }
+        microsecond = fraction_to_microseconds(digits);
     }
     Some((hour, minute, second, microsecond, text.get(index..)?))
 }
@@ -346,25 +492,59 @@ fn fraction_to_microseconds(digits: &str) -> u32 {
     micros
 }
 
-fn parse_offset(text: &str) -> Option<i32> {
+/// Parse a written offset into signed microseconds.
+///
+/// `timezone` requires an offset strictly under 24 hours in absolute value; a
+/// fraction is only allowed after the offset's seconds, as in
+/// `+05:30:00.5`.
+fn parse_offset(text: &str) -> Option<i64> {
     let bytes = text.as_bytes();
-    let sign = match bytes.first()? {
+    let sign: i64 = match bytes.first()? {
         b'+' => 1,
+        // `parse_ts` rewrites a trailing `Z`, and `fromisoformat` takes no
+        // other `Z`, so one here is not a valid offset.
         b'-' => -1,
-        b'Z' => return (bytes.len() == 1).then_some(0),
         _ => return None,
     };
-    let (hours, minutes) = match bytes.len() {
-        3 => (parse_digits(&bytes[1..3])?, 0),
-        5 => (parse_digits(&bytes[1..3])?, parse_digits(&bytes[3..5])?),
-        6 if bytes[3] == b':' => (parse_digits(&bytes[1..3])?, parse_digits(&bytes[4..6])?),
-        _ => return None,
-    };
-    if hours > 23 || minutes > 59 {
+    let hours = i64::from(parse_digits(bytes.get(1..3)?)?);
+    let mut index = 3;
+    let mut minutes = 0_i64;
+    let mut seconds = 0_i64;
+    let mut microsecond = 0_i64;
+    if index < bytes.len() {
+        if bytes.get(index) == Some(&b':') {
+            index += 1;
+        }
+        minutes = i64::from(parse_digits(bytes.get(index..index + 2)?)?);
+        index += 2;
+    }
+    if index < bytes.len() {
+        if bytes.get(index) == Some(&b':') {
+            index += 1;
+        }
+        seconds = i64::from(parse_digits(bytes.get(index..index + 2)?)?);
+        index += 2;
+        if matches!(bytes.get(index), Some(b'.' | b',')) {
+            index += 1;
+            let start = index;
+            while bytes.get(index).is_some_and(u8::is_ascii_digit) {
+                index += 1;
+            }
+            let digits = text.get(start..index)?;
+            if digits.is_empty() {
+                return None;
+            }
+            microsecond = i64::from(fraction_to_microseconds(digits));
+        }
+    }
+    if index != bytes.len() || minutes > 59 || seconds > 59 {
         return None;
     }
-    let seconds = i32::try_from(hours).ok()? * 3600 + i32::try_from(minutes).ok()? * 60;
-    Some(sign * seconds)
+    let total = hours * 3_600_000_000 + minutes * 60_000_000 + seconds * 1_000_000 + microsecond;
+    if total >= 86_400_000_000 {
+        return None;
+    }
+    Some(sign * total)
 }
 
 /// Parse up to four ASCII digits without a sign.
@@ -626,9 +806,11 @@ pub fn summarize_events(events: &[Value], options: &SummarizeOptions) -> Result<
         )));
     }
 
-    let week_scoped: Vec<&Value> = match &options.week_id {
-        Some(week_id) => filter_week(events, week_id),
-        None => events.iter().collect(),
+    // Python's `if week_id:` — an empty string from the caller applies no week
+    // filter, exactly as `None` does.
+    let week_scoped: Vec<&Value> = match options.week_id.as_deref() {
+        Some(week_id) if !week_id.is_empty() => filter_week(events, week_id),
+        _ => events.iter().collect(),
     };
     let scoped: Vec<&Value> = if options.live_only {
         week_scoped
@@ -1072,24 +1254,88 @@ mod tests {
         let stamp = parse_ts("2026-11-30T09:00:00+00:00").expect("offset form");
         assert_eq!(stamp.date.isoformat(), "2026-11-30");
         assert_eq!((stamp.hour, stamp.minute, stamp.second), (9, 0, 0));
-        assert_eq!(stamp.offset_seconds, Some(0));
+        assert_eq!(stamp.offset_microseconds, Some(0));
 
         let stamp = parse_ts("2026-11-30T09:00:00Z").expect("Z form");
-        assert_eq!(stamp.offset_seconds, Some(0));
+        assert_eq!(stamp.offset_microseconds, Some(0));
 
         let stamp = parse_ts(" 2026-11-30 09:00:00.123456-05:30 ").expect("space form");
         assert_eq!(stamp.date.isoformat(), "2026-11-30");
         assert_eq!(stamp.microsecond, 123_456);
-        assert_eq!(stamp.offset_seconds, Some(-(5 * 3600 + 30 * 60)));
+        assert_eq!(
+            stamp.offset_microseconds,
+            Some(-(5 * 3_600_000_000 + 30 * 60_000_000))
+        );
 
         let stamp = parse_ts("2026-11-30").expect("date only");
         assert_eq!(
-            (stamp.hour, stamp.minute, stamp.offset_seconds),
+            (stamp.hour, stamp.minute, stamp.offset_microseconds),
             (0, 0, None)
         );
 
         let stamp = parse_ts("2026-11-30T09:00+0530").expect("compact offset");
-        assert_eq!(stamp.offset_seconds, Some(5 * 3600 + 30 * 60));
+        assert_eq!(
+            stamp.offset_microseconds,
+            Some(5 * 3_600_000_000 + 30 * 60_000_000)
+        );
+    }
+
+    /// The forms `datetime.fromisoformat` takes beyond the extended ones a
+    /// ledger writes. Every expectation is Python's own output for that text.
+    #[test]
+    fn parse_ts_takes_every_form_python_takes() {
+        assert_eq!(parse_ts("2026-12-01X09:00:00").map(|s| s.hour), Some(9));
+        assert_eq!(
+            parse_ts("2026-12-01T09:00:00,5").map(|s| s.microsecond),
+            Some(500_000)
+        );
+        assert_eq!(
+            parse_ts("2026-12-01T09:00:00+05:30:00").and_then(|s| s.offset_microseconds),
+            Some(19_800_000_000)
+        );
+        assert_eq!(
+            parse_ts("2026-12-01T09:00:00+05:30:00.5").and_then(|s| s.offset_microseconds),
+            Some(19_800_500_000)
+        );
+        assert_eq!(parse_ts("2026-12-01T0900").map(|s| s.minute), Some(0));
+        assert_eq!(parse_ts("2026-12-01T09").map(|s| s.hour), Some(9));
+        assert_eq!(parse_ts("2026-12-01T090000").map(|s| s.second), Some(0));
+
+        // A written hour of 24 rolls the date forward, as Python does.
+        let rolled = parse_ts("2026-12-01T24:00:00").expect("24:00");
+        assert_eq!(rolled.date.isoformat(), "2026-12-02");
+        assert_eq!(rolled.hour, 0);
+        assert_eq!(
+            parse_ts("2026-12-31T24:00:00").map(|s| s.date.isoformat()),
+            Some("2027-01-01".to_owned())
+        );
+
+        // Basic dates and week dates, which `date.fromisoformat` also takes.
+        assert_eq!(
+            parse_ts("20261201T090000").map(|s| s.date.isoformat()),
+            Some("2026-12-01".to_owned())
+        );
+        assert_eq!(
+            parse_ts("2026-W49-1T09:00:00").map(|s| s.date.isoformat()),
+            Some("2026-11-30".to_owned())
+        );
+        assert_eq!(
+            parse_ts("2026-W53-7").map(|s| s.date.isoformat()),
+            Some("2027-01-03".to_owned())
+        );
+        assert_eq!(
+            parse_ts("2026W49").map(|s| s.date.isoformat()),
+            Some("2026-11-30".to_owned())
+        );
+        assert_eq!(
+            parse_ts("2026-12-01T09:00:00.1234567").map(|s| s.microsecond),
+            Some(123_456)
+        );
+        // Python keeps seven fractional digits of an offset and drops the rest.
+        assert_eq!(
+            parse_ts("2026-12-01T09:00:00+05:30:00.1234567").and_then(|s| s.offset_microseconds),
+            Some(19_800_123_456)
+        );
     }
 
     #[test]
@@ -1098,10 +1344,20 @@ mod tests {
         assert!(parse_ts("   ").is_none());
         assert!(parse_ts("not-a-timestamp").is_none());
         assert!(parse_ts("2026-02-30T00:00:00+00:00").is_none());
-        assert!(parse_ts("2026-11-30T24:00:00+00:00").is_none());
         assert!(parse_ts("2026-11-30T09:00:00+99:00").is_none());
-        assert!(parse_ts("2026-11-30X09:00:00").is_none());
-        assert!(parse_ts("2026-11-30T09").is_none());
+        assert!(parse_ts("2026-001").is_none());
+        assert!(parse_ts("2026-12-01T24:00:01").is_none());
+        assert!(parse_ts("2026-12-01T09:00:00+05:30.5").is_none());
+        assert!(parse_ts("2026-12-01TT09:00:00").is_none());
+        assert!(parse_ts("2026-12-01T09:00.5").is_none());
+        assert!(parse_ts("2026-12-01T09:00:00.").is_none());
+        assert!(parse_ts("2026-12-01T09:0000").is_none());
+        assert!(parse_ts("2026-12-01T0900:00").is_none());
+        assert!(parse_ts("2026-W54-1").is_none());
+        assert!(parse_ts("2026-12-01T09:60:00").is_none());
+        assert!(parse_ts("2026-12-01T09:00:00+05:3").is_none());
+        assert!(parse_ts("2026-12-1").is_none());
+        assert!(parse_ts("20261201090000").is_none());
     }
 
     #[test]
@@ -1150,6 +1406,25 @@ mod tests {
         assert!(!is_week_id("26-W49"));
         assert!(!is_week_id("2026-w49"));
         assert!(!is_week_id(""));
+    }
+
+    #[test]
+    fn empty_string_week_id_applies_no_filter_like_python() {
+        let events = json!([
+            {"ts": "2026-11-30T09:00:00+00:00", "event_kind": "agentmesh_shadow_match"},
+            {"ts": "2026-12-07T09:00:00+00:00", "event_kind": "agentmesh_shadow_match"},
+        ]);
+        let options = SummarizeOptions {
+            week_id: Some(String::new()),
+            authority_mode: "python".to_owned(),
+            current_tag: "v0.2.0-dev.1".to_owned(),
+            previous_tag: String::new(),
+            live_only: true,
+        };
+        let summary = summarize_events(events.as_array().unwrap(), &options).expect("summary");
+        assert_eq!(summary["week_id"], json!(""));
+        assert_eq!(summary["run_count"], json!(2));
+        assert_eq!(summary["active_days"], json!(["2026-11-30", "2026-12-07"]));
     }
 
     #[test]

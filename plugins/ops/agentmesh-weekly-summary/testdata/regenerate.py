@@ -202,14 +202,62 @@ def cases(mod):
         ),
     )
 
-    # An empty week_id applies no week filter.
+    # `None` applies no week filter.
     yield summary_case(
-        "empty-week-id-applies-no-week-filter",
+        "null-week-id-applies-no-week-filter",
         summarize(
             [
                 event(MATCH, ts="2026-11-30T09:00:00+00:00"),
                 event(MATCH, ts="2026-12-07T09:00:00+00:00"),
             ]
+        ),
+    )
+
+    # The empty string is Python's other falsy week_id: no filter applied, and
+    # the value is echoed as written rather than normalised to null.
+    yield summary_case(
+        "empty-string-week-id-applies-no-week-filter",
+        summarize(
+            [
+                event(MATCH, ts="2026-11-30T09:00:00+00:00"),
+                event(MATCH, ts="2026-12-07T09:00:00+00:00"),
+            ],
+            week_id="",
+        ),
+        with_markdown=True,
+    )
+
+    # The timestamp shapes `datetime.fromisoformat` takes beyond the extended
+    # form a ledger writes: one separator character of any kind, comma
+    # fractions, basic times, basic and week dates, an offset with seconds, and
+    # a written hour of 24, which rolls the date into the next day.
+    yield summary_case(
+        "timestamp-forms-parsed-like-python",
+        summarize(
+            [
+                event(MATCH, ts="2026-12-01X09:00:00", latency=1),
+                event(MATCH, ts="2026-12-02T09:00:00,5", latency=2),
+                event(MATCH, ts="2026-12-03T09:00:00+05:30:00", latency=3),
+                event(MATCH, ts="2026-12-04T0900", latency=4),
+                event(MATCH, ts="2026-12-05T09", latency=5),
+                event(MATCH, ts="2026-12-06T24:00:00", latency=6),
+                event(MATCH, ts="20261207T090000", latency=7),
+                event(MATCH, ts="2026-W50-3", latency=8),
+                event(MATCH, ts="2026-12-10T09:00:00.123456789", latency=9),
+            ]
+        ),
+    )
+
+    # The rolled hour and the week date change which week an event lands in.
+    yield summary_case(
+        "timestamp-forms-scope-the-week-like-python",
+        summarize(
+            [
+                event(MATCH, ts="2026-12-06T09:00:00+00:00", latency=1),
+                event(MATCH, ts="2026-12-06T24:00:00", latency=2),
+                event(MATCH, ts="2026-W49-7T24:00:00", latency=3),
+            ],
+            week_id="2026-W49",
         ),
     )
 
@@ -245,6 +293,19 @@ def cases(mod):
     yield summary_case(
         "float-spelling-interpolated-percentile",
         summarize([event(MATCH, latency=10), event(MATCH, latency=20)]),
+        with_markdown=True,
+    )
+
+    # A 17-digit latency: serde_json only parses it to the value Python reads
+    # when `float_roundtrip` is on, and the JSON number is that value's repr.
+    yield summary_case(
+        "float-roundtrip-seventeen-digit-latency",
+        summarize(
+            [
+                event(MATCH, latency=0.11538461538461539),
+                event(MATCH, latency=0.11538461538461539),
+            ]
+        ),
         with_markdown=True,
     )
 

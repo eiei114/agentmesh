@@ -74,13 +74,24 @@ aggregate or its renderer:
   `checks.p95_latency_ms` is false on an absent p95.
 - `unparseable-ts-dropped`: `not-a-timestamp`, `2026-02-30…` and a null `ts`
   count as runs but never as days.
-- `empty-week-id-applies-no-week-filter` / `week-filter-drops-other-weeks`: the
-  two `filter_week` branches over the same three events.
+- `null-week-id-applies-no-week-filter` /
+  `empty-string-week-id-applies-no-week-filter` / `week-filter-drops-other-weeks`:
+  both falsy `week_id` values leave the week unfiltered and echo as written,
+  and `filter_week` then keeps only the named ISO week.
+- `timestamp-forms-parsed-like-python` /
+  `timestamp-forms-scope-the-week-like-python`: the timestamp shapes
+  `datetime.fromisoformat` accepts beyond the extended form a ledger writes — a
+  separator of any kind, comma fractions, basic times, basic and week dates, an
+  offset with seconds — and the two that move an event into another ISO week: a
+  written hour of 24 and a week date.
 - `float-spelling-success-rate-one`, `float-spelling-empty-rates-null`,
   `float-spelling-interpolated-percentile`,
   `float-spelling-parity-rate-one-third`: one case per value kind — an integer
   rate spelled `1.0`, rates and percentiles that are `null`, rank interpolation
   to `19.5`, and `1/3` as `0.3333333333333333`.
+- `float-roundtrip-seventeen-digit-latency`: a latency with 17 significant
+  digits, which only parses to Python's `f64` with serde_json's
+  `float_roundtrip` feature on.
 - `render-qualified-gate`: 100 live runs over seven days on one pin, the one
   branch where `qualified` is true, and its rendered table.
 - `gate-latency-absent-fails-p95-check`: a gate-scoped run without a latency

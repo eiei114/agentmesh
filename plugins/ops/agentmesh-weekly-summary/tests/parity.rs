@@ -105,7 +105,7 @@ fn renderer_text_matches_python_byte_for_byte() {
         checked += 1;
     }
     assert_eq!(
-        checked, 9,
+        checked, 11,
         "expected one markdown fixture per renderer branch"
     );
 
@@ -184,13 +184,46 @@ fn synthetic_cases_cover_the_branches_python_does_not() {
     assert_eq!(case["run_count"], json!(4));
     assert_eq!(case["active_days"], json!(["2026-12-01"]));
 
-    // An empty week_id applies no week filter.
-    let no_filter = expected("empty-week-id-applies-no-week-filter");
+    // A null week_id applies no week filter.
+    let no_filter = expected("null-week-id-applies-no-week-filter");
     assert_eq!(no_filter["week_id"], json!(null));
     assert_eq!(no_filter["run_count"], json!(2));
+
+    // Python`s other falsy week_id is the empty string: it also applies no
+    // filter, and the summary echoes it as written instead of as null.
+    let empty_week = expected("empty-string-week-id-applies-no-week-filter");
+    assert_eq!(empty_week["week_id"], json!(""));
+    assert_eq!(empty_week["run_count"], json!(2));
+    assert_eq!(
+        empty_week["active_days"],
+        json!(["2026-11-30", "2026-12-07"])
+    );
+
     let filtered = expected("week-filter-drops-other-weeks");
     assert_eq!(filtered["week_id"], json!("2026-W49"));
     assert_eq!(filtered["run_count"], json!(1));
+
+    // The timestamp forms `datetime.fromisoformat` accepts: a written 24:00
+    // rolls into the next day, and a week date resolves inside its ISO week.
+    let forms = expected("timestamp-forms-parsed-like-python");
+    assert_eq!(forms["run_count"], json!(9));
+    assert_eq!(
+        forms["active_days"],
+        json!([
+            "2026-12-01",
+            "2026-12-02",
+            "2026-12-03",
+            "2026-12-04",
+            "2026-12-05",
+            "2026-12-07",
+            "2026-12-09",
+            "2026-12-10"
+        ])
+    );
+    let forms_scoped = expected("timestamp-forms-scope-the-week-like-python");
+    assert_eq!(forms_scoped["week_id"], json!("2026-W49"));
+    assert_eq!(forms_scoped["run_count"], json!(1));
+    assert_eq!(forms_scoped["active_days"], json!(["2026-12-06"]));
 }
 
 /// Float spelling matches Python: `1` and `1.0` differ in `check_parity`, so a
@@ -214,6 +247,13 @@ fn float_spelling_matches_python() {
 
     let case = expected("float-spelling-parity-rate-one-third");
     assert_eq!(case["parity_rate"], json!(0.333_333_333_333_333_3));
+
+    // A 17-digit latency keeps the value Python reads, which needs
+    // `float_roundtrip` on serde_json: without it a per-package build parses
+    // one ulp off and both the JSON number and the rendered text change.
+    let case = expected("float-roundtrip-seventeen-digit-latency");
+    assert_eq!(case["latency_ms"]["p50"], json!(0.115_384_615_384_615_39));
+    assert_eq!(case["latency_ms"]["p95"], json!(0.115_384_615_384_615_39));
 }
 
 /// The gate never marks completion from fixture data, and the note the owner
