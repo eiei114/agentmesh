@@ -1,0 +1,1 @@
+[{"controller": "workflow-health-audit", "kind": "daemon_health_action", "evidence": "{\"reconnects\": 2}", "suggested_action": "Inspect daemon health before changing controllers."}, {"controller": "workflow-health-audit", "kind": "daemon_health_action", "evidence": "{\"daemon_status\": \"stopped\"}", "suggested_action": "Start the daemon before the next scheduled run."}]

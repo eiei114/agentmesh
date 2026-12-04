@@ -1,0 +1,1 @@
+{"op": "score_log_aware_recommendations", "controller_summary": {"alpha-controller": {"max_issues_scanned": 50, "avg_issues_scanned": 12.5}, "beta-controller": {"max_issues_scanned": 80}, "gamma-controller": {"max_issues_scanned": 49, "avg_issues_scanned": 30}}}

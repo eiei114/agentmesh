@@ -1,0 +1,1 @@
+[{"controller": "review-feedback-harvester", "kind": "handoff_cooldown_effective", "evidence": "cooldown_skip_count=3", "suggested_action": "Clean-handoff cooldown is reducing repeat assessments; keep monitoring harvester token slope."}]

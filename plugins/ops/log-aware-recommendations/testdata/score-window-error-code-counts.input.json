@@ -1,0 +1,1 @@
+{"op": "score_log_aware_recommendations", "controller_summary": {}, "agent_task_attribution": {"matched_token_rate": 0.99, "window_error_code_counts": {"usage_limit_reached": 3, "module_export_mismatch": 4, "idle_watchdog_timeout": 5, "pi_exit_status_1": 6}}}

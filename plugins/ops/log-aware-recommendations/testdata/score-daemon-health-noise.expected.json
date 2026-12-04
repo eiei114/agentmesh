@@ -1,0 +1,1 @@
+[{"controller": "workflow-health-audit", "kind": "daemon_health_noise", "evidence": "{\"daemon_status\": \"stopped\", \"runtimes_online\": 2}", "suggested_action": "Revalidate any historical downgrade against this host's runtime identity; remote availability alone is not proof."}]
