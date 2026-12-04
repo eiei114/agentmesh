@@ -1,0 +1,1 @@
+{"op": "score_log_aware_recommendations", "controller_summary": {"alpha-controller": {"total_tokens": 12345, "estimated_cost_usd": 1.5}, "beta-controller": {"total_tokens": 999, "estimated_cost_usd": null}, "gamma-controller": {"total_tokens": 0, "estimated_cost_usd": 4.0}}}

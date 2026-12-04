@@ -1,0 +1,1 @@
+[{"controller": "alpha-controller", "kind": "duplicate_cache_opportunity", "evidence": "duplicate_prevented=3", "suggested_action": "Persist same_scope_key skip cache and check it before expensive scans."}]

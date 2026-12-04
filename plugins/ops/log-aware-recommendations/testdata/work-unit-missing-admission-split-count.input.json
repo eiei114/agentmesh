@@ -1,0 +1,1 @@
+{"op": "summarize_work_unit_events", "events": [{"work_unit_terminal_signal": "completed"}, {"work_unit_split_required_count": null}, {"work_unit_split_required_count": 4}]}

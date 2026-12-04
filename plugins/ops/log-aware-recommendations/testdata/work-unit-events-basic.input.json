@@ -1,0 +1,1 @@
+{"op": "summarize_work_unit_events", "events": [{"work_unit_terminal_signal": "split_required", "work_unit_kind": "patch", "run_duration_seconds": 900, "message_count": 410}, {"work_unit_terminal_signal": "stalled", "stall_reason_code": "repeated_hypothesis", "run_duration_seconds": 1800, "message_count": 500, "work_unit_override": true, "work_unit_split_required_count": 2}]}
