@@ -1,0 +1,15 @@
+[package]
+name = "agentmesh-ops-shadow-precedence"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+rust-version.workspace = true
+description = "Dual-run mismatch/failure precedence and apply-candidate selection port (unstable)"
+
+[lints]
+workspace = true
+
+[dependencies]
+agentmesh-ops-kit = { path = "../kit" }
+serde_json.workspace = true
