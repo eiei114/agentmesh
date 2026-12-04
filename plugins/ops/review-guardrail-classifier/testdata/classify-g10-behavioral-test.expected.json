@@ -1,0 +1,9 @@
+{
+  "classification_matches": [
+    "assert",
+    "positive check"
+  ],
+  "immediate_candidate": false,
+  "immediate_risk_matches": [],
+  "normalized_guardrail_key": "G10-behavioral-test-contract"
+}

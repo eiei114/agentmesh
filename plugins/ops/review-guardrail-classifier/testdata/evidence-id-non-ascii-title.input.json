@@ -1,0 +1,8 @@
+{
+  "op": "evidence_id",
+  "record": {
+    "comment_id": "c-9",
+    "repo": "example-org/demo",
+    "title": "スキーマの不一致 — café"
+  }
+}

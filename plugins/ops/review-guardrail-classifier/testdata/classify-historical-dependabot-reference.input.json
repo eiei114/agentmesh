@@ -1,0 +1,6 @@
+{
+  "op": "classify_guardrail",
+  "values": [
+    "Verify the Dependabot action reference and workflow trigger"
+  ]
+}

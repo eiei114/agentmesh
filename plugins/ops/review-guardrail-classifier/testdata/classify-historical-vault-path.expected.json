@@ -1,0 +1,8 @@
+{
+  "classification_matches": [
+    "vault path"
+  ],
+  "immediate_candidate": false,
+  "immediate_risk_matches": [],
+  "normalized_guardrail_key": "G7-path-platform-boundary"
+}

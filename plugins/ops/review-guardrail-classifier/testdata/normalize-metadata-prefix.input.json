@@ -1,0 +1,6 @@
+{
+  "op": "normalize_finding_text",
+  "values": [
+    "Repository: example-org/demo  Length of output: 812 ------ ⚠️ Potential issue | 🟠 Major Schema marks the field optional"
+  ]
+}

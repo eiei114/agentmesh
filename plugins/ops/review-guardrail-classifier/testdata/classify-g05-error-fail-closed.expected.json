@@ -1,0 +1,11 @@
+{
+  "classification_matches": [
+    "rethrow",
+    "unexpected error",
+    "fallback",
+    "swallow"
+  ],
+  "immediate_candidate": false,
+  "immediate_risk_matches": [],
+  "normalized_guardrail_key": "G5-error-fail-closed"
+}

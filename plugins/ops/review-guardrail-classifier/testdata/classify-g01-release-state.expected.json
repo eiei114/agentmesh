@@ -1,0 +1,9 @@
+{
+  "classification_matches": [
+    "version",
+    "package-lock"
+  ],
+  "immediate_candidate": false,
+  "immediate_risk_matches": [],
+  "normalized_guardrail_key": "G1-release-state-consistency"
+}

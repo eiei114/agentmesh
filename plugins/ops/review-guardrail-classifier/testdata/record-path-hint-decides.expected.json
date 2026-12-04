@@ -1,0 +1,22 @@
+{
+  "category": null,
+  "classification_matches": [
+    "path:tests/handoff.test.mjs"
+  ],
+  "comment_id": "c-43",
+  "evidence_id": "sha256:0cb1eadce7a077a729bab793c2e2192a031ff92bd468dcf9230b062e83801aeb",
+  "finding_url": "https://example.test/demo/pull/7#discussion_r43",
+  "immediate_candidate": false,
+  "immediate_risk_matches": [],
+  "normalized_guardrail_key": "G10-behavioral-test-contract",
+  "observed_at": "2026-11-20T00:00:00+00:00",
+  "path": "tests/handoff.test.mjs",
+  "pr_number": 7,
+  "pr_url": "https://example.test/demo/pull/7",
+  "repo": "example-org/demo",
+  "schema_version": 1,
+  "source": "coderabbit-monitor",
+  "source_issue_key": "DEMO-1",
+  "summary": "no table term appears in this summary",
+  "title": "Nothing else to review in this hunk"
+}

@@ -1,0 +1,12 @@
+{
+  "classification_matches": [
+    "migration",
+    "overwrite",
+    "data loss"
+  ],
+  "immediate_candidate": true,
+  "immediate_risk_matches": [
+    "data loss"
+  ],
+  "normalized_guardrail_key": "G4-migration-no-clobber"
+}

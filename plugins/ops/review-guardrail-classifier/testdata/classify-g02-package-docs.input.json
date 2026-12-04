@@ -1,0 +1,6 @@
+{
+  "op": "classify_guardrail",
+  "values": [
+    "npm pack tarball omits a guide referenced by docs"
+  ]
+}

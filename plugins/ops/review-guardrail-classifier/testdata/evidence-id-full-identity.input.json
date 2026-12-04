@@ -1,0 +1,12 @@
+{
+  "op": "evidence_id",
+  "record": {
+    "comment_id": "c-42",
+    "finding_url": "https://example.test/demo/pull/7#discussion_r42",
+    "path": "src/config.ts",
+    "pr_url": "https://example.test/demo/pull/7",
+    "repo": "example-org/demo",
+    "summary": "schema optional but runtime validation requires the field",
+    "title": "Schema mismatch"
+  }
+}
