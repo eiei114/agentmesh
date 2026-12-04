@@ -1,0 +1,15 @@
+[package]
+name = "agentmesh-ops-agentmesh-shadow-ledger"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+rust-version.workspace = true
+description = "Secret-free AgentMesh shadow ledger event builder and guard port (unstable)"
+
+[lints]
+workspace = true
+
+[dependencies]
+agentmesh-ops-kit = { path = "../kit" }
+serde_json.workspace = true
