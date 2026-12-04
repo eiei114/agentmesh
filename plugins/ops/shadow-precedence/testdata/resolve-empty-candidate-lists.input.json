@@ -1,0 +1,1 @@
+{"op": "resolve_apply_candidate_set", "payload": {"run_context": {"authority_mode": "python", "apply_authority": "python"}, "promotion_candidates": [], "agentmesh_promotion_candidates": [], "age_boost_actions": []}}
