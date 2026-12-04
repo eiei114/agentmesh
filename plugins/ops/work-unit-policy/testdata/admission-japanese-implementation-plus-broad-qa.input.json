@@ -1,0 +1,9 @@
+{
+  "issue": {
+    "metadata": {
+      "task_kind": "implementation"
+    },
+    "title": "プリンタ境界を実装し、全デバイスで総合QAを回す"
+  },
+  "op": "evaluate_work_unit_admission"
+}

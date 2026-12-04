@@ -1,0 +1,15 @@
+{
+  "allowed": true,
+  "categories": [
+    "implementation",
+    "broad_qa"
+  ],
+  "reason": "override",
+  "suggested_slices": [
+    "implementation",
+    "focused_qa",
+    "regression_batch"
+  ],
+  "work_unit_override": true,
+  "work_unit_override_reason_present": true
+}

@@ -1,0 +1,9 @@
+{
+  "op": "normalize_work_unit_terminal",
+  "payload": {
+    "terminal_result": {
+      "signal": "completed",
+      "work_unit_kind": "docs"
+    }
+  }
+}

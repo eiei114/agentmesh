@@ -724,6 +724,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-work-unit-policy"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "regex",
+ "serde_json",
+]
+
+[[package]]
 name = "agentmesh-ops-workflow-finding-state-common"
 version = "0.1.0"
 dependencies = [

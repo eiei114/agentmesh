@@ -1,0 +1,9 @@
+{
+  "issue": {
+    "metadata": [
+      "implementation"
+    ],
+    "title": "Patch parser boundary"
+  },
+  "op": "evaluate_work_unit_admission"
+}

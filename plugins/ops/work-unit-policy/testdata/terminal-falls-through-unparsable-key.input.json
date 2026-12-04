@@ -1,0 +1,9 @@
+{
+  "op": "normalize_work_unit_terminal",
+  "payload": {
+    "task_split_required": "not json",
+    "terminal_result": {
+      "signal": "TASK_SPLIT_REQUIRED_JSON"
+    }
+  }
+}

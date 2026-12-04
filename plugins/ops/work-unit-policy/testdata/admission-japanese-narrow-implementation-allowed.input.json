@@ -1,0 +1,10 @@
+{
+  "issue": {
+    "description": "1 つの focused test と checkpoint commit で終える。",
+    "metadata": {
+      "task_kind": "implementation"
+    },
+    "title": "V3001 未使用宣言ルールを scope graph に追加する"
+  },
+  "op": "evaluate_work_unit_admission"
+}

@@ -1,0 +1,8 @@
+{
+  "hypothesis_attempt_count": 2,
+  "nonproductive_cycle_count": 3,
+  "split_slice_count": 0,
+  "stall_reason_code": "repeated_hypothesis",
+  "work_unit_override": false,
+  "work_unit_terminal_signal": "stalled"
+}

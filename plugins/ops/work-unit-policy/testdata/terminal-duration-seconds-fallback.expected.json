@@ -1,0 +1,6 @@
+{
+  "run_duration_seconds": 30,
+  "split_slice_count": 0,
+  "work_unit_override": false,
+  "work_unit_terminal_signal": "completed"
+}
