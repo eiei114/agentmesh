@@ -1,0 +1,1 @@
+{"limits": {"max_issues": 2, "issues_truncated": true, "bytes_truncated": false, "truncation_reason": "max_issues", "max_bytes": 2000000}, "issues": [{"id": "iss_a", "identifier": "AM-1", "status": "backlog"}, {"id": "iss_b", "identifier": "AM-2", "status": "todo"}], "managed_projects": [{"project_key": "alpha"}, {"project_key": "zeta"}]}

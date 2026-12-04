@@ -1,0 +1,1 @@
+{"op": "sort_issues", "issues": [{"id": "iss_b", "identifier": "AM-2", "status": "todo"}, {"id": "iss_c", "identifier": "AM-1", "status": "backlog"}, {"id": "iss_a", "identifier": "AM-1", "status": "backlog"}, {"id": "iss_d", "status": "backlog", "identifier": null}, {"status": "todo", "id": "iss_e"}]}
