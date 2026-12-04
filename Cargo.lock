@@ -286,6 +286,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-backlog-promoter-snapshot"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "hex",
+ "serde",
+ "serde_json",
+ "sha2",
+]
+
+[[package]]
 name = "agentmesh-ops-blocked-protection"
 version = "0.1.0"
 dependencies = [
