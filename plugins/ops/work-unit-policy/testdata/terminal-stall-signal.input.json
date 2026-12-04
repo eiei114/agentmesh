@@ -1,0 +1,11 @@
+{
+  "op": "normalize_work_unit_terminal",
+  "payload": {
+    "task_stalled": {
+      "hypothesis_attempt_count": 2,
+      "nonproductive_cycle_count": 3,
+      "reason_code": "repeated_hypothesis",
+      "type": "TASK_STALLED_JSON"
+    }
+  }
+}

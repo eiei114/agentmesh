@@ -1,0 +1,8 @@
+{
+  "allowed": true,
+  "categories": [],
+  "reason": "single_work_unit",
+  "suggested_slices": [],
+  "work_unit_override": false,
+  "work_unit_override_reason_present": false
+}

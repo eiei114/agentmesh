@@ -1,0 +1,12 @@
+{
+  "op": "normalize_work_unit_terminal",
+  "payload": {
+    "terminal_result": {
+      "suggested_slices": [
+        "a",
+        "b",
+        "c"
+      ]
+    }
+  }
+}

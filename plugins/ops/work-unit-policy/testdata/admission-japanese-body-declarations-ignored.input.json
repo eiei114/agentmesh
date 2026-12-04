@@ -1,0 +1,10 @@
+{
+  "issue": {
+    "description": "- 認証・課金・quota 調査 — 対象外。本件は設定の置き場所だけ\n- 2026-09季節調査は推定収益であり因果ではない\n- 台帳更新とドキュメント更新は別 issue\n",
+    "metadata": {
+      "task_kind": "implementation"
+    },
+    "title": "設定の置き場所を修正する"
+  },
+  "op": "evaluate_work_unit_admission"
+}

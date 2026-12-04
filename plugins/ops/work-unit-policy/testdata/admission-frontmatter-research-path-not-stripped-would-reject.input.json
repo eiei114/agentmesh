@@ -1,0 +1,10 @@
+{
+  "issue": {
+    "description": "---\nsource_prd: docs/research/example-notes.md\n---\nImplement the first deterministic prevention target.\n",
+    "metadata": {
+      "task_kind": "implementation"
+    },
+    "title": "Mechanize a bounded prevention target"
+  },
+  "op": "evaluate_work_unit_admission"
+}

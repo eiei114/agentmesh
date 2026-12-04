@@ -1,0 +1,10 @@
+{
+  "issue": {
+    "description": "Then do a market scan.",
+    "metadata": {
+      "task_kind": "implementation"
+    },
+    "title": "Patch parser boundary"
+  },
+  "op": "evaluate_work_unit_admission"
+}

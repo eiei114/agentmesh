@@ -1,0 +1,9 @@
+{
+  "issue": {
+    "metadata": {
+      "task_kind": "implementation"
+    },
+    "title": "原因を調査したうえで修正を実装する"
+  },
+  "op": "evaluate_work_unit_admission"
+}

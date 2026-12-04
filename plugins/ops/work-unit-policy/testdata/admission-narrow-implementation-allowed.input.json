@@ -1,0 +1,10 @@
+{
+  "issue": {
+    "description": "Run one focused test and checkpoint commit.",
+    "metadata": {
+      "task_kind": "implementation"
+    },
+    "title": "Patch parser boundary"
+  },
+  "op": "evaluate_work_unit_admission"
+}

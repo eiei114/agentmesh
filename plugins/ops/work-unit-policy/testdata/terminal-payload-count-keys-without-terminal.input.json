@@ -1,0 +1,7 @@
+{
+  "op": "normalize_work_unit_terminal",
+  "payload": {
+    "message_count": 12,
+    "work_unit_kind": "ops"
+  }
+}

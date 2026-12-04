@@ -1,0 +1,10 @@
+{
+  "issue": {
+    "description": "---\ntitle: Prepare crate metadata\n---\nImplement crate metadata so publish is a one-line operation.\n\n<!-- review-lessons:start -->\n## Relevant review lessons\n\n- G11-docs-implementation-contract (cross-project recurrence): Compare the documented contract against the real API/CLI behavior.\n- G8-ci-workflow-permissions: Check all triggers and permissions.\n<!-- review-lessons:end -->\n",
+    "metadata": {
+      "task_kind": "implementation"
+    },
+    "title": "Prepare crate metadata and install docs for a future publish"
+  },
+  "op": "evaluate_work_unit_admission"
+}

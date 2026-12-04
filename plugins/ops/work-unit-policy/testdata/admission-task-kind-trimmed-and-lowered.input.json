@@ -1,0 +1,9 @@
+{
+  "issue": {
+    "metadata": {
+      "task_kind": "  Implementation  "
+    },
+    "title": "Do the thing"
+  },
+  "op": "evaluate_work_unit_admission"
+}

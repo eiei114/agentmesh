@@ -1,0 +1,14 @@
+{
+  "allowed": false,
+  "categories": [
+    "implementation",
+    "research"
+  ],
+  "reason": "mixed_work_unit_scope",
+  "suggested_slices": [
+    "research",
+    "implementation"
+  ],
+  "work_unit_override": false,
+  "work_unit_override_reason_present": false
+}
