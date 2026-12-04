@@ -633,6 +633,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-review-guardrail-classifier"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "hex",
+ "serde_json",
+ "sha2",
+]
+
+[[package]]
 name = "agentmesh-ops-review-lesson-curation"
 version = "0.1.0"
 dependencies = [

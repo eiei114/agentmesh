@@ -1,0 +1,6 @@
+{
+  "op": "classify_guardrail",
+  "values": [
+    "<> schema <>"
+  ]
+}

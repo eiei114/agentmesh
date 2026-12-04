@@ -1,0 +1,10 @@
+{
+  "classification_matches": [
+    "workflow permission",
+    "github actions",
+    "credential"
+  ],
+  "immediate_candidate": false,
+  "immediate_risk_matches": [],
+  "normalized_guardrail_key": "G8-ci-workflow-permissions"
+}

@@ -1,0 +1,6 @@
+{
+  "op": "normalize_finding_text",
+  "values": [
+    "⚠️ Potential issue | 🟡 Minor | ⚡ Quick win Keep the current selection when mid-session reselection succeeds"
+  ]
+}

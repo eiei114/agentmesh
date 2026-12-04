@@ -1,0 +1,6 @@
+{
+  "op": "classify_guardrail",
+  "values": [
+    "Assert the idle-run contract, not just the directory"
+  ]
+}

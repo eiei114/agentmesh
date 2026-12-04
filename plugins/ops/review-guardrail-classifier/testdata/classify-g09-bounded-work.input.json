@@ -1,0 +1,6 @@
+{
+  "op": "classify_guardrail",
+  "values": [
+    "retry loop is unbounded and has no timeout"
+  ]
+}

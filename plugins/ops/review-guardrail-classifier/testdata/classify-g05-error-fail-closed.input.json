@@ -1,0 +1,6 @@
+{
+  "op": "classify_guardrail",
+  "values": [
+    "unexpected error is swallowed by fallback instead of rethrow"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "op": "classify_guardrail",
+  "values": [
+    "duplicate delivery races because idempotency lock has no lease"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "classification_matches": [],
+  "immediate_candidate": true,
+  "immediate_risk_matches": [
+    "auth bypass",
+    "destructive action"
+  ],
+  "normalized_guardrail_key": "unclassified"
+}

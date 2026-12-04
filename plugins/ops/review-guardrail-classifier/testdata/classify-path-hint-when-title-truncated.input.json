@@ -1,0 +1,8 @@
+{
+  "op": "classify_guardrail",
+  "values": [
+    "🩺 Stability & Availability | 🟡 Minor <details <summary 🧩 Analysis chain</summary",
+    "🩺 Stability & Availability | 🟡 Minor <details <summary 🧩 Analysis chain</summary",
+    "tests/handoff.test.mjs"
+  ]
+}

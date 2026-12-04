@@ -1,0 +1,15 @@
+{
+  "finding": {
+    "comment_id": "c-43",
+    "finding_url": "https://example.test/demo/pull/7#discussion_r43",
+    "path": "tests/handoff.test.mjs",
+    "summary": "no table term appears in this summary",
+    "title": "Nothing else to review in this hunk"
+  },
+  "observed_at": "2026-11-20T00:00:00+00:00",
+  "op": "build_evidence_record",
+  "pr_number": 7,
+  "pr_url": "https://example.test/demo/pull/7",
+  "repo": "example-org/demo",
+  "source_issue_key": "DEMO-1"
+}

@@ -1,0 +1,6 @@
+{
+  "op": "classify_guardrail",
+  "values": [
+    "Vault paths appear in expected fixtures"
+  ]
+}

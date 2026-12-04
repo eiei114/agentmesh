@@ -1,0 +1,6 @@
+{
+  "op": "classify_guardrail",
+  "values": [
+    "⚠️ Potential issue | 🟠 Major | ⚡ Quick win Filter out ASCII basenames that only live under non-ASCII directories"
+  ]
+}
