@@ -1,0 +1,1 @@
+{"rows": [{"id": "iss-am-041", "candidate_index_state": "ready"}, {"id": "iss-am-042", "candidate_index_state": "blocked"}], "status": "hit", "age_seconds": 0, "state_counts": {"ready": 9, "blocked": 1, "unknown": 4}}

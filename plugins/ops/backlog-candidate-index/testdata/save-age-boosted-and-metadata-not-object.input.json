@@ -1,0 +1,1 @@
+{"op": "save_candidate_index", "now": "2026-08-13T00:00:00+00:00", "issues": [{"id": "iss-am-037", "identifier": "AM-037", "status": "backlog", "title": "Synthetic AM-037", "project_id": "00000000-0000-4000-8000-000000000001", "metadata": {"age_boosted": true}}, {"id": "iss-am-038", "identifier": "AM-038", "status": "backlog", "metadata": 7}]}

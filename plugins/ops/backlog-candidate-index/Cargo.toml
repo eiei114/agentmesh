@@ -1,0 +1,15 @@
+[package]
+name = "agentmesh-ops-backlog-candidate-index"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+rust-version.workspace = true
+description = "Machine-local Backlog Promoter candidate index states, TTL load and best-effort cache repair"
+
+[lints]
+workspace = true
+
+[dependencies]
+agentmesh-ops-kit = { path = "../kit" }
+serde_json.workspace = true

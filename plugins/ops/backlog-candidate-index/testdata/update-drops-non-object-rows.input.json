@@ -1,0 +1,1 @@
+{"op": "update_candidate_index_after_apply", "cache_exists": true, "payload": "{\"schema_version\": 1, \"generated_at\": \"2026-08-13T00:00:00+00:00\", \"issues\": [{\"id\": \"1\", \"candidate_index_state\": \"ready\"}, \"not-a-row\", 7]}", "promoted_issue_ids": ["1"], "age_boosted_issue_ids": []}
