@@ -1,0 +1,7 @@
+{
+  "op": "normalize_finding_text",
+  "values": [
+    "<>x>",
+    "<b>bold</b>"
+  ]
+}

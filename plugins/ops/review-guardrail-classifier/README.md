@@ -57,11 +57,11 @@ the port needs no pattern engine for them. A string value is normalized by
    `Repository:` / `Length of output:` / `-------` metadata prefix — each
    followed by an optional `|`, with a `| `-and-whitespace strip between
    passes, until a pass changes nothing;
-4. complete HTML tags, then CodeRabbit's truncated tags such as
-   `<details <summary` (no closing `>`);
+4. complete HTML tags (`<[^>]+>`, so `<>` is not a tag), then CodeRabbit's
+   truncated tags such as `<details <summary` (no closing `>`);
 5. its memoji glyphs (`🧩 🌐 🏁 ⚡ 🩺`), then `script executed:` / `web query:` /
    `analysis chain:` / `length of output:`, then a leading `repository:`
-   prefix, then `---` runs of two or more;
+   prefix, then `---` runs of three or more;
 6. whitespace runs, then `" -|"` from both ends.
 
 Identical cleaned values collapse to one part; parts are joined with a space,

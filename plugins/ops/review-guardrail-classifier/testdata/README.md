@@ -57,6 +57,14 @@ Branches the vault tests do not reach:
 - `classify-unclassified-fallback` — no term and no path hint.
 - `classify-immediate-risk-and-guardrail` — an immediate-risk term alongside a
   guardrail term.
+- `classify-empty-html-tag-schema` and `classify-empty-html-tag-fallback` — the
+  `<>` in `<[^>]+>` needs at least one non-`>` character, so `<>` survives
+  normalization and its neighbour decides the key (`schema` → G3, `fallback` →
+  G5) instead of the finding collapsing to `unclassified`.
+- `normalize-empty-html-tag-is-not-a-tag` — `<>x>` keeps its body while a real
+  `<b>bold</b>` is still stripped.
+- `normalize-heading-dash-run-requires-three` — `---+` needs three hyphens, so
+  `--json` and `--flag` keep both hyphens while `a---b` still collapses.
 - `normalize-*` — one fixture per normalization stage, including the
   `Repository:` / `Length of output:` / `-------` prefix, `script executed:` and
   `web query:` strips, a single hyphen that must survive `---+`, duplicate part

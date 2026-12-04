@@ -251,8 +251,8 @@ fn strip_metadata_prefix_len(value: &[char]) -> usize {
             .iter()
             .position(|c| *c != '-')
             .unwrap_or(value.len() - index);
-        // `(?:---+)?`: a single hyphen is not a match.
-        if dashes >= 2 {
+        // `(?:---+)?`: fewer than three hyphens is not a match.
+        if dashes >= 3 {
             index += dashes;
         }
     }
@@ -322,15 +322,15 @@ fn replace_with_space(value: &[char], find: impl Fn(&[char]) -> Option<usize>) -
 }
 
 /// `<[^>]+>`: a complete tag.
+///
+/// `[^>]+` requires at least one character that is not `>`, so `<>` is not a
+/// tag and consumes nothing.
 fn html_tag_len(value: &[char]) -> Option<usize> {
     if value.first() != Some(&'<') {
         return None;
     }
-    value
-        .iter()
-        .skip(2)
-        .position(|c| *c == '>')
-        .map(|offset| offset + 3)
+    let offset = value[1..].iter().position(|c| *c == '>')?;
+    (offset > 0).then_some(offset + 2)
 }
 
 /// `<\s*/?\s*\w+\b`: a tag CodeRabbit truncated before its closing `>`.
@@ -388,8 +388,8 @@ fn strip_repository_prefix(value: &[char]) -> &[char] {
     &value[skip_space(value, word_end)..]
 }
 
-/// `---+` replaced with one space. Two or more hyphens are a match; a single
-/// hyphen is not.
+/// `---+` replaced with one space. Three or more hyphens are a match; one or
+/// two are not.
 fn collapse_dashes(value: &[char]) -> Vec<char> {
     let mut out = Vec::with_capacity(value.len());
     let mut index = 0;
@@ -399,10 +399,10 @@ fn collapse_dashes(value: &[char]) -> Vec<char> {
                 .iter()
                 .position(|c| *c != '-')
                 .unwrap_or(value.len() - index);
-            if run >= 2 {
+            if run >= 3 {
                 out.push(' ');
             } else {
-                out.push('-');
+                out.resize(out.len() + run, '-');
             }
             index += run;
         } else {
