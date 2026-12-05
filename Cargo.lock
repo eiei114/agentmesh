@@ -501,6 +501,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-managed-repair-scope"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-autopilot-common",
+ "agentmesh-ops-kit",
+ "agentmesh-ops-repo-identity",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
 name = "agentmesh-ops-managed-review-delivery"
 version = "0.1.0"
 dependencies = [
