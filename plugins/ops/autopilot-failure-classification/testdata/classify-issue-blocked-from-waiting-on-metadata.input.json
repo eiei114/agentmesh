@@ -1,0 +1,10 @@
+{
+  "op": "classify_failure_code",
+  "evidence_text": "",
+  "issue": {
+    "status": "todo",
+    "metadata": {
+      "waiting_on": "member"
+    }
+  }
+}

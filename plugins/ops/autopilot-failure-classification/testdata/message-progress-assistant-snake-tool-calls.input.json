@@ -1,0 +1,12 @@
+{
+  "op": "message_has_progress",
+  "message": {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "name": "read"
+      }
+    ],
+    "content": ""
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "session_file": "session-with-progress.jsonl",
+  "line_count": 4,
+  "record_types": [
+    "message",
+    "model_change",
+    "session"
+  ],
+  "has_user_progress": true,
+  "has_assistant_progress": true,
+  "init_only": false,
+  "model_provider": "fixture-provider",
+  "model_name": "fixture-model",
+  "malformed_line_count": 0,
+  "warning": null
+}

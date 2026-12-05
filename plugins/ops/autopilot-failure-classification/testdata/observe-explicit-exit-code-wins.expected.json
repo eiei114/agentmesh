@@ -1,0 +1,23 @@
+{
+  "failure_code": "unknown_failure",
+  "exit_code": 42,
+  "stderr_summary": "pi exited with error: exit status 1",
+  "model_provider": null,
+  "model_name": null,
+  "runtime_id": null,
+  "run_id": "run-7",
+  "task_id": "run-7",
+  "agent_id": null,
+  "session_path": null,
+  "session_progress": {
+    "line_count": 0,
+    "record_types": [],
+    "has_user_progress": false,
+    "has_assistant_progress": false,
+    "init_only": false,
+    "malformed_line_count": 0,
+    "warning": "session_path_missing"
+  },
+  "run_status": "failed",
+  "watchdog_detail": {}
+}

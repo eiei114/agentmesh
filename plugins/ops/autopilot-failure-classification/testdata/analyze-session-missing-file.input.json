@@ -1,0 +1,4 @@
+{
+  "op": "analyze_session_progress",
+  "session_path": "synthetic-missing-session.jsonl"
+}

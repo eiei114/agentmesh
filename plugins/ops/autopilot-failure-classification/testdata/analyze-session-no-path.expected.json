@@ -1,0 +1,12 @@
+{
+  "session_file": null,
+  "line_count": 0,
+  "record_types": [],
+  "has_user_progress": false,
+  "has_assistant_progress": false,
+  "init_only": false,
+  "model_provider": null,
+  "model_name": null,
+  "malformed_line_count": 0,
+  "warning": "session_path_missing"
+}

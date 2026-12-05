@@ -1,0 +1,4 @@
+{
+  "op": "classify_failure_code",
+  "evidence_text": "preflight_failed: synthetic gate"
+}
