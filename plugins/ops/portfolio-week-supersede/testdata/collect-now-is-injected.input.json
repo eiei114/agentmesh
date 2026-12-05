@@ -1,0 +1,26 @@
+{
+  "issues": [
+    {
+      "id": "id-scope-a-2026-W01",
+      "identifier": "AM-SCOPE-A-2026W01",
+      "metadata": {
+        "scheduled_task_family": "weekly-portfolio-maintenance",
+        "scheduled_task_scope": "scope-a",
+        "seed_week": "2026-W01"
+      },
+      "status": "todo"
+    },
+    {
+      "id": "id-scope-a-2026-W02",
+      "identifier": "AM-SCOPE-A-2026W02",
+      "metadata": {
+        "scheduled_task_family": "weekly-portfolio-maintenance",
+        "scheduled_task_scope": "scope-a",
+        "seed_week": "2026-W02"
+      },
+      "status": "todo"
+    }
+  ],
+  "now": "2026-01-02T03:04:05.500000+09:00",
+  "op": "collect_superseded_weekly_portfolio_actions"
+}

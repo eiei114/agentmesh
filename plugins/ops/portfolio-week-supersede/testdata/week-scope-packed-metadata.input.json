@@ -1,0 +1,9 @@
+{
+  "issue": {
+    "id": "id-scope-a-2026-W32",
+    "identifier": "AM-SCOPE-A-2026W32",
+    "metadata": "{\"scheduled_task_family\": \"weekly-portfolio-maintenance\", \"scheduled_task_scope\": \"scope-a\", \"seed_week\": \"2026-W32\"}",
+    "status": "todo"
+  },
+  "op": "portfolio_week_and_scope"
+}
