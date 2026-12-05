@@ -1,0 +1,7 @@
+{
+  "op": "validate_worktree_scope",
+  "scope": [
+    "docs/AGENTS.md",
+    ".multica-notes/x.md"
+  ]
+}

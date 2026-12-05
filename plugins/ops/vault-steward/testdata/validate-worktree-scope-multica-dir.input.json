@@ -1,0 +1,6 @@
+{
+  "op": "validate_worktree_scope",
+  "scope": [
+    ".multica/runtime.json"
+  ]
+}

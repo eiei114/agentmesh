@@ -1,0 +1,5 @@
+{
+  "op": "validate_repo_path",
+  "root": "/synthetic/vault",
+  "path": "4_Project/note.md"
+}

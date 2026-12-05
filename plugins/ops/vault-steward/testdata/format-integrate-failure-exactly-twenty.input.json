@@ -1,0 +1,26 @@
+{
+  "op": "format_integrate_failure",
+  "detail": "merge failed",
+  "conflicted": [
+    "notes/n00.md",
+    "notes/n01.md",
+    "notes/n02.md",
+    "notes/n03.md",
+    "notes/n04.md",
+    "notes/n05.md",
+    "notes/n06.md",
+    "notes/n07.md",
+    "notes/n08.md",
+    "notes/n09.md",
+    "notes/n10.md",
+    "notes/n11.md",
+    "notes/n12.md",
+    "notes/n13.md",
+    "notes/n14.md",
+    "notes/n15.md",
+    "notes/n16.md",
+    "notes/n17.md",
+    "notes/n18.md",
+    "notes/n19.md"
+  ]
+}
