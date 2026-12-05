@@ -1,0 +1,4 @@
+{
+  "op": "list_conflicted_paths",
+  "porcelain_text": " M keep.txt\n?? new.txt\n"
+}
