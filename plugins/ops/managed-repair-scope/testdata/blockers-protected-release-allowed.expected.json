@@ -1,0 +1,17 @@
+[
+  {
+    "id": "repair-old",
+    "identifier": "repair-old",
+    "status": "in_review",
+    "project_id": "synthetic-project",
+    "created_at": "2026-01-10T01:00:00Z",
+    "metadata": {
+      "work_owner": "ai",
+      "task_kind": "review_fix",
+      "source_issue_id": "synthetic-parent",
+      "source_pr_url": "https://github.com/synthetic-owner/synthetic-repo/pull/11",
+      "dedupe_key": "managed-review-fix:synthetic-parent:repair-old",
+      "release_allowed": true
+    }
+  }
+]

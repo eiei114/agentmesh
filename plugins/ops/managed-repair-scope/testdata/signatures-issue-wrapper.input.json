@@ -1,0 +1,10 @@
+{
+  "op": "issue_signatures",
+  "issue": {
+    "issue": {
+      "metadata": {
+        "source_issue_id": "synthetic-parent"
+      }
+    }
+  }
+}
