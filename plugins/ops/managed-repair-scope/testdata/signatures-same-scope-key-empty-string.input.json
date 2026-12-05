@@ -1,0 +1,10 @@
+{
+  "op": "issue_signatures",
+  "issue": {
+    "metadata": {
+      "same_scope_key": "",
+      "scheduled_task_family": "weekly-fixture-family",
+      "scheduled_task_scope": "synthetic-scope"
+    }
+  }
+}
