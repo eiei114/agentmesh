@@ -1,0 +1,12 @@
+{
+  "issue": {
+    "id": "id-scope-a-2026-W40",
+    "metadata": {
+      "scheduled_task_family": "weekly-summary",
+      "scheduled_task_scope": "scope-a",
+      "seed_week": "2026-W40"
+    },
+    "status": "todo"
+  },
+  "op": "portfolio_week_and_scope"
+}

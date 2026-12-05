@@ -1,0 +1,46 @@
+{
+  "issues": [
+    {
+      "id": "id-scope-a-2026-W34",
+      "identifier": "AM-Z-LATEST",
+      "metadata": {
+        "scheduled_task_family": "weekly-portfolio-maintenance",
+        "scheduled_task_scope": "scope-a",
+        "seed_week": "2026-W34"
+      },
+      "status": "todo"
+    },
+    {
+      "id": "id-scope-a-2026-W32",
+      "identifier": "AM-Z-2026W32",
+      "metadata": {
+        "scheduled_task_family": "weekly-portfolio-maintenance",
+        "scheduled_task_scope": "scope-a",
+        "seed_week": "2026-W32"
+      },
+      "status": "todo"
+    },
+    {
+      "id": "id-scope-b-2026-W33",
+      "identifier": "AM-A-LATEST",
+      "metadata": {
+        "scheduled_task_family": "weekly-portfolio-maintenance",
+        "scheduled_task_scope": "scope-b",
+        "seed_week": "2026-W33"
+      },
+      "status": "todo"
+    },
+    {
+      "id": "id-scope-b-2026-W32",
+      "identifier": "AM-A-2026W32",
+      "metadata": {
+        "scheduled_task_family": "weekly-portfolio-maintenance",
+        "scheduled_task_scope": "scope-b",
+        "seed_week": "2026-W32"
+      },
+      "status": "todo"
+    }
+  ],
+  "now": "2026-08-22T09:30:00+09:00",
+  "op": "collect_superseded_weekly_portfolio_actions"
+}
