@@ -93,3 +93,16 @@ directory.
   triple.
 - `observe-explicit-exit-code-wins`: an explicit exit code outranks the pattern
   match.
+- `classify-non-ascii-*`, `issue-blocked-evidence-non-ascii`,
+  `summarize-truncates-non-ascii`, `observe-non-ascii-stderr`: multi-byte
+  evidence is walked by character, so a Japanese message, the `…` that
+  `summarize_stderr` appends and a full-width space inside `\s*` classify the
+  way Python's `re` does instead of splitting a UTF-8 character.
+
+## Line endings
+
+Every file here is pinned to LF by `testdata/.gitattributes`, because
+`session_text_matches_the_python_input_file` compares the session JSONL bytes
+with the `session_text` each request inlines. Without the pin a Windows
+checkout (`core.autocrlf=true`) would read CRLF and fail a match that is
+really a line-ending conversion.

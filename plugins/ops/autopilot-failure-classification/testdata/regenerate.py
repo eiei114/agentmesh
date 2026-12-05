@@ -386,6 +386,70 @@ def build(common) -> int:
         {"op": "issue_blocked_evidence", "evidence_text": "unblocked already"},
     )
 
+    # non-ASCII evidence: the matcher walks characters, so a multi-byte
+    # neighbour must classify the same way Python's `re` does.
+    gen.case(
+        "classify-non-ascii-unknown",
+        {"op": "classify_failure_code", "evidence_text": "watchdog 失敗"},
+    )
+    gen.case(
+        "classify-non-ascii-watchdog-any-star",
+        {
+            "op": "classify_failure_code",
+            "evidence_text": "watchdog が terminated した\n拡張の読み込みで停止",
+        },
+    )
+    gen.case(
+        "classify-non-ascii-extension-space-star",
+        {
+            "op": "classify_failure_code",
+            "evidence_text": "unknown option:\u3000--agent-bundle（合成）",
+        },
+    )
+    gen.case(
+        "classify-non-ascii-blocked-word-boundary",
+        {"op": "classify_failure_code", "evidence_text": "未処理: blocked（人間確認）"},
+    )
+    gen.case(
+        "issue-blocked-evidence-non-ascii",
+        {
+            "op": "issue_blocked_evidence",
+            "evidence_text": "停止中… 人間確認待ち → 再開できません",
+        },
+    )
+    gen.case(
+        "classify-issue-blocked-from-non-ascii-title-hint",
+        {
+            "op": "classify_failure_code",
+            "evidence_text": "",
+            "issue": {
+                "status": "todo",
+                "title": "合成の承認待ち",
+                "description": "synthetic body",
+            },
+        },
+    )
+    gen.case(
+        "summarize-truncates-non-ascii",
+        {
+            "op": "summarize_stderr",
+            "text": "エラーが発生しました\n\n詳細: 認証に失敗しました\n",
+            "limit": 10,
+        },
+    )
+    gen.case(
+        "observe-non-ascii-stderr",
+        {
+            "op": "observe_autopilot_failure",
+            "run": {
+                "id": "run-8",
+                "status": "failed",
+                "error": "idle watchdog 失敗 → assigned but idle で終了",
+            },
+            "now": WATCHDOG_NOW,
+        },
+    )
+
     # order contract, one case per boundary
     gen.case(
         "classify-order-issue-blocked-first",

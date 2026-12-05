@@ -52,7 +52,10 @@ so instead of approximating:
   new third-party dependency is a serial change, so each Python pattern is
   spelled out as a token sequence (`Token`, `Pattern`) matched by a hand-written
   matcher. `(?i)` is the lowercased haystack, `.*` never crosses a newline, and
-  `\b`, `\s*`, `(?:_| )` and alternation keep their Python meaning. `\d+` reads
+  `\b`, `\s*`, `(?:_| )` and alternation keep their Python meaning. The scan
+  only visits `char` boundaries, so multi-byte evidence (a Japanese message, or
+  the `…` that `summarize_stderr` appends) matches the same way Python's `re`
+  does. `\d+` reads
   ASCII digits only; non-ASCII decimal digits, which Python's `int()` would also
   accept, are out of scope.
 - **No clock.** Python defaults `build_failure_feedback_event`'s `ts` to

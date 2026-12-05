@@ -361,6 +361,36 @@ fn malformed_stderr_still_classifies_with_session_evidence() {
     );
 }
 
+/// Non-ASCII evidence is walked by character, the way Python's `re` walks it:
+/// a byte position inside a multi-byte character is never a match position, so
+/// the matcher returns the code Python returns instead of aborting on a slice.
+/// These are the shapes a truncated `stderr_summary` (which always ends in `…`)
+/// carries into the evidence text.
+#[test]
+fn non_ascii_evidence_classifies_like_python() {
+    for (evidence, expected_code) in [
+        ("watchdog 失敗", "unknown_failure"),
+        ("watchdog …", "unknown_failure"),
+        ("duplicate →", "unknown_failure"),
+        ("watchdog が terminated した", "watchdog_idle"),
+        ("unknown option:\u{3000}--agent-bundle", "extension_load"),
+        ("未処理: blocked（人間確認）", "issue_blocked"),
+        ("\"blocked\" 表示", "issue_blocked"),
+    ] {
+        assert_eq!(
+            classify_failure_code(evidence, None, None).unwrap(),
+            expected_code,
+            "{evidence}"
+        );
+    }
+    assert!(issue_blocked_evidence(None, "打ち切り: blocked").unwrap());
+    assert!(!issue_blocked_evidence(None, "停止中… 再開できません").unwrap());
+    assert_eq!(
+        summarize_stderr("エラーが発生しました\n\n詳細: 認証に失敗しました\n", 10),
+        "エラーが発生しまし…"
+    );
+}
+
 /// The classification order is the contract: one assertion per boundary.
 #[test]
 fn classification_order_is_pinned() {

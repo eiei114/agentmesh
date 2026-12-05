@@ -350,32 +350,34 @@ fn find_from(haystack: &str, needle: &str, from: usize) -> Option<usize> {
     haystack.get(from..)?.find(needle).map(|index| from + index)
 }
 
+/// Every index this walk hands back is a char boundary: `haystack.get(at..)`
+/// rejects a byte position inside a multi-byte character, and the `.*` / `\s*`
+/// scans only enumerate boundaries. Python's matcher works on characters, so a
+/// non-boundary position is never a match position either.
 fn match_from(tokens: &[Token], haystack: &str, at: usize) -> bool {
     let Some((token, rest)) = tokens.split_first() else {
         return true;
     };
+    let Some(remaining) = haystack.get(at..) else {
+        return false;
+    };
     match *token {
         Token::Lit(literal) => {
-            haystack[at..].starts_with(literal) && match_from(rest, haystack, at + literal.len())
+            remaining.starts_with(literal) && match_from(rest, haystack, at + literal.len())
         }
         Token::Opt(literal) => {
-            (haystack[at..].starts_with(literal) && match_from(rest, haystack, at + literal.len()))
+            (remaining.starts_with(literal) && match_from(rest, haystack, at + literal.len()))
                 || match_from(rest, haystack, at)
         }
         Token::Alt(alternatives) => alternatives.iter().any(|alternative| {
-            haystack[at..].starts_with(alternative)
-                && match_from(rest, haystack, at + alternative.len())
+            remaining.starts_with(alternative) && match_from(rest, haystack, at + alternative.len())
         }),
         Token::SpaceOrUnderscore => {
-            haystack[at..]
-                .chars()
-                .next()
-                .is_some_and(|ch| ch == ' ' || ch == '_')
-                && match_from(rest, haystack, at + 1)
+            remaining.starts_with([' ', '_']) && match_from(rest, haystack, at + 1)
         }
         Token::SpaceStar => {
             let mut end = at;
-            for ch in haystack[at..].chars() {
+            for ch in remaining.chars() {
                 if !py_is_space(ch) {
                     break;
                 }
@@ -383,14 +385,16 @@ fn match_from(tokens: &[Token], haystack: &str, at: usize) -> bool {
             }
             (at..=end)
                 .rev()
+                .filter(|index| haystack.is_char_boundary(*index))
                 .any(|index| match_from(rest, haystack, index))
         }
         Token::AnyStar => {
-            let limit = haystack[at..]
+            let limit = remaining
                 .find('\n')
                 .map_or(haystack.len(), |index| at + index);
             (at..=limit)
                 .rev()
+                .filter(|index| haystack.is_char_boundary(*index))
                 .any(|index| match_from(rest, haystack, index))
         }
         Token::Word(word) => {

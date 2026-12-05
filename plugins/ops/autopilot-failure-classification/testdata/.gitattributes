@@ -1,0 +1,5 @@
+# Every fixture here is the exact text the Python implementation returned or
+# read, and `tests/parity.rs` compares the session files byte for byte against
+# the `session_text` each request inlines. Pin LF for every checkout, including
+# Windows ones, so a line-ending conversion cannot turn a match into a failure.
+* text eol=lf
