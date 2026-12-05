@@ -1,0 +1,5 @@
+{
+  "op": "same_pr_url",
+  "a": "https://github.com/synthetic-owner/synthetic-repo/pull/11",
+  "b": "https://github.com/synthetic-owner/synthetic-repo/pull/110"
+}
