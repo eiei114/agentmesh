@@ -1,0 +1,9 @@
+{
+  "op": "observe_autopilot_failure",
+  "run": {
+    "id": "run-2",
+    "status": "failed",
+    "error": ""
+  },
+  "stderr": "\n"
+}

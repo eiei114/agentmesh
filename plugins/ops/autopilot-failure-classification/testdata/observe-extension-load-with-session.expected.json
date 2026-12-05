@@ -1,0 +1,27 @@
+{
+  "failure_code": "extension_load",
+  "exit_code": null,
+  "stderr_summary": "Extension path does not exist: synthetic/extensions/agent-bundle-loader.ts Unknown option: --agent-bundle",
+  "model_provider": "fixture-provider",
+  "model_name": "fixture-model-spark",
+  "runtime_id": "runtime-3",
+  "run_id": "run-3",
+  "task_id": "run-3",
+  "agent_id": null,
+  "session_path": "session-init-only.jsonl",
+  "session_progress": {
+    "line_count": 3,
+    "record_types": [
+      "model_change",
+      "session",
+      "thinking_level_change"
+    ],
+    "has_user_progress": false,
+    "has_assistant_progress": false,
+    "init_only": true,
+    "malformed_line_count": 0,
+    "warning": null
+  },
+  "run_status": "failed",
+  "watchdog_detail": {}
+}

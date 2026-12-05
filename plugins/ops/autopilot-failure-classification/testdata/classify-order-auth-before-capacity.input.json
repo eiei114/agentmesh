@@ -1,0 +1,4 @@
+{
+  "op": "classify_failure_code",
+  "evidence_text": "HTTP 401 Unauthorized: invalid API key for provider authentication\nHTTP 429 Too Many Requests: provider quota exceeded for model lane\n"
+}

@@ -1,0 +1,4 @@
+{"type":"session","version":3,"id":"synthetic-session-malformed","timestamp":"2026-07-12T02:00:00.000Z","cwd":"synthetic/workdir"}
+{broken json line
+[1, 2, 3]
+{"type":"message","message":{"role":"toolResult","content":"synthetic tool output"}}

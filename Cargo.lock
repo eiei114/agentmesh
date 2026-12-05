@@ -302,6 +302,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-autopilot-failure-classification"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-autopilot-heartbeat",
+ "agentmesh-ops-autopilot-common",
+ "agentmesh-ops-kit",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
 name = "agentmesh-ops-backlog-candidate-index"
 version = "0.1.0"
 dependencies = [

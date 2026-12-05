@@ -1,0 +1,9 @@
+{
+  "op": "classify_failure_code",
+  "evidence_text": "",
+  "issue": {
+    "status": "blocked",
+    "title": "Synthetic blocked issue",
+    "description": "synthetic body"
+  }
+}

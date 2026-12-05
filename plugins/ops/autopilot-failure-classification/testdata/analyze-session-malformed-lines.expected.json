@@ -1,0 +1,15 @@
+{
+  "session_file": "session-malformed.jsonl",
+  "line_count": 4,
+  "record_types": [
+    "message",
+    "session"
+  ],
+  "has_user_progress": false,
+  "has_assistant_progress": true,
+  "init_only": false,
+  "model_provider": null,
+  "model_name": null,
+  "malformed_line_count": 2,
+  "warning": null
+}

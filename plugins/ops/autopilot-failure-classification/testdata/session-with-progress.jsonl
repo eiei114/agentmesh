@@ -1,0 +1,4 @@
+{"type":"session","version":3,"id":"synthetic-session-with-progress","timestamp":"2026-07-12T01:00:00.000Z","cwd":"synthetic/workdir"}
+{"type":"model_change","id":"synthetic-change-2","parentId":null,"timestamp":"2026-07-12T01:00:01.000Z","provider":"fixture-provider","modelId":"fixture-model"}
+{"type":"message","message":{"role":"user","content":"Start the assigned issue."}}
+{"type":"message","message":{"role":"assistant","provider":"fixture-provider","model":"fixture-model","usage":{"input":100,"output":20,"totalTokens":120,"cost":{"total":0.001}},"content":[{"type":"text","text":"Working on it."}]}}

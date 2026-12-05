@@ -1,0 +1,9 @@
+{
+  "op": "classify_failure_code",
+  "evidence_text": "",
+  "issue": {
+    "status": "todo",
+    "title": "Synthetic issue",
+    "description": "---\ntitle: x\n---\nNeeds decision before the synthetic lane starts."
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "op": "observe_autopilot_failure",
+  "run": {
+    "id": "run-7",
+    "status": "failed"
+  },
+  "stderr": "pi exited with error: exit status 1\n",
+  "exit_code": 42
+}

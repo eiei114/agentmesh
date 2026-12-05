@@ -1,0 +1,7 @@
+{
+  "op": "classify_failure_code",
+  "evidence_text": "Extension path does not exist: synthetic/extensions/agent-bundle-loader.ts\nUnknown option: --agent-bundle\n",
+  "session_progress": {
+    "init_only": true
+  }
+}

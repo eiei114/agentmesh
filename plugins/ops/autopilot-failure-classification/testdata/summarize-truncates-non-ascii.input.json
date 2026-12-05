@@ -1,0 +1,5 @@
+{
+  "op": "summarize_stderr",
+  "text": "エラーが発生しました\n\n詳細: 認証に失敗しました\n",
+  "limit": 10
+}

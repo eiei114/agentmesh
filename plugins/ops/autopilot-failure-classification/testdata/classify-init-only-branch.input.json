@@ -1,0 +1,7 @@
+{
+  "op": "classify_failure_code",
+  "evidence_text": "",
+  "session_progress": {
+    "init_only": true
+  }
+}
