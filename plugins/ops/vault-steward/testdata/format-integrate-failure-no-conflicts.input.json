@@ -1,0 +1,5 @@
+{
+  "op": "format_integrate_failure",
+  "detail": "local uncommitted edits overlap remote changes; HEAD left unchanged",
+  "conflicted": []
+}

@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "worktree scope contains a runtime or excluded path: import_dry.json"
+  }
+}

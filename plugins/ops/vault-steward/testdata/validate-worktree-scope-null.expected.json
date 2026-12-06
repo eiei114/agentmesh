@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "an agent worktree requires exact --path arguments"
+  }
+}
