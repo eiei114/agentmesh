@@ -19,6 +19,38 @@ use agentmesh_ops_resume_review_repairs::{metadata, parse_stamp, safety_reason};
 use serde::Deserialize;
 use serde_json::{json, Map, Value};
 
+/// Native metadata key cap (Multica allows 50 keys per issue).
+const METADATA_KEY_LIMIT: usize = 50;
+
+/// Native metadata byte cap, with the same 256-byte margin as Python.
+const METADATA_BYTE_BUDGET: usize = 8192 - 256;
+
+/// Minimum evidence chars that still count as meaningful.
+const MIN_EVIDENCE_CHARS: usize = 120;
+
+/// Provenance keys that are advisory after verification and may be evicted.
+const EVICTABLE_AFTER_VERIFICATION: [&str; 19] = [
+    "review_slot_reservation_kind",
+    "review_slot_reservation_source",
+    "review_slot_reserved_at",
+    "review_slot_reserved_date_jst",
+    "promoted_by",
+    "promoted_from_backlog_at",
+    "promotion_reason",
+    "feedback_last_event_at",
+    "feedback_last_feedback_code",
+    "feedback_last_result_type",
+    "feedback_last_route_selected",
+    "feedback_last_summary",
+    "feedback_same_scope_key",
+    "review_handoff_checked_at",
+    "review_handoff_quality",
+    "review_handoff_repair_needed",
+    "review_handoff_repair_reason",
+    "review_handoff_pr_head_sha",
+    "delivery_review_contexts",
+];
+
 mod repo_identity;
 
 pub use repo_identity::{canonical_github_url, canonical_repo_slug};
@@ -139,6 +171,46 @@ enum Request {
         #[serde(default)]
         published_receipt_guard: Option<PublishedReceiptGuard>,
     },
+    MetadataEvictionPlan {
+        #[serde(
+            alias = "metadata",
+            alias = "current",
+            alias = "issue",
+            alias = "map",
+            default
+        )]
+        issue_metadata: Value,
+        #[serde(alias = "writes")]
+        updates: Value,
+        #[serde(default)]
+        budget: Option<usize>,
+    },
+    FitEvidenceToByteBudget {
+        #[serde(
+            alias = "current",
+            alias = "issue",
+            alias = "issue_metadata",
+            alias = "metadata",
+            default
+        )]
+        current: Value,
+        #[serde(alias = "updates", alias = "writes", default)]
+        updates: Value,
+        #[serde(alias = "text", default)]
+        evidence: Option<String>,
+        #[serde(default)]
+        budget: Option<usize>,
+    },
+    ShrinkReviewEvidence {
+        #[serde(alias = "text", alias = "evidence", default)]
+        evidence: Option<String>,
+        #[serde(alias = "updates", alias = "writes", default)]
+        updates: Option<Value>,
+        #[serde(alias = "exc", alias = "error", alias = "message", default)]
+        exc: Option<String>,
+        #[serde(alias = "written", alias = "written_keys", default)]
+        written: Option<Value>,
+    },
 }
 
 /// The answers the published-source receipt checks give the delivery guard.
@@ -221,6 +293,78 @@ pub fn handle(request: Value) -> Result<Value, OpsError> {
             closing_only,
             published_receipt_guard.as_ref()
         ))),
+        Request::MetadataEvictionPlan {
+            issue_metadata,
+            updates,
+            budget,
+        } => {
+            let limit = budget.unwrap_or(METADATA_KEY_LIMIT);
+            Ok(json!(metadata_eviction_plan_with_limit(
+                &issue_metadata,
+                &updates,
+                limit
+            )?))
+        }
+        Request::FitEvidenceToByteBudget {
+            current,
+            updates,
+            evidence,
+            budget,
+        } => {
+            let limit = budget.unwrap_or(METADATA_BYTE_BUDGET);
+            if let Some(evidence) = evidence {
+                let current = Map::new();
+                let mut updates = Map::new();
+                updates.insert(
+                    "delivery_review_evidence".to_owned(),
+                    Value::String(evidence.clone()),
+                );
+                let fitted = fit_evidence_to_byte_budget_with_limit(
+                    &Value::Object(current),
+                    &Value::Object(updates),
+                    limit,
+                )?;
+                let fitted_map = fitted.as_object().cloned().unwrap_or_default();
+                let result = fitted_map
+                    .get("delivery_review_evidence")
+                    .and_then(Value::as_str)
+                    .map(|s| Value::String(s.to_owned()))
+                    .unwrap_or(Value::Null);
+                Ok(result)
+            } else {
+                Ok(fit_evidence_to_byte_budget_with_limit(
+                    &current, &updates, limit,
+                )?)
+            }
+        }
+        Request::ShrinkReviewEvidence {
+            evidence,
+            updates,
+            exc,
+            written,
+        } => {
+            if let Some(updates) = updates {
+                let updates_map = metadata_map_of(&updates);
+                let text = updates_map
+                    .get("delivery_review_evidence")
+                    .and_then(Value::as_str)
+                    .unwrap_or("");
+                let exc = exc.clone().unwrap_or_default();
+                let written = written.clone().unwrap_or(Value::Null);
+                let written_list = written.as_array().cloned().unwrap_or_default();
+                let written_strings: Vec<String> = written_list
+                    .iter()
+                    .filter_map(Value::as_str)
+                    .map(str::to_owned)
+                    .collect();
+                let _ = written_strings;
+                Ok(json!(shrink_review_evidence(text, &exc)))
+            } else if let Some(evidence) = evidence {
+                Ok(json!(evidence.chars().count() >= 2 * MIN_EVIDENCE_CHARS))
+            } else {
+                Ok(json!(false))
+            }
+        }
     }
 }
 
@@ -637,6 +781,160 @@ pub fn delivery_guard_reason(
         }
     }
     None
+}
+
+/// Read a metadata map from either a bare map or an issue-like object.
+fn metadata_map_of(value: &Value) -> Map<String, Value> {
+    if let Some(object) = value.as_object() {
+        if let Some(metadata) = object.get("metadata").and_then(Value::as_object) {
+            return metadata.clone();
+        }
+        return object.clone();
+    }
+    Map::new()
+}
+
+/// Which allowlisted provenance keys to free so `updates` can be written.
+pub fn metadata_eviction_plan(
+    issue_metadata: &Value,
+    updates: &Value,
+) -> Result<Vec<String>, OpsError> {
+    metadata_eviction_plan_with_limit(issue_metadata, updates, METADATA_KEY_LIMIT)
+}
+
+/// [`metadata_eviction_plan`] with an explicit key budget.
+pub fn metadata_eviction_plan_with_limit(
+    issue_metadata: &Value,
+    updates: &Value,
+    limit: usize,
+) -> Result<Vec<String>, OpsError> {
+    let meta = metadata_map_of(issue_metadata);
+    let updates_map = metadata_map_of(updates);
+    let new_keys = updates_map
+        .keys()
+        .filter(|key| !meta.contains_key(*key))
+        .count();
+    let shortfall = if meta.len() + new_keys > limit {
+        (meta.len() + new_keys - limit) as isize
+    } else {
+        0
+    };
+    let mut shortfall = shortfall;
+    let mut evicted = Vec::new();
+    if shortfall > 0 {
+        for key in EVICTABLE_AFTER_VERIFICATION {
+            if shortfall <= 0 {
+                break;
+            }
+            if meta.contains_key(key) && !updates_map.contains_key(key) {
+                evicted.push((*key).to_owned());
+                shortfall -= 1;
+            }
+        }
+        if shortfall > 0 {
+            return Err(OpsError::failed("metadata_eviction_insufficient"));
+        }
+    }
+    Ok(evicted)
+}
+
+/// Trim free-text review evidence so the verdict fits the native byte cap.
+pub fn fit_evidence_to_byte_budget(current: &Value, updates: &Value) -> Result<Value, OpsError> {
+    fit_evidence_to_byte_budget_with_limit(current, updates, METADATA_BYTE_BUDGET)
+}
+
+/// [`fit_evidence_to_byte_budget`] with an explicit byte budget.
+pub fn fit_evidence_to_byte_budget_with_limit(
+    current: &Value,
+    updates: &Value,
+    budget: usize,
+) -> Result<Value, OpsError> {
+    let current_map = metadata_map_of(current);
+    let updates_map = metadata_map_of(updates);
+    let text = updates_map
+        .get("delivery_review_evidence")
+        .and_then(Value::as_str)
+        .map(str::to_owned);
+    let Some(text) = text else {
+        return Ok(Value::Object(updates_map));
+    };
+
+    let size = |value: &str| -> usize {
+        let mut merged = current_map.clone();
+        for (key, value) in &updates_map {
+            merged.insert(key.clone(), value.clone());
+        }
+        merged.insert(
+            "delivery_review_evidence".to_owned(),
+            Value::String(value.to_owned()),
+        );
+        serde_json::to_string(&Value::Object(merged))
+            .map(|encoded| encoded.len())
+            .unwrap_or(0)
+    };
+
+    if size(&text) <= budget {
+        return Ok(Value::Object(updates_map));
+    }
+
+    let keep = text
+        .len()
+        .saturating_sub(size(&text).saturating_sub(budget));
+    let bytes = text.as_bytes();
+    let keep = keep.min(bytes.len());
+    let mut trimmed = decode_utf8_ignore(&bytes[..keep]);
+
+    while !trimmed.is_empty() && size(&trimmed) > budget {
+        trimmed.pop();
+    }
+
+    if trimmed.chars().count() < MIN_EVIDENCE_CHARS {
+        return Err(OpsError::failed(
+            "review_metadata_byte_capacity_insufficient",
+        ));
+    }
+
+    let mut result = updates_map.clone();
+    result.insert(
+        "delivery_review_evidence".to_owned(),
+        Value::String(trimmed),
+    );
+    Ok(Value::Object(result))
+}
+
+/// Whether halving the evidence is possible on a native 8KB rejection.
+pub fn shrink_review_evidence(text: &str, exc: &str) -> bool {
+    if !exc.contains("exceeds the 8KB") {
+        return false;
+    }
+    if text.chars().count() < 2 * MIN_EVIDENCE_CHARS {
+        return false;
+    }
+    true
+}
+
+fn decode_utf8_ignore(bytes: &[u8]) -> String {
+    let mut out = String::new();
+    let mut i = 0;
+    while i < bytes.len() {
+        match std::str::from_utf8(&bytes[i..]) {
+            Ok(rest) => {
+                out.push_str(rest);
+                break;
+            }
+            Err(error) => {
+                let valid = error.valid_up_to();
+                if valid > 0 {
+                    if let Ok(rest) = std::str::from_utf8(&bytes[i..i + valid]) {
+                        out.push_str(rest);
+                    }
+                    i += valid;
+                }
+                i += 1;
+            }
+        }
+    }
+    out
 }
 
 /// `{40 lowercase hex}`.
