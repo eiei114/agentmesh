@@ -30,6 +30,9 @@ field is that function's argument.
 | `review_only` | `issue` | Whether the source grants inspection but never publication |
 | `review_publication_reason` | `issue`, `head` | The hold as an independent review sees it |
 | `delivery_guard_reason` | `issue`, `prs`, `closing_only`, `published_receipt_guard` | Why delivery must not merge, or `null` |
+| `metadata_eviction_plan` | `issue_metadata`, `updates`, `budget` | Allowlisted keys to evict so `updates` fit the metadata budget, or a failed `metadata_eviction_insufficient` |
+| `fit_evidence_to_byte_budget` | `current`, `updates`, `evidence`, `budget` | `updates` with `delivery_review_evidence` trimmed to fit, or a failed `review_metadata_byte_capacity_insufficient` |
+| `shrink_review_evidence` | `updates`, `exc`, `written` | Whether halving `delivery_review_evidence` is possible on a native 8KB rejection |
 
 `delivery_guard_reason` takes the published-source receipt answers as an input
 flag instead of importing that crate: `published_receipt_guard.all_merged` is
