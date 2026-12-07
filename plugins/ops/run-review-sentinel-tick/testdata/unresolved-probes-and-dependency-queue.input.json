@@ -1,0 +1,14 @@
+{
+  "delivery": {
+    "ok": true,
+    "errors": [],
+    "needs_review": [{ "issue": "SYN-R6" }, { "issue": "SYN-R7" }],
+    "needs_thread_review": [],
+    "needs_no_action_review": [],
+    "dependencies": { "needs_review": [{ "pr": "SYN-D2" }], "errors": [{ "reason": "timed out" }] }
+  },
+  "reservations": [
+    { "exit": 0, "stdout": "" },
+    { "exit": 0, "stdout": "{\"ok\": \"true\", \"reserved\": true}" }
+  ]
+}
