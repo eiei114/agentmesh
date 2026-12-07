@@ -1,0 +1,9 @@
+{
+  "op": "free_profile",
+  "model": "synthetic/a",
+  "agent": {
+    "id": "agent-ios",
+    "runtime_constraint": "mac-mini-ios",
+    "tier": "core"
+  }
+}

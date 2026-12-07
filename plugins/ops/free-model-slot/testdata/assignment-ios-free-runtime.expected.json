@@ -1,0 +1,14 @@
+[
+  {
+    "id": "agent-ios",
+    "name": "Agent ios",
+    "tier": "core",
+    "target": {
+      "runtime_id": "98c9b053-6be0-4fe5-823d-0d5e05b268fc",
+      "model": "synthetic/a",
+      "thinking_level": "",
+      "custom_args": []
+    },
+    "reason": "weekly_rank"
+  }
+]

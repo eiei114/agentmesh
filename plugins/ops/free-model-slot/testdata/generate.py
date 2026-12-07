@@ -2,25 +2,52 @@
 
 import argparse
 import ast
+import importlib.util
 import json
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
+
+# The functions the crate ports, and the module constants they read. Everything
+# else in free_model_slot.py stays in the controller.
+NAMES = {
+    "zero_cost", "passing", "ranking_key", "winners",
+    "free_runtime_id", "free_profile", "assignment", "active_exhausted",
+}
+CONSTANTS = {"SPREAD", "EXHAUSTION_TTL", "FREE_RUNTIME", "MAC_IOS_FREE_RUNTIME"}
+# Requests carry the Python argument, not the whole function signature.
+FIELDS = dict(zero_cost="meta", passing="row", ranking_key="row")
+
+NOW = datetime(2026, 11, 17, 14, tzinfo=timezone.utc)
+LUNA = dict(runtime_id="synthetic-strong-runtime", model="synthetic/strong",
+            thinking_level="medium", custom_args=["--no-session", "-e", "synthetic"])
+MAC_LUNA = dict(LUNA, runtime_id="synthetic-mac-strong-runtime")
+
+
+def lane_health(source):
+    """Load the real lane_health.parse the exhaustion filter calls."""
+    path = source.parent / "lane_health.py"
+    spec = importlib.util.spec_from_file_location("lane_health", path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
 
 
 def oracle(path):
-    # Compile just the four unmodified function definitions. No controller
-    # modules, registries, runtime state, or credentials are loaded.
-    names = {"zero_cost", "passing", "ranking_key", "winners"}
+    # Compile just the ported function definitions and their constants. No
+    # controller modules, registries, runtime state, or credentials are loaded.
     source = ast.parse(path.read_text(encoding="utf-8-sig"))
-    functions = [node for node in source.body
-                 if isinstance(node, ast.FunctionDef) and node.name in names]
-    if {node.name for node in functions} != names:
-        raise ValueError("missing Python ranking functions")
-    scope = {}
-    exec(compile(ast.Module(body=functions, type_ignores=[]), str(path), "exec"), scope)
+    body = [node for node in source.body
+            if (isinstance(node, ast.FunctionDef) and node.name in NAMES)
+            or (isinstance(node, ast.Assign)
+                and any(isinstance(t, ast.Name) and t.id in CONSTANTS for t in node.targets))]
+    if {node.name for node in body if isinstance(node, ast.FunctionDef)} != NAMES:
+        raise ValueError("missing Python free-model-slot functions")
+    scope = {"timedelta": timedelta, "lane_health": lane_health(path)}
+    exec(compile(ast.Module(body=body, type_ignores=[]), str(path), "exec"), scope)
     return scope
 
 
-def requests():
+def ranking_requests():
     for name, meta in {
         "missing-cost": {},
         "null-cost": {"cost": None},
@@ -118,19 +145,149 @@ def requests():
     yield "winners-all-rejected", dict(op="winners", models=[{}, dict(gates=external)])
 
 
+def planning_requests():
+    """Assignment and exhaustion cases adapted from test-free-model-slot.py."""
+    legacy = dict(free=True, available=True, not_deprecated=True, smoke=True, tools=True)
+
+    def row(model, score=99, **extra):
+        return dict(model=f"synthetic/{model}", score=score, gates=dict(legacy),
+                    evals=[{"passed": True}, {"passed": True}], **extra)
+
+    def ranking(*models):
+        return {"created_at": NOW.isoformat(),
+                "models": [row(name, 99 - index) for index, name in enumerate(models)]}
+
+    def slot(count, core=2):
+        return {"agents": [
+            dict(id=f"agent-{index}", name=f"Agent {index}",
+                 tier="core" if index < core else "routine",
+                 luna_fallback=dict(LUNA))
+            for index in range(count)
+        ]}
+
+    def agents_of(*tiers):
+        return {"agents": [
+            dict(id=f"agent-{index}", name=f"Agent {index}", tier=tier,
+                 luna_fallback=dict(LUNA)) for index, tier in enumerate(tiers)
+        ]}
+
+    # Round-robin over the top SPREAD passing models, core agents first.
+    yield "assignment-spread-and-core", dict(op="assignment", slot=slot(8),
+                                             ranking=ranking("a", "b", "c"))
+    yield "assignment-spread-cap", dict(
+        op="assignment", slot=slot(12), ranking=ranking(*[f"m{index:02d}" for index in range(10)]))
+    yield "assignment-empty-slot", dict(op="assignment", slot={"agents": []},
+                                        ranking=ranking("a"))
+
+    # luna_pinned keeps the review gate and never consumes a round-robin rank.
+    yield "assignment-luna-pinned", dict(
+        op="assignment", slot=agents_of("luna_pinned", "core", "routine"),
+        ranking=ranking("a", "b", "c"))
+
+    # No passing model restores each agent's exact Luna fallback.
+    rejected = dict(legacy, tools=False)
+    yield "assignment-no-winner-restores-luna", dict(
+        op="assignment", slot=slot(8),
+        ranking={"created_at": NOW.isoformat(),
+                 "models": [dict(row("a"), gates=dict(rejected)), dict(row("b"), gates=dict(rejected))]})
+
+    # An excluded model leaves the top list before SPREAD is applied.
+    yield "assignment-exclude-model", dict(op="assignment", slot=slot(6),
+                                           ranking=ranking("a", "b", "c"), exclude=["synthetic/a"])
+    yield "assignment-excluded-all-restores-luna", dict(op="assignment", slot=slot(4),
+                                                        ranking=ranking("a", "b"),
+                                                        exclude=["synthetic/a", "synthetic/b"])
+
+    # The iOS-constrained agent keeps the Mac runtime on both targets.
+    ios = dict(id="agent-ios", name="Agent ios", tier="core", luna_fallback=dict(MAC_LUNA),
+               runtime_constraint="mac-mini-ios")
+    yield "assignment-ios-free-runtime", dict(op="assignment", slot={"agents": [ios]},
+                                              ranking=ranking("a", "b", "c"))
+    yield "assignment-ios-restores-luna", dict(op="assignment", slot={"agents": [ios]},
+                                               ranking={"models": []})
+
+    # One model's usage cap moves every agent on that model at once: the model
+    # itself leaves the top list, so no agent is assigned to it. The exclude
+    # list is what active_exhausted answers for a one-hour-old stamp.
+    yield "assignment-exhaustion-moves-whole-model", dict(
+        op="assignment", slot=slot(8), ranking=ranking("a", "b", "c"),
+        exclude=["synthetic/a"])
+
+    # free_runtime_id / free_profile are the pure helpers assignment relies on.
+    for name, agent in {
+        "pi": None,
+        "empty-agent": {},
+        "mac-ios": {"runtime_constraint": "mac-mini-ios"},
+        "null-constraint": {"runtime_constraint": None},
+        "other-constraint": {"runtime_constraint": "windows"},
+    }.items():
+        request = dict(op="free_runtime_id")
+        if agent is not None:
+            request["agent"] = agent
+        yield f"free-runtime-id-{name}", request
+    yield "free-profile-default", dict(op="free_profile", model="synthetic/a")
+    yield "free-profile-mac-ios", dict(
+        op="free_profile", model="synthetic/a",
+        agent={"id": "agent-ios", "runtime_constraint": "mac-mini-ios", "tier": "core"})
+    yield "free-profile-null-agent", dict(op="free_profile", model="synthetic/a", agent=None)
+
+    # Shared 24h exhaustion TTL: only a readable, younger stamp stays active.
+    def ago(**delta):
+        return (NOW - timedelta(**delta)).isoformat()
+
+    yield "active-exhausted-mixed", dict(op="active_exhausted", now=NOW.isoformat(), state={
+        "exhausted_models": {
+            "synthetic/recent": ago(hours=1),
+            "synthetic/nearly-old": (NOW - timedelta(hours=24) + timedelta(seconds=1)).isoformat(),
+            "synthetic/expired": ago(hours=25),
+            "synthetic/future": (NOW + timedelta(hours=1)).isoformat(),
+            "synthetic/unreadable": "not-a-time",
+            "synthetic/null": None,
+            "synthetic/offset": (NOW - timedelta(hours=2)).astimezone(
+                timezone(timedelta(hours=9))).isoformat(),
+        }})
+    yield "active-exhausted-boundary-ttl", dict(op="active_exhausted", now=NOW.isoformat(), state={
+        "exhausted_models": {"synthetic/boundary": (NOW - timedelta(hours=24)).isoformat()}})
+    yield "active-exhausted-missing-state", dict(op="active_exhausted", now=NOW.isoformat(), state={})
+    yield "active-exhausted-null-state", dict(
+        op="active_exhausted", now=NOW.isoformat(), state={"exhausted_models": None})
+    yield "active-exhausted-empty-models", dict(
+        op="active_exhausted", now=NOW.isoformat(), state={"exhausted_models": {}})
+
+
+def requests():
+    yield from ranking_requests()
+    yield from planning_requests()
+
+
+def expected(functions, request):
+    op = request["op"]
+    if op in FIELDS:
+        return functions[op](request[FIELDS[op]])
+    if op == "winners":
+        return functions[op](request)
+    if op == "free_runtime_id":
+        return functions[op](request.get("agent"))
+    if op == "free_profile":
+        return functions[op](request["model"], request.get("agent"))
+    if op == "assignment":
+        return functions[op](request["slot"], request["ranking"], request.get("exclude", ()))
+    if op == "active_exhausted":
+        return functions[op](request["state"], functions["lane_health"].parse(request["now"]))
+    raise ValueError(f"unknown op {op}")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("source", type=Path, help="path to free_model_slot.py")
     args = parser.parse_args()
     functions = oracle(args.source)
     fixtures = Path(__file__).resolve().parent
-    fields = dict(zero_cost="meta", passing="row", ranking_key="row")
     for name, request in requests():
         input_json = json.dumps(request, indent=2, allow_nan=False) + "\n"
         (fixtures / f"{name}.input.json").write_text(input_json, encoding="utf-8", newline="\n")
         request = json.loads(input_json)
-        op = request["op"]
-        result = functions[op](request if op == "winners" else request[fields[op]])
+        result = expected(functions, request)
         (fixtures / f"{name}.expected.json").write_text(
             json.dumps(result, indent=2, allow_nan=False) + "\n", encoding="utf-8", newline="\n")
 
