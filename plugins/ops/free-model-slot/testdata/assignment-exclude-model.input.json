@@ -1,0 +1,162 @@
+{
+  "op": "assignment",
+  "slot": {
+    "agents": [
+      {
+        "id": "agent-0",
+        "name": "Agent 0",
+        "tier": "core",
+        "luna_fallback": {
+          "runtime_id": "synthetic-strong-runtime",
+          "model": "synthetic/strong",
+          "thinking_level": "medium",
+          "custom_args": [
+            "--no-session",
+            "-e",
+            "synthetic"
+          ]
+        }
+      },
+      {
+        "id": "agent-1",
+        "name": "Agent 1",
+        "tier": "core",
+        "luna_fallback": {
+          "runtime_id": "synthetic-strong-runtime",
+          "model": "synthetic/strong",
+          "thinking_level": "medium",
+          "custom_args": [
+            "--no-session",
+            "-e",
+            "synthetic"
+          ]
+        }
+      },
+      {
+        "id": "agent-2",
+        "name": "Agent 2",
+        "tier": "routine",
+        "luna_fallback": {
+          "runtime_id": "synthetic-strong-runtime",
+          "model": "synthetic/strong",
+          "thinking_level": "medium",
+          "custom_args": [
+            "--no-session",
+            "-e",
+            "synthetic"
+          ]
+        }
+      },
+      {
+        "id": "agent-3",
+        "name": "Agent 3",
+        "tier": "routine",
+        "luna_fallback": {
+          "runtime_id": "synthetic-strong-runtime",
+          "model": "synthetic/strong",
+          "thinking_level": "medium",
+          "custom_args": [
+            "--no-session",
+            "-e",
+            "synthetic"
+          ]
+        }
+      },
+      {
+        "id": "agent-4",
+        "name": "Agent 4",
+        "tier": "routine",
+        "luna_fallback": {
+          "runtime_id": "synthetic-strong-runtime",
+          "model": "synthetic/strong",
+          "thinking_level": "medium",
+          "custom_args": [
+            "--no-session",
+            "-e",
+            "synthetic"
+          ]
+        }
+      },
+      {
+        "id": "agent-5",
+        "name": "Agent 5",
+        "tier": "routine",
+        "luna_fallback": {
+          "runtime_id": "synthetic-strong-runtime",
+          "model": "synthetic/strong",
+          "thinking_level": "medium",
+          "custom_args": [
+            "--no-session",
+            "-e",
+            "synthetic"
+          ]
+        }
+      }
+    ]
+  },
+  "ranking": {
+    "created_at": "2026-11-17T14:00:00+00:00",
+    "models": [
+      {
+        "model": "synthetic/a",
+        "score": 99,
+        "gates": {
+          "free": true,
+          "available": true,
+          "not_deprecated": true,
+          "smoke": true,
+          "tools": true
+        },
+        "evals": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ]
+      },
+      {
+        "model": "synthetic/b",
+        "score": 98,
+        "gates": {
+          "free": true,
+          "available": true,
+          "not_deprecated": true,
+          "smoke": true,
+          "tools": true
+        },
+        "evals": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ]
+      },
+      {
+        "model": "synthetic/c",
+        "score": 97,
+        "gates": {
+          "free": true,
+          "available": true,
+          "not_deprecated": true,
+          "smoke": true,
+          "tools": true
+        },
+        "evals": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ]
+      }
+    ]
+  },
+  "exclude": [
+    "synthetic/a"
+  ]
+}

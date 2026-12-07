@@ -1,0 +1,382 @@
+{
+  "op": "assignment",
+  "slot": {
+    "agents": [
+      {
+        "id": "agent-0",
+        "name": "Agent 0",
+        "tier": "core",
+        "luna_fallback": {
+          "runtime_id": "synthetic-strong-runtime",
+          "model": "synthetic/strong",
+          "thinking_level": "medium",
+          "custom_args": [
+            "--no-session",
+            "-e",
+            "synthetic"
+          ]
+        }
+      },
+      {
+        "id": "agent-1",
+        "name": "Agent 1",
+        "tier": "core",
+        "luna_fallback": {
+          "runtime_id": "synthetic-strong-runtime",
+          "model": "synthetic/strong",
+          "thinking_level": "medium",
+          "custom_args": [
+            "--no-session",
+            "-e",
+            "synthetic"
+          ]
+        }
+      },
+      {
+        "id": "agent-2",
+        "name": "Agent 2",
+        "tier": "routine",
+        "luna_fallback": {
+          "runtime_id": "synthetic-strong-runtime",
+          "model": "synthetic/strong",
+          "thinking_level": "medium",
+          "custom_args": [
+            "--no-session",
+            "-e",
+            "synthetic"
+          ]
+        }
+      },
+      {
+        "id": "agent-3",
+        "name": "Agent 3",
+        "tier": "routine",
+        "luna_fallback": {
+          "runtime_id": "synthetic-strong-runtime",
+          "model": "synthetic/strong",
+          "thinking_level": "medium",
+          "custom_args": [
+            "--no-session",
+            "-e",
+            "synthetic"
+          ]
+        }
+      },
+      {
+        "id": "agent-4",
+        "name": "Agent 4",
+        "tier": "routine",
+        "luna_fallback": {
+          "runtime_id": "synthetic-strong-runtime",
+          "model": "synthetic/strong",
+          "thinking_level": "medium",
+          "custom_args": [
+            "--no-session",
+            "-e",
+            "synthetic"
+          ]
+        }
+      },
+      {
+        "id": "agent-5",
+        "name": "Agent 5",
+        "tier": "routine",
+        "luna_fallback": {
+          "runtime_id": "synthetic-strong-runtime",
+          "model": "synthetic/strong",
+          "thinking_level": "medium",
+          "custom_args": [
+            "--no-session",
+            "-e",
+            "synthetic"
+          ]
+        }
+      },
+      {
+        "id": "agent-6",
+        "name": "Agent 6",
+        "tier": "routine",
+        "luna_fallback": {
+          "runtime_id": "synthetic-strong-runtime",
+          "model": "synthetic/strong",
+          "thinking_level": "medium",
+          "custom_args": [
+            "--no-session",
+            "-e",
+            "synthetic"
+          ]
+        }
+      },
+      {
+        "id": "agent-7",
+        "name": "Agent 7",
+        "tier": "routine",
+        "luna_fallback": {
+          "runtime_id": "synthetic-strong-runtime",
+          "model": "synthetic/strong",
+          "thinking_level": "medium",
+          "custom_args": [
+            "--no-session",
+            "-e",
+            "synthetic"
+          ]
+        }
+      },
+      {
+        "id": "agent-8",
+        "name": "Agent 8",
+        "tier": "routine",
+        "luna_fallback": {
+          "runtime_id": "synthetic-strong-runtime",
+          "model": "synthetic/strong",
+          "thinking_level": "medium",
+          "custom_args": [
+            "--no-session",
+            "-e",
+            "synthetic"
+          ]
+        }
+      },
+      {
+        "id": "agent-9",
+        "name": "Agent 9",
+        "tier": "routine",
+        "luna_fallback": {
+          "runtime_id": "synthetic-strong-runtime",
+          "model": "synthetic/strong",
+          "thinking_level": "medium",
+          "custom_args": [
+            "--no-session",
+            "-e",
+            "synthetic"
+          ]
+        }
+      },
+      {
+        "id": "agent-10",
+        "name": "Agent 10",
+        "tier": "routine",
+        "luna_fallback": {
+          "runtime_id": "synthetic-strong-runtime",
+          "model": "synthetic/strong",
+          "thinking_level": "medium",
+          "custom_args": [
+            "--no-session",
+            "-e",
+            "synthetic"
+          ]
+        }
+      },
+      {
+        "id": "agent-11",
+        "name": "Agent 11",
+        "tier": "routine",
+        "luna_fallback": {
+          "runtime_id": "synthetic-strong-runtime",
+          "model": "synthetic/strong",
+          "thinking_level": "medium",
+          "custom_args": [
+            "--no-session",
+            "-e",
+            "synthetic"
+          ]
+        }
+      }
+    ]
+  },
+  "ranking": {
+    "created_at": "2026-11-17T14:00:00+00:00",
+    "models": [
+      {
+        "model": "synthetic/m00",
+        "score": 99,
+        "gates": {
+          "free": true,
+          "available": true,
+          "not_deprecated": true,
+          "smoke": true,
+          "tools": true
+        },
+        "evals": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ]
+      },
+      {
+        "model": "synthetic/m01",
+        "score": 98,
+        "gates": {
+          "free": true,
+          "available": true,
+          "not_deprecated": true,
+          "smoke": true,
+          "tools": true
+        },
+        "evals": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ]
+      },
+      {
+        "model": "synthetic/m02",
+        "score": 97,
+        "gates": {
+          "free": true,
+          "available": true,
+          "not_deprecated": true,
+          "smoke": true,
+          "tools": true
+        },
+        "evals": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ]
+      },
+      {
+        "model": "synthetic/m03",
+        "score": 96,
+        "gates": {
+          "free": true,
+          "available": true,
+          "not_deprecated": true,
+          "smoke": true,
+          "tools": true
+        },
+        "evals": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ]
+      },
+      {
+        "model": "synthetic/m04",
+        "score": 95,
+        "gates": {
+          "free": true,
+          "available": true,
+          "not_deprecated": true,
+          "smoke": true,
+          "tools": true
+        },
+        "evals": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ]
+      },
+      {
+        "model": "synthetic/m05",
+        "score": 94,
+        "gates": {
+          "free": true,
+          "available": true,
+          "not_deprecated": true,
+          "smoke": true,
+          "tools": true
+        },
+        "evals": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ]
+      },
+      {
+        "model": "synthetic/m06",
+        "score": 93,
+        "gates": {
+          "free": true,
+          "available": true,
+          "not_deprecated": true,
+          "smoke": true,
+          "tools": true
+        },
+        "evals": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ]
+      },
+      {
+        "model": "synthetic/m07",
+        "score": 92,
+        "gates": {
+          "free": true,
+          "available": true,
+          "not_deprecated": true,
+          "smoke": true,
+          "tools": true
+        },
+        "evals": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ]
+      },
+      {
+        "model": "synthetic/m08",
+        "score": 91,
+        "gates": {
+          "free": true,
+          "available": true,
+          "not_deprecated": true,
+          "smoke": true,
+          "tools": true
+        },
+        "evals": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ]
+      },
+      {
+        "model": "synthetic/m09",
+        "score": 90,
+        "gates": {
+          "free": true,
+          "available": true,
+          "not_deprecated": true,
+          "smoke": true,
+          "tools": true
+        },
+        "evals": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ]
+      }
+    ]
+  }
+}
