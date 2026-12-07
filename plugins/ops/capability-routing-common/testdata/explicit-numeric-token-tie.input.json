@@ -1,0 +1,9 @@
+{
+  "issue": {
+    "title": "dogfood",
+    "metadata": {
+      "required_capabilities": [5.684341886080802e-14]
+    }
+  },
+  "registry": {}
+}

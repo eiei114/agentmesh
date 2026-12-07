@@ -1,0 +1,4 @@
+{
+  "issue": {"title": "Sample task", "description": "Open the Desktop UI", "metadata": {"required_capabilities": {"browser_ui": true}, "task_kind": "review_fix"}},
+  "registry": {}
+}

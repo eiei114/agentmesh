@@ -1,0 +1,15 @@
+{
+  "issue": {
+    "title": "Sample screen recording",
+    "description": "Exercise a browser sample",
+    "metadata": {"mode": "pilot", "enabled": true, "pr_required": true}
+  },
+  "registry": {
+    "issue_capability_rules": [
+      null,
+      {"match_metadata_key": "mode", "match_values": ["Pilot"], "required_capabilities": "not_applicable"},
+      {"match_metadata_key": "mode", "match_values": ["pilot"], "required_capabilities": ["text_only_control", "browser_ui"]},
+      {"match_metadata_key": "enabled", "match_values": [true], "required_capabilities": "external_research"}
+    ]
+  }
+}

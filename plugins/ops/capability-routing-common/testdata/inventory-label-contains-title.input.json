@@ -1,0 +1,6 @@
+{
+  "issue": {"title": " Status Check "},
+  "registry": {"autopilot_inventory": [
+    {"match_title": "Sample STATUS CHECK: morning", "required_capabilities": "external_research"}
+  ]}
+}
