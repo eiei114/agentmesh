@@ -1,0 +1,14 @@
+{
+  "delivery": {
+    "ok": true,
+    "errors": [],
+    "merged": [],
+    "closed": [],
+    "needs_review": [],
+    "needs_thread_review": [],
+    "needs_no_action_review": [],
+    "dependencies": { "needs_review": [], "errors": [] },
+    "verified_today": { "reviewed": 0, "done": 0 }
+  },
+  "reservations": []
+}

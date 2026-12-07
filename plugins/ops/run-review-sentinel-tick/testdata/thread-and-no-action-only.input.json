@@ -1,0 +1,14 @@
+{
+  "delivery": {
+    "ok": true,
+    "errors": [],
+    "merged": [{ "pr": "SYN-PR6" }],
+    "closed": [{ "pr": "SYN-PR7" }],
+    "needs_review": [],
+    "needs_thread_review": [{ "issue": "SYN-T2" }, { "issue": "SYN-T3" }],
+    "needs_no_action_review": [{ "issue": "SYN-N2" }],
+    "dependencies": [],
+    "verified_today": { "reviewed": 3, "done": 1 }
+  },
+  "reservations": []
+}
