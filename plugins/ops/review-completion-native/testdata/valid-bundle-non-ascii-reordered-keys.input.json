@@ -1,0 +1,42 @@
+{
+  "seal": "5bac252672396eae10671a1ce7a7d790bc5bc0f74c30dc64a2c7dd9667cc4a69",
+  "bundle": {
+    "schema_version": 1,
+    "payload": {
+      "zulu": {
+        "雪": [
+          "😀",
+          "café"
+        ]
+      },
+      "alpha": null,
+      "receipt": {
+        "schema_version": 1,
+        "source_issue_id": "SYN-ISSUE-A",
+        "producer_issue_id": "SYN-ISSUE-B",
+        "project_id": "SYN-PROJECT",
+        "producer_run_id": "SYN-RUN",
+        "pr_url": "https://github.com/synthetic-owner/synthetic-repo/pull/7",
+        "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "verification_origin": "runner",
+        "evidence_ref": "synthetic:fixture",
+        "commands": [
+          {
+            "argv": [
+              "synthetic-check",
+              "--offline"
+            ],
+            "exit_code": 0,
+            "timed_out": false,
+            "output_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          }
+        ],
+        "synthetic_note_雪": "保存された証跡 😀",
+        "ascii_note": "plain",
+        "accented_note": "café",
+        "journal_sha256": "79a9ac01f9e818758c17c17720fafeeb672e7431ebc635594b302251c2ec09ce"
+      }
+    },
+    "payload_sha256": "5bac252672396eae10671a1ce7a7d790bc5bc0f74c30dc64a2c7dd9667cc4a69"
+  }
+}

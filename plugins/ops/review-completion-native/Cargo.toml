@@ -1,0 +1,19 @@
+[package]
+name = "agentmesh-ops-review-completion-native"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+rust-version.workspace = true
+description = "Offline completion bundle integrity checks (unstable)"
+
+[lints]
+workspace = true
+
+[dependencies]
+agentmesh-ops-kit = { path = "../kit" }
+# float_roundtrip keeps a parsed float bit-identical to Python's float, so the
+# canonical digest does not depend on a fast-path parse that is 1 ULP off.
+serde_json = { workspace = true, features = ["float_roundtrip"] }
+sha2.workspace = true
+hex.workspace = true

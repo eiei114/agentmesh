@@ -1,0 +1,32 @@
+{
+  "seal": "ee221601eb26acbf9c7d638779618d8aa00771ab731bc27a65343cf3fd663089",
+  "bundle": {
+    "schema_version": 1,
+    "payload": {
+      "receipt": {
+        "schema_version": 1,
+        "source_issue_id": "SYN-ISSUE-A",
+        "producer_issue_id": "SYN-ISSUE-B",
+        "project_id": "SYN-PROJECT",
+        "producer_run_id": "SYN-RUN",
+        "pr_url": "https://github.com/synthetic-owner/synthetic-repo/pull/7",
+        "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "verification_origin": "runner",
+        "evidence_ref": "quote\" backslash\\ tab\t line\n bell\u0007 del sep  雪",
+        "commands": [
+          {
+            "argv": [
+              "synthetic-check",
+              "--offline"
+            ],
+            "exit_code": 0,
+            "timed_out": false,
+            "output_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          }
+        ],
+        "journal_sha256": "4f97f2b0fcd8b3bc428a7a10857f9c51afeecc7ee8fdaaabdcd0acb451ba6af1"
+      }
+    },
+    "payload_sha256": "ee221601eb26acbf9c7d638779618d8aa00771ab731bc27a65343cf3fd663089"
+  }
+}
