@@ -1,0 +1,1 @@
+{"latest_run": {"id": "r-1", "result": {"output": " \n\n\t", "stderr": "\r\n"}, "status": "completed"}, "output_excerpt": "", "root_cause": "latest runはcompleted扱いだが、完了成果物もstatus遷移もない。runnerのstatus reconciliation漏れ。"}
