@@ -760,6 +760,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-run-backlog-promoter-tick"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+]
+
+[[package]]
 name = "agentmesh-ops-run-controller-recipe"
 version = "0.1.0"
 dependencies = [

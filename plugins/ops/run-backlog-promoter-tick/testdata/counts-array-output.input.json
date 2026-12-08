@@ -1,0 +1,40 @@
+{
+  "drain_active": false,
+  "steps": {
+    "metadata_compact": {
+      "exit": 0,
+      "stdout": "{\"scanned\": 12, \"compacted\": [\"a\", \"b\"], \"errors\": []}",
+      "stderr": ""
+    },
+    "contract_normalize": {
+      "exit": 0,
+      "stdout": "{\"scanned\": 12, \"normalized\": 3, \"errors\": null}",
+      "stderr": ""
+    },
+    "review_reconcile": {
+      "exit": 0,
+      "stdout": "{\"scanned\": 4, \"actions\": [], \"errors\": []}",
+      "stderr": ""
+    },
+    "review_coverage": {
+      "exit": 0,
+      "stdout": "[1, 2, 3]",
+      "stderr": ""
+    },
+    "sdk_codemod": {
+      "exit": 0,
+      "stdout": "{\"candidates\": 3, \"done\": [1, 2], \"errors\": []}",
+      "stderr": ""
+    },
+    "supply_topup": {
+      "exit": 0,
+      "stdout": "{\"decision\": \"top_up\", \"ready_ai\": 5, \"created\": [7, 8], \"errors\": null}",
+      "stderr": ""
+    },
+    "selector": {
+      "exit": 0,
+      "stdout": "{\"decision\": \"stop\", \"reason\": \"nothing_to_promote\"}",
+      "stderr": ""
+    }
+  }
+}

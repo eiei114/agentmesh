@@ -1,0 +1,53 @@
+{
+  "health": "fast_exit",
+  "ok": true,
+  "promoted": 0,
+  "steps": {
+    "contract_normalize": {
+      "errors": null,
+      "exit": 0,
+      "normalized": 3,
+      "scanned": 12
+    },
+    "metadata_compact": {
+      "compacted": 2,
+      "errors": 0,
+      "exit": 0,
+      "scanned": 12
+    },
+    "review_coverage": {
+      "errors": null,
+      "exit": 0,
+      "gaps": 2,
+      "streak": 0
+    },
+    "review_reconcile": {
+      "actions": 0,
+      "errors": 0,
+      "exit": 0,
+      "scanned": 4
+    },
+    "sdk_codemod": {
+      "candidates": -1,
+      "done": 1.5,
+      "errors": false,
+      "exit": 0
+    },
+    "selector": {
+      "decision": "stop",
+      "min_startable_todo_target": null,
+      "promotion_candidate_count": 0,
+      "reason": "nothing_to_promote",
+      "skipped_summary": null,
+      "special_only": false,
+      "startable_todo_total": null
+    },
+    "supply_topup": {
+      "created": 2,
+      "decision": "top_up",
+      "errors": null,
+      "exit": 0,
+      "ready_ai": 5
+    }
+  }
+}
