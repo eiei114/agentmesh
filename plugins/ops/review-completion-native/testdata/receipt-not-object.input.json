@@ -1,0 +1,10 @@
+{
+  "seal": "14f10deeb648d71fea9f5188141a31f831b818cf9c2550afb43351e038d02379",
+  "bundle": {
+    "schema_version": 1,
+    "payload": {
+      "receipt": "synthetic-receipt"
+    },
+    "payload_sha256": "14f10deeb648d71fea9f5188141a31f831b818cf9c2550afb43351e038d02379"
+  }
+}

@@ -697,6 +697,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-review-completion-native"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "hex",
+ "serde_json",
+ "sha2",
+]
+
+[[package]]
 name = "agentmesh-ops-review-drain-common"
 version = "0.1.0"
 dependencies = [
