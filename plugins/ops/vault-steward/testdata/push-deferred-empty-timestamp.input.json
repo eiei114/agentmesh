@@ -1,0 +1,8 @@
+{
+  "op": "push_deferred_reason",
+  "state": {
+    "last_push_iso": ""
+  },
+  "guard_hours": 6,
+  "now": "2026-07-15T02:30:00+00:00"
+}

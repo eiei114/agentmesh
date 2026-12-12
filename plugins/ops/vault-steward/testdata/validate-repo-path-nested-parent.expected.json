@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "unsafe vault path: 4_Project/../note.md"
+  }
+}
