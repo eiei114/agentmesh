@@ -1,0 +1,9 @@
+{
+  "current": {
+    "work_owner": "ai"
+  },
+  "op": "fit_evidence_to_byte_budget",
+  "updates": {
+    "delivery_repair_count": 1
+  }
+}
