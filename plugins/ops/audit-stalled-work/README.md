@@ -36,10 +36,11 @@ Projection rules that follow Python:
   Python truthiness of `assignee_id` and of the stripped `error` text.
 
 Known bounds: `str()` of a decoded value covers strings, integers, floats,
-booleans and `null`. A list or object in `output`, `stderr`, `error`,
+booleans and `null`. A non-empty list or object in `output`, `stderr`, `error`,
 `started_at` or `created_at` is reported as `invalid_request` with
 `unsupported text value` instead of reproducing Python's container `repr()`,
-whose key order the port does not fix. Values in other run fields are ignored,
+whose key order the port does not fix; an empty list or object is falsy and
+becomes an empty string, as in Python. Values in other run fields are ignored,
 and `status` is not read. `limit` must be an integer of at least 1.
 
 `testdata/README.md` holds the fixture generation command and the covered

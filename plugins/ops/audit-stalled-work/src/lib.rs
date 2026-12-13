@@ -30,10 +30,11 @@
 //! so a caller can compare findings field by field without rebuilding the run.
 //!
 //! Known bounds: `str()` of a decoded value covers strings, integers, floats,
-//! booleans and null. A list or object in `output`, `stderr`, `error`,
-//! `started_at` or `created_at` is rejected as `invalid_request` with
+//! booleans and null. A non-empty list or object in `output`, `stderr`,
+//! `error`, `started_at` or `created_at` is rejected as `invalid_request` with
 //! [`UNSUPPORTED_TEXT_MESSAGE`] rather than reproducing Python's container
-//! `repr()`, whose key order the crate does not fix. Container values in other
+//! `repr()`, whose key order the crate does not fix; an empty list or object is
+//! falsy and becomes an empty string, as in Python. Container values in other
 //! run fields are ignored, and `status` is not read: no selection, status
 //! change, comment or reroute is made here.
 
