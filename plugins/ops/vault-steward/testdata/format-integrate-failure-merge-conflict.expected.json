@@ -1,0 +1,1 @@
+"rebase conflict: merge both sides in [notes/a.md, notes/b.md], then git add, git rebase --continue, and re-run vault-split-commit.py --apply --push. Detail: merge failed"
