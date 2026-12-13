@@ -1,0 +1,12 @@
+{
+  "controller": "work-queue",
+  "task": "Synthetic-Work-Queue",
+  "ticks": 1,
+  "limit": 30,
+  "by_health": {
+    "ok": 1
+  },
+  "last_tick": "2026-12-12T10:00+09:00",
+  "verdict": "missing",
+  "consecutive_failures": 0
+}

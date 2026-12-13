@@ -1,0 +1,61 @@
+{
+  "spec": {
+    "key": "work-queue",
+    "task": "Synthetic-Work-Queue",
+    "interval": 10,
+    "limit": 30,
+    "hours": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ]
+  },
+  "rows": [
+    {
+      "ok": true,
+      "finished_at": "2026-12-12T09:30:00+09:00"
+    },
+    {
+      "ok": false,
+      "finished_at": "2026-12-12T09:40:00+09:00",
+      "reason": "first synthetic failure"
+    },
+    {
+      "ok": false,
+      "finished_at": "2026-12-12T09:50:00+09:00",
+      "health": "timeout"
+    },
+    {
+      "ok": false,
+      "finished_at": "2026-12-12T10:00:00+09:00",
+      "reason": "synthetic failure detail synthetic failure detail synthetic failure detail synthetic failure detail synthetic failure detail synthetic failure detail synthetic failure detail synthetic failure detail synthetic failure detail synthetic failure detail synthetic failure detail synthetic failure detail "
+    }
+  ],
+  "task": {
+    "state": "Running",
+    "last_run": "2026-12-12T10:05:00+09:00",
+    "last_result": 267009,
+    "next_run": "2026-12-12T11:00:00+09:00"
+  },
+  "now": "2026-12-12T10:15:00+09:00"
+}
