@@ -30,9 +30,9 @@ field is that function's argument.
 | `review_only` | `issue` | Whether the source grants inspection but never publication |
 | `review_publication_reason` | `issue`, `head` | The hold as an independent review sees it |
 | `delivery_guard_reason` | `issue`, `prs`, `closing_only`, `published_receipt_guard` | Why delivery must not merge, or `null` |
-| `metadata_eviction_plan` | `issue_metadata`, `updates`, `budget` | Allowlisted keys to evict so `updates` fit the metadata budget, or a failed `metadata_eviction_insufficient` |
-| `fit_evidence_to_byte_budget` | `current`, `updates`, `evidence`, `budget` | `updates` with `delivery_review_evidence` trimmed to fit, or a failed `review_metadata_byte_capacity_insufficient` |
-| `shrink_review_evidence` | `updates`, `exc`, `written` | Whether halving `delivery_review_evidence` is possible on a native 8KB rejection |
+| `metadata_eviction_plan` | `issue_metadata` (map), `updates` (map) | `{"evict": [...], "keep": [...]}`: the allowlisted advisory keys to drop, in Python's order and only up to the 50-key shortfall; or a failed `metadata_eviction_insufficient` |
+| `fit_evidence_to_byte_budget` | `current` (map), `updates` (map), `byte_budget` (default 7936) | `updates` with only `delivery_review_evidence` trimmed to fit, or a failed `review_metadata_byte_capacity_insufficient` |
+| `shrink_review_evidence` | `updates` (map), `written` (keys), `exc` | `{"shrunk", "updates", "rewrite_evidence"}`: one halving step after a native 8KB rejection; `shrunk` is `false` below the 240-character floor or for any other error |
 
 `delivery_guard_reason` takes the published-source receipt answers as an input
 flag instead of importing that crate: `published_receipt_guard.all_merged` is
@@ -54,6 +54,11 @@ deliberately fail-closed and unreachable from the fixtures: a non-object check
 row is read as an empty row (`checks_unknown`), and `repo_and_number` accepts
 only ASCII decimal digits, where Python's `isdigit()` also accepts other Unicode
 digits.
+
+The three metadata planners return a plan and never write: the caller deletes
+the evicted keys, sets the fitted or halved evidence and re-reads native
+metadata, exactly as Python's `apply_metadata_with_eviction()` (still out of
+scope) does around them.
 
 Parity fixtures are generated from the Python implementation; see
 `testdata/README.md`.

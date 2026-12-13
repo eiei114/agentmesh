@@ -235,6 +235,93 @@ case("guard-closing-only-review-only", "delivery_guard_reason",
      issue={"metadata": {"delivery_review_only": True}}, prs=MERGED_PR, closing_only=True,
      published_receipt_guard={"all_merged": True, "guard_reason": None})
 
+# --- metadata byte-budget planners: test-review-metadata-writeback.py and
+# test-review-queue-dedupe.py. The write the Python tests observe is replaced by
+# the plan the crate returns; `apply_metadata_with_eviction` itself is not called.
+FINDING = "Existing independently recorded current-HEAD findings; no new approval."
+BASE_KEYS = {"work_owner": "ai", "pr_url": PR_URL, "pr_head_sha": HEAD}
+
+
+def unknown_keys(count):
+    return {f"unknown_{i}": f"keep-{i}" for i in range(count)}
+
+
+# test_advisory_context_yields_to_authoritative_verdict_at_the_key_limit: 48
+# provenance keys, the two verdict keys still absent. They fit, nothing is evicted.
+case("evict-verdict-keys-fit-at-48", "metadata_eviction_plan",
+     issue_metadata={f"existing_{i}": "keep" for i in range(48)},
+     updates={"delivery_review_heads": {HEAD: "approved"}, "delivery_review_evidence": FINDING})
+# QMD shape: 50 keys with one advisory key; the repair count needs one slot.
+case("evict-one-advisory-for-repair-count", "metadata_eviction_plan",
+     issue_metadata={**BASE_KEYS, "feedback_last_summary": "advisory", **unknown_keys(46)},
+     updates={"delivery_repair_count": 1})
+# test_no_allowlisted_room_fails_before_any_write.
+case("evict-no-allowlisted-room-fails-closed", "metadata_eviction_plan",
+     issue_metadata={**BASE_KEYS, **unknown_keys(44), **{f"extra_{i}": "keep" for i in range(3)}},
+     updates={"delivery_review_evidence": FINDING})
+# Eviction follows the allowlist order and only up to the exact shortfall.
+case("evict-allowlist-order-and-exact-shortfall", "metadata_eviction_plan",
+     issue_metadata={"delivery_review_contexts": "x", "promoted_by": "x",
+                     "review_slot_reserved_at": "x", "feedback_last_summary": "x",
+                     **unknown_keys(46)},
+     updates={"new_a": 1, "new_b": 2, "new_c": 3})
+# A key the update itself writes is never a victim.
+case("evict-skips-key-in-updates", "metadata_eviction_plan",
+     issue_metadata={"promoted_by": "x", "promotion_reason": "x", **unknown_keys(48)},
+     updates={"promoted_by": "new", "new_a": 1})
+case("evict-existing-update-key-needs-no-room", "metadata_eviction_plan",
+     issue_metadata=unknown_keys(50), updates={"unknown_3": "changed"})
+
+# test_small_evidence_is_written_unchanged.
+case("fit-small-evidence-unchanged", "fit_evidence_to_byte_budget",
+     current={"work_owner": "ai"},
+     updates={"delivery_review_heads": {HEAD: "approved"}, "delivery_review_evidence": FINDING * 3})
+# test_large_map_trims_only_evidence_to_fit_native_8kb (multibyte text).
+case("fit-large-map-trims-only-evidence", "fit_evidence_to_byte_budget",
+     current={"next_owner_action": "既存の長い注記" * 300},
+     updates={"delivery_review_heads": {HEAD: "approved"}, "delivery_review_evidence": "証拠" * 3000})
+# test_no_room_for_meaningful_evidence_fails_closed.
+case("fit-no-room-fails-closed", "fit_evidence_to_byte_budget",
+     current={"next_owner_action": "x" * 7900}, updates={"delivery_review_evidence": "y" * 1000})
+case("fit-ascii-trim-to-explicit-budget", "fit_evidence_to_byte_budget",
+     current={"work_owner": "ai"}, updates={"delivery_review_evidence": "finding " * 500},
+     byte_budget=1500)
+case("fit-update-overrides-current-key", "fit_evidence_to_byte_budget",
+     current={"delivery_review_heads": "z" * 600},
+     updates={"delivery_review_heads": {HEAD: "approved"}, "delivery_review_evidence": "e" * 400},
+     byte_budget=500)
+case("fit-no-evidence-key", "fit_evidence_to_byte_budget",
+     current={"work_owner": "ai"}, updates={"delivery_repair_count": 1})
+case("fit-non-string-evidence", "fit_evidence_to_byte_budget",
+     current={"work_owner": "ai"}, updates={"delivery_review_evidence": ["not", "text"]})
+
+# test_native_8kb_rejection_halves_evidence_and_keeps_the_verdict.
+NATIVE_8KB = "Invalid request: metadata exceeds the 8KB size limit"
+VERDICT = {HEAD: "changes_requested"}
+case("shrink-halves-and-keeps-verdict", "shrink_review_evidence",
+     updates={"delivery_review_evidence": "finding " * 500, "delivery_review_heads": VERDICT},
+     written=[], exc=NATIVE_8KB)
+case("shrink-halves-and-asks-rewrite", "shrink_review_evidence",
+     updates={"delivery_review_evidence": "finding " * 500, "delivery_review_heads": VERDICT},
+     written=["delivery_review_evidence"], exc=NATIVE_8KB)
+case("shrink-halves-multibyte-by-characters", "shrink_review_evidence",
+     updates={"delivery_review_evidence": "証拠" * 301}, written=[], exc=NATIVE_8KB)
+# test_native_8kb_rejection_with_no_room_left_still_fails: 1000 -> 500 -> 250 ->
+# 125, and 125 is under the 240-character floor.
+case("shrink-at-floor-halves", "shrink_review_evidence",
+     updates={"delivery_review_evidence": "x" * 240}, written=[], exc=NATIVE_8KB)
+case("shrink-below-floor-fails-closed", "shrink_review_evidence",
+     updates={"delivery_review_evidence": "x" * 239}, written=[], exc=NATIVE_8KB)
+case("shrink-already-halved-fails-closed", "shrink_review_evidence",
+     updates={"delivery_review_evidence": "x" * 125}, written=[], exc=NATIVE_8KB)
+case("shrink-other-error-fails-closed", "shrink_review_evidence",
+     updates={"delivery_review_evidence": "x" * 1000}, written=[],
+     exc="Invalid request: metadata cannot exceed 50 keys")
+case("shrink-without-evidence-fails-closed", "shrink_review_evidence",
+     updates={"delivery_review_heads": VERDICT}, written=[], exc=NATIVE_8KB)
+case("shrink-non-string-evidence-fails-closed", "shrink_review_evidence",
+     updates={"delivery_review_evidence": 12345}, written=[], exc=NATIVE_8KB)
+
 
 class PublishedStub:
     """The two registry/ledger answers `published-source-reconciliation` gives.
@@ -265,6 +352,35 @@ def ordered(value):
     return value
 
 
+def call(module, op, fields):
+    """Call the Python helper; the three planners are wrapped into the plan shape.
+
+    The wrapping adds nothing the helper does not decide: `keep` is the existing
+    keys the Python plan does not evict, sorted as `serde_json` renders a map, and `rewrite_evidence` is whether Python's
+    `shrink_review_evidence` would have called `set_metadata` again.
+    """
+    if op == "metadata_eviction_plan":
+        metadata = fields["issue_metadata"]
+        evicted = module.metadata_eviction_plan({"metadata": metadata}, fields["updates"])
+        return {"evict": evicted, "keep": sorted(key for key in metadata if key not in evicted)}
+    if op == "fit_evidence_to_byte_budget":
+        if "byte_budget" in fields:
+            module.METADATA_BYTE_BUDGET = fields["byte_budget"]
+        try:
+            return module.fit_evidence_to_byte_budget(fields["current"], fields["updates"])
+        finally:
+            module.METADATA_BYTE_BUDGET = 8192 - 256
+    if op == "shrink_review_evidence":
+        updates = dict(fields["updates"])
+        writes = []
+        module.set_metadata = lambda *args: writes.append(args)
+        shrunk = module.shrink_review_evidence(
+            "cli", "issue", updates, fields["written"], fields["exc"]
+        )
+        return {"shrunk": shrunk, "updates": updates, "rewrite_evidence": bool(writes)}
+    return getattr(module, op)(**fields)
+
+
 def main():
     scripts = Path(sys.argv[1]).resolve()
     sys.path.insert(0, str(scripts))
@@ -288,7 +404,7 @@ def main():
             newline="\n",
         )
         try:
-            result = getattr(module, op)(**fields)
+            result = ordered(call(module, op, fields))
         except ValueError as error:
             result = {"error": {"kind": "failed", "message": str(error)}}
         (out / f"{name}.expected.json").write_text(
