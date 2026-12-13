@@ -1,0 +1,17 @@
+{
+  "issue": {
+    "assignee_id": "agent-a",
+    "id": "i-1",
+    "identifier": "DOT-1",
+    "status": "todo",
+    "title": "t"
+  },
+  "reason": "in_progress_latest_run_failed",
+  "runs": [
+    {
+      "error": "  boom: provider 500  ",
+      "id": "r-1",
+      "status": "failed"
+    }
+  ]
+}
