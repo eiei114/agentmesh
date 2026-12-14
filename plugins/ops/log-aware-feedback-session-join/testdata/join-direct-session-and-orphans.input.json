@@ -1,0 +1,43 @@
+{
+  "op": "join_sessions_with_feedback",
+  "session_records": [
+    {
+      "session_id": "20260802T010000-ab12cd",
+      "session_file": "sessions/20260802T010000-ab12cd.jsonl",
+      "total_tokens": 2500,
+      "estimated_cost_usd": 0.02,
+      "known_cost_usd": 0.02,
+      "unknown_cost_record_count": 0,
+      "cost_status": "known",
+      "issue_key": null,
+      "warnings": []
+    },
+    {
+      "session_id": "20260802T020000-cd34ef",
+      "session_file": "sessions/20260802T020000-cd34ef.jsonl",
+      "total_tokens": 0,
+      "estimated_cost_usd": null,
+      "unknown_cost_record_count": 1,
+      "cost_status": "unknown",
+      "issue_key": null,
+      "warnings": [
+        "missing_usage"
+      ],
+      "missing_usage": true
+    }
+  ],
+  "events": [
+    {
+      "controller": "review-feedback-harvester",
+      "issue_key": "DOT-100",
+      "pr_url": "https://github.com/example/repo/pull/1",
+      "same_scope_key": "review-feedback-harvester:https://github.com/example/repo/pull/1",
+      "routed_agent": "Example Composer Builder",
+      "result_type": "clean_handoff",
+      "session_file": "sessions/20260802T010000-ab12cd.jsonl",
+      "total_tokens": 2400,
+      "estimated_cost_usd": 0.02
+    }
+  ],
+  "top_n": 5
+}

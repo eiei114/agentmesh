@@ -1,0 +1,11 @@
+{
+  "frontmatter": {
+    "source_prd": "Docs/a: b.md",
+    "note": "x:y:z"
+  },
+  "lines": [
+    "source_prd: \"Docs/a: b.md\"",
+    "note: x:y:z"
+  ],
+  "body": "body\n"
+}

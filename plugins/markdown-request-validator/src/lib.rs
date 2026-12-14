@@ -7,12 +7,16 @@ pub mod adapter_compact_helpers;
 pub mod adapter_error_contract;
 pub mod adapter_selection_preflight;
 pub mod markdown_adapter_replay_fixture;
+pub mod request_acceptance_evidence_coverage;
 pub mod request_canonical_summary_manifest;
 pub mod request_dry_run_summary;
 pub mod request_fingerprint_manifest;
 pub mod request_markdown_normalizer;
 pub mod request_markdown_renderer;
 pub mod request_materialization_audit;
+pub mod request_materialization_receipt;
+pub mod request_rematerialization_decision;
+pub mod request_revision_delta;
 
 use agentmesh_request_evidence::{adapter_evidence_digest, RequestEvidenceFields};
 use serde::Deserialize;

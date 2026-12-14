@@ -1,0 +1,10 @@
+{
+  "classification_matches": [
+    "timeout",
+    "retry",
+    "bound the"
+  ],
+  "immediate_candidate": false,
+  "immediate_risk_matches": [],
+  "normalized_guardrail_key": "G9-bounded-work"
+}

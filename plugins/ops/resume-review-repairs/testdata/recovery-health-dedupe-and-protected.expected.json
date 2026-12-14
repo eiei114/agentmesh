@@ -1,0 +1,15 @@
+{
+  "findings": [
+    {
+      "code": "repair_queue_supply_starved",
+      "count": 1,
+      "detail": [
+        "SYN-3"
+      ],
+      "next_action": "既存修復の継続・引き渡し証拠とreview待ちを確認する。daemon再起動やDone水増しでは解消しない。",
+      "severity": "warning"
+    }
+  ],
+  "pending_unknown": 0,
+  "source_count": 1
+}

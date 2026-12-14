@@ -1,0 +1,41 @@
+{
+  "joined_count": 1,
+  "joined_session_count": 1,
+  "join_method_counts": {
+    "session_file": 1
+  },
+  "joined_records": [
+    {
+      "join_method": "session_file",
+      "controller": "review-feedback-harvester",
+      "issue_keys": [
+        "DOT-102"
+      ],
+      "session_file": "Sessions\\20260802T010000-AB12CD.jsonl",
+      "session_id": "20260802T010000-ab12cd",
+      "event_total_tokens": 2400,
+      "local_total_tokens": 2500,
+      "local_estimated_cost_usd": 0.02
+    }
+  ],
+  "top_token_events": [
+    {
+      "join_method": "session_file",
+      "controller": "review-feedback-harvester",
+      "issue_keys": [
+        "DOT-102"
+      ],
+      "session_file": "Sessions\\20260802T010000-AB12CD.jsonl",
+      "session_id": "20260802T010000-ab12cd",
+      "event_total_tokens": 2400,
+      "local_total_tokens": 2500,
+      "local_estimated_cost_usd": 0.02
+    }
+  ],
+  "orphan_sessions": [],
+  "orphan_session_count": 0,
+  "matched_session_paths": [
+    "sessions/20260802t010000-ab12cd.jsonl"
+  ],
+  "missing_session_warnings": []
+}

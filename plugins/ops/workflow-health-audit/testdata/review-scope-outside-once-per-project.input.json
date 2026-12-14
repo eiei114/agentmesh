@@ -1,0 +1,29 @@
+{
+  "op": "review_scope_findings",
+  "managed_ids": [
+    "proj-managed"
+  ],
+  "issues": [
+    {
+      "identifier": "SYN-10",
+      "status": "in_review",
+      "project_id": "proj-foreign-a"
+    },
+    {
+      "identifier": "SYN-11",
+      "status": "in_review",
+      "project_id": "proj-foreign-a"
+    },
+    {
+      "identifier": "SYN-12",
+      "status": "done",
+      "project_id": "proj-foreign-b"
+    },
+    {
+      "identifier": "SYN-13",
+      "status": "in_review",
+      "project_id": "proj-managed"
+    }
+  ],
+  "ci": {}
+}

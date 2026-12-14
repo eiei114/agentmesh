@@ -1,0 +1,12 @@
+{
+  "op": "extract_session_usage",
+  "session_file": "20260811T110000-cc99dd.jsonl",
+  "size_bytes": 420,
+  "lines": [
+    "{\"type\":\"message\",\"message\":{\"role\":\"assistant\",\"content\":\"Tool Loop detected, retrying\"}}",
+    "{\"type\":\"message\",\"message\":{\"role\":\"assistant\",\"content\":\"no progress after three turns\"}}",
+    "{\"type\":\"message\",\"message\":{\"role\":\"assistant\",\"content\":\"tool-loop guard tripped\"}}",
+    "{\"type\":\"message\",\"message\":{\"role\":\"assistant\",\"content\":\"worker is STUCK\"}}",
+    "{\"type\":\"message\",\"message\":{\"role\":\"assistant\",\"content\":\"still stuck\"}}"
+  ]
+}

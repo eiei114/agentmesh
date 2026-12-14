@@ -1,0 +1,5 @@
+{
+  "op": "same_pr_url",
+  "a": "https://github.com/x/y.git/pull/7",
+  "b": "https://github.com/x/y/pull/7"
+}

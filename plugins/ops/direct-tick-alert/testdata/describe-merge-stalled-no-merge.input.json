@@ -1,0 +1,9 @@
+{
+  "operation": "describe_gap",
+  "gap": {
+    "kind": "merge_stalled",
+    "last_merge": null,
+    "open": 3,
+    "repo": "o/r"
+  }
+}

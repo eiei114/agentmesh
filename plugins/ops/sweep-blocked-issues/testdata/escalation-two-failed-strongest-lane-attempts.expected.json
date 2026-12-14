@@ -1,0 +1,9 @@
+{
+  "failures": [
+    0,
+    0,
+    2
+  ],
+  "hold": "strongest_lane_failed_twice",
+  "tier": 2
+}

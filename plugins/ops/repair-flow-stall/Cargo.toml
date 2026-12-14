@@ -1,0 +1,17 @@
+[package]
+name = "agentmesh-ops-repair-flow-stall"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+rust-version.workspace = true
+description = "Read-only flow-stall detection and stall-repair eligibility"
+
+[lints]
+workspace = true
+
+[dependencies]
+agentmesh-ops-autopilot-common = { path = "../autopilot-common" }
+agentmesh-ops-kit = { path = "../kit" }
+serde.workspace = true
+serde_json.workspace = true

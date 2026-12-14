@@ -1,0 +1,18 @@
+{
+  "op": "analyze_daemon_health",
+  "lines": [
+    "2026-07-05T10:00:00Z heartbeat ok",
+    "2026-07-05T10:01:00Z reconnect attempt 1",
+    "2026-07-05T10:02:00Z reconnect attempt 2",
+    "2026-07-05T10:03:00Z warning stale connection",
+    "2026-07-05T10:04:00Z error daemon socket closed"
+  ],
+  "log_bytes_scanned": 209,
+  "daemon_status": "stopped",
+  "runtime_online": [
+    {
+      "id": "rt-1",
+      "status": "online"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "op": "known_cost_usd",
+  "row": {
+    "total_tokens": 900,
+    "metering_status": "priced"
+  }
+}

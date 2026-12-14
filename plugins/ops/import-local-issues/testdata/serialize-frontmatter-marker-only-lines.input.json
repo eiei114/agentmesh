@@ -1,0 +1,10 @@
+{
+  "op": "serialize_frontmatter",
+  "lines": [
+    "multica_issue: DOT-1",
+    "multica_issue_id: issue-1"
+  ],
+  "markers": {
+    "import_status": "blocked_local_dependency"
+  }
+}

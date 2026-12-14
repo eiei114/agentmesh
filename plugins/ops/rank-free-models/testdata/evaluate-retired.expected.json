@@ -1,0 +1,27 @@
+{
+  "model": "opencode/example-alpha",
+  "metadata": {
+    "id": "example-alpha",
+    "family": "example",
+    "release_date": "2026-11-01",
+    "tool_call": true,
+    "cost": {
+      "input": 0,
+      "output": 0
+    },
+    "limit": {
+      "context": 200000,
+      "output": 32000
+    },
+    "status": "retired"
+  },
+  "gates": {
+    "free": true,
+    "available": true,
+    "not_deprecated": false,
+    "tool_metadata": true,
+    "not_exhausted": true
+  },
+  "ranking_method": "external-benchmarks-v2",
+  "availability_evidence": "catalog+opencode-models; inference not probed"
+}

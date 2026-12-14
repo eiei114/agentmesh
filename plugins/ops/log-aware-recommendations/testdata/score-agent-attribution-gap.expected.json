@@ -1,0 +1,1 @@
+[{"controller": "agent-task-attribution", "kind": "agent_attribution_gap", "evidence": "matched_token_rate=0.85 unmatched_tokens=15000", "suggested_action": "Repair task result.session_id coverage before using agent cost to change routing."}]

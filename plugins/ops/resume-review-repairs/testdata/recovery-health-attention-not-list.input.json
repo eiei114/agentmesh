@@ -1,0 +1,12 @@
+{
+  "op": "recovery_health",
+  "issues": [],
+  "journal": {
+    "entries": [
+      {
+        "stem": "latest",
+        "text": "{\"attention_required\":{\"source\":\"SYN-1\"}}"
+      }
+    ]
+  }
+}

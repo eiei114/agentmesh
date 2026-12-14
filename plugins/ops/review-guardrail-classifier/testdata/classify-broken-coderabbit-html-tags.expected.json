@@ -1,0 +1,11 @@
+{
+  "classification_matches": [
+    "registercommand",
+    "extension api",
+    "pi extension",
+    "does the pi"
+  ],
+  "immediate_candidate": false,
+  "immediate_risk_matches": [],
+  "normalized_guardrail_key": "G11-docs-implementation-contract"
+}

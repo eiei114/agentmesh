@@ -1,0 +1,18 @@
+[package]
+name = "agentmesh-ops-import-local-issues"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+rust-version.workspace = true
+description = "Local-issue frontmatter parsing, validation and metadata projection"
+
+[lints]
+workspace = true
+
+[dependencies]
+agentmesh-ops-kit = { path = "../kit" }
+serde_json.workspace = true
+
+[dev-dependencies]
+sha2.workspace = true

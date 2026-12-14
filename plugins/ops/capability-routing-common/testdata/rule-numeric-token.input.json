@@ -1,0 +1,8 @@
+{
+  "issue": {"metadata": {"score": 1e-7}},
+  "registry": {
+    "issue_capability_rules": [
+      {"match_metadata_key": "score", "match_values": ["1e-07"], "required_capabilities": "external_research"}
+    ]
+  }
+}

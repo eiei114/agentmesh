@@ -1,0 +1,47 @@
+{
+  "session_count": 4,
+  "matched_session_count": 0,
+  "matched_session_rate": 0.0,
+  "total_tokens": 7100,
+  "matched_tokens": 0,
+  "matched_token_rate": 0.0,
+  "estimated_cost_usd": 0.916,
+  "known_cost_usd": 0.916,
+  "unknown_cost_record_count": 0,
+  "cost_status": "known",
+  "matched_cost_usd": null,
+  "matched_cost_rate": null,
+  "unmatched_session_count": 4,
+  "unmatched_tokens": 7100,
+  "unmatched_cost_usd": 0.916,
+  "duplicate_session_task_links": 0,
+  "window_error_code_counts": {},
+  "agent_summary": [],
+  "unmatched_top_sessions": [
+    {
+      "session_id": "20260830T010000-aa11bc",
+      "session_file": "sessions/20260830T010000-aa11bc.jsonl",
+      "total_tokens": 5000,
+      "estimated_cost_usd": 0.001,
+      "model_provider": "fixture-provider",
+      "model_name": "fixture-model-aa11bc"
+    },
+    {
+      "session_id": "20260830T020000-bb22cd",
+      "session_file": "sessions/20260830T020000-bb22cd.jsonl",
+      "total_tokens": 1000,
+      "estimated_cost_usd": 0.01,
+      "model_provider": "fixture-provider",
+      "model_name": "fixture-model-bb22cd"
+    },
+    {
+      "session_id": "20260830T030000-cc33de",
+      "session_file": "sessions/20260830T030000-cc33de.jsonl",
+      "total_tokens": 1000,
+      "estimated_cost_usd": 0.005,
+      "model_provider": "fixture-provider",
+      "model_name": "fixture-model-cc33de"
+    }
+  ],
+  "raw_conversation_fields_collected": false
+}

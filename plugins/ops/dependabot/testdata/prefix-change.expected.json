@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "major_downgrade_or_range_change"
+  }
+}

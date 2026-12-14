@@ -1,0 +1,5 @@
+{
+  "op": "manifest_updates",
+  "before": {"dependencies": {"example": "1.2.18446744073709551615"}},
+  "after": {"dependencies": {"example": "1.2.18446744073709551616"}}
+}

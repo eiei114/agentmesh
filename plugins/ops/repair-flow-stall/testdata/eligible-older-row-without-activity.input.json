@@ -1,0 +1,16 @@
+{
+  "op": "eligible",
+  "issue": {
+    "id": "id-synthetic",
+    "identifier": "SYN-2",
+    "status": "blocked",
+    "title": "Older row without activity",
+    "assignee_type": "agent",
+    "metadata": {
+      "work_owner": "ai",
+      "blocked_reason": "Waiting for a receipt"
+    }
+  },
+  "now": "2026-11-12T06:00:00+00:00",
+  "stale_hours": 6
+}

@@ -1,0 +1,17 @@
+{
+  "operation": "should_skip_handoff_check",
+  "issue": {
+    "identifier": "SYNTH-51",
+    "metadata": {
+      "review_handoff_quality": "missing",
+      "verification_scenario_quality": "missing",
+      "review_handoff_checked_at": "2026-07-06T00:00:00Z",
+      "review_handoff_repair_needed": true,
+      "review_handoff_pr_head_sha": "abc123",
+      "review_handoff_last_repair_pr_head_sha": "abc123",
+      "review_handoff_no_action_until": "2026-07-07T08:00:00.12-04:00"
+    }
+  },
+  "now": "2026-07-07T12:00:00.119999Z",
+  "current_pr_head_sha": "  abc123 "
+}

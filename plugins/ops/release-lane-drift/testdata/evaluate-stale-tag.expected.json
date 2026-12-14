@@ -1,0 +1,15 @@
+{
+  "key": "pi-example",
+  "project_id": "proj-1",
+  "repo": "owner/example",
+  "package": "pi-example",
+  "main_version": "0.5.7",
+  "npm_version": "0.5.7",
+  "release_tag": "v0.5.6",
+  "state": "stale_tag",
+  "reason": "release tag v0.5.6 lags main 0.5.7",
+  "auto_release_trigger": "workflow_dispatch",
+  "dispatch_workflow": "auto-release.yml",
+  "dispatch_note": "",
+  "errors": []
+}

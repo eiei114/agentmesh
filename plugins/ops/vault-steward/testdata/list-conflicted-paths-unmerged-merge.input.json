@@ -1,0 +1,4 @@
+{
+  "op": "list_conflicted_paths",
+  "porcelain_text": "UU a.txt\nDU b.txt\nAA c.txt\n M keep.txt\n?? new.txt\n"
+}

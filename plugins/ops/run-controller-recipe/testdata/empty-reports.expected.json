@@ -1,0 +1,17 @@
+{
+  "applied_comments": 0,
+  "applied_reconciliation": 0,
+  "applied_reroutes": 0,
+  "execution_lane_alert": false,
+  "execution_lane_blocker": {},
+  "finding_codes": [],
+  "metrics_records": [
+    {},
+    {}
+  ],
+  "needs_ai": false,
+  "ok": true,
+  "reason": "completed",
+  "schema_version": 1,
+  "stalled_count": 0
+}

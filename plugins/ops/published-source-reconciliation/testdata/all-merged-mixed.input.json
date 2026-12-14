@@ -1,0 +1,29 @@
+{
+  "operation": "all_merged",
+  "prs": [
+    {
+      "url": "https://github.com/example/demo/pull/1",
+      "repo": "example/demo",
+      "number": 1,
+      "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "state": "MERGED",
+      "link_state": "merged",
+      "merge_commit": "cccccccccccccccccccccccccccccccccccccccc",
+      "repo_node_id": "R_demo",
+      "reason": null,
+      "independent_reviewed": true
+    },
+    {
+      "url": "https://github.com/example/demo/pull/1",
+      "repo": "example/demo",
+      "number": 1,
+      "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "state": "CLOSED",
+      "link_state": "merged",
+      "merge_commit": "cccccccccccccccccccccccccccccccccccccccc",
+      "repo_node_id": "R_demo",
+      "reason": null,
+      "independent_reviewed": true
+    }
+  ]
+}

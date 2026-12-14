@@ -1,0 +1,22 @@
+{
+  "op": "available_lane",
+  "choices": [
+    "Pi Implementation Runner",
+    "Pi Implementation Runner DeepSeek",
+    "Synthetic Free Runner model-x"
+  ],
+  "capacities": {
+    "Pi Implementation Runner": 1,
+    "Pi Implementation Runner DeepSeek": 1,
+    "Synthetic Free Runner model-x": 1
+  },
+  "counts": {},
+  "implementation_lanes": [
+    "Pi Implementation Runner",
+    "Pi Implementation Runner DeepSeek",
+    "Synthetic Free Runner model-x"
+  ],
+  "free_lanes": [
+    "Synthetic Free Runner model-x"
+  ]
+}

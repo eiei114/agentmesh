@@ -1,0 +1,6 @@
+{
+  "op": "issue_has_project_binding",
+  "issue": {
+    "project": "proj-alpha"
+  }
+}

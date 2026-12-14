@@ -1,0 +1,8 @@
+{
+  "op": "issue_signatures",
+  "issue": {
+    "metadata": {
+      "pr_url": "\thttps://github.com/synthetic-owner/synthetic-repo/pull/11  "
+    }
+  }
+}

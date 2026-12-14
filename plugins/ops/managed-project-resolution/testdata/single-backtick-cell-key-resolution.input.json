@@ -1,0 +1,21 @@
+{
+  "issue": {},
+  "op": "resolve_managed_project",
+  "project_key": "core",
+  "projects": {
+    "core": {
+      "import_enabled": true,
+      "key": "core",
+      "lead": "lead-a",
+      "local_issue_dir": "issues/core",
+      "local_issue_glob": "*.md",
+      "multica_project_id": "",
+      "notes": "",
+      "obsidian_project_path": "projects/core",
+      "priority": "high",
+      "project_name": "Core Project",
+      "status": "active",
+      "workspace_path": "workspace-core"
+    }
+  }
+}

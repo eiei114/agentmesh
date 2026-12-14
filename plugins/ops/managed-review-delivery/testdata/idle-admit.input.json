@@ -1,0 +1,29 @@
+{
+  "child": {
+    "id": "01a10000-0000-7000-8000-0000000000c1",
+    "metadata": {
+      "dedupe_key": "managed-review-fix:01a10000-0000-7000-8000-000000000001:missing-pr",
+      "source_pr_url": "",
+      "work_owner": "ai"
+    },
+    "status": "in_review"
+  },
+  "op": "idle_no_action_repair",
+  "runs": [
+    {
+      "created_at": "2026-10-16T14:20:00Z",
+      "id": "01a14517-8075-73b0-9b54-8fde9f86ae9d",
+      "status": "completed"
+    }
+  ],
+  "source": {
+    "id": "01a10000-0000-7000-8000-000000000001",
+    "metadata": {
+      "handoff_no_action_candidate": true,
+      "handoff_no_action_evidence": "Measured the focused checks on the canonical base. Measured the focused checks on the canonical base. Measured the focused checks on the canonical base. Measured the focused checks on the canonical base. ",
+      "handoff_no_action_head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "work_owner": "ai"
+    },
+    "status": "in_review"
+  }
+}

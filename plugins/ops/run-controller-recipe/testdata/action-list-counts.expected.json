@@ -1,0 +1,25 @@
+{
+  "applied_comments": 2,
+  "applied_reconciliation": 1,
+  "applied_reroutes": 3,
+  "execution_lane_alert": true,
+  "execution_lane_blocker": {},
+  "finding_codes": [
+    "main_ci_failed",
+    "daily_autopilot_failed"
+  ],
+  "metrics_records": [
+    {
+      "applied": true,
+      "comment_count": 2
+    },
+    {
+      "applied": false
+    }
+  ],
+  "needs_ai": false,
+  "ok": true,
+  "reason": "completed",
+  "schema_version": 1,
+  "stalled_count": 2
+}

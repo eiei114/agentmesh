@@ -1,0 +1,10 @@
+{
+  "op": "build_failure_feedback_event",
+  "observation": {
+    "failure_code": "unknown_failure",
+    "exit_code": null,
+    "stderr_summary": ""
+  },
+  "controller": "repair-sentinel",
+  "ts": "2026-07-12T00:00:00+09:00"
+}

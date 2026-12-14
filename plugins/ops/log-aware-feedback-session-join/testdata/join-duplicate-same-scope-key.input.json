@@ -1,0 +1,17 @@
+{
+  "op": "join_sessions_with_feedback",
+  "session_records": [],
+  "events": [
+    {
+      "controller": "review-feedback-harvester",
+      "same_scope_key": "review-feedback-harvester:https://github.com/example/repo/pull/3",
+      "result_type": "clean_handoff"
+    },
+    {
+      "controller": "review-feedback-harvester",
+      "same_scope_key": "review-feedback-harvester:https://github.com/example/repo/pull/3",
+      "result_type": "clean_handoff"
+    }
+  ],
+  "top_n": 5
+}

@@ -1,0 +1,13 @@
+{
+  "op": "summarize_costs",
+  "rows": [
+    {
+      "estimated_cost_usd": null,
+      "total_tokens": 15
+    },
+    {
+      "total_tokens": 40,
+      "metering_status": "unreported"
+    }
+  ]
+}

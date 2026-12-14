@@ -1,0 +1,21 @@
+{
+  "op": "job_scope",
+  "issue": {
+    "id": "job-1",
+    "identifier": "DOT-100",
+    "title": "Queue worker",
+    "description": "Bounded body",
+    "project_id": "project-1",
+    "parent_issue_id": "parent-7",
+    "assignee_id": "synthetic-reviewer-agent",
+    "assignee_type": "agent",
+    "status": "in_progress",
+    "metadata": {
+      "work_owner": "ai",
+      "scheduled_task_family": "parallel-queue-worker-v1",
+      "source_issue_id": "source-1",
+      "pr_allowed": false,
+      "pr_required": false
+    }
+  }
+}

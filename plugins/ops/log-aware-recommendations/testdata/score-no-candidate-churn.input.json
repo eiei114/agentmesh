@@ -1,0 +1,1 @@
+{"op": "score_log_aware_recommendations", "controller_summary": {"todo-runner": {"no_candidate_count": 12, "no_candidate_rate": 0.55}, "exact-threshold": {"no_candidate_count": 10, "no_candidate_rate": 0.5}}}

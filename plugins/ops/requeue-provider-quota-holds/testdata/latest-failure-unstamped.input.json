@@ -1,0 +1,9 @@
+{
+  "operation": "latest_failure",
+  "runs": [
+    {
+      "id": "run-01",
+      "status": "failed"
+    }
+  ]
+}

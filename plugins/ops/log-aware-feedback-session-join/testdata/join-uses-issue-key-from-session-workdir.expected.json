@@ -1,0 +1,41 @@
+{
+  "joined_count": 1,
+  "joined_session_count": 1,
+  "join_method_counts": {
+    "issue_key_workdir": 1
+  },
+  "joined_records": [
+    {
+      "join_method": "issue_key_workdir",
+      "controller": "todo-runner",
+      "issue_keys": [
+        "DOT-1639"
+      ],
+      "result_type": "selected",
+      "session_file": "sessions/dot-1639-ab12cd/workdir/20260829T000000-ef56ab.jsonl",
+      "session_id": "20260829T000000-ef56ab",
+      "local_total_tokens": 31200,
+      "local_estimated_cost_usd": 0.31
+    }
+  ],
+  "top_token_events": [
+    {
+      "join_method": "issue_key_workdir",
+      "controller": "todo-runner",
+      "issue_keys": [
+        "DOT-1639"
+      ],
+      "result_type": "selected",
+      "session_file": "sessions/dot-1639-ab12cd/workdir/20260829T000000-ef56ab.jsonl",
+      "session_id": "20260829T000000-ef56ab",
+      "local_total_tokens": 31200,
+      "local_estimated_cost_usd": 0.31
+    }
+  ],
+  "orphan_sessions": [],
+  "orphan_session_count": 0,
+  "matched_session_paths": [
+    "sessions/dot-1639-ab12cd/workdir/20260829t000000-ef56ab.jsonl"
+  ],
+  "missing_session_warnings": []
+}

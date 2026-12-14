@@ -1,0 +1,12 @@
+{
+  "op": "recovery_health",
+  "issues": [],
+  "journal": {
+    "entries": [
+      {
+        "stem": "latest",
+        "text": "{\"attention_required\":[{\"source\":\"SYN-1\",\"child\":\"SYN-2\",\"reason\":\"continuation_cooldown\"},{\"source\":\"SYN-3\",\"child\":\"SYN-4\",\"reason\":\"handoff_incomplete\"},{\"source\":\"SYN-5\",\"child\":\"SYN-6\",\"reason\":\"source_head_changed\"}]}"
+      }
+    ]
+  }
+}

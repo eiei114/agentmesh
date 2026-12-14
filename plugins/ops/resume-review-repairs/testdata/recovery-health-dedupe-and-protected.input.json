@@ -1,0 +1,52 @@
+{
+  "op": "recovery_health",
+  "issues": [
+    {
+      "identifier": "SYN-1",
+      "status": "in_review",
+      "assignee_type": "agent",
+      "metadata": {
+        "work_owner": "member",
+        "delivery_repair_count": 1
+      }
+    },
+    {
+      "identifier": "SYN-2",
+      "status": "in_review",
+      "assignee_type": "agent",
+      "metadata": {
+        "work_owner": "ai",
+        "delivery_repair_count": 1,
+        "dedupe_key": "managed-review-fix:SYN-9"
+      }
+    },
+    {
+      "identifier": "SYN-3",
+      "status": "in_review",
+      "assignee_type": "agent",
+      "metadata": {
+        "work_owner": "ai",
+        "delivery_repair_count": "0"
+      }
+    },
+    {
+      "identifier": "SYN-4",
+      "status": "in_review",
+      "assignee_type": "agent",
+      "metadata": {
+        "work_owner": "ai",
+        "delivery_repair_count": 1,
+        "release_allowed": "true"
+      }
+    },
+    {
+      "identifier": "SYN-5",
+      "status": "in_review",
+      "assignee_type": "agent",
+      "metadata": {
+        "work_owner": "ai",
+        "delivery_repair_count": 0
+      }
+    }
+  ]
+}

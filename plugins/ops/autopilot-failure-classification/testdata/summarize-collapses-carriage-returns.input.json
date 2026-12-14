@@ -1,0 +1,5 @@
+{
+  "op": "summarize_stderr",
+  "text": "  alpha \r\n\r\n beta\r\n",
+  "limit": 240
+}

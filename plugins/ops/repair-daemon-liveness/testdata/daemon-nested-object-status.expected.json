@@ -1,0 +1,7 @@
+{
+  "daemon_id": null,
+  "pid": 42,
+  "profile": null,
+  "status": "[{'z': 3, 'a': [{'b': True, 'a': None}]}]",
+  "verified": false
+}

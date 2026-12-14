@@ -1,0 +1,9 @@
+{
+  "status": "blocked",
+  "assignee_type": "agent",
+  "title": "Inspect sample issue",
+  "metadata": {
+    "work_owner": "ai",
+    "human_verification_required": true
+  }
+}

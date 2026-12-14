@@ -1,0 +1,10 @@
+{
+  "issue": {
+    "id": "id-scope-a-2026-W32",
+    "metadata": {
+      "same_scope_key": "weekly-portfolio-maintenance:scope-a:2026-W32",
+      "scheduled_task_family": "weekly-portfolio-maintenance"
+    }
+  },
+  "op": "portfolio_week_and_scope"
+}

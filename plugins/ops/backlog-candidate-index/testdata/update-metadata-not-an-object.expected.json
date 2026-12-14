@@ -1,0 +1,1 @@
+{"payload": {"schema_version": 1, "generated_at": "2026-08-13T00:00:00+00:00", "issues": [{"id": "1", "metadata": {"age_boosted": true}, "candidate_index_state": "age_boosted"}], "state_counts": {"age_boosted": 1}}, "state_counts": {"age_boosted": 1}, "changed": true}

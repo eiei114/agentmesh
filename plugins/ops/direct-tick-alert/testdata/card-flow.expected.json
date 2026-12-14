@@ -1,0 +1,5 @@
+[
+  "【要確認】AI 作業が 7 時間起動していません",
+  "tick は動いているが、7 時間 AI 作業が起動していない（最終起動 2026-11-18T05:00:00+00:00）。制御側の内部作業で、人手の判断は要らない。自動の stall repair では解消しきれていない。",
+  "tick は動いているが、7 時間 AI 作業が起動していない（最終起動 2026-11-18T05:00:00+00:00）。制御側の内部作業で、人手の判断は要らない。自動の stall repair では解消しきれていない。\n\n次の一手: work-queue tick の ledger の flow_repair を見て、stall repair が出したジョブの結果と、attempts_exhausted・needs_human で止まっている保留を判断する。\n\nこのカードは `alert-direct-tick-health.py` が作成し、作業の起動が戻ると自動で閉じます。\n"
+]

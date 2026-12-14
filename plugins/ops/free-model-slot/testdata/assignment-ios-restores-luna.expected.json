@@ -1,0 +1,18 @@
+[
+  {
+    "id": "agent-ios",
+    "name": "Agent ios",
+    "tier": "core",
+    "target": {
+      "runtime_id": "synthetic-mac-strong-runtime",
+      "model": "synthetic/strong",
+      "thinking_level": "medium",
+      "custom_args": [
+        "--no-session",
+        "-e",
+        "synthetic"
+      ]
+    },
+    "reason": "no_passing_model_restore_luna"
+  }
+]

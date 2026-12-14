@@ -1,0 +1,10 @@
+{
+  "issue": {
+    "description": "Patch the parser, run broad QA, then perform evidence aggregation and docs update.",
+    "metadata": {
+      "task_kind": "implementation"
+    },
+    "title": "Implement parser and run full device matrix"
+  },
+  "op": "evaluate_work_unit_admission"
+}

@@ -1,0 +1,105 @@
+{
+  "op": "pick_candidates",
+  "rows": [
+    {
+      "role": "review",
+      "source_id": "source-0",
+      "source_key": "DOT-0",
+      "project_id": "project-0",
+      "url": "https://example.invalid/example/repo-0/pull/1",
+      "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "fingerprint": null,
+      "review_input_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "ready": true
+    },
+    {
+      "role": "review",
+      "source_id": "source-1",
+      "source_key": "DOT-1",
+      "project_id": "project-1",
+      "url": "https://example.invalid/example/repo-1/pull/1",
+      "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "fingerprint": null,
+      "review_input_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "ready": true
+    },
+    {
+      "role": "review",
+      "source_id": "source-2",
+      "source_key": "DOT-2",
+      "project_id": "project-2",
+      "url": "https://example.invalid/example/repo-2/pull/1",
+      "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "fingerprint": null,
+      "review_input_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "ready": true
+    },
+    {
+      "role": "review",
+      "source_id": "source-3",
+      "source_key": "DOT-3",
+      "project_id": "project-3",
+      "url": "https://example.invalid/example/repo-3/pull/1",
+      "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "fingerprint": null,
+      "review_input_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "ready": true
+    },
+    {
+      "role": "review",
+      "source_id": "source-4",
+      "source_key": "DOT-4",
+      "project_id": "project-4",
+      "url": "https://example.invalid/example/repo-4/pull/1",
+      "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "fingerprint": null,
+      "review_input_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "ready": true
+    },
+    {
+      "role": "review",
+      "source_id": "source-5",
+      "source_key": "DOT-5",
+      "project_id": "project-5",
+      "url": "https://example.invalid/example/repo-5/pull/1",
+      "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "fingerprint": null,
+      "review_input_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "ready": true
+    },
+    {
+      "role": "review",
+      "source_id": "source-6",
+      "source_key": "DOT-6",
+      "project_id": "project-6",
+      "url": "https://example.invalid/example/repo-6/pull/1",
+      "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "fingerprint": null,
+      "review_input_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "ready": true
+    },
+    {
+      "role": "review",
+      "source_id": "source-7",
+      "source_key": "DOT-7",
+      "project_id": "project-7",
+      "url": "https://example.invalid/example/repo-7/pull/1",
+      "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "fingerprint": null,
+      "review_input_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "ready": true
+    },
+    {
+      "role": "review",
+      "source_id": "source-8",
+      "source_key": "DOT-8",
+      "project_id": "project-8",
+      "url": "https://example.invalid/example/repo-8/pull/1",
+      "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "fingerprint": null,
+      "review_input_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "ready": true
+    }
+  ],
+  "active": []
+}

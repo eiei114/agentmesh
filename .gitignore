@@ -16,6 +16,8 @@ Thumbs.db
 *.log
 /dist/
 /upload/
+__pycache__/
+*.pyc
 
 # Coverage / tooling
 /coverage/

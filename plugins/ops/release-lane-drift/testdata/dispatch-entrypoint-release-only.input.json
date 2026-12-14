@@ -1,0 +1,5 @@
+{
+  "operation": "dispatch_entrypoint",
+  "triggers": "release",
+  "workflows": {}
+}

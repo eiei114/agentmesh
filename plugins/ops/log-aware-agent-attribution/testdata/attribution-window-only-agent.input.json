@@ -1,0 +1,21 @@
+{
+  "op": "attribute_sessions_to_agent_tasks",
+  "session_records": [],
+  "task_records": [
+    {
+      "agent_name": "Agent Window",
+      "task_id": "task-w1",
+      "status": "error",
+      "kind": "heartbeat",
+      "error_code": "rate_limited",
+      "in_window": true
+    },
+    {
+      "agent_name": "Agent Window",
+      "task_id": "task-w2",
+      "status": "cancelled",
+      "kind": "heartbeat",
+      "in_window": true
+    }
+  ]
+}

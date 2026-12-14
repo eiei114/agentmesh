@@ -1,0 +1,1 @@
+[{"controller": "session-inventory", "kind": "orphan_sessions", "evidence": "orphan_session_count=4", "suggested_action": "Record missing feedback events for high-token local sessions."}]

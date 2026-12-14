@@ -1,0 +1,9 @@
+{
+  "op": "issue_has_project_binding",
+  "issue": {
+    "issue": {
+      "project_id": "proj-alpha",
+      "metadata": {}
+    }
+  }
+}

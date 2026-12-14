@@ -1,0 +1,7 @@
+{
+  "op": "job_scope",
+  "issue": {
+    "id": "job-1",
+    "title": "Queue worker"
+  }
+}

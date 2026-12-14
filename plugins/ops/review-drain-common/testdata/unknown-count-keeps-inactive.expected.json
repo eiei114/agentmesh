@@ -1,0 +1,11 @@
+{
+  "entered_at": null,
+  "low": null,
+  "low_at": null,
+  "enabled": true,
+  "enter_at": 40,
+  "exit_at": 30,
+  "count": null,
+  "active": false,
+  "reason": "count_unknown_keep_previous"
+}

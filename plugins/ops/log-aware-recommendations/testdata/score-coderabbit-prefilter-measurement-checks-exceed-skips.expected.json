@@ -1,0 +1,1 @@
+[{"controller": "coderabbit-monitor", "kind": "coderabbit_prefilter_measurement", "evidence": "prefilter_skips=9 github_prs_checked=20 github_checks_avoided=0", "suggested_action": "Keep measuring prefilter_skip_count against github_prs_checked before adding more filters."}]

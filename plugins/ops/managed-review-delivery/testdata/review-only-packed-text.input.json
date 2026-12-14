@@ -1,0 +1,8 @@
+{
+  "issue": {
+    "metadata": {
+      "delivery_review_only": "true"
+    }
+  },
+  "op": "review_only"
+}

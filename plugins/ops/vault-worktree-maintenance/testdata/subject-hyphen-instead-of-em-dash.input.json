@@ -1,0 +1,9 @@
+{
+  "subject": "chore(agent): baseline - the task worktree started here",
+  "tree": "fixture-tree-a",
+  "parents": [
+    "fixture-parent-a"
+  ],
+  "parent_is_ancestor": true,
+  "parent_tree": "fixture-tree-a"
+}

@@ -1,0 +1,6 @@
+{
+  "op": "classify_guardrail",
+  "values": [
+    "migration can overwrite canonical state and cause data loss"
+  ]
+}

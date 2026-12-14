@@ -1,0 +1,15 @@
+{
+  "op": "review_scope_findings",
+  "managed_ids": [],
+  "issues": [
+    {
+      "identifier": "SYN-20",
+      "status": "in_review",
+      "project_id": "proj-foreign-a",
+      "metadata": {
+        "work_owner": "human"
+      }
+    }
+  ],
+  "ci": {}
+}

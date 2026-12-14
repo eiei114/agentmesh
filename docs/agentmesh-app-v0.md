@@ -168,6 +168,49 @@ Expected compact JSON shape (abridged):
 
 The App is pure: it does not read Markdown paths, call Multica, publish releases, tag assets, or perform production authority changes.
 
+## Request materialization receipt App
+
+`apps/request-materialization-receipt/agentmesh-app.toml` declares a one-shot,
+tool-neutral post-write receipt App. It consumes one admission record, one
+canonical request summary, an explicit receipt contract version, and one
+adapter artifact descriptor with the adapter identity, artifact kind, artifact
+digest, and recorded source digest. It compares the supplied stable scalars and
+digests only; it does not re-read or write files, contact a tracker, or discover
+adapters. Output carries a fixed-order seven-field receipt with stable ordinals,
+normalized codes, and digests, but no request body, evidence values, credential,
+path, log, or tracker identifier. Failed, malformed, unsupported-version,
+oversized, and cross-scope inputs return no partial receipt.
+
+See [`request-materialization-receipt-v0.md`](request-materialization-receipt-v0.md)
+for the complete JSON contract, fixture list, and guidance for storing and
+reviewing receipts beside written artifacts.
+
+## Request re-materialization decision App
+
+`apps/request-rematerialization-decision/agentmesh-app.toml` declares a
+tool-neutral one-shot decision App. It consumes a supplied admission verdict,
+ordered bounded receipt summaries, and one supplied revision-lineage verdict;
+it never re-derives those results or reads/writes a request or artifact. It
+returns `regenerate`, `skip`, or `hold` plus ordered per-input digests and
+normalized reason codes without echoing source or tracker data.
+
+See [`request-rematerialization-decision-v0.md`](request-rematerialization-decision-v0.md)
+for the full contract, fixture list, and adapter/reviewer procedure.
+
+## Request revision delta App
+
+`apps/request-revision-delta/agentmesh-app.toml` declares a tool-neutral
+one-shot App. It compares two validated canonical request summaries for one
+scope and returns ordered field-level change classes (`added`, `removed`,
+`changed`, `unchanged`), per-field digests for canonical fields, one
+contract-affecting flag, and a bounded diagnostic list. Adapter-owned extras are
+reported by field path and change class only, and never set the flag. It reads
+and writes no files and echoes no values, credentials, or tracker identifiers.
+
+See [`request-revision-delta-v0.md`](request-revision-delta-v0.md) for the full
+contract, fixture list, and how a runner decides whether regeneration and
+re-materialization are needed.
+
 ## Non-Multica request adapter App
 
 `apps/non-multica-request-adapter/agentmesh-app.toml` declares a tracker-neutral adapter contract for `agentmesh-request.v0` sources. Input accepts exactly one Markdown source or one Markdown-compatible JSON object:

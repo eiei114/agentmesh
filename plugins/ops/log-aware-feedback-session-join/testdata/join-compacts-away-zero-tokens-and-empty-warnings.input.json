@@ -1,0 +1,23 @@
+{
+  "op": "join_sessions_with_feedback",
+  "session_records": [
+    {
+      "session_id": "20260802T030000-ab77gh",
+      "session_file": "sessions/20260802T030000-ab77gh.jsonl",
+      "total_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "cost_status": "known",
+      "warnings": []
+    }
+  ],
+  "events": [
+    {
+      "controller": "",
+      "source": "session-inventory",
+      "session_file": "sessions/20260802T030000-ab77gh.jsonl",
+      "total_tokens": 0,
+      "feedback_code": "no_action"
+    }
+  ],
+  "top_n": 5
+}

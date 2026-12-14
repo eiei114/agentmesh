@@ -1,0 +1,7 @@
+{
+  "op": "message_has_progress",
+  "message": {
+    "role": "user",
+    "content": "   "
+  }
+}

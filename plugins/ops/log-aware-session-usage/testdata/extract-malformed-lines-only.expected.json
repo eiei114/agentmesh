@@ -1,0 +1,29 @@
+{
+  "session_id": "20260806T060000-dd44ee",
+  "session_file": "20260806T060000-dd44ee.jsonl",
+  "size_bytes": 28,
+  "line_count": 2,
+  "malformed_line_count": 2,
+  "usage_message_count": 0,
+  "missing_usage": true,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cache_read_tokens": 0,
+  "cache_write_tokens": 0,
+  "total_tokens": 0,
+  "estimated_cost_usd": null,
+  "known_cost_usd": 0,
+  "unknown_cost_record_count": 0,
+  "cost_status": "unknown",
+  "model_provider": null,
+  "model_name": null,
+  "session_uuid": null,
+  "session_cwd": null,
+  "issue_key": null,
+  "thinking_level": null,
+  "usage_by_model": [],
+  "warnings": [
+    "malformed_lines=2"
+  ],
+  "tool_loop_indicators": []
+}

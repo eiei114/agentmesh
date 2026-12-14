@@ -1,0 +1,8 @@
+{
+  "op": "extract_session_usage",
+  "session_file": "20260809T090000-aa77bb.jsonl",
+  "size_bytes": 102,
+  "lines": [
+    "{\"message\":{\"role\":\"assistant\",\"usage\":{\"input\":10,\"output\":5,\"totalTokens\":15,\"cost\":{\"total\":0.5}}}}"
+  ]
+}

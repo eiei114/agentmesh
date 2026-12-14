@@ -1,0 +1,21 @@
+{
+  "op": "render_text",
+  "result": {
+    "branch": "feature",
+    "required_branch": "main",
+    "dry_run": true,
+    "trigger": null,
+    "agents_md_sanitize": null,
+    "buckets": [],
+    "excluded": [],
+    "commits": [],
+    "commit_count": 0,
+    "skipped_buckets": [],
+    "pushed": false,
+    "push_deferred": false,
+    "push_target": null,
+    "skipped_reason": "refusing non-main branch: feature",
+    "error": null,
+    "vault_root": "/synthetic/vault"
+  }
+}

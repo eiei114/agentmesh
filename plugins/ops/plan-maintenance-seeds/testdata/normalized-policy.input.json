@@ -1,0 +1,19 @@
+{
+  "projects": [
+    {"key": "plain", "project_id": "A", "import_enabled": true},
+    {"key": "focused", "project_id": "F", "import_enabled": true, "pending_local": 5},
+    {"key": "paced", "project_id": "P", "import_enabled": true},
+    {"key": "claimed", "project_id": "C", "import_enabled": true},
+    {"key": "deep-not-stocked", "project_id": "D", "import_enabled": true, "pending_local": 6},
+    {"key": "shallow-stocked", "project_id": "S", "import_enabled": true, "pending_local": 2}
+  ],
+  "issues": [
+    {"project_id": "D", "assignee_type": "agent", "metadata": {}},
+    {"project_id": "D", "metadata": null}
+  ],
+  "policy": {"focus": ["F"], "paced": {"P": {"key": "paced", "max_active": 1}}},
+  "claimed": {"claimed": "synthetic-token", "P": "not-a-project-key"},
+  "depth": 7,
+  "supply": {"deep-not-stocked": {"depth": 12, "seeds_max": 6}, "shallow-stocked": {"depth": 2}},
+  "max_projects": 10
+}

@@ -1,0 +1,8 @@
+{
+  "message_count": 410,
+  "run_duration_seconds": 900,
+  "split_slice_count": 2,
+  "work_unit_kind": "patch",
+  "work_unit_override": false,
+  "work_unit_terminal_signal": "split_required"
+}

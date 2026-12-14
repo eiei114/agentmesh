@@ -1,0 +1,10 @@
+{
+  "issue": {
+    "metadata": {
+      "work_unit_override": "true",
+      "work_unit_override_reason": "Synthetic reason"
+    },
+    "title": "Implement and run full matrix"
+  },
+  "op": "evaluate_work_unit_admission"
+}

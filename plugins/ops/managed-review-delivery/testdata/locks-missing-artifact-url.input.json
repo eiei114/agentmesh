@@ -1,0 +1,24 @@
+{
+  "child": {
+    "id": "01a10000-0000-7000-8000-0000000000c1",
+    "metadata": {
+      "dedupe_key": "managed-review-fix:01a10000-0000-7000-8000-000000000001:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "repair_artifact_head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "repair_artifact_run_id": "01a14517-8075-73b0-9b54-8fde9f86ae9d",
+      "source_pr_url": "https://github.com/eiei114/agentmesh/pull/12",
+      "work_owner": "ai"
+    },
+    "status": "in_review"
+  },
+  "current_heads": [
+    "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  ],
+  "op": "repair_child_locks_revision",
+  "runs": [
+    {
+      "created_at": "2026-10-16T14:20:00Z",
+      "id": "01a14517-8075-73b0-9b54-8fde9f86ae9d",
+      "status": "completed"
+    }
+  ]
+}
