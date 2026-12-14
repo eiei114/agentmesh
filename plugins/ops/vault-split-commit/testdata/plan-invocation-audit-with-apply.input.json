@@ -1,0 +1,9 @@
+{
+  "op": "plan_invocation",
+  "args": [
+    "--audit-stale",
+    "--apply",
+    "--root",
+    "/synthetic/vault"
+  ]
+}

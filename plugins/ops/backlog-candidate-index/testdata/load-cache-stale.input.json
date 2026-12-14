@@ -1,0 +1,1 @@
+{"op": "load_candidate_index", "cache_exists": true, "payload": "{\"schema_version\": 1, \"generated_at\": \"2026-08-13T00:00:00+00:00\", \"state_counts\": {\"ready\": 1}, \"issues\": [{\"id\": \"iss-am-030\", \"identifier\": \"AM-030\", \"status\": \"backlog\", \"candidate_index_state\": \"ready\"}]}", "now": "2026-08-13T02:01:00+00:00", "ttl_minutes": 120}

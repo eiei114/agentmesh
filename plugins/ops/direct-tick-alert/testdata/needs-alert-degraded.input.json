@@ -1,0 +1,8 @@
+{
+  "operation": "needs_alert",
+  "row": {
+    "controller": "work-queue",
+    "verdict": "degraded",
+    "consecutive_failures": 1
+  }
+}

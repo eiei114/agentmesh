@@ -1,0 +1,4 @@
+{
+  "pattern": "(?:^|/)([a-z][a-z0-9]*-\\d+)(?:-[0-9a-f]{6,})?/workdir(?:/|$)",
+  "ignore_case": true
+}

@@ -1,0 +1,19 @@
+{
+  "op": "render_text",
+  "result": {
+    "branch": "main",
+    "required_branch": "main",
+    "dry_run": false,
+    "trigger": null,
+    "agents_md_sanitize": null,
+    "buckets": null,
+    "excluded": null,
+    "commits": null,
+    "push_deferred": null,
+    "pushed": false,
+    "push_target": null,
+    "skipped_reason": "",
+    "error": null,
+    "vault_root": "/synthetic/vault"
+  }
+}

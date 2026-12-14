@@ -55,8 +55,17 @@ jobs:
 
       - name: focused Python regression suite
         run: |
-          python -m py_compile scripts/repair_sync_local_main_with_origin.py scripts/test_repair_sync_local_main_with_origin.py scripts/assert_rust_toolchain_baseline.py scripts/test_assert_rust_toolchain_baseline.py scripts/assert_doc_command_fences.py scripts/test_assert_doc_command_fences.py
-          python -m unittest scripts/test_repair_sync_local_main_with_origin.py scripts/test_assert_rust_toolchain_baseline.py scripts/test_assert_doc_command_fences.py
+          python -m py_compile scripts/assert_ci_script_lists.py scripts/test_assert_ci_script_lists.py \
+            scripts/assert_doc_command_fences.py scripts/test_assert_doc_command_fences.py \
+            scripts/assert_prerelease_absent.py scripts/assert_rust_toolchain_baseline.py \
+            scripts/test_assert_rust_toolchain_baseline.py scripts/package_toolchain_bundle.py \
+            scripts/repair_sync_local_main_with_origin.py scripts/test_repair_sync_local_main_with_origin.py \
+            scripts/smoke_downloaded_bundle.py scripts/verify_artifact_manifest.py \
+            scripts/write_artifact_manifest.py scripts/zipdir.py
+          python -m unittest scripts/test_assert_ci_script_lists.py \
+            scripts/test_assert_doc_command_fences.py scripts/test_assert_rust_toolchain_baseline.py \
+            scripts/test_repair_sync_local_main_with_origin.py
+          python scripts/assert_ci_script_lists.py
           python scripts/assert_rust_toolchain_baseline.py
           python scripts/assert_doc_command_fences.py
 

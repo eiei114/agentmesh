@@ -1,0 +1,25 @@
+{
+  "op": "join_sessions_with_feedback",
+  "session_records": [
+    {
+      "session_id": "20260802T010000-ab12cd",
+      "session_file": "sessions/20260802T010000-ab12cd.jsonl",
+      "total_tokens": 2500,
+      "estimated_cost_usd": 0.02,
+      "known_cost_usd": 0.02,
+      "unknown_cost_record_count": 0,
+      "cost_status": "known",
+      "issue_key": null,
+      "warnings": []
+    }
+  ],
+  "events": [
+    {
+      "controller": "review-feedback-harvester",
+      "issue_key": "DOT-102",
+      "session_file": "Sessions\\20260802T010000-AB12CD.jsonl",
+      "total_tokens": 2400
+    }
+  ],
+  "top_n": 5
+}

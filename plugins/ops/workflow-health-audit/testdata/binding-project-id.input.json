@@ -1,0 +1,7 @@
+{
+  "op": "issue_has_project_binding",
+  "issue": {
+    "identifier": "SYN-1",
+    "project_id": "proj-alpha"
+  }
+}

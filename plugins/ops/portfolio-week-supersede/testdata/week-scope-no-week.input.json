@@ -1,0 +1,10 @@
+{
+  "issue": {
+    "id": "id-scope-a-none",
+    "metadata": {
+      "scheduled_task_family": "weekly-portfolio-maintenance",
+      "scheduled_task_scope": "scope-a"
+    }
+  },
+  "op": "portfolio_week_and_scope"
+}

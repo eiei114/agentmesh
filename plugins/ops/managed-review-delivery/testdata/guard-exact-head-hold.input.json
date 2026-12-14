@@ -1,0 +1,13 @@
+{
+  "issue": {
+    "metadata": {
+      "delivery_publication_hold_head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  },
+  "op": "delivery_guard_reason",
+  "prs": [
+    {
+      "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  ]
+}

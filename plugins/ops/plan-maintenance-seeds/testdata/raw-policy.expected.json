@@ -1,0 +1,66 @@
+{
+  "starved": [
+    {
+      "key": "focused",
+      "project_id": "F",
+      "import_enabled": true,
+      "priority": "low",
+      "pending_local": 2,
+      "vault_dir": "Synthetic/Focused",
+      "focus": true,
+      "queued": 2,
+      "seeds": 1,
+      "brief": null
+    },
+    {
+      "key": "more-need",
+      "project_id": "N",
+      "import_enabled": true,
+      "priority": "low",
+      "focus": false,
+      "queued": 0,
+      "seeds": 5,
+      "brief": "Docs/synthetic-plan.md"
+    },
+    {
+      "key": "alpha",
+      "project_id": "A",
+      "import_enabled": true,
+      "priority": "high",
+      "focus": false,
+      "queued": 0,
+      "seeds": 3,
+      "brief": null
+    },
+    {
+      "key": "zulu",
+      "project_id": "Z",
+      "import_enabled": true,
+      "priority": "HIGH",
+      "focus": false,
+      "queued": 0,
+      "seeds": 3,
+      "brief": null
+    }
+  ],
+  "deferred": [
+    "lower-priority",
+    "fewer-seeds"
+  ],
+  "skipped": [
+    {
+      "key": "paced",
+      "reason": "paced"
+    },
+    {
+      "key": "claimed",
+      "reason": "claimed_by_recent_run"
+    },
+    {
+      "key": "stocked",
+      "reason": "stocked"
+    }
+  ],
+  "starved_total": 6,
+  "seeds_total": 12
+}

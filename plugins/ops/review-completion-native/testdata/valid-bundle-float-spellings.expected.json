@@ -1,0 +1,44 @@
+{
+  "sdk_report": {
+    "zero": 0.0,
+    "negative_zero": -0.0,
+    "one": 1.0,
+    "smallest_positional": 0.0001,
+    "smallest_scientific": 1e-05,
+    "tiny": 1e-07,
+    "largest_positional": 1000000000000000.0,
+    "first_scientific": 1e+16,
+    "huge": 1e+20,
+    "accumulated": 0.30000000000000004,
+    "denormal": 5e-324,
+    "max_finite": 1.7976931348623157e+308
+  },
+  "checkout_evidence": {
+    "path_checks_passed": true,
+    "evidence_ref": "synthetic:checkout"
+  },
+  "receipt": {
+    "schema_version": 1,
+    "source_issue_id": "SYN-ISSUE-A",
+    "producer_issue_id": "SYN-ISSUE-B",
+    "project_id": "SYN-PROJECT",
+    "producer_run_id": "SYN-RUN",
+    "pr_url": "https://github.com/synthetic-owner/synthetic-repo/pull/7",
+    "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "verification_origin": "runner",
+    "evidence_ref": "synthetic:fixture",
+    "commands": [
+      {
+        "argv": [
+          "synthetic-check",
+          "--offline"
+        ],
+        "exit_code": 0,
+        "timed_out": false,
+        "output_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      }
+    ],
+    "journal_sha256": "8a12b462effbb297fd6f32e3829812206f41c5a878aa7e84e450714a0d0aa1c4"
+  },
+  "bundle_id": "6ddcb28a3d1c5fec68570df7e7b27e5614dc4d993271cd9149edbc628f12da93"
+}

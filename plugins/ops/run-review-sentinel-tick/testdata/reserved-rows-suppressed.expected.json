@@ -1,0 +1,31 @@
+{
+  "dependency_needs_review": [
+    {
+      "pr": "SYN-D1"
+    }
+  ],
+  "needs_no_action_review": [
+    {
+      "issue": "SYN-N1"
+    }
+  ],
+  "needs_review": [
+    {
+      "issue": "SYN-R2",
+      "pr": "SYN-PR2"
+    },
+    {
+      "issue": "SYN-R3",
+      "pr": "SYN-PR3"
+    },
+    {
+      "issue": "SYN-R5",
+      "pr": "SYN-PR5"
+    }
+  ],
+  "needs_thread_review": [
+    {
+      "issue": "SYN-T1"
+    }
+  ]
+}

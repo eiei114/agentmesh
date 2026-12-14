@@ -1,0 +1,18 @@
+[package]
+name = "agentmesh-ops-managed-repair-scope"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+rust-version.workspace = true
+description = "Offline managed-repair same-scope blockers and issue dedupe signatures"
+
+[lints]
+workspace = true
+
+[dependencies]
+agentmesh-ops-kit = { path = "../kit" }
+agentmesh-ops-autopilot-common = { path = "../autopilot-common" }
+agentmesh-ops-repo-identity = { path = "../repo-identity" }
+serde.workspace = true
+serde_json.workspace = true

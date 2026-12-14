@@ -1,0 +1,5 @@
+{
+  "op": "summarize_stderr",
+  "text": "line one\n\nline two\n",
+  "limit": 20
+}

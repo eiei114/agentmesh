@@ -1,0 +1,33 @@
+{
+  "joined_count": 1,
+  "joined_session_count": 0,
+  "join_method_counts": {
+    "issue_key_context": 1
+  },
+  "joined_records": [
+    {
+      "join_method": "issue_key_context",
+      "controller": "coderabbit-monitor",
+      "issue_keys": [
+        "DOT-200"
+      ],
+      "session_file": "sessions/missing-session.jsonl"
+    }
+  ],
+  "top_token_events": [
+    {
+      "join_method": "issue_key_context",
+      "controller": "coderabbit-monitor",
+      "issue_keys": [
+        "DOT-200"
+      ],
+      "session_file": "sessions/missing-session.jsonl"
+    }
+  ],
+  "orphan_sessions": [],
+  "orphan_session_count": 0,
+  "matched_session_paths": [],
+  "missing_session_warnings": [
+    "missing_session_file:sessions/missing-session.jsonl"
+  ]
+}

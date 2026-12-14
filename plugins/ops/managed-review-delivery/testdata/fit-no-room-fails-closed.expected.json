@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "review_metadata_byte_capacity_insufficient"
+  }
+}

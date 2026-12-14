@@ -1,0 +1,6 @@
+{
+  "op": "classify_guardrail",
+  "values": [
+    "Align the documented checklist with the helper contract"
+  ]
+}

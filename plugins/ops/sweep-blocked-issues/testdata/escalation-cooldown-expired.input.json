@@ -1,0 +1,27 @@
+{
+  "op": "escalation",
+  "state": {
+    "resumed_at": "2026-11-17T20:00:00+00:00",
+    "attempts": [
+      {
+        "signature": "sig",
+        "tier": 1,
+        "agent_id": "a",
+        "at": "2026-11-17T19:00:00+00:00",
+        "before_runs": []
+      }
+    ]
+  },
+  "runs": [
+    {
+      "id": "r1",
+      "agent_id": "a",
+      "status": "completed",
+      "error": "402 insufficient_balance",
+      "created_at": "2026-11-17T19:30:59Z",
+      "completed_at": "2026-11-17T19:30:00Z"
+    }
+  ],
+  "signature": "sig",
+  "now": "2026-11-18T04:00:00+00:00"
+}

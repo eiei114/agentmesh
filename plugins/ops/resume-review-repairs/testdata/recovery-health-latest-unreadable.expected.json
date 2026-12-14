@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "code": "repair_continuation_outcome_unknown",
+      "count": 1,
+      "detail": [
+        "SYN-1"
+      ],
+      "next_action": "部分writeのnative readbackを確認する。journalを消して盲目的に再実行しない。",
+      "severity": "warning"
+    },
+    {
+      "code": "repair_continuation_inventory_unknown",
+      "detail": "private recovery journal unreadable",
+      "next_action": "復旧journalの整合性を確認し、writeは停止する。",
+      "severity": "warning"
+    }
+  ],
+  "pending_unknown": 1,
+  "source_count": 0
+}

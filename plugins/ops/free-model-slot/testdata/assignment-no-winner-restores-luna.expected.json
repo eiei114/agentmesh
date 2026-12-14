@@ -1,0 +1,130 @@
+[
+  {
+    "id": "agent-0",
+    "name": "Agent 0",
+    "tier": "core",
+    "target": {
+      "runtime_id": "synthetic-strong-runtime",
+      "model": "synthetic/strong",
+      "thinking_level": "medium",
+      "custom_args": [
+        "--no-session",
+        "-e",
+        "synthetic"
+      ]
+    },
+    "reason": "no_passing_model_restore_luna"
+  },
+  {
+    "id": "agent-1",
+    "name": "Agent 1",
+    "tier": "core",
+    "target": {
+      "runtime_id": "synthetic-strong-runtime",
+      "model": "synthetic/strong",
+      "thinking_level": "medium",
+      "custom_args": [
+        "--no-session",
+        "-e",
+        "synthetic"
+      ]
+    },
+    "reason": "no_passing_model_restore_luna"
+  },
+  {
+    "id": "agent-2",
+    "name": "Agent 2",
+    "tier": "routine",
+    "target": {
+      "runtime_id": "synthetic-strong-runtime",
+      "model": "synthetic/strong",
+      "thinking_level": "medium",
+      "custom_args": [
+        "--no-session",
+        "-e",
+        "synthetic"
+      ]
+    },
+    "reason": "no_passing_model_restore_luna"
+  },
+  {
+    "id": "agent-3",
+    "name": "Agent 3",
+    "tier": "routine",
+    "target": {
+      "runtime_id": "synthetic-strong-runtime",
+      "model": "synthetic/strong",
+      "thinking_level": "medium",
+      "custom_args": [
+        "--no-session",
+        "-e",
+        "synthetic"
+      ]
+    },
+    "reason": "no_passing_model_restore_luna"
+  },
+  {
+    "id": "agent-4",
+    "name": "Agent 4",
+    "tier": "routine",
+    "target": {
+      "runtime_id": "synthetic-strong-runtime",
+      "model": "synthetic/strong",
+      "thinking_level": "medium",
+      "custom_args": [
+        "--no-session",
+        "-e",
+        "synthetic"
+      ]
+    },
+    "reason": "no_passing_model_restore_luna"
+  },
+  {
+    "id": "agent-5",
+    "name": "Agent 5",
+    "tier": "routine",
+    "target": {
+      "runtime_id": "synthetic-strong-runtime",
+      "model": "synthetic/strong",
+      "thinking_level": "medium",
+      "custom_args": [
+        "--no-session",
+        "-e",
+        "synthetic"
+      ]
+    },
+    "reason": "no_passing_model_restore_luna"
+  },
+  {
+    "id": "agent-6",
+    "name": "Agent 6",
+    "tier": "routine",
+    "target": {
+      "runtime_id": "synthetic-strong-runtime",
+      "model": "synthetic/strong",
+      "thinking_level": "medium",
+      "custom_args": [
+        "--no-session",
+        "-e",
+        "synthetic"
+      ]
+    },
+    "reason": "no_passing_model_restore_luna"
+  },
+  {
+    "id": "agent-7",
+    "name": "Agent 7",
+    "tier": "routine",
+    "target": {
+      "runtime_id": "synthetic-strong-runtime",
+      "model": "synthetic/strong",
+      "thinking_level": "medium",
+      "custom_args": [
+        "--no-session",
+        "-e",
+        "synthetic"
+      ]
+    },
+    "reason": "no_passing_model_restore_luna"
+  }
+]

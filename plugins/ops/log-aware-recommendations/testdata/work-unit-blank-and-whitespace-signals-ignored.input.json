@@ -1,0 +1,1 @@
+{"op": "summarize_work_unit_events", "events": [{"work_unit_terminal_signal": "", "work_unit_kind": "   ", "stall_reason_code": "\t"}, {"work_unit_terminal_signal": null, "work_unit_kind": "verification", "run_duration_seconds": 0}, {}]}

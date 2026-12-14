@@ -1,0 +1,15 @@
+{
+  "dependency_needs_review": [
+    {
+      "pr": "SYN-D2"
+    }
+  ],
+  "needs_review": [
+    {
+      "issue": "SYN-R6"
+    },
+    {
+      "issue": "SYN-R7"
+    }
+  ]
+}

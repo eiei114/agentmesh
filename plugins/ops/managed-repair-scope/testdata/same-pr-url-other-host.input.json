@@ -1,0 +1,5 @@
+{
+  "op": "same_pr_url",
+  "a": "https://example.test/x/y/pull/7",
+  "b": "https://example.test/x/y/pull/7"
+}

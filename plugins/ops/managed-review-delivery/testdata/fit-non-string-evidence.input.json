@@ -1,0 +1,12 @@
+{
+  "current": {
+    "work_owner": "ai"
+  },
+  "op": "fit_evidence_to_byte_budget",
+  "updates": {
+    "delivery_review_evidence": [
+      "not",
+      "text"
+    ]
+  }
+}

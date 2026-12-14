@@ -1,0 +1,10 @@
+{
+  "issue": {
+    "metadata": {
+      "task_kind": "implementation",
+      "work_unit_override": true
+    },
+    "title": "Implement and run full matrix"
+  },
+  "op": "evaluate_work_unit_admission"
+}

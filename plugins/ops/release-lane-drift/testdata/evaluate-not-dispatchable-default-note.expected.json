@@ -1,0 +1,15 @@
+{
+  "key": "pi-example",
+  "project_id": "proj-1",
+  "repo": "owner/example",
+  "package": "pi-example",
+  "main_version": "0.3.10",
+  "npm_version": "0.3.8",
+  "release_tag": "v0.3.8",
+  "state": "not_dispatchable",
+  "reason": "release workflow is not reachable from workflow_dispatch",
+  "auto_release_trigger": "release",
+  "dispatch_workflow": null,
+  "dispatch_note": "",
+  "errors": []
+}

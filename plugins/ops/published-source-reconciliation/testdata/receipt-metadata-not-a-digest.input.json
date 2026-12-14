@@ -1,0 +1,74 @@
+{
+  "operation": "guard_reason",
+  "issue": {
+    "id": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+    "identifier": "DOT-A",
+    "project_id": "project-synthetic",
+    "status": "in_review",
+    "assignee_type": "agent",
+    "assignee_id": "worker",
+    "metadata": {
+      "work_owner": "ai",
+      "pr_allowed": true,
+      "delivery_review_only": true,
+      "merge_authorized": false,
+      "delivery_publication_hold_head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "delivery_review_heads": {
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": "approved"
+      },
+      "sdk_wave_id": "wave-synthetic",
+      "sdk_stage": "downstream",
+      "consumed_publication_receipt_sha256": {
+        "untrusted": true
+      }
+    }
+  },
+  "prs": [
+    {
+      "url": "https://github.com/example/demo/pull/1",
+      "repo": "example/demo",
+      "number": 1,
+      "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "state": "MERGED",
+      "link_state": "merged",
+      "merge_commit": "cccccccccccccccccccccccccccccccccccccccc",
+      "repo_node_id": "R_demo",
+      "reason": null,
+      "independent_reviewed": true
+    }
+  ],
+  "receipt": {
+    "available": true,
+    "document": {
+      "schema_version": 1,
+      "kind": "consumed_publication",
+      "source_id": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+      "project_id": "project-synthetic",
+      "pr_url": "https://github.com/example/demo/pull/1",
+      "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "merge_commit": "cccccccccccccccccccccccccccccccccccccccc",
+      "repo_node_id": "R_demo",
+      "approval_ref": "owner-approved-synthetic",
+      "publication_verified": true,
+      "reconciliation_only": true
+    }
+  },
+  "ledger": {
+    "available": true,
+    "writable": true,
+    "host": "runner-a",
+    "path": "/srv/vault/state/verified-delivery.jsonl",
+    "authority": {
+      "available": true,
+      "document": {
+        "schema_version": 1,
+        "continuity_verified": true,
+        "host": "runner-a",
+        "ledger_path": "/srv/vault/state/verified-delivery.jsonl",
+        "prefix_bytes": 132,
+        "prefix_sha256": "ff8634951b169557c007cb019b2627518cc95cd4cc48c5e3f4bc1a4f8cb68fc4"
+      }
+    },
+    "text": "{\"issue_id\": \"older-source\", \"stage\": \"done\", \"sha\": \"dddddddddddddddddddddddddddddddddddddddd\", \"at\": \"2026-10-26T10:00:00+09:00\"}\n"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "op": "normalize_work_unit_terminal",
+  "payload": {
+    "terminal_result": {
+      "ordered_slices": "patch,focused_qa",
+      "split_slice_count": 9
+    }
+  }
+}

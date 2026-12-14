@@ -1,0 +1,11 @@
+{
+  "issue": {
+    "metadata": {}
+  },
+  "op": "delivery_guard_reason",
+  "prs": [
+    {
+      "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  ]
+}

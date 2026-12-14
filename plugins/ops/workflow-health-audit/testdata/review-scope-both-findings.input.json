@@ -1,0 +1,17 @@
+{
+  "op": "review_scope_findings",
+  "managed_ids": [],
+  "issues": [
+    {
+      "identifier": "SYN-50",
+      "status": "in_review",
+      "project_id": "proj-foreign-a",
+      "metadata": {
+        "pr_url": "https://github.com/eiei114/example-repo/pull/4"
+      }
+    }
+  ],
+  "ci": {
+    "eiei114/example-repo": false
+  }
+}

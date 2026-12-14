@@ -1,0 +1,11 @@
+{
+  "op": "exit_code",
+  "result": {
+    "branch": "main",
+    "buckets": [],
+    "commits": [],
+    "pushed": false,
+    "skipped_reason": "bucket count 3 exceeds the 2-commit limit",
+    "error": null
+  }
+}

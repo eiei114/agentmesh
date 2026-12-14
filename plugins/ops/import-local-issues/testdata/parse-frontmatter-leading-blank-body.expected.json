@@ -1,0 +1,9 @@
+{
+  "frontmatter": {
+    "title": "Example"
+  },
+  "lines": [
+    "title: Example"
+  ],
+  "body": "\n# Title\n\n## Notes\nDone.\n"
+}

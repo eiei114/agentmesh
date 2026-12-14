@@ -1,0 +1,19 @@
+{
+  "operation": "score",
+  "row": {
+    "metadata": {
+      "limit": {
+        "context": 0,
+        "output": 0
+      }
+    },
+    "benchmark": {
+      "quality": 0.5
+    },
+    "real_runs": {
+      "completed": 3,
+      "failed_non_infra": 2,
+      "infra": 99
+    }
+  }
+}

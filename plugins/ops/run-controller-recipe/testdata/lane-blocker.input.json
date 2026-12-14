@@ -1,0 +1,26 @@
+{
+  "stalled": {
+    "count": 1,
+    "applied_comments": [],
+    "applied_status_reconciliation": [],
+    "applied_reroutes": []
+  },
+  "health": {
+    "findings": [
+      { "code": "daily_autopilot_failed", "kind": "unknown" }
+    ]
+  },
+  "lane": {
+    "alert": true,
+    "lane_blocker": {
+      "lane": "fixture-lane",
+      "reason": "dependency_blocked",
+      "issue_count": 2,
+      "dry_run": false
+    }
+  },
+  "metrics_records": [
+    { "applied": false },
+    { "applied": true, "code": "daily_autopilot_failed" }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "op": "serialize_frontmatter",
+  "lines": [
+    "title: Example",
+    "multica_issue: DOT-1",
+    "ready_for_multica: true",
+    "source_hash: sha256:old",
+    "import_status: imported",
+    "unblocks:",
+    "  - later"
+  ],
+  "markers": {
+    "source_hash": "sha256:new",
+    "multica_issue": "DOT-2",
+    "imported_at": "2026-01-02T03:04:05Z"
+  }
+}

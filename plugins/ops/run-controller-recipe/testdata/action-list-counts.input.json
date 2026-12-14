@@ -1,0 +1,28 @@
+{
+  "stalled": {
+    "count": 2,
+    "applied_comments": [
+      { "issue": "fixture-issue-a", "severity": "warning" },
+      { "issue": "fixture-issue-b", "severity": "error" }
+    ],
+    "applied_status_reconciliation": [
+      { "issue": "fixture-issue-c", "status": "blocked" }
+    ],
+    "applied_reroutes": [
+      { "issue": "fixture-issue-d", "route": "todo" },
+      { "issue": "fixture-issue-e", "route": "todo" },
+      { "issue": "fixture-issue-f", "route": "todo" }
+    ]
+  },
+  "health": {
+    "findings": [
+      { "code": "main_ci_failed" },
+      { "code": "daily_autopilot_failed" }
+    ]
+  },
+  "lane": { "alert": true, "lane_blocker": {} },
+  "metrics_records": [
+    { "applied": true, "comment_count": 2 },
+    { "applied": false }
+  ]
+}

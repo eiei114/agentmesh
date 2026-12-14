@@ -1,0 +1,8 @@
+{
+  "op": "plan_invocation",
+  "args": [
+    "--apply",
+    "--root",
+    "/synthetic/vault"
+  ]
+}

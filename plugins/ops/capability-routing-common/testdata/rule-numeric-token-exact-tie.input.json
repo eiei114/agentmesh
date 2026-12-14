@@ -1,0 +1,18 @@
+{
+  "issue": {
+    "metadata": {
+      "score": 1596976646697864.2
+    }
+  },
+  "registry": {
+    "issue_capability_rules": [
+      {
+        "match_metadata_key": "score",
+        "match_values": [
+          "1596976646697864.2"
+        ],
+        "required_capabilities": "external_research"
+      }
+    ]
+  }
+}

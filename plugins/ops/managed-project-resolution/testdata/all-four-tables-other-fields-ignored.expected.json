@@ -1,0 +1,14 @@
+{
+  "import_enabled": true,
+  "key": "portfolio",
+  "lead": "lead-c",
+  "local_issue_dir": "issues/portfolio",
+  "local_issue_glob": "*.md",
+  "multica_project_id": "22222222-3333-4444-5555-666666666666",
+  "notes": "meta role",
+  "obsidian_project_path": "projects/portfolio",
+  "priority": "low",
+  "project_name": "Portfolio Project",
+  "status": "active",
+  "workspace_path": ""
+}

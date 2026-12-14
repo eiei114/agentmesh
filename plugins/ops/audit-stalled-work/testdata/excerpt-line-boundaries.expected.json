@@ -1,0 +1,1 @@
+{"latest_run": {"id": "r-1", "result": {"output": "a b\u000b\fcd\u001f e\r\re"}, "status": "completed"}, "output_excerpt": "a b c d\u001f e e", "root_cause": "latest runはcompleted扱いだが、PR/evidence/handoff/status更新がない。結果出力を人間確認する必要がある。"}

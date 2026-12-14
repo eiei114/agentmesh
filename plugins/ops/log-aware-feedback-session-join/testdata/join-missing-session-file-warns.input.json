@@ -1,0 +1,12 @@
+{
+  "op": "join_sessions_with_feedback",
+  "session_records": [],
+  "events": [
+    {
+      "controller": "coderabbit-monitor",
+      "issue_key": "DOT-200",
+      "session_file": "sessions/missing-session.jsonl"
+    }
+  ],
+  "top_n": 5
+}

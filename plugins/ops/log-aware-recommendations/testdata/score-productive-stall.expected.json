@@ -1,0 +1,1 @@
+[{"controller": "productive-progress-watchdog", "kind": "productive_stall", "evidence": "stalled=2 message_p95=500", "suggested_action": "Quarantine repeated stalls and split recovery into reproduce, patch, and focused QA units."}]

@@ -1,0 +1,22 @@
+{
+  "op": "load_policy",
+  "policy": {
+    "schema_version": 1,
+    "enabled": true,
+    "stall_minutes": "60",
+    "stale_hold_hours": 6,
+    "max_new_per_tick": 3,
+    "max_open_jobs": 8,
+    "max_attempts_per_source": 2,
+    "source_cooldown_hours": 24,
+    "lanes": [
+      {
+        "name": "Synthetic Implementation Lane",
+        "agent_id": "agent-lane-synthetic"
+      }
+    ],
+    "exclude_assignee_ids": [
+      "agent-standing-synthetic"
+    ]
+  }
+}

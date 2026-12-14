@@ -1,0 +1,10 @@
+{
+  "op": "collect_log_smells",
+  "since": "2026-11-10T00:00:00Z",
+  "files": {
+    "controller.err": {
+      "mtime": "2026-11-11T06:00:00Z",
+      "text": "could not resolve assignee: no member, agent, or squad found\nmatching \"First line\nSecond line\"\n"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "op": "manifest_updates",
+  "before": {
+    "dependencies": {
+      "@earendil-works/pi-ai": "1.2.3"
+    }
+  },
+  "after": {
+    "dependencies": {
+      "@earendil-works/pi-ai": "1.2.4"
+    }
+  }
+}

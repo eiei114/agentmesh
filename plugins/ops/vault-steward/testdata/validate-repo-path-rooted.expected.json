@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "vault path escapes root: /abs.md"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "allowed": false,
+  "categories": [
+    "implementation",
+    "broad_qa",
+    "evidence_docs"
+  ],
+  "reason": "mixed_work_unit_scope",
+  "suggested_slices": [
+    "implementation",
+    "focused_qa",
+    "regression_batch",
+    "aggregate_docs"
+  ],
+  "work_unit_override": false,
+  "work_unit_override_reason_present": false
+}

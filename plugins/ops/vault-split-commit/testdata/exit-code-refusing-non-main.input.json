@@ -1,0 +1,11 @@
+{
+  "op": "exit_code",
+  "result": {
+    "branch": "feature",
+    "buckets": [],
+    "commits": [],
+    "pushed": false,
+    "skipped_reason": "refusing non-main branch: feature",
+    "error": null
+  }
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "delete": "blocked_reason"
+  },
+  {
+    "set": "todo_runner_ignore_terminal_run_id",
+    "value": "run-01"
+  },
+  {
+    "set": "requeue_note",
+    "value": "Provider recovered; retry after infrastructure failure run-01"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "op": "recovery_health",
+  "issues": [
+    {
+      "identifier": "SYN-1",
+      "status": "in_review",
+      "assignee_type": "agent",
+      "metadata": {
+        "work_owner": "ai",
+        "delivery_repair_count": 1
+      }
+    },
+    {
+      "identifier": "SYN-2",
+      "status": "todo",
+      "assignee_type": "agent",
+      "metadata": {
+        "work_owner": "ai"
+      }
+    }
+  ]
+}

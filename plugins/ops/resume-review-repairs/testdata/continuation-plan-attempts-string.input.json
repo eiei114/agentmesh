@@ -1,0 +1,21 @@
+{
+  "op": "continuation_plan",
+  "now": "2026-03-02T00:00:00Z",
+  "snapshot": {
+    "source": {
+      "identifier": "SYN-SOURCE"
+    },
+    "child": {
+      "identifier": "SYN-REPAIR"
+    },
+    "reason": "handoff_incomplete",
+    "run": {
+      "status": "completed",
+      "started_at": "2026-03-01T00:00:00Z",
+      "id": "0f0e0d0c-0b0a-4908-8706-050403020100"
+    }
+  },
+  "state": {
+    "attempts": "1"
+  }
+}

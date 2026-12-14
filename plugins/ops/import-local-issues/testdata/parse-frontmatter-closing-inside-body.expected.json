@@ -1,0 +1,9 @@
+{
+  "frontmatter": {
+    "title": "Example"
+  },
+  "lines": [
+    "title: Example"
+  ],
+  "body": "first\n---\nsecond\n"
+}

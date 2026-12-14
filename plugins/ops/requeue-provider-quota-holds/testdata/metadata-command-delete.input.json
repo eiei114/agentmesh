@@ -1,0 +1,7 @@
+{
+  "operation": "metadata_command",
+  "ref": "issue-01",
+  "step": {
+    "delete": "blocked_reason"
+  }
+}

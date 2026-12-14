@@ -1,0 +1,6 @@
+{
+  "stalled": true,
+  "minutes_without_work": 120,
+  "last_work_at": "2026-11-12T04:00:00+00:00",
+  "ticks_in_window": 2
+}

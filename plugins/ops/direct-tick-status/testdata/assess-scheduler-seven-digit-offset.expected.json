@@ -1,0 +1,21 @@
+{
+  "controller": "work-queue",
+  "task": "Synthetic-Work-Queue",
+  "ticks": 1,
+  "limit": 30,
+  "by_health": {
+    "ok": 1
+  },
+  "task_state": "Running",
+  "last_task_result": 267009,
+  "last_task_run": "2026-12-12T01:10:30.1234567+00:00",
+  "next_run": "2026-12-12T11:00:00+09:00",
+  "last_tick": "2026-12-12T10:00+09:00",
+  "in_flight": {
+    "started_at": "2026-12-12T10:10+09:00",
+    "minutes": 9.5,
+    "over_limit": false
+  },
+  "verdict": "running",
+  "consecutive_failures": 0
+}

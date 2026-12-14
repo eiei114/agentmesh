@@ -1,0 +1,15 @@
+{
+  "key": "pi-example",
+  "project_id": "proj-1",
+  "repo": "owner/example",
+  "package": "pi-example",
+  "main_version": "0.3.1",
+  "npm_version": "0.3.1",
+  "release_tag": null,
+  "state": "missing_tag",
+  "reason": "npm 0.3.1 is published but no release tag matches",
+  "auto_release_trigger": "workflow_dispatch",
+  "dispatch_workflow": "auto-release.yml",
+  "dispatch_note": "",
+  "errors": []
+}

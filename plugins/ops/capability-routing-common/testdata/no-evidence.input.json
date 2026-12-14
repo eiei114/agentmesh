@@ -1,0 +1,4 @@
+{
+  "issue": {"title": "  ", "description": "Tidy notes", "metadata": {"pr_required": false, "task_kind": "Implementation"}},
+  "registry": {"autopilot_inventory": [{"match_title": "Sample", "required_capabilities": "browser_ui"}]}
+}

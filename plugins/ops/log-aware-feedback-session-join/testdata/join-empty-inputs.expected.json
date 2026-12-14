@@ -1,0 +1,11 @@
+{
+  "joined_count": 0,
+  "joined_session_count": 0,
+  "join_method_counts": {},
+  "joined_records": [],
+  "top_token_events": [],
+  "orphan_sessions": [],
+  "orphan_session_count": 0,
+  "matched_session_paths": [],
+  "missing_session_warnings": []
+}

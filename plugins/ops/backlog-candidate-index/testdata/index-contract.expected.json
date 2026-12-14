@@ -1,0 +1,1 @@
+{"index_statuses": ["backlog", "blocked"], "issue_fields": ["id", "identifier", "status", "title", "description", "priority", "project_id", "assignee_id", "assignee_type", "created_at", "updated_at", "metadata"], "default_index_ttl_minutes": 120}

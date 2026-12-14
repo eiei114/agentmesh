@@ -1,0 +1,23 @@
+{
+  "assignee_id": "free",
+  "assignee_type": "agent",
+  "description": "Acceptance: tests pass.",
+  "duplicate_of": null,
+  "id": "i1",
+  "labels": [
+    "ops"
+  ],
+  "metadata": {
+    "blocked_reason": "証拠不足E: admission/lease evidence missing; no publish or paid activation.",
+    "next_owner_action": "Run existing regression and fix this one failure.",
+    "task_kind": "implementation",
+    "work_owner": "ai"
+  },
+  "parent_issue_id": "parent1",
+  "project_id": "legacy",
+  "properties": {
+    "queue": "blocked"
+  },
+  "status": "blocked",
+  "title": "Implement bounded tests"
+}

@@ -1,0 +1,4 @@
+{
+  "operation": "parse_projects",
+  "text": "| project_key | repo/workspace |\n|---|---|\n| pi-out | `owner/out` |\n"
+}

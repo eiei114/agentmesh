@@ -1,0 +1,17 @@
+{
+  "schema_version": 1.0,
+  "enabled": true,
+  "max_per_role": 5.0,
+  "roles": {
+    "review": {
+      "name": "Synthetic Queue Reviewer",
+      "agent_id": "synthetic-reviewer-agent",
+      "max_concurrent_tasks": 4
+    },
+    "blocked": {
+      "name": "Synthetic Queue Assessor",
+      "agent_id": "synthetic-assessor-agent",
+      "max_concurrent_tasks": 5
+    }
+  }
+}

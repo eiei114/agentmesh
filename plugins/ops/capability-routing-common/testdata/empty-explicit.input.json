@@ -1,0 +1,4 @@
+{
+  "issue": {"title": "Sample task", "description": "Use the Interaction Task Factory", "metadata": {"required_capabilities": [""]}},
+  "registry": {}
+}

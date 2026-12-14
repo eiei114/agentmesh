@@ -1,0 +1,10 @@
+{
+  "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "issue": {
+    "metadata": {
+      "delivery_publication_hold_head": true,
+      "delivery_review_only": true
+    }
+  },
+  "op": "review_publication_reason"
+}

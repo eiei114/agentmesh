@@ -1,0 +1,7 @@
+{
+  "operation": "dispatch_entrypoint",
+  "triggers": "workflow_run",
+  "workflows": {
+    "auto-release.yml": "on:\n  workflow_run:\n    types: [completed]\n"
+  }
+}

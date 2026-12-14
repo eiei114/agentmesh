@@ -1,0 +1,23 @@
+{
+  "category": null,
+  "classification_matches": [
+    "schema",
+    "runtime validation"
+  ],
+  "comment_id": "c-42",
+  "evidence_id": "sha256:51d9fe3da6e5f35bc0bd089e911281c4991e32ceeb7c4ba72a84e31384b7e698",
+  "finding_url": null,
+  "immediate_candidate": false,
+  "immediate_risk_matches": [],
+  "normalized_guardrail_key": "G3-schema-runtime-contract",
+  "observed_at": "2026-11-20T00:00:00+00:00",
+  "path": null,
+  "pr_number": 7,
+  "pr_url": "https://example.test/demo/pull/7",
+  "repo": "example-org/demo",
+  "schema_version": 1,
+  "source": "coderabbit-monitor",
+  "source_issue_key": "DEMO-1",
+  "summary": "schema optional but runtime validation requires the field",
+  "title": "Schema mismatch"
+}

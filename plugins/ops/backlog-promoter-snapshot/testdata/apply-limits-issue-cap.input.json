@@ -1,0 +1,1 @@
+{"op": "apply_issue_limits", "snapshot": {"limits": {"max_issues": 2}, "issues": [{"id": "iss_c", "identifier": "AM-3", "status": "todo"}, {"id": "iss_a", "identifier": "AM-1", "status": "backlog"}, {"id": "iss_b", "identifier": "AM-2", "status": "todo"}], "managed_projects": [{"project_key": "zeta"}, {"project_key": "alpha"}]}}

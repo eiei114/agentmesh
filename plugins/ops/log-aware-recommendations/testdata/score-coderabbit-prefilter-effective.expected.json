@@ -1,0 +1,1 @@
+[{"controller": "coderabbit-monitor", "kind": "coderabbit_prefilter_effective", "evidence": "prefilter_skips=5 github_prs_checked=2 github_checks_avoided=18", "suggested_action": "Tighten or measure the CodeRabbit cooldown window now that prefilter is skipping scans."}]

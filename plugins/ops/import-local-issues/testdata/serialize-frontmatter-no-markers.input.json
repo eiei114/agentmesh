@@ -1,0 +1,10 @@
+{
+  "op": "serialize_frontmatter",
+  "lines": [
+    "title: Example",
+    "",
+    "this line has no colon",
+    "ready_for_multica: true"
+  ],
+  "markers": {}
+}

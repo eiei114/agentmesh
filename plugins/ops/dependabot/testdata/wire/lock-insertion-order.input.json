@@ -1,0 +1,17 @@
+{
+  "op": "lock_updates",
+  "before": {
+    "lockfileVersion": 3,
+    "packages": {
+      "workspaces/z": {"dependencies": {"z": "2.0.0", "a": "3.0.0", "\u007a": "1.0.0"}},
+      "workspaces/a": {"dependencies": {"x": "4.0.0"}}
+    }
+  },
+  "after": {
+    "lockfileVersion": 3,
+    "packages": {
+      "workspaces/a": {"dependencies": {"x": "4.0.1"}},
+      "workspaces/z": {"dependencies": {"a": "3.0.1", "z": "1.0.1"}}
+    }
+  }
+}

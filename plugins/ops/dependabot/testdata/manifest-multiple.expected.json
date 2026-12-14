@@ -1,0 +1,20 @@
+[
+  {
+    "group": "dependencies",
+    "package": "alpha",
+    "from": "1.2.3",
+    "to": "1.2.4"
+  },
+  {
+    "group": "dependencies",
+    "package": "beta",
+    "from": "3.0.0",
+    "to": "3.1.0"
+  },
+  {
+    "group": "devDependencies",
+    "package": "gamma",
+    "from": "2.1.0",
+    "to": "2.2.0"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "stalled": { "count": 3 },
+  "health": {
+    "findings": [
+      { "code": "repo_main_behind", "kind": "stale" },
+      { "code": "", "kind": "missing_pr_binding" },
+      { "kind": "pinned_cli_invalid" },
+      { "code": null, "kind": null },
+      { "code": false, "kind": "report_value_rejected" }
+    ]
+  },
+  "lane": { "alert": false, "lane_blocker": {} },
+  "metrics_records": [{ "applied": false }, { "applied": false }]
+}

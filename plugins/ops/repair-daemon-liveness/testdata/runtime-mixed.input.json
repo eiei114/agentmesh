@@ -1,0 +1,6 @@
+{
+  "operation": "local_runtime_online",
+  "exit_code": 0,
+  "stdout": "[{\"status\": \"online\"}, {\"status\": \"ONLinE\"}, {\"status\": \"offline\"}, {\"status\": \" online \"}, null, \"online\", {}, {\"status\": true}, {\"status\": [\"online\"]}]",
+  "stderr": ""
+}

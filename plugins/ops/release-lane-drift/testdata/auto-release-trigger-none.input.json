@@ -1,0 +1,4 @@
+{
+  "operation": "auto_release_trigger",
+  "workflow": "name: ci\npermissions:\n  contents: read\n"
+}

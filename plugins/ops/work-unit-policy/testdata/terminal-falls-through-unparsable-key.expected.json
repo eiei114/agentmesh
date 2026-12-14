@@ -1,0 +1,5 @@
+{
+  "split_slice_count": 0,
+  "work_unit_override": false,
+  "work_unit_terminal_signal": "split_required"
+}

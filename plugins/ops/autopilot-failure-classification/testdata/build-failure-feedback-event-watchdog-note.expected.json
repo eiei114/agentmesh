@@ -1,0 +1,47 @@
+{
+  "ts": "2026-07-12T00:00:00+09:00",
+  "feedback_version": 1,
+  "event_type": "run_finished",
+  "project_key": "fixture-project",
+  "controller": "todo-runner",
+  "run_source": "autopilot",
+  "result_type": "failed_run",
+  "feedback_code": "todo_runner_failed_watchdog_idle",
+  "feedback_note": "todo-runner failed run failure_code=watchdog_idle; watchdog_idle phase=fixture_collect event=phase_start elapsed=3600.0s session=session-init-only.jsonl; exit_code=None; stderr=idle watchdog terminated run after assigned-but-idle threshold MULTICA_HEARTBEAT {\"controller\":\"fixture-controller\",\"detail\":\"synthetic phase start\",\"event\":\"phase_start\",\"phase\":\"fixture_collect\",\"ts\":\"2026-07-12T00:00:00Z\"}",
+  "failure_code": "watchdog_idle",
+  "exit_code": null,
+  "stderr_summary": "idle watchdog terminated run after assigned-but-idle threshold MULTICA_HEARTBEAT {\"controller\":\"fixture-controller\",\"detail\":\"synthetic phase start\",\"event\":\"phase_start\",\"phase\":\"fixture_collect\",\"ts\":\"2026-07-12T00:00:00Z\"}",
+  "task_kind": "failure_observation",
+  "issue_key": "FIX-842",
+  "run_id": "run-5",
+  "task_id": "run-5",
+  "runtime_id": "runtime-5",
+  "model_provider": "fixture-provider",
+  "model_name": "fixture-model-spark",
+  "session_file": "session-init-only.jsonl",
+  "run_status": "failed",
+  "session_progress": {
+    "line_count": 3,
+    "record_types": [
+      "model_change",
+      "session",
+      "thinking_level_change"
+    ],
+    "has_user_progress": false,
+    "has_assistant_progress": false,
+    "init_only": true,
+    "malformed_line_count": 0,
+    "warning": null
+  },
+  "watchdog_detail": {
+    "last_phase": "fixture_collect",
+    "last_event": "phase_start",
+    "last_tool": null,
+    "last_detail": "synthetic phase start",
+    "elapsed_seconds": 3600.0,
+    "threshold_seconds": 900,
+    "session_path": "session-init-only.jsonl",
+    "watchdog_state": "idle",
+    "heartbeat_count": 1
+  }
+}

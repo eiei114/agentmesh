@@ -1,0 +1,9 @@
+{
+  "controller": "work-flow",
+  "verdict": "degraded",
+  "consecutive_failures": 5,
+  "last_tick": null,
+  "last_failure": {
+    "reason": "300 分間 todo 起動も fanout dispatch も、作業中の agent もない"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "issue": {
+    "description": "One entry.",
+    "title": "Tidy the changelog"
+  },
+  "op": "evaluate_work_unit_admission"
+}

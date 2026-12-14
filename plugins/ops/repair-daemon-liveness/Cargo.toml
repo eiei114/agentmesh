@@ -1,0 +1,15 @@
+[package]
+name = "agentmesh-ops-repair-daemon-liveness"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+rust-version.workspace = true
+description = "Offline daemon and runtime status decoding (unstable)"
+
+[lints]
+workspace = true
+
+[dependencies]
+agentmesh-ops-kit = { path = "../kit" }
+serde_json = { workspace = true, features = ["raw_value"] }

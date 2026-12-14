@@ -1,0 +1,5 @@
+{
+  "join_method": "issue_key_context",
+  "controller": "coderabbit-monitor",
+  "event_total_tokens": 100
+}

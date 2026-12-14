@@ -1,0 +1,81 @@
+{
+  "op": "join_sessions_with_feedback",
+  "session_records": [
+    {
+      "session_id": "s1",
+      "session_file": "sessions/s1.jsonl",
+      "total_tokens": 100,
+      "estimated_cost_usd": 0.01,
+      "cost_status": "known"
+    },
+    {
+      "session_id": "s2",
+      "session_file": "sessions/s2.jsonl",
+      "total_tokens": 300,
+      "estimated_cost_usd": 0.03,
+      "cost_status": "known"
+    },
+    {
+      "session_id": "s3",
+      "session_file": "sessions/s3.jsonl",
+      "total_tokens": 200,
+      "estimated_cost_usd": 0.02,
+      "cost_status": "known"
+    },
+    {
+      "session_id": "s4",
+      "session_file": "sessions/s4.jsonl",
+      "total_tokens": 400,
+      "estimated_cost_usd": 0.04,
+      "cost_status": "known"
+    },
+    {
+      "session_id": "o1",
+      "session_file": "sessions/o1.jsonl",
+      "total_tokens": 50,
+      "estimated_cost_usd": 0.005,
+      "cost_status": "known",
+      "warnings": [
+        "orphan_warning",
+        "orphan_warning"
+      ]
+    },
+    {
+      "session_id": "o2",
+      "session_file": "sessions/o2.jsonl",
+      "total_tokens": 60,
+      "estimated_cost_usd": 0.006,
+      "cost_status": "known"
+    },
+    {
+      "session_id": "o3",
+      "session_file": "sessions/o3.jsonl",
+      "total_tokens": 70,
+      "estimated_cost_usd": 0.007,
+      "cost_status": "known"
+    }
+  ],
+  "events": [
+    {
+      "controller": "todo-runner",
+      "session_file": "sessions/s1.jsonl",
+      "total_tokens": 10
+    },
+    {
+      "controller": "todo-runner",
+      "session_file": "sessions/s2.jsonl",
+      "total_tokens": 20
+    },
+    {
+      "controller": "todo-runner",
+      "session_file": "sessions/s3.jsonl",
+      "total_tokens": 30
+    },
+    {
+      "controller": "todo-runner",
+      "session_file": "sessions/s4.jsonl",
+      "total_tokens": 40
+    }
+  ],
+  "top_n": 2
+}

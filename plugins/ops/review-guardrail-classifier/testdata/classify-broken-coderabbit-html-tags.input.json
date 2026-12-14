@@ -1,0 +1,6 @@
+{
+  "op": "classify_guardrail",
+  "values": [
+    "⚠️ Potential issue | 🟡 Minor | ⚡ Quick win <details <summary 🧩 Analysis chain</summary 🌐 Web query: Does the Pi extension API registerCommand support command names with spaces"
+  ]
+}

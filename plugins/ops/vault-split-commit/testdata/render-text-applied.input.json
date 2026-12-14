@@ -1,0 +1,51 @@
+{
+  "op": "render_text",
+  "result": {
+    "branch": "main",
+    "required_branch": "main",
+    "dry_run": false,
+    "trigger": "manual",
+    "agents_md_sanitize": null,
+    "buckets": [
+      {
+        "id": "multica-spine",
+        "files": [
+          "notes/alpha.md",
+          "notes/beta.md"
+        ],
+        "file_count": 2,
+        "message": "chore(multica-spine): refresh spine state (2026-01-02)"
+      },
+      {
+        "id": "docs-root",
+        "files": [
+          "docs/gamma.md"
+        ],
+        "file_count": 1,
+        "message": "docs: update shared docs (2026-01-02)"
+      }
+    ],
+    "excluded": [
+      "credentials.json",
+      ".env"
+    ],
+    "commits": [
+      {
+        "sha": "1111111",
+        "message": "chore(multica-spine): refresh spine state (2026-01-02)"
+      },
+      {
+        "sha": "2222222",
+        "message": "docs: update shared docs (2026-01-02)"
+      }
+    ],
+    "commit_count": 2,
+    "skipped_buckets": [],
+    "pushed": true,
+    "push_deferred": false,
+    "push_target": "origin/main",
+    "skipped_reason": null,
+    "error": null,
+    "vault_root": "/synthetic/vault"
+  }
+}

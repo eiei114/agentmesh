@@ -1,0 +1,10 @@
+{
+  "op": "available_lane",
+  "choices": [
+    "Synthetic Coordinator Lane"
+  ],
+  "capacities": {},
+  "counts": {},
+  "implementation_lanes": [],
+  "free_lanes": []
+}
