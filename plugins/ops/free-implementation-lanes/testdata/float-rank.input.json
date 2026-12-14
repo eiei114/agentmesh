@@ -1,0 +1,24 @@
+{
+  "policy": {
+    "schema_version": 1,
+    "template_id": "synthetic-template",
+    "top_n": 8,
+    "per_lane_cap": 2,
+    "global_free_cap": 6,
+    "name_prefix": "OpenCode Free Runner "
+  },
+  "inventory": {
+    "schema_version": 1,
+    "ranking_at": null,
+    "lanes": [
+      {
+        "id": "lane-alpha",
+        "model": "opencode/alpha-free",
+        "name": "OpenCode Free Runner alpha",
+        "state": "active",
+        "rank": 1.0
+      }
+    ]
+  },
+  "exhausted_models": {}
+}

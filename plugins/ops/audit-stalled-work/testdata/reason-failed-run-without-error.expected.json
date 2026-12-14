@@ -1,0 +1,1 @@
+{"latest_run": {"error": "   ", "id": "r-1", "status": "error"}, "output_excerpt": "", "root_cause": "latest runがfailed/errorで終了し、後続のblocked/review整理が走っていない。"}

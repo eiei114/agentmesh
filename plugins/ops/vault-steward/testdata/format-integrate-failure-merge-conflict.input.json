@@ -1,0 +1,8 @@
+{
+  "op": "format_integrate_failure",
+  "detail": "merge failed",
+  "conflicted": [
+    "notes/a.md",
+    "notes/b.md"
+  ]
+}
