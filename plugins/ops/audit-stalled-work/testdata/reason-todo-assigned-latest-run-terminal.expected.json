@@ -1,0 +1,1 @@
+{"latest_run": {"id": "r-1", "started_at": "2026-11-18T06:00:00Z", "status": "completed"}, "output_excerpt": "", "root_cause": "assigned todoのrunが終端済みだが、done/in_review/blocked/todo戻しへの整理が未実行。"}

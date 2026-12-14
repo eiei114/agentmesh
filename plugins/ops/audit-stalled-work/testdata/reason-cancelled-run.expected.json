@@ -1,0 +1,1 @@
+{"latest_run": {"id": "r-1", "result": {"output": "cancel requested"}, "status": "cancelled"}, "output_excerpt": "cancel requested", "root_cause": "latest runがcancelledで終了したが、todo戻し/blocked/cancelledへの整理が未実行。"}
