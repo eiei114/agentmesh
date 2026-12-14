@@ -1,0 +1,1 @@
+{"issues": [{"id": "row-0", "metadata": {"k0": 0}}, {"id": "row-1", "metadata": {"k0": 0, "k1": 1}}], "metrics": {"issues_scanned": 2, "metadata_items_inspected": 3, "pages_fetched": 1, "statuses_scanned": ["all"], "early_stop_reason": null, "total_reported": 2}, "requests": [{"status": null, "offset": 0}]}

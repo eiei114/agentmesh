@@ -3,8 +3,9 @@
 import argparse
 import ast
 import json
+from dataclasses import asdict, dataclass, field, is_dataclass
 from pathlib import Path
-from typing import Any
+from typing import Any, Callable
 
 
 def cases():
@@ -73,6 +74,100 @@ def cases():
     yield "headroom-negative", "metadata_headroom", {"issue": near_limit, "keys_to_add": ["new", "k00", "new"]}
     yield "headroom-empty", "metadata_headroom", {"issue": {}, "keys_to_add": []}
 
+    yield "limit-error-native" , "is_metadata_limit_error", {"message": "Error: Metadata cannot exceed 50 keys"}
+    yield "limit-error-key-limit", "is_metadata_limit_error", {"message": "hit the METADATA KEY LIMIT today"}
+    yield "limit-error-other", "is_metadata_limit_error", {"message": "permission denied"}
+    yield "limit-error-null", "is_metadata_limit_error", {"message": None}
+    yield "limit-error-empty", "is_metadata_limit_error", {"message": ""}
+
+    row = lambda n, keys=0: {"id": f"row-{n}", "metadata": {f"k{i}": i for i in range(keys)}}
+    yield "payload-list", "parse_issue_list_payload", {"payload": [row(1), row(2)]}
+    yield "payload-dict", "parse_issue_list_payload", {"payload": {"issues": [row(1)], "has_more": True, "total": 7}}
+    yield "payload-issues-string", "parse_issue_list_payload", {"payload": {"issues": "oops", "has_more": 1, "total": "12"}}
+    yield "payload-issues-missing", "parse_issue_list_payload", {"payload": {"has_more": "yes"}}
+    yield "payload-total-abc", "parse_issue_list_payload", {"payload": {"issues": [row(1)], "total": "abc"}}
+    yield "payload-total-float", "parse_issue_list_payload", {"payload": {"issues": [], "total": 3.9}}
+    yield "payload-total-list", "parse_issue_list_payload", {"payload": {"total": [1]}}
+    yield "payload-scalar", "parse_issue_list_payload", {"payload": "nope"}
+    yield "payload-null", "parse_issue_list_payload", {"payload": None}
+
+    def chain(count, size, start=0):
+        # `count` pages of `size` rows; every page but the last reports has_more.
+        pages = []
+        for index in range(count):
+            rows = [row(start + index * size + n, keys=(n % 3) + 1) for n in range(size)]
+            pages.append({"issues": rows, "has_more": index < count - 1, "total": count * size})
+        return pages
+
+    four = chain(4, 3)
+    yield "scan-four-pages", "iter_issue_pages_bounded", {"pages": four}
+    yield "scan-cut-mid-page", "iter_issue_pages_bounded", {"pages": four, "max_issues_scanned": 7}
+    yield "scan-cut-at-page-edge", "iter_issue_pages_bounded", {"pages": four, "max_issues_scanned": 6}
+    yield "scan-early-stop-second-page", "iter_issue_pages_bounded", {"pages": four, "early_stop_pages_fetched": 2}
+    yield "scan-early-stop-issues", "iter_issue_pages_bounded", {"pages": four, "early_stop_issues_collected": 4}
+    yield "scan-statuses-three", "iter_issue_pages_bounded", {
+        "pages": chain(2, 2) + chain(1, 2, 100) + chain(1, 1, 200),
+        "statuses": ["todo", "blocked", None],
+    }
+    yield "scan-statuses-bound-between", "iter_issue_pages_bounded", {
+        "pages": chain(2, 2) + chain(1, 2, 100),
+        "statuses": ["todo", "blocked"], "max_issues_scanned": 4,
+    }
+    yield "scan-empty-statuses", "iter_issue_pages_bounded", {"pages": chain(1, 2), "statuses": []}
+    yield "scan-blank-status", "iter_issue_pages_bounded", {"pages": chain(1, 2), "statuses": [""]}
+    yield "scan-bare-list", "iter_issue_pages_bounded", {"pages": [[row(1, 2), row(2, 4)]]}
+    yield "scan-issues-string", "iter_issue_pages_bounded", {"pages": [{"issues": "oops", "has_more": True, "total": 5}]}
+    yield "scan-total-abc", "iter_issue_pages_bounded", {
+        "pages": [{"issues": [row(1, 2)], "has_more": False, "total": "abc"}],
+        "metrics": {"total_reported": 9},
+    }
+    yield "scan-scalar-payload", "iter_issue_pages_bounded", {"pages": ["nope"]}
+    yield "scan-supplied-metrics", "iter_issue_pages_bounded", {
+        "pages": chain(2, 2),
+        "metrics": {"issues_scanned": 5, "metadata_items_inspected": 10, "pages_fetched": 2,
+                    "statuses_scanned": ["all"], "early_stop_reason": "earlier"},
+        "max_issues_scanned": 6,
+    }
+    yield "scan-bound-already-met", "iter_issue_pages_bounded", {
+        "pages": [], "metrics": {"issues_scanned": 3}, "max_issues_scanned": 3,
+    }
+    yield "scan-bound-zero", "iter_issue_pages_bounded", {"pages": [], "max_issues_scanned": 0}
+    yield "scan-empty-page-stops", "iter_issue_pages_bounded", {
+        "pages": [{"issues": [], "has_more": True, "total": 0}],
+    }
+
+
+def run(namespace, op, arguments):
+    if op == "parse_issue_list_payload":
+        return asdict(namespace[op](arguments["payload"]))
+    if op != "iter_issue_pages_bounded":
+        return namespace[op](**arguments)
+    pages = iter(arguments["pages"])
+    requests = []
+
+    def fake_run_json(cmd, cwd=None):
+        # Stands in for the CLI: record the request and hand back the next payload.
+        status = cmd[cmd.index("--status") + 1] if "--status" in cmd else None
+        requests.append({"status": status, "offset": int(cmd[cmd.index("--offset") + 1])})
+        return next(pages)
+
+    namespace["run_json"] = fake_run_json
+    pages_limit = arguments.get("early_stop_pages_fetched")
+    issues_limit = arguments.get("early_stop_issues_collected")
+    early_stop = None
+    if pages_limit is not None or issues_limit is not None:
+        early_stop = lambda issues, m: (
+            (pages_limit is not None and m.pages_fetched >= pages_limit)
+            or (issues_limit is not None and len(issues) >= issues_limit)
+        )
+    supplied = arguments.get("metrics")
+    metrics = namespace["ScanMetrics"](**supplied) if supplied is not None else None
+    issues, scan = namespace[op](
+        "multica", cwd=Path("."), statuses=arguments.get("statuses"),
+        max_issues_scanned=arguments.get("max_issues_scanned"), metrics=metrics, early_stop=early_stop,
+    )
+    return {"issues": issues, "metrics": scan.to_dict(), "requests": requests}
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -80,21 +175,32 @@ def main():
     args = parser.parse_args()
     names = {op for _, op, _ in cases()}
     source = ast.parse(args.reference.read_text(encoding="utf-8"))
-    functions = [node for node in source.body if isinstance(node, ast.FunctionDef) and node.name in names]
-    if {node.name for node in functions} != names:
-        parser.error("reference is missing a metadata helper")
+    # The scan group also needs two dataclasses and the helpers they call.
+    needed = names | {"issue_metadata_map", "count_metadata_items", "run_json"}
+    functions = [
+        node for node in source.body
+        if isinstance(node, (ast.FunctionDef, ast.ClassDef)) and (
+            node.name in needed or node.name in {"IssueListPage", "ScanMetrics"})
+    ]
+    found = {node.name for node in functions}
+    if not (needed | {"IssueListPage", "ScanMetrics"}) <= found:
+        parser.error("reference is missing a helper")
     (limit,) = [
         node for node in source.body
         if isinstance(node, ast.Assign)
         and any(isinstance(target, ast.Name) and target.id == "METADATA_KEY_LIMIT" for target in node.targets)
     ]
-    namespace = {"Any": Any, "json": json, "METADATA_KEY_LIMIT": ast.literal_eval(limit.value)}
+    namespace = {
+        "Any": Any, "Callable": Callable, "json": json, "Path": Path,
+        "dataclass": dataclass, "field": field, "asdict": asdict,
+        "METADATA_KEY_LIMIT": ast.literal_eval(limit.value),
+    }
     exec(compile(ast.Module(body=functions, type_ignores=[]), "autopilot_common.py", "exec"), namespace)
 
     directory = Path(__file__).resolve().parent
     for name, op, arguments in cases():
         request = json.dumps({"op": op, **arguments}, allow_nan=False)
-        result = json.dumps(namespace[op](**arguments), allow_nan=False)
+        result = json.dumps(run(namespace, op, arguments), allow_nan=False)
         (directory / f"{name}.input.json").write_bytes((request + "\n").encode("utf-8"))
         (directory / f"{name}.expected.json").write_bytes((result + "\n").encode("utf-8"))
 
