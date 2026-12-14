@@ -455,7 +455,9 @@ name = "agentmesh-ops-harvest-review-handoff"
 version = "0.1.0"
 dependencies = [
  "agentmesh-ops-kit",
+ "hex",
  "serde_json",
+ "sha2",
  "time",
 ]
 
