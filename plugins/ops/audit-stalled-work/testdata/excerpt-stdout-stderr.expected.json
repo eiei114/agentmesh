@@ -1,0 +1,1 @@
+{"latest_run": {"id": "r-1", "result": {"output": "  first line\r\n\r\n   second line  \nthird  ", "stderr": "  warn one\r\nwarn two  "}, "status": "completed"}, "output_excerpt": "first line second line third warn one warn two", "root_cause": "latest runはcompleted扱いだが、PR/evidence/handoff/status更新がない。結果出力を人間確認する必要がある。"}
