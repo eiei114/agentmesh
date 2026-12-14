@@ -476,6 +476,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-lane-health"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+ "time",
+]
+
+[[package]]
 name = "agentmesh-ops-log-aware-agent-attribution"
 version = "0.1.0"
 dependencies = [
