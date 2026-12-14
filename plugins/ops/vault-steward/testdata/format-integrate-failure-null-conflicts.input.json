@@ -1,0 +1,6 @@
+{
+  "op": "format_integrate_failure",
+  "detail": "merge failed",
+  "conflicted": null,
+  "rebase_aborted": true
+}

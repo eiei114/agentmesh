@@ -1,0 +1,18 @@
+{
+  "controller": "review-sentinel",
+  "task": "Synthetic-Sentinel",
+  "ticks": 3,
+  "limit": 60,
+  "by_health": {
+    "review_triggered": 2,
+    "idle": 1
+  },
+  "task_state": "Ready",
+  "last_task_result": 0,
+  "last_task_run": "2026-12-12T10:00:00+09:00",
+  "next_run": "2026-12-12T11:00:00+09:00",
+  "last_tick": "2026-12-12T11:00+09:00",
+  "verdict": "healthy",
+  "consecutive_failures": 0,
+  "review_wakeups": 2
+}

@@ -1,0 +1,1 @@
+"rebase conflict [note.md]; automatic rebase aborted to avoid leaving the vault blocked. Keep both sides, resolve from a fresh clean state, then re-run vault-split-commit.py --apply --push. Detail: conflict"

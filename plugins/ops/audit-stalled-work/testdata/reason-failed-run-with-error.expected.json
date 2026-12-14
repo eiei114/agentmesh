@@ -1,0 +1,1 @@
+{"latest_run": {"error": "  boom: provider 500  ", "id": "r-1", "status": "failed"}, "output_excerpt": "", "root_cause": "latest runが失敗した。直接原因: boom: provider 500"}

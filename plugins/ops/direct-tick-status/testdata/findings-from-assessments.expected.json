@@ -1,0 +1,98 @@
+[
+  {
+    "code": "direct_controller_tick_missing",
+    "severity": "warning",
+    "detail": {
+      "controller": "work-queue",
+      "task": "Synthetic-Work-Queue",
+      "last_tick": "2026-12-12T10:00+09:00",
+      "consecutive_failures": 0,
+      "last_failure": null,
+      "task_state": null,
+      "last_task_result": null,
+      "last_task_run": null,
+      "in_flight": null
+    },
+    "count": 1,
+    "next_action": "Register it with `register-direct-controller-tasks.ps1`, or resume its paused Autopilot (never both)."
+  },
+  {
+    "code": "direct_controller_tick_stale",
+    "severity": "warning",
+    "detail": {
+      "controller": "daytime",
+      "task": "Synthetic-Daytime",
+      "last_tick": "2026-12-12T11:00+09:00",
+      "consecutive_failures": 0,
+      "last_failure": null,
+      "task_state": "Ready",
+      "last_task_result": 0,
+      "last_task_run": "2026-12-12T10:00:00+09:00",
+      "in_flight": null
+    },
+    "count": 1,
+    "next_action": "Task Scheduler is not firing (or an in-flight tick outlived its ExecutionTimeLimit): check the task state, the PC session and `register-direct-controller-tasks.ps1`."
+  },
+  {
+    "code": "direct_controller_tick_stale",
+    "severity": "warning",
+    "detail": {
+      "controller": "work-queue",
+      "task": "Synthetic-Work-Queue",
+      "last_tick": null,
+      "consecutive_failures": 0,
+      "last_failure": null,
+      "task_state": "Ready",
+      "last_task_result": 0,
+      "last_task_run": "2026-12-12T10:00:00+09:00",
+      "in_flight": null
+    },
+    "count": 1,
+    "next_action": "Task Scheduler is not firing (or an in-flight tick outlived its ExecutionTimeLimit): check the task state, the PC session and `register-direct-controller-tasks.ps1`."
+  },
+  {
+    "code": "direct_controller_tick_stale",
+    "severity": "warning",
+    "detail": {
+      "controller": "work-queue",
+      "task": "Synthetic-Work-Queue",
+      "last_tick": "2026-12-12T10:00+09:00",
+      "consecutive_failures": 0,
+      "last_failure": null,
+      "task_state": "Running",
+      "last_task_result": 267009,
+      "last_task_run": "2026-12-12T10:05:00+09:00",
+      "in_flight": {
+        "started_at": "2026-12-12T10:05+09:00",
+        "minutes": 40.0,
+        "over_limit": true
+      }
+    },
+    "count": 1,
+    "next_action": "Task Scheduler is not firing (or an in-flight tick outlived its ExecutionTimeLimit): check the task state, the PC session and `register-direct-controller-tasks.ps1`."
+  },
+  {
+    "code": "direct_controller_tick_failing",
+    "severity": "warning",
+    "detail": {
+      "controller": "work-queue",
+      "task": "Synthetic-Work-Queue",
+      "last_tick": "2026-12-12T10:00+09:00",
+      "consecutive_failures": 3,
+      "last_failure": {
+        "at": "2026-12-12T10:00:00+09:00",
+        "reason": "synthetic failure detail synthetic failure detail synthetic failure detail synthetic failure detail synthetic failure detail synthetic failure detail synthetic failure detail synthetic failure detail "
+      },
+      "task_state": "Running",
+      "last_task_result": 267009,
+      "last_task_run": "2026-12-12T10:05:00+09:00",
+      "in_flight": {
+        "started_at": "2026-12-12T10:05+09:00",
+        "minutes": 10.0,
+        "over_limit": false
+      }
+    },
+    "count": 1,
+    "next_action": "Read last_failure and fix that step; the tick retries every interval but repeats the same error."
+  }
+]

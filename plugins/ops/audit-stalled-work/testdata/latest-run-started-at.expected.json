@@ -1,0 +1,1 @@
+{"latest_run": {"id": "r-2", "started_at": "2026-11-18T03:00:00Z", "status": "completed"}, "output_excerpt": "", "root_cause": "Issueはtodoでagent taskはqueuedだが、まだruntimeにclaimされていない。runningではないためStart-to-Progress同期対象ではなく、queue/runtime詰まりとして扱う。"}
