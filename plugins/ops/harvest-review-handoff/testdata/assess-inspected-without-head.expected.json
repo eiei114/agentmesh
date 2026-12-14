@@ -1,0 +1,12 @@
+{
+  "outcome": "skipped",
+  "warning": {
+    "code": "pr_head_sha_unavailable",
+    "issue_key": "SYNTH-4",
+    "message": "gh pr view returned no headRefOid"
+  },
+  "skipped": {
+    "issue_key": "SYNTH-4",
+    "reason": "pr_head_sha_unavailable"
+  }
+}

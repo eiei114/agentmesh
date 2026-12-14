@@ -1,0 +1,6 @@
+{
+  "operation": "repair_fingerprint",
+  "issue_id": "SYNTH-7",
+  "pr_head_sha": "",
+  "repair_reason": "missing_pr_binding"
+}

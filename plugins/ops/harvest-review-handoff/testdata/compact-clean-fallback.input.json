@@ -1,0 +1,20 @@
+{
+  "operation": "compact_primary_handoff",
+  "repair_candidates": [],
+  "clean_handoffs": [
+    {
+      "issue_id": "i1",
+      "issue_key": "SYNTH-5",
+      "issue_identifier": "SYNTH-5",
+      "issue_status": "in_review",
+      "pr_url": null,
+      "pr_number": 0,
+      "pr_head_sha": "",
+      "repair_needed": false,
+      "repair_reason": "none",
+      "verification_scenario_quality": "good",
+      "routed_agent": {},
+      "ignored": "x"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "operation": "has_pr_binding",
+  "issue": {
+    "identifier": "SYNTH-2",
+    "metadata": {
+      "pr_number": 0
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "operation": "assess_handoff",
+  "issue": {
+    "id": "synth-id-1",
+    "identifier": "SYNTH-4",
+    "status": "in_review",
+    "description": "## 確認シナリオ\n",
+    "metadata": {
+      "pr_url": "https://example.invalid/pr/4"
+    }
+  },
+  "evidence": {
+    "body": "## 操作手順",
+    "head_ref_oid": "h1",
+    "inspected": true,
+    "unavailable_reason": null
+  }
+}

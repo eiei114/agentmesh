@@ -1,0 +1,36 @@
+{
+  "outcome": "assessed",
+  "assessment": {
+    "issue_id": "synth-id-1",
+    "issue_key": "SYNTH-4",
+    "issue_identifier": "SYNTH-4",
+    "issue_status": "in_review",
+    "pr_url": null,
+    "pr_number": 4,
+    "pr_head_sha": "h1",
+    "verification_scenario_quality": "manual_not_needed_declared",
+    "review_handoff_quality": "good",
+    "review_burden_estimate": "low",
+    "repair_needed": false,
+    "repair_reason": "none",
+    "feedback_code": "clean_handoff",
+    "result_type": "clean_handoff",
+    "rerun_allowed": true,
+    "routed_agent": null,
+    "evidence_surfaces": [
+      "issue_description",
+      "pr_body"
+    ],
+    "metadata_writeback": {
+      "feedback_last_feedback_code": "clean_handoff",
+      "feedback_same_scope_key": null,
+      "review_handoff_checked_at": null,
+      "review_handoff_quality": "good",
+      "verification_scenario_quality": "manual_not_needed_declared",
+      "review_burden_estimate": "low",
+      "review_handoff_repair_needed": false,
+      "review_handoff_repair_reason": "none",
+      "review_handoff_pr_head_sha": "h1"
+    }
+  }
+}

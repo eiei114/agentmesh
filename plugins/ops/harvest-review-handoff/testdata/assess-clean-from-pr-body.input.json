@@ -1,0 +1,20 @@
+{
+  "operation": "assess_handoff",
+  "issue": {
+    "id": "synth-id-1",
+    "identifier": "SYNTH-4",
+    "status": "in_review",
+    "description": "plain",
+    "metadata": {
+      "pr_url": "https://example.invalid/pr/4",
+      "pr_head_sha": "old",
+      "routed_agent": "synthetic-agent"
+    }
+  },
+  "evidence": {
+    "body": "---\ntitle: x\n---\n## 確認シナリオ\n## 操作手順\n## 期待結果\n## 確認コマンド\n## 注意する失敗パターン\n",
+    "head_ref_oid": "newhead",
+    "inspected": true,
+    "unavailable_reason": null
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "issue_id": "i1",
+  "issue_key": "SYNTH-6",
+  "issue_identifier": "SYNTH-5",
+  "issue_status": "in_review",
+  "pr_number": 0,
+  "verification_scenario_quality": "good",
+  "repair_needed": true,
+  "repair_reason": "none"
+}
