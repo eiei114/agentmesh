@@ -1,0 +1,1 @@
+{"latest_run": {"id": "r-1", "started_at": "2026-11-18T06:00:00Z", "status": "running"}, "output_excerpt": "", "root_cause": "runは動いているがIssue statusがtodoのまま。Start-to-Progress同期漏れ。"}

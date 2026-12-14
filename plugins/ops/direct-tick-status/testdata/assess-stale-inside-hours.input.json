@@ -1,0 +1,32 @@
+{
+  "spec": {
+    "key": "daytime",
+    "task": "Synthetic-Daytime",
+    "interval": 10,
+    "limit": 30,
+    "hours": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ]
+  },
+  "rows": [
+    {
+      "ok": true,
+      "finished_at": "2026-12-12T11:00:00+09:00"
+    }
+  ],
+  "task": {
+    "state": "Ready",
+    "last_run": "2026-12-12T10:00:00+09:00",
+    "last_result": 0,
+    "next_run": "2026-12-12T11:00:00+09:00"
+  },
+  "now": "2026-12-12T12:00:00+09:00"
+}

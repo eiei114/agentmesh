@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "worktree scope contains a runtime or excluded path: 4_Project/Multica-Agent-Strategy/Data/review-guardrail-evidence/evidence.md"
+  }
+}

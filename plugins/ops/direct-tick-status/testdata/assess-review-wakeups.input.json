@@ -1,0 +1,56 @@
+{
+  "spec": {
+    "key": "review-sentinel",
+    "task": "Synthetic-Sentinel",
+    "interval": 60,
+    "limit": 60,
+    "hours": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ]
+  },
+  "rows": [
+    {
+      "ok": true,
+      "finished_at": "2026-12-12T09:00:00+09:00",
+      "health": "review_triggered"
+    },
+    {
+      "ok": true,
+      "finished_at": "2026-12-12T10:00:00+09:00",
+      "health": "idle"
+    },
+    {
+      "ok": true,
+      "finished_at": "2026-12-12T11:00:00+09:00",
+      "health": "review_triggered"
+    }
+  ],
+  "task": {
+    "state": "Ready",
+    "last_run": "2026-12-12T10:00:00+09:00",
+    "last_result": 0,
+    "next_run": "2026-12-12T11:00:00+09:00"
+  },
+  "now": "2026-12-12T11:10:00+09:00"
+}
