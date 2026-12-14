@@ -1,0 +1,5 @@
+{
+  "op": "manifest_updates",
+  "before": {"config": [{"id": 18446744073709551616}, true, -0], "dependencies": {"a": "^1.0.0"}},
+  "after": {"config": [{"id": 18446744073709551617.0}, 1.0, -0.0], "dependencies": {"a": "^1.1.0"}}
+}

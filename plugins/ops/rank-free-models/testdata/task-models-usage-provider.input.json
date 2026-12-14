@@ -1,0 +1,18 @@
+{
+  "operation": "task_models",
+  "task": {
+    "usage": [
+      {
+        "model": "vendor/alpha"
+      },
+      {
+        "model": "beta",
+        "provider": "acme"
+      },
+      {
+        "model": "beta",
+        "provider": "acme"
+      }
+    ]
+  }
+}

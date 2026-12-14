@@ -1,0 +1,12 @@
+{
+  "op": "persist_request",
+  "root": "/synthetic/vault",
+  "applied": true,
+  "push": false,
+  "trigger": "tick",
+  "record_feedback": false,
+  "paths": [
+    "notes/alpha.md"
+  ],
+  "push_now": true
+}

@@ -1,0 +1,25 @@
+{
+  "drift_states": [
+    "ahead_of_npm",
+    "invalid_version",
+    "missing_tag",
+    "no_release_workflow",
+    "not_dispatchable",
+    "npm_ahead",
+    "push_trigger",
+    "stale_tag",
+    "unpublished_package"
+  ],
+  "publishable_states": [
+    "ahead_of_npm",
+    "missing_tag",
+    "stale_tag"
+  ],
+  "blocked_states": [
+    "invalid_version",
+    "no_release_workflow",
+    "not_dispatchable",
+    "push_trigger",
+    "unpublished_package"
+  ]
+}

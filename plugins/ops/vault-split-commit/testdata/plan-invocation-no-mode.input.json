@@ -1,0 +1,6 @@
+{
+  "op": "plan_invocation",
+  "args": [
+    "--json"
+  ]
+}

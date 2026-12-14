@@ -1,0 +1,14 @@
+{
+  "op": "analyze_daemon_health",
+  "lines": [
+    "{\"time\":\"2026-07-05T10:00:00Z\",\"severity\":\"warn\",\"message\":\"retrying the control plane\"}"
+  ],
+  "log_bytes_scanned": 88,
+  "daemon_status": "running",
+  "runtime_online": [
+    {
+      "id": "rt-1",
+      "status": "online"
+    }
+  ]
+}

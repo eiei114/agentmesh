@@ -1,0 +1,63 @@
+{
+  "session_count": 1,
+  "matched_session_count": 1,
+  "matched_session_rate": 1.0,
+  "total_tokens": 2000,
+  "matched_tokens": 2000,
+  "matched_token_rate": 1.0,
+  "estimated_cost_usd": 0.025,
+  "known_cost_usd": 0.025,
+  "unknown_cost_record_count": 0,
+  "cost_status": "known",
+  "matched_cost_usd": 0.025,
+  "matched_cost_rate": 1.0,
+  "unmatched_session_count": 0,
+  "unmatched_tokens": 0,
+  "unmatched_cost_usd": null,
+  "duplicate_session_task_links": 0,
+  "window_error_code_counts": {
+    "other_task_error": 1
+  },
+  "agent_summary": [
+    {
+      "agent": "Fixture Builder Agent",
+      "session_count": 1,
+      "sessions_missing_usage": 0,
+      "mapped_task_count": 1,
+      "mapped_completion_count": 1,
+      "mapped_status_counts": {
+        "completed": 1
+      },
+      "window_task_count": 2,
+      "window_task_status_counts": {
+        "completed": 1,
+        "failed": 1
+      },
+      "window_task_kind_counts": {
+        "direct": 2
+      },
+      "window_error_code_counts": {
+        "other_task_error": 1
+      },
+      "window_failure_count": 1,
+      "window_cancelled_count": 0,
+      "window_failure_rate": 0.5,
+      "total_tokens": 2000,
+      "estimated_cost_usd": 0.025,
+      "known_cost_usd": 0.025,
+      "unknown_cost_record_count": 0,
+      "cost_status": "known",
+      "cost_share": 1.0,
+      "tokens_per_mapped_completion": 2000,
+      "cost_per_mapped_completion_usd": 0.025,
+      "top_providers": {
+        "fixture-provider": 2000
+      },
+      "top_models": {
+        "fixture-provider/fixture-model-1": 2000
+      }
+    }
+  ],
+  "unmatched_top_sessions": [],
+  "raw_conversation_fields_collected": false
+}

@@ -1,0 +1,23 @@
+{
+  "category": "correctness",
+  "classification_matches": [
+    "migration",
+    "overwrite"
+  ],
+  "comment_id": "c-44",
+  "evidence_id": "sha256:7a6630f015efe99710d5e011195058fc2988525c430108cce1c87c5ba1f43047",
+  "finding_url": null,
+  "immediate_candidate": false,
+  "immediate_risk_matches": [],
+  "normalized_guardrail_key": "G4-migration-no-clobber",
+  "observed_at": "2026-11-20T00:00:00+00:00",
+  "path": null,
+  "pr_number": 7,
+  "pr_url": "https://example.test/demo/pull/7",
+  "repo": "example-org/demo",
+  "schema_version": 1,
+  "source": "coderabbit-monitor",
+  "source_issue_key": "DEMO-1",
+  "summary": null,
+  "title": "Migration can overwrite canonical state"
+}

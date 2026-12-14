@@ -1,0 +1,309 @@
+{
+  "operation": "findings",
+  "summary": {
+    "controllers": [
+      {
+        "controller": "work-queue",
+        "task": "Synthetic-Work-Queue",
+        "ticks": 1,
+        "limit": 30,
+        "by_health": {
+          "ok": 1
+        },
+        "last_tick": "2026-12-12T10:00+09:00",
+        "verdict": "missing",
+        "consecutive_failures": 0
+      },
+      {
+        "controller": "daytime",
+        "task": "Synthetic-Daytime",
+        "ticks": 1,
+        "limit": 30,
+        "by_health": {
+          "ok": 1
+        },
+        "task_state": "Ready",
+        "last_task_result": 0,
+        "last_task_run": "2026-12-12T10:00:00+09:00",
+        "next_run": "2026-12-12T11:00:00+09:00",
+        "last_tick": "2026-12-12T11:00+09:00",
+        "verdict": "stale",
+        "consecutive_failures": 0
+      },
+      {
+        "controller": "daytime",
+        "task": "Synthetic-Daytime",
+        "ticks": 1,
+        "limit": 30,
+        "by_health": {
+          "ok": 1
+        },
+        "task_state": "Ready",
+        "last_task_result": 0,
+        "last_task_run": "2026-12-12T10:00:00+09:00",
+        "next_run": "2026-12-12T11:00:00+09:00",
+        "last_tick": "2026-12-12T11:00+09:00",
+        "verdict": "healthy",
+        "consecutive_failures": 0
+      },
+      {
+        "controller": "backlog-promoter",
+        "task": "Synthetic-Promoter",
+        "ticks": 1,
+        "limit": 60,
+        "by_health": {
+          "ok": 1
+        },
+        "task_state": "Ready",
+        "last_task_result": 0,
+        "last_task_run": "2026-12-12T10:00:00+09:00",
+        "next_run": "2026-12-12T11:00:00+09:00",
+        "last_tick": "2026-12-11T23:26+09:00",
+        "verdict": "healthy",
+        "consecutive_failures": 0
+      },
+      {
+        "controller": "work-queue",
+        "task": "Synthetic-Work-Queue",
+        "ticks": 0,
+        "limit": 30,
+        "by_health": {},
+        "task_state": "Ready",
+        "last_task_result": 0,
+        "last_task_run": "2026-12-12T10:00:00+09:00",
+        "next_run": "2026-12-12T11:00:00+09:00",
+        "last_tick": null,
+        "verdict": "stale",
+        "consecutive_failures": 0
+      },
+      {
+        "controller": "work-queue",
+        "task": "Synthetic-Work-Queue",
+        "ticks": 1,
+        "limit": 30,
+        "by_health": {
+          "ok": 1
+        },
+        "task_state": "Running",
+        "last_task_result": 267009,
+        "last_task_run": "2026-12-12T10:20:00+09:00",
+        "next_run": "2026-12-12T11:00:00+09:00",
+        "last_tick": "2026-12-12T10:00+09:00",
+        "in_flight": {
+          "started_at": "2026-12-12T10:20+09:00",
+          "minutes": 20.0,
+          "over_limit": false
+        },
+        "verdict": "running",
+        "consecutive_failures": 0
+      },
+      {
+        "controller": "work-queue",
+        "task": "Synthetic-Work-Queue",
+        "ticks": 1,
+        "limit": 30,
+        "by_health": {
+          "ok": 1
+        },
+        "task_state": "Running",
+        "last_task_result": 267009,
+        "last_task_run": "2026-12-12T10:05:00+09:00",
+        "next_run": "2026-12-12T11:00:00+09:00",
+        "last_tick": "2026-12-12T10:00+09:00",
+        "in_flight": {
+          "started_at": "2026-12-12T10:05+09:00",
+          "minutes": 40.0,
+          "over_limit": true
+        },
+        "verdict": "stale",
+        "consecutive_failures": 0
+      },
+      {
+        "controller": "work-queue",
+        "task": "Synthetic-Work-Queue",
+        "ticks": 4,
+        "limit": 30,
+        "by_health": {
+          "ok": 1,
+          "failed": 2,
+          "timeout": 1
+        },
+        "task_state": "Running",
+        "last_task_result": 267009,
+        "last_task_run": "2026-12-12T10:05:00+09:00",
+        "next_run": "2026-12-12T11:00:00+09:00",
+        "last_failure": {
+          "at": "2026-12-12T10:00:00+09:00",
+          "reason": "synthetic failure detail synthetic failure detail synthetic failure detail synthetic failure detail synthetic failure detail synthetic failure detail synthetic failure detail synthetic failure detail "
+        },
+        "last_tick": "2026-12-12T10:00+09:00",
+        "in_flight": {
+          "started_at": "2026-12-12T10:05+09:00",
+          "minutes": 10.0,
+          "over_limit": false
+        },
+        "verdict": "failing",
+        "consecutive_failures": 3
+      },
+      {
+        "controller": "work-queue",
+        "task": "Synthetic-Work-Queue",
+        "ticks": 2,
+        "limit": 30,
+        "by_health": {
+          "ok": 1,
+          "failed": 1
+        },
+        "task_state": "Ready",
+        "last_task_result": 0,
+        "last_task_run": "2026-12-12T10:00:00+09:00",
+        "next_run": "2026-12-12T11:00:00+09:00",
+        "last_failure": {
+          "at": "2026-12-12T10:00:00+09:00",
+          "reason": "None"
+        },
+        "last_tick": "2026-12-12T10:00+09:00",
+        "verdict": "degraded",
+        "consecutive_failures": 1
+      },
+      {
+        "controller": "work-queue",
+        "task": "Synthetic-Work-Queue",
+        "ticks": 1,
+        "limit": 30,
+        "by_health": {
+          "ok": 1
+        },
+        "task_state": "Running",
+        "last_task_result": 267009,
+        "last_task_run": "2026-12-12T01:10:30.1234567+00:00",
+        "next_run": "2026-12-12T11:00:00+09:00",
+        "last_tick": "2026-12-12T10:00+09:00",
+        "in_flight": {
+          "started_at": "2026-12-12T10:10+09:00",
+          "minutes": 9.5,
+          "over_limit": false
+        },
+        "verdict": "running",
+        "consecutive_failures": 0
+      },
+      {
+        "controller": "work-queue",
+        "task": "Synthetic-Work-Queue",
+        "ticks": 1,
+        "limit": 30,
+        "by_health": {
+          "ok": 1
+        },
+        "task_state": "Running",
+        "last_task_result": 267009,
+        "last_task_run": "2026-12-12T10:10:00.9999999",
+        "next_run": "2026-12-12T11:00:00+09:00",
+        "last_tick": "2026-12-12T10:00+09:00",
+        "in_flight": {
+          "started_at": "2026-12-12T10:10+09:00",
+          "minutes": 10.0,
+          "over_limit": false
+        },
+        "verdict": "running",
+        "consecutive_failures": 0
+      },
+      {
+        "controller": "work-queue",
+        "task": "Synthetic-Work-Queue",
+        "ticks": 1,
+        "limit": 30,
+        "by_health": {
+          "ok": 1
+        },
+        "task_state": "Running",
+        "last_task_result": 267009,
+        "last_task_run": "2026-12-12T10:10:00+09:00",
+        "next_run": "2026-12-12T11:00:00+09:00",
+        "last_tick": "2026-12-12T10:10+09:00",
+        "verdict": "healthy",
+        "consecutive_failures": 0
+      },
+      {
+        "controller": "work-queue",
+        "task": "Synthetic-Work-Queue",
+        "ticks": 1,
+        "limit": 30,
+        "by_health": {
+          "ok": 1
+        },
+        "task_state": "Running",
+        "last_task_result": 267009,
+        "last_task_run": "2026-12-12T10:05:00+09:00",
+        "next_run": "2026-12-12T11:00:00+09:00",
+        "last_tick": "2026-12-12T10:00+09:00",
+        "in_flight": {
+          "started_at": "2026-12-12T10:05+09:00",
+          "minutes": 0.2,
+          "over_limit": false
+        },
+        "verdict": "running",
+        "consecutive_failures": 0
+      },
+      {
+        "controller": "work-queue",
+        "task": "Synthetic-Work-Queue",
+        "ticks": 5,
+        "limit": 30,
+        "by_health": {
+          "ok": 2,
+          "failed": 3
+        },
+        "task_state": null,
+        "last_task_result": null,
+        "last_task_run": null,
+        "next_run": null,
+        "last_failure": {
+          "at": "2026-12-12T09:30:00+09:00",
+          "reason": "None"
+        },
+        "last_tick": "2026-12-12T09:40+09:00",
+        "verdict": "healthy",
+        "consecutive_failures": 0
+      },
+      {
+        "controller": "work-queue",
+        "task": "Synthetic-Work-Queue",
+        "ticks": 1,
+        "limit": 30,
+        "by_health": {
+          "ok": 1
+        },
+        "task_state": "Ready",
+        "last_task_result": 0,
+        "last_task_run": "2026-12-12T10:00:00+09:00",
+        "next_run": "2026-12-12T11:00:00+09:00",
+        "last_tick": "2026-12-12T10:00+09:00",
+        "verdict": "healthy",
+        "consecutive_failures": 0,
+        "held_sources": [
+          "SYN-1",
+          "SYN-2"
+        ]
+      },
+      {
+        "controller": "review-sentinel",
+        "task": "Synthetic-Sentinel",
+        "ticks": 3,
+        "limit": 60,
+        "by_health": {
+          "review_triggered": 2,
+          "idle": 1
+        },
+        "task_state": "Ready",
+        "last_task_result": 0,
+        "last_task_run": "2026-12-12T10:00:00+09:00",
+        "next_run": "2026-12-12T11:00:00+09:00",
+        "last_tick": "2026-12-12T11:00+09:00",
+        "verdict": "healthy",
+        "consecutive_failures": 0,
+        "review_wakeups": 2
+      }
+    ]
+  }
+}

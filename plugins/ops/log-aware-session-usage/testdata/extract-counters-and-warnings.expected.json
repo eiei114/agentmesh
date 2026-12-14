@@ -1,0 +1,42 @@
+{
+  "session_id": "20260812T120000-dd00ee",
+  "session_file": "20260812T120000-dd00ee.jsonl",
+  "size_bytes": 502,
+  "line_count": 6,
+  "malformed_line_count": 0,
+  "usage_message_count": 2,
+  "missing_usage": false,
+  "input_tokens": 150,
+  "output_tokens": 30,
+  "cache_read_tokens": 10,
+  "cache_write_tokens": 5,
+  "total_tokens": 180,
+  "estimated_cost_usd": null,
+  "known_cost_usd": 0.0,
+  "unknown_cost_record_count": 1,
+  "cost_status": "partial",
+  "model_provider": "openai",
+  "model_name": "gpt-4.1",
+  "session_uuid": "session-uuid-2",
+  "session_cwd": "C:\\workspaces\\workspace-2\\dot-4649-b4fa1b\\workdir",
+  "issue_key": "DOT-4649",
+  "thinking_level": null,
+  "usage_by_model": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "usage_message_count": 2,
+      "input_tokens": 150,
+      "output_tokens": 30,
+      "cache_read_tokens": 10,
+      "cache_write_tokens": 5,
+      "total_tokens": 180,
+      "estimated_cost_usd": null,
+      "known_cost_usd": 0.0,
+      "unknown_cost_record_count": 1,
+      "cost_status": "partial"
+    }
+  ],
+  "warnings": [],
+  "tool_loop_indicators": []
+}

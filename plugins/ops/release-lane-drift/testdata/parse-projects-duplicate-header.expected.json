@@ -1,0 +1,16 @@
+[
+  {
+    "key": "last_key",
+    "project_id": "proj-1",
+    "workspace_path": "owner/last",
+    "status": "planned",
+    "repo": "owner/last"
+  },
+  {
+    "key": "kept_key",
+    "project_id": "proj-3",
+    "workspace_path": "",
+    "status": "planned",
+    "repo": null
+  }
+]

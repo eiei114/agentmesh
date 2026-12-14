@@ -1,0 +1,6 @@
+{
+  "operation": "parse",
+  "value": {
+    "not": "a timestamp"
+  }
+}

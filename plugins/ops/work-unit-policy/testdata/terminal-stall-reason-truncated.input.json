@@ -1,0 +1,8 @@
+{
+  "op": "normalize_work_unit_terminal",
+  "payload": {
+    "terminal_result": {
+      "reason_code": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  }
+}

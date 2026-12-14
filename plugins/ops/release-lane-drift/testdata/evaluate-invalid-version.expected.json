@@ -1,0 +1,15 @@
+{
+  "key": "pi-example",
+  "project_id": "proj-1",
+  "repo": "owner/example",
+  "package": "pi-example",
+  "main_version": "0.0.1-dev",
+  "npm_version": "0.0.1",
+  "release_tag": "v0.0.1",
+  "state": "invalid_version",
+  "reason": "main package.json version is not stable semver: '0.0.1-dev'",
+  "auto_release_trigger": "workflow_dispatch",
+  "dispatch_workflow": "auto-release.yml",
+  "dispatch_note": "",
+  "errors": []
+}

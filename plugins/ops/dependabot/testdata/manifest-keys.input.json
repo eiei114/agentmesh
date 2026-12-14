@@ -1,0 +1,9 @@
+{
+  "op": "manifest_updates",
+  "before": {},
+  "after": {
+    "devDependencies": {
+      "example": "1.3.0"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "op": "review_scope_findings",
+  "managed_ids": [],
+  "issues": [
+    {
+      "identifier": "SYN-60",
+      "status": "in_review",
+      "project_id": "proj-foreign-a"
+    }
+  ],
+  "ci": {
+    "eiei114/example-repo": false
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "session_id": "20260829T000000-ef56ab",
+  "session_file": "20260829T000000-ef56ab.jsonl",
+  "size_bytes": 458,
+  "line_count": 4,
+  "malformed_line_count": 0,
+  "usage_message_count": 1,
+  "missing_usage": false,
+  "input_tokens": 1800,
+  "output_tokens": 200,
+  "cache_read_tokens": 100,
+  "cache_write_tokens": 0,
+  "total_tokens": 2000,
+  "estimated_cost_usd": 0.025,
+  "known_cost_usd": 0.025,
+  "unknown_cost_record_count": 0,
+  "cost_status": "known",
+  "model_provider": "cursor",
+  "model_name": "composer-2.5",
+  "session_uuid": "session-uuid-1",
+  "session_cwd": "C:\\workspaces\\workspace-1\\dot-1639-a1b2c3\\workdir",
+  "issue_key": "DOT-1639",
+  "thinking_level": "medium",
+  "usage_by_model": [
+    {
+      "provider": "cursor",
+      "model": "composer-2.5",
+      "usage_message_count": 1,
+      "input_tokens": 1800,
+      "output_tokens": 200,
+      "cache_read_tokens": 100,
+      "cache_write_tokens": 0,
+      "total_tokens": 2000,
+      "estimated_cost_usd": 0.025,
+      "known_cost_usd": 0.025,
+      "unknown_cost_record_count": 0,
+      "cost_status": "known"
+    }
+  ],
+  "warnings": [],
+  "tool_loop_indicators": []
+}

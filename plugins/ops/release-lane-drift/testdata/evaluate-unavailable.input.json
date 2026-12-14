@@ -1,0 +1,18 @@
+{
+  "operation": "evaluate",
+  "report": {
+    "key": "pi-example",
+    "project_id": "proj-1",
+    "repo": "owner/example",
+    "package": "pi-example",
+    "auto_release_trigger": "workflow_dispatch",
+    "dispatch_workflow": "auto-release.yml",
+    "main_version": "1.0.0",
+    "npm_version": "1.0.0",
+    "release_tag": "v1.0.0",
+    "errors": [
+      "npm registry failed: timeout"
+    ]
+  },
+  "offline": true
+}

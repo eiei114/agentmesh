@@ -1,0 +1,23 @@
+{
+  "delivery": {
+    "ok": true,
+    "errors": [],
+    "needs_review": [
+      { "issue": "SYN-R1", "pr": "SYN-PR1" },
+      { "issue": "SYN-R2", "pr": "SYN-PR2" },
+      { "issue": "SYN-R3", "pr": "SYN-PR3" },
+      { "issue": "SYN-R4", "pr": "SYN-PR4" },
+      { "issue": "SYN-R5", "pr": "SYN-PR5" }
+    ],
+    "needs_thread_review": [{ "issue": "SYN-T1" }],
+    "needs_no_action_review": [{ "issue": "SYN-N1" }],
+    "dependencies": { "needs_review": [{ "pr": "SYN-D1" }], "errors": [] }
+  },
+  "reservations": [
+    { "exit": 0, "stdout": "{\"ok\": true, \"reserved\": true}" },
+    { "exit": 0, "stdout": "{\"ok\": true, \"reserved\": false}" },
+    { "exit": 1, "stdout": "{\"ok\": true, \"reserved\": true}" },
+    { "exit": 0, "stdout": "probe retried\n{\"ok\": true, \"reserved\": true}" },
+    { "exit": 0, "stdout": "{\"ok\": true, \"reserved\": \"true\"}" }
+  ]
+}

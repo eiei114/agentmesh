@@ -1,0 +1,6 @@
+{
+  "op": "classify_guardrail",
+  "values": [
+    "GitHub Actions workflow permissions persist credentials"
+  ]
+}

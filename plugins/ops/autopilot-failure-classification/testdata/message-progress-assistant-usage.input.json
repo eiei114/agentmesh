@@ -1,0 +1,10 @@
+{
+  "op": "message_has_progress",
+  "message": {
+    "role": "assistant",
+    "usage": {
+      "totalTokens": 1
+    },
+    "content": ""
+  }
+}

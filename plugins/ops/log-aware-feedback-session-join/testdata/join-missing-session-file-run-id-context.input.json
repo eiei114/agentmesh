@@ -1,0 +1,18 @@
+{
+  "op": "join_sessions_with_feedback",
+  "session_records": [],
+  "events": [
+    {
+      "controller": "todo-runner",
+      "run_id": "run-1",
+      "result_type": "selected"
+    },
+    {
+      "controller": "todo-runner",
+      "run_id": "run-1",
+      "session_file": "sessions/absent-run.jsonl",
+      "result_type": "selected"
+    }
+  ],
+  "top_n": 5
+}

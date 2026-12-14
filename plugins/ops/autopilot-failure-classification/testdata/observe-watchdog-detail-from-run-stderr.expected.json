@@ -1,0 +1,33 @@
+{
+  "failure_code": "watchdog_idle",
+  "exit_code": null,
+  "stderr_summary": "idle watchdog terminated run after assigned-but-idle threshold MULTICA_HEARTBEAT {\"controller\":\"fixture-controller\",\"detail\":\"synthetic phase start\",\"event\":\"phase_start\",\"phase\":\"fixture_collect\",\"ts\":\"2026-07-12T00:00:00Z\"}",
+  "model_provider": null,
+  "model_name": null,
+  "runtime_id": null,
+  "run_id": "run-6",
+  "task_id": "run-6",
+  "agent_id": null,
+  "session_path": null,
+  "session_progress": {
+    "line_count": 0,
+    "record_types": [],
+    "has_user_progress": false,
+    "has_assistant_progress": false,
+    "init_only": false,
+    "malformed_line_count": 0,
+    "warning": "session_path_missing"
+  },
+  "run_status": "failed",
+  "watchdog_detail": {
+    "last_phase": "fixture_collect",
+    "last_event": "phase_start",
+    "last_tool": null,
+    "last_detail": "synthetic phase start",
+    "elapsed_seconds": 3600.0,
+    "threshold_seconds": 900,
+    "session_path": null,
+    "watchdog_state": "idle",
+    "heartbeat_count": 1
+  }
+}

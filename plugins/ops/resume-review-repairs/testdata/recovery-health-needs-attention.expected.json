@@ -1,0 +1,24 @@
+{
+  "findings": [
+    {
+      "code": "repair_continuation_needs_attention",
+      "count": 2,
+      "detail": [
+        {
+          "child": "SYN-4",
+          "reason": "handoff_incomplete",
+          "source": "SYN-3"
+        },
+        {
+          "child": "SYN-6",
+          "reason": "source_head_changed",
+          "source": "SYN-5"
+        }
+      ],
+      "next_action": "具体的な未解決原因を調査する。既存修復数・継続回数のresetや自動fallbackはしない。",
+      "severity": "warning"
+    }
+  ],
+  "pending_unknown": 0,
+  "source_count": 0
+}

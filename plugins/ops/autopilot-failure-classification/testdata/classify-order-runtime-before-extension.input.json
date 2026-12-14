@@ -1,0 +1,4 @@
+{
+  "op": "classify_failure_code",
+  "evidence_text": "daemon offline: could not connect to the daemon; no runtimes online\nExtension path does not exist: synthetic/extensions/agent-bundle-loader.ts\nUnknown option: --agent-bundle\n"
+}

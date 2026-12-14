@@ -26,6 +26,10 @@ The request acceptance evidence coverage App (`agentmesh-request-acceptance-evid
 
 The request materialization receipt App (`agentmesh-request-materialization-receipt`) emits a bounded deterministic post-write receipt comparing admission, canonical request, and adapter-recorded artifact digests without exposing request text or tracker metadata.
 
+The request re-materialization decision App (`agentmesh-request-rematerialization-decision`) joins supplied admission, receipt, and revision-lineage verdicts into a deterministic regenerate/skip/hold result with bounded input digests and no source or tracker data.
+
+The request revision delta App (`agentmesh-request-revision-delta`) compares two canonical request summaries for one scope and emits a deterministic field-level delta that separates contract-affecting canonical changes from adapter-owned extras, without exposing adapter values or tracker data.
+
 The Markdown adapter replay fixture App (`agentmesh-markdown-adapter-replay-fixture`) replays one validated request Markdown document against a declared adapter fixture and expected canonical result, emitting deterministic pass or mismatch diagnostics for local adapter regression replay.
 
 The adapter metadata canonicalizer App (`agentmesh-adapter-metadata-canonicalizer`) compares two adapter request metadata payloads, promotes only equal stable fields into a deterministic canonical subset, and preserves adapter-specific extensions separately.
@@ -176,6 +180,7 @@ Production (`default-members`):
 Additional production workspace crates (not `default-members`):
 
 - `agentmesh-evidence` — QMD fusion, namespace/sensitivity policy, graph traversal, and Evidence Packet assembly
+- `agentmesh-timefmt` — RFC 3339 parse/format helpers shared by plugins (replaces chrono, keeps the previous timestamp text)
 
 Apps / packaging (version-controlled, not `default-members`):
 
@@ -185,6 +190,8 @@ Apps / packaging (version-controlled, not `default-members`):
 - `apps/request-fingerprint-manifest/` — deterministic request fingerprint JSON/Markdown manifest + hash schemas
 - `apps/request-materialization-audit/` — deterministic request materialization + same-scope dedupe audit manifest + IO schemas
 - `apps/request-materialization-receipt/` — deterministic post-write request correspondence receipt manifest + IO schemas
+- `apps/request-rematerialization-decision/` — deterministic request re-materialization decision manifest + IO schemas
+- `apps/request-revision-delta/` — deterministic request revision delta manifest + IO schemas
 - `apps/request-markdown-normalizer/` — deterministic request Markdown projection normalizer manifest + IO schemas
 - `apps/request-markdown-renderer/` — deterministic canonical request Markdown renderer + round-trip digest manifest + IO schemas
 - `apps/request-acceptance-evidence-coverage/` — deterministic per-criterion evidence coverage manifest + IO schemas
@@ -211,6 +218,8 @@ Apps / packaging (version-controlled, not `default-members`):
 - `apps/production-authority/` — production authority modes, promotion gates, and Cursor recovery manifest + IO schemas
 - `apps/production-evaluation-report/` — 7-day rollback / 30-day evaluation report manifest + IO schemas
 - `apps/request-artifact-admission-gate/` — deterministic pre-materialization request admission gate manifest + IO schemas
+- `apps/request-source-neutrality-gate/` — deterministic request source neutrality gate manifest + IO schemas
+- `apps/request-revision-lineage-resolver/` — deterministic request revision lineage resolver manifest + IO schemas
 - `toolchains/*.toml` — consumer pins for private prereleases (see `docs/private-prerelease-v0.md`)
 
 Internal / test-only:
@@ -232,6 +241,8 @@ Internal / test-only:
 - `agentmesh-request-fingerprint-manifest` — deterministic request fingerprint manifest binary (`markdown-request-validator` package)
 - `agentmesh-request-materialization-audit` — deterministic request materialization + same-scope dedupe audit binary (`markdown-request-validator` package)
 - `agentmesh-request-materialization-receipt` — deterministic post-write request correspondence receipt binary (`markdown-request-validator` package)
+- `agentmesh-request-rematerialization-decision` — deterministic request re-materialization decision binary (`markdown-request-validator` package)
+- `agentmesh-request-revision-delta` — deterministic request revision delta binary (`markdown-request-validator` package)
 - `agentmesh-request-markdown-normalizer` — deterministic request Markdown projection normalizer binary (`markdown-request-validator` package)
 - `agentmesh-request-markdown-renderer` — deterministic canonical request Markdown renderer binary (`markdown-request-validator` package)
 - `agentmesh-request-acceptance-evidence-coverage` — deterministic per-criterion request evidence coverage binary (`markdown-request-validator` package)
@@ -245,6 +256,8 @@ Internal / test-only:
 - `agentmesh-production-authority` — authority modes through todo_runner with promotion gates and allowed CLI argv (plugin-owned types only)
 - `agentmesh-production-evaluation-report` — compact aggregate evaluation report for rollback/result windows (plugin-owned types only)
 - `agentmesh-request-artifact-admission-gate` — deterministic pre-materialization admission record binary (`markdown-request-validator` package)
+- `agentmesh-request-source-neutrality-gate` — deterministic request source neutrality report binary (`markdown-request-validator` package; contract in `docs/request-source-neutrality-gate-v0.md`)
+- `agentmesh-request-revision-lineage-resolver` — deterministic request revision lineage and materialization staleness binary (`markdown-request-validator` package; contract in `docs/request-revision-lineage-resolver-v0.md`)
 
 Every crate is `publish = false` during private Phase 0/1.0.
 

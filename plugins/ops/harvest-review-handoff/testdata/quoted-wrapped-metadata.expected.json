@@ -1,0 +1,7 @@
+{
+  "issue_key": "synthetic-01",
+  "reason": "clean_handoff_cooldown_active",
+  "cooldown_hours": 24,
+  "checked_at": "2026-07-06T09:00:00.120000+09:00",
+  "pr_head_sha": "abc123"
+}

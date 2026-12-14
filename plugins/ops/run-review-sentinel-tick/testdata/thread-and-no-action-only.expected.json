@@ -1,0 +1,15 @@
+{
+  "needs_no_action_review": [
+    {
+      "issue": "SYN-N2"
+    }
+  ],
+  "needs_thread_review": [
+    {
+      "issue": "SYN-T2"
+    },
+    {
+      "issue": "SYN-T3"
+    }
+  ]
+}

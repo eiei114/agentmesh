@@ -1,0 +1,13 @@
+{
+  "op": "manifest_updates",
+  "before": {
+    "dependencies": {
+      "example": "1.2.3"
+    }
+  },
+  "after": {
+    "dependencies": {
+      "example": "1.2.4-beta.1"
+    }
+  }
+}

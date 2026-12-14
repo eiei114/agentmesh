@@ -1,0 +1,9 @@
+{
+  "operation": "describe_gap",
+  "gap": {
+    "key": "DOT-101",
+    "kind": "pr_outside_review",
+    "pr": 42,
+    "reason": "delivery 対象外"
+  }
+}

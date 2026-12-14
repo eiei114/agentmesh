@@ -1,0 +1,13 @@
+{
+  "operation": "card_text",
+  "row": {
+    "consecutive_failures": 6,
+    "controller": "work-queue",
+    "last_failure": {
+      "reason": "RuntimeError: multica issue list timed out"
+    },
+    "last_tick": "2026-11-18T11:50:00+00:00",
+    "verdict": "failing"
+  },
+  "next_action": "last_failure を読んで、その手順を直す。"
+}

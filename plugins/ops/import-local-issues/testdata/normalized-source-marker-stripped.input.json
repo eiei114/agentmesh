@@ -1,0 +1,10 @@
+{
+  "op": "normalized_source_for_hash",
+  "lines": [
+    "title: Example",
+    "source_hash: sha256:old   ",
+    "multica_issue_id: issue-1",
+    "ready_for_multica: true   "
+  ],
+  "body": "\n\n# Example\n\n## Notes\nDone.\n"
+}

@@ -1,0 +1,10 @@
+{
+  "op": "issue_signatures",
+  "issue": {
+    "metadata": {
+      "scheduled_task_family": "weekly-fixture-family",
+      "scheduled_task_scope": "synthetic-scope",
+      "same_scope_key": "weekly-fixture-family:synthetic-scope:2026-W33"
+    }
+  }
+}

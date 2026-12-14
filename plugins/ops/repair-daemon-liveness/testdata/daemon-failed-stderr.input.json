@@ -1,0 +1,6 @@
+{
+  "operation": "daemon_status",
+  "exit_code": 1,
+  "stdout": "{\"status\": \"running\", \"pid\": 42}",
+  "stderr": "\u001c synthetic error "
+}

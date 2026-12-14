@@ -1,0 +1,12 @@
+{
+  "op": "recovery_health",
+  "issues": [],
+  "journal": {
+    "entries": [
+      {
+        "stem": "SYN-broken",
+        "text": "{not json"
+      }
+    ]
+  }
+}

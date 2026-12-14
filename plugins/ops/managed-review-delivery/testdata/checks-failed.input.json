@@ -1,0 +1,10 @@
+{
+  "op": "checks_reason",
+  "rollup": [
+    {
+      "conclusion": "FAILURE",
+      "name": "CI",
+      "status": "COMPLETED"
+    }
+  ]
+}

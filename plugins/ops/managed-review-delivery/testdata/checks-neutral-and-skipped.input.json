@@ -1,0 +1,14 @@
+{
+  "op": "checks_reason",
+  "rollup": [
+    {
+      "conclusion": "SKIPPED",
+      "name": "lint",
+      "status": "COMPLETED"
+    },
+    {
+      "context": "CI",
+      "state": "SUCCESS"
+    }
+  ]
+}

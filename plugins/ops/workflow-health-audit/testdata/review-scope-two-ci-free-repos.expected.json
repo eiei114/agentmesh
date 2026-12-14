@@ -1,0 +1,12 @@
+[
+  {
+    "code": "managed_repo_without_ci",
+    "severity": "warning",
+    "detail": [
+      "eiei114/aaa-repo",
+      "eiei114/zzz-repo"
+    ],
+    "count": 2,
+    "next_action": "Add a workflow that runs the repository's own suite. The delivery lane needs one successful non-CodeRabbit check; with no CI every PR is classified no_checks and opens an unrepairable repair issue."
+  }
+]

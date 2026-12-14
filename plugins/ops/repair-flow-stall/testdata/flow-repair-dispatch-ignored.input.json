@@ -1,0 +1,22 @@
+{
+  "op": "flow_status",
+  "now": "2026-11-12T06:00:00+00:00",
+  "stall_minutes": 60,
+  "rows": [
+    {
+      "_at": "2026-11-12T02:40:00+00:00",
+      "todo_started": 1
+    },
+    {
+      "_at": "2026-11-12T05:30:00+00:00",
+      "flow_repair": {
+        "dispatched": [
+          {
+            "source": "SYN-1"
+          }
+        ]
+      },
+      "health": "stall_repair_dispatched"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "op": "review_scope_findings",
+  "managed_ids": [],
+  "issues": [
+    {
+      "identifier": "SYN-61",
+      "status": "done",
+      "metadata": {
+        "pr_url": "https://github.com/eiei114/example-repo/pull/5"
+      }
+    }
+  ],
+  "ci": {
+    "eiei114/example-repo": false
+  }
+}

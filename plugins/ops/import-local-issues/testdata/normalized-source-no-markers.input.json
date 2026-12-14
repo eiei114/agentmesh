@@ -1,0 +1,9 @@
+{
+  "op": "normalized_source_for_hash",
+  "lines": [
+    "title: Example",
+    "",
+    "this line has no colon"
+  ],
+  "body": "# Example\n"
+}

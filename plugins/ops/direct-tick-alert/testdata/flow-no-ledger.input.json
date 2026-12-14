@@ -1,0 +1,23 @@
+{
+  "operation": "flow_row",
+  "now": "2026-11-18T12:00:00+00:00",
+  "policy": {
+    "schema_version": 1,
+    "enabled": true,
+    "stall_minutes": 60,
+    "owner_alert_hours": 6,
+    "stale_hold_hours": 6,
+    "max_new_per_tick": 5,
+    "max_open_jobs": 10,
+    "max_attempts_per_source": 2,
+    "source_cooldown_hours": 24,
+    "lanes": [
+      {
+        "name": "Port Fixture Lane",
+        "agent_id": "00000000-0000-0000-0000-000000000001"
+      }
+    ]
+  },
+  "ledger_rows": [],
+  "native_seen": null
+}

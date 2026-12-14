@@ -1,0 +1,1 @@
+{"op": "load_candidate_index", "cache_exists": true, "payload": "{\"schema_version\": 1, \"generated_at\": \"2026-08-13T00:00:00+00:00\", \"state_counts\": {\"ready\": 1}, \"issues\": [{\"id\": \"iss-am-040\", \"candidate_index_state\": \"ready\"}, \"not-a-row\", 7, null, []]}", "now": "2026-08-13T00:00:00+00:00", "ttl_minutes": 120}

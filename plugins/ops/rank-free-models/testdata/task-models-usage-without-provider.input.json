@@ -1,0 +1,10 @@
+{
+  "operation": "task_models",
+  "task": {
+    "usage": [
+      {
+        "model": "gamma"
+      }
+    ]
+  }
+}

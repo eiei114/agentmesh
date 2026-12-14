@@ -1,0 +1,8 @@
+[
+  {
+    "group": "optionalDependencies",
+    "package": "example",
+    "from": "0.4.3",
+    "to": "0.4.4"
+  }
+]

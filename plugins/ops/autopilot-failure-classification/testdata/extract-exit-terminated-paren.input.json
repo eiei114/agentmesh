@@ -1,0 +1,6 @@
+{
+  "op": "extract_exit_code",
+  "texts": [
+    "bridge terminated (exit 1)"
+  ]
+}

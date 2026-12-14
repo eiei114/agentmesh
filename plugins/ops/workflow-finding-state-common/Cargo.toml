@@ -1,0 +1,19 @@
+[package]
+name = "agentmesh-ops-workflow-finding-state-common"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+rust-version.workspace = true
+description = "Stable workflow-audit finding identity and recurrence state helpers"
+
+[lints]
+workspace = true
+
+[dependencies]
+agentmesh-ops-kit = { path = "../kit" }
+serde_json.workspace = true
+sha2.workspace = true
+# Only for the process local offset Python applies to a timestamp that carries
+# none; the ISO parsing itself is integer arithmetic in `src/lib.rs`.
+time.workspace = true

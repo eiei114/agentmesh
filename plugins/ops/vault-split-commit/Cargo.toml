@@ -1,0 +1,15 @@
+[package]
+name = "agentmesh-ops-vault-split-commit"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+rust-version.workspace = true
+description = "Vault split-commit CLI shell and vault persist hook port"
+
+[lints]
+workspace = true
+
+[dependencies]
+agentmesh-ops-kit = { path = "../kit" }
+serde_json.workspace = true

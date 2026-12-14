@@ -1,0 +1,20 @@
+{
+  "op": "plan_invocation",
+  "args": [
+    "--root",
+    "/synthetic/vault",
+    "--dry-run",
+    "--push",
+    "--push-now",
+    "--trigger",
+    "manual",
+    "--path",
+    "notes/alpha.md",
+    "--path",
+    "notes/alpha.md",
+    "--co-author",
+    "Example <co@example.test>",
+    "--no-feedback",
+    "--json"
+  ]
+}

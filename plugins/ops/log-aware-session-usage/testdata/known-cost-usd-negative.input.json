@@ -1,0 +1,7 @@
+{
+  "op": "known_cost_usd",
+  "row": {
+    "estimated_cost_usd": -1.0,
+    "cost_status": "known"
+  }
+}

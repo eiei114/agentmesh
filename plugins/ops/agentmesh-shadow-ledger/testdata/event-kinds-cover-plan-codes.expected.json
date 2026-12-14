@@ -1,0 +1,1 @@
+{"event_kinds": ["agentmesh_artifact_invalid", "agentmesh_canary_mismatch_fallback", "agentmesh_fallback_taken", "agentmesh_ledger_write_failed", "agentmesh_python_selector_failed", "agentmesh_selector_failed", "agentmesh_shadow_match", "agentmesh_shadow_mismatch", "agentmesh_shadow_skipped", "agentmesh_snapshot_identity_mismatch"]}

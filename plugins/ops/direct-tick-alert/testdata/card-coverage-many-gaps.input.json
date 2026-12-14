@@ -1,0 +1,264 @@
+{
+  "operation": "card_text",
+  "row": {
+    "consecutive_failures": 3,
+    "controller": "review-coverage",
+    "gaps": [
+      {
+        "key": "DOT-1",
+        "kind": "pr_outside_review",
+        "pr": 101,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-2",
+        "kind": "pr_outside_review",
+        "pr": 102,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-3",
+        "kind": "pr_outside_review",
+        "pr": 103,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-4",
+        "kind": "pr_outside_review",
+        "pr": 104,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-5",
+        "kind": "pr_outside_review",
+        "pr": 105,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-6",
+        "kind": "pr_outside_review",
+        "pr": 106,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-7",
+        "kind": "pr_outside_review",
+        "pr": 107,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-8",
+        "kind": "pr_outside_review",
+        "pr": 108,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-9",
+        "kind": "pr_outside_review",
+        "pr": 109,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-10",
+        "kind": "pr_outside_review",
+        "pr": 110,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-11",
+        "kind": "pr_outside_review",
+        "pr": 111,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-12",
+        "kind": "pr_outside_review",
+        "pr": 112,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-13",
+        "kind": "pr_outside_review",
+        "pr": 113,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-14",
+        "kind": "pr_outside_review",
+        "pr": 114,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-15",
+        "kind": "pr_outside_review",
+        "pr": 115,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-16",
+        "kind": "pr_outside_review",
+        "pr": 116,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-17",
+        "kind": "pr_outside_review",
+        "pr": 117,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-18",
+        "kind": "pr_outside_review",
+        "pr": 118,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-19",
+        "kind": "pr_outside_review",
+        "pr": 119,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-20",
+        "kind": "pr_outside_review",
+        "pr": 120,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-21",
+        "kind": "pr_outside_review",
+        "pr": 121,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-22",
+        "kind": "pr_outside_review",
+        "pr": 122,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-23",
+        "kind": "pr_outside_review",
+        "pr": 123,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-24",
+        "kind": "pr_outside_review",
+        "pr": 124,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-25",
+        "kind": "pr_outside_review",
+        "pr": 125,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-26",
+        "kind": "pr_outside_review",
+        "pr": 126,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-27",
+        "kind": "pr_outside_review",
+        "pr": 127,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-28",
+        "kind": "pr_outside_review",
+        "pr": 128,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-29",
+        "kind": "pr_outside_review",
+        "pr": 129,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-30",
+        "kind": "pr_outside_review",
+        "pr": 130,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-31",
+        "kind": "pr_outside_review",
+        "pr": 131,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-32",
+        "kind": "pr_outside_review",
+        "pr": 132,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-33",
+        "kind": "pr_outside_review",
+        "pr": 133,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-34",
+        "kind": "pr_outside_review",
+        "pr": 134,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-35",
+        "kind": "pr_outside_review",
+        "pr": 135,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-36",
+        "kind": "pr_outside_review",
+        "pr": 136,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-37",
+        "kind": "pr_outside_review",
+        "pr": 137,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-38",
+        "kind": "pr_outside_review",
+        "pr": 138,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-39",
+        "kind": "pr_outside_review",
+        "pr": 139,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-40",
+        "kind": "pr_outside_review",
+        "pr": 140,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-41",
+        "kind": "pr_outside_review",
+        "pr": 141,
+        "reason": "draft"
+      },
+      {
+        "key": "DOT-42",
+        "kind": "pr_outside_review",
+        "pr": 142,
+        "reason": "draft"
+      }
+    ],
+    "last_tick": "2026-11-18T11:00:00+00:00",
+    "verdict": "failing"
+  },
+  "next_action": ""
+}

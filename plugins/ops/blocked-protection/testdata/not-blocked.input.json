@@ -1,0 +1,10 @@
+{
+  "status": "todo",
+  "assignee_type": "agent",
+  "title": "Inspect sample issue",
+  "metadata": {
+    "work_owner": "member",
+    "production_allowed": true,
+    "scheduled_task_family": "parallel-queue-worker-v1"
+  }
+}

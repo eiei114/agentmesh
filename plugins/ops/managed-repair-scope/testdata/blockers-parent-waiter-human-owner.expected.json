@@ -1,0 +1,13 @@
+[
+  {
+    "id": "synthetic-parent",
+    "identifier": "synthetic-parent",
+    "status": "in_review",
+    "project_id": "synthetic-project",
+    "metadata": {
+      "work_owner": "human",
+      "pr_url": "https://github.com/synthetic-owner/synthetic-repo/pull/11",
+      "source_issue_id": "synthetic-parent"
+    }
+  }
+]

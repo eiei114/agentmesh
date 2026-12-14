@@ -1,0 +1,8 @@
+{
+  "op": "analyze_daemon_health",
+  "lines": [
+    "2026-07-05T10:00:00Z heartbeat ok"
+  ],
+  "log_bytes_scanned": 37,
+  "since": "2026-07-05T10:00:00"
+}

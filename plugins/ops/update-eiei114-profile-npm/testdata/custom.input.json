@@ -1,0 +1,10 @@
+{
+  "as_of": "2025-12-31",
+  "maintainer": "another-maintainer",
+  "top_n": -1,
+  "period": "2025-12-01:2025-12-31",
+  "rows": [
+    {"name": "demo-package", "description": "A package", "downloads": 5000, "published": true},
+    {"name": "delta", "description": "Synthetic signed count", "downloads": -6500, "published": true}
+  ]
+}

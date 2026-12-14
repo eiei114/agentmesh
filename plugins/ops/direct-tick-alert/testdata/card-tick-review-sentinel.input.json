@@ -1,0 +1,10 @@
+{
+  "operation": "card_text",
+  "row": {
+    "consecutive_failures": 0,
+    "controller": "review-sentinel",
+    "last_tick": null,
+    "verdict": "missing"
+  },
+  "next_action": "register-direct-controller-tasks.ps1 で登録し直す。"
+}

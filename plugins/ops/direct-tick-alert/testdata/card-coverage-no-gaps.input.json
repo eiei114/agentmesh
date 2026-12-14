@@ -1,0 +1,9 @@
+{
+  "operation": "card_text",
+  "row": {
+    "consecutive_failures": 0,
+    "controller": "review-coverage",
+    "verdict": "healthy"
+  },
+  "next_action": ""
+}

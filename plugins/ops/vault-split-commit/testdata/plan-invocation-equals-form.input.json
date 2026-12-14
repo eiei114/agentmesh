@@ -1,0 +1,9 @@
+{
+  "op": "plan_invocation",
+  "args": [
+    "--apply",
+    "--root=/synthetic/vault",
+    "--trigger=tick",
+    "--path=notes/alpha.md"
+  ]
+}

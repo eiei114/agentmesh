@@ -1,0 +1,16 @@
+{
+  "op": "review_scope_findings",
+  "managed_ids": [],
+  "issues": [
+    {
+      "identifier": "SYN-62",
+      "status": "in_review",
+      "metadata": {
+        "pr_url": "https://github.com/other-org/example-repo/pull/6"
+      }
+    }
+  ],
+  "ci": {
+    "other-org/example-repo": false
+  }
+}

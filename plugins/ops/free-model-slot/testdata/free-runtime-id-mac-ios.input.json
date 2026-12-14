@@ -1,0 +1,6 @@
+{
+  "op": "free_runtime_id",
+  "agent": {
+    "runtime_constraint": "mac-mini-ios"
+  }
+}

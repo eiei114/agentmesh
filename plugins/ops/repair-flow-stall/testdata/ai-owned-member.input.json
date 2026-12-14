@@ -1,0 +1,18 @@
+{
+  "op": "ai_owned",
+  "issue": {
+    "id": "id-synthetic",
+    "identifier": "SYN-1",
+    "project_id": "project-synthetic",
+    "status": "backlog",
+    "title": "Synthetic held work",
+    "assignee_type": "member",
+    "assignee_id": "agent-synthetic-a",
+    "updated_at": "2026-11-11T06:00:00+00:00",
+    "last_activity_at": "2026-11-11T06:00:00+00:00",
+    "metadata": {
+      "work_owner": "ai",
+      "blocked_reason": "Admission hold"
+    }
+  }
+}

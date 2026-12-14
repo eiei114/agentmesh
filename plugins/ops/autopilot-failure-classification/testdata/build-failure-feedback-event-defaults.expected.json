@@ -1,0 +1,15 @@
+{
+  "ts": "2026-07-12T00:00:00+09:00",
+  "feedback_version": 1,
+  "event_type": "run_finished",
+  "project_key": "workspace",
+  "controller": "repair-sentinel",
+  "run_source": "autopilot",
+  "result_type": "failed_run",
+  "feedback_code": "repair_sentinel_failed_unknown_failure",
+  "feedback_note": "repair-sentinel failed run failure_code=unknown_failure; exit_code=None; stderr=empty",
+  "failure_code": "unknown_failure",
+  "exit_code": null,
+  "stderr_summary": "",
+  "task_kind": "failure_observation"
+}

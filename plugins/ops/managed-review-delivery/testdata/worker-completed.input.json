@@ -1,0 +1,11 @@
+{
+  "issue": null,
+  "op": "completed_worker",
+  "runs": [
+    {
+      "created_at": "2026-10-16T14:20:00Z",
+      "id": "01a14517-8075-73b0-9b54-8fde9f86ae9d",
+      "status": "completed"
+    }
+  ]
+}

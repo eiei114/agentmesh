@@ -1,0 +1,9 @@
+{
+  "status": "blocked",
+  "assignee_type": "member",
+  "title": "Inspect sample issue",
+  "metadata": {
+    "work_owner": "ai",
+    "production_allowed": true
+  }
+}

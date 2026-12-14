@@ -1,0 +1,16 @@
+{
+  "operation": "score",
+  "row": {
+    "metadata": {
+      "limit": {
+        "context": 100000
+      }
+    },
+    "benchmark": {
+      "quality": 0.5
+    },
+    "real_runs": {
+      "completed": 1
+    }
+  }
+}

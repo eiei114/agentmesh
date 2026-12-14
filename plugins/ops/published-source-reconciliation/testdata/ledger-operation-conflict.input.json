@@ -1,0 +1,23 @@
+{
+  "operation": "ledger_reason",
+  "source_id": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+  "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "ledger": {
+    "available": true,
+    "writable": true,
+    "text": "{\"issue_id\": \"older-source\", \"stage\": \"done\", \"sha\": \"dddddddddddddddddddddddddddddddddddddddd\", \"at\": \"2026-10-26T10:00:00+09:00\"}\n{\"issue_id\": \"aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa\", \"stage\": \"done\", \"sha\": \"ffffffffffffffffffffffffffffffffffffffff\", \"at\": \"2026-10-26T10:00:00+09:00\"}\n",
+    "host": "runner-a",
+    "path": "/srv/vault/state/verified-delivery.jsonl",
+    "authority": {
+      "available": true,
+      "document": {
+        "schema_version": 1,
+        "continuity_verified": true,
+        "host": "runner-a",
+        "ledger_path": "/srv/vault/state/verified-delivery.jsonl",
+        "prefix_bytes": 288,
+        "prefix_sha256": "f5dc3c6a48451b06ae6ffe3824ddf56a9dffbd424889ed5c3e505e1a6c2e58b8"
+      }
+    }
+  }
+}

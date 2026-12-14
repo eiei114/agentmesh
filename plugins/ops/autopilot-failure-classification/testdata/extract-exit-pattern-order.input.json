@@ -1,0 +1,6 @@
+{
+  "op": "extract_exit_code",
+  "texts": [
+    "exit code 9 then exit status 5"
+  ]
+}

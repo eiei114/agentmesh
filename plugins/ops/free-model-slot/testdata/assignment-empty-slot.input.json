@@ -1,0 +1,30 @@
+{
+  "op": "assignment",
+  "slot": {
+    "agents": []
+  },
+  "ranking": {
+    "created_at": "2026-11-17T14:00:00+00:00",
+    "models": [
+      {
+        "model": "synthetic/a",
+        "score": 99,
+        "gates": {
+          "free": true,
+          "available": true,
+          "not_deprecated": true,
+          "smoke": true,
+          "tools": true
+        },
+        "evals": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ]
+      }
+    ]
+  }
+}

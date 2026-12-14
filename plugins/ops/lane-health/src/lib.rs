@@ -7,8 +7,8 @@
 use std::cmp::Ordering;
 
 use agentmesh_ops_kit::OpsError;
-use chrono::{NaiveDate, NaiveDateTime, NaiveTime, Timelike};
 use serde_json::{json, Value};
+use time::{Date, Month, PrimitiveDateTime, Time};
 
 /// Recognized provider/infrastructure failure messages, in Python regex
 /// alternative order. Matching is ASCII case-insensitive; numeric codes have
@@ -24,7 +24,7 @@ pub const TERMINAL: &[&str] = &["completed", "failed", "error", "cancelled", "ca
 /// Number of latest terminal runs needed to hold a lane.
 pub const STREAK: usize = 3;
 /// Maximum age of a run in a held-lane streak.
-pub const WINDOW: chrono::Duration = chrono::Duration::hours(3);
+pub const WINDOW: time::Duration = time::Duration::hours(3);
 
 const INFRA_ALTERNATIVES: &[&str] = &[
     "402",
@@ -100,7 +100,7 @@ fn is_word_character(character: char) -> bool {
 /// timezone-aware datetimes retained.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub struct ParsedDateTime {
-    local: NaiveDateTime,
+    local: PrimitiveDateTime,
     offset_micros: Option<i64>,
 }
 
@@ -109,8 +109,8 @@ impl ParsedDateTime {
         match (self.offset_micros, other.offset_micros) {
             (None, None) => Some(self.local.cmp(&other.local)),
             (Some(left_offset), Some(right_offset)) => {
-                let left = self.local.and_utc().timestamp_micros() - left_offset;
-                let right = other.local.and_utc().timestamp_micros() - right_offset;
+                let left = local_micros(self.local)?.checked_sub(left_offset)?;
+                let right = local_micros(other.local)?.checked_sub(right_offset)?;
                 Some(left.cmp(&right))
             }
             _ => None,
@@ -118,21 +118,22 @@ impl ParsedDateTime {
     }
 
     fn epoch_micros(self) -> Option<i64> {
-        self.local
-            .and_utc()
-            .timestamp_micros()
-            .checked_sub(self.offset_micros.unwrap_or(0))
+        local_micros(self.local)?.checked_sub(self.offset_micros.unwrap_or(0))
     }
 
     /// Format the parsed value like Python `datetime.isoformat()`.
     #[must_use]
     pub fn isoformat(self) -> String {
         let mut result = format!(
-            "{}T{}",
-            self.local.date().format("%Y-%m-%d"),
-            self.local.time().format("%H:%M:%S")
+            "{:04}-{:02}-{:02}T{:02}:{:02}:{:02}",
+            self.local.year(),
+            u8::from(self.local.month()),
+            self.local.day(),
+            self.local.hour(),
+            self.local.minute(),
+            self.local.second()
         );
-        let micros = self.local.time().nanosecond() / 1_000;
+        let micros = self.local.microsecond();
         if micros != 0 {
             let fraction = format!("{micros:06}");
             result.push('.');
@@ -181,17 +182,24 @@ fn parse_iso_datetime(text: &str) -> Option<ParsedDateTime> {
     }
     let date_text = text.get(..date_len)?;
     let date = if date_len == 10 {
-        NaiveDate::parse_from_str(date_text, "%Y-%m-%d")
-            .or_else(|_| NaiveDate::parse_from_str(date_text, "%Y-%m"))
-            .ok()?
+        if date_text.as_bytes().get(7) != Some(&b'-') {
+            return None;
+        }
+        calendar_date(
+            date_text.get(..4)?,
+            date_text.get(5..7)?,
+            date_text.get(8..)?,
+        )?
     } else {
-        NaiveDate::parse_from_str(date_text, "%Y%m%d")
-            .or_else(|_| NaiveDate::parse_from_str(date_text, "%Y%m"))
-            .ok()?
+        calendar_date(
+            date_text.get(..4)?,
+            date_text.get(4..6)?,
+            date_text.get(6..)?,
+        )?
     };
     if text.len() == date_len {
         return Some(ParsedDateTime {
-            local: date.and_time(NaiveTime::MIN),
+            local: PrimitiveDateTime::new(date, Time::MIDNIGHT),
             offset_micros: None,
         });
     }
@@ -211,21 +219,73 @@ fn parse_iso_datetime(text: &str) -> Option<ParsedDateTime> {
         None => (time_and_offset, None),
     };
     let normalized_time = time_text.replace(',', ".");
-    let time = [
-        "%H:%M:%S%.f",
-        "%H:%M:%S",
-        "%H:%M",
-        "%H%M%S%.f",
-        "%H%M%S",
-        "%H%M",
-    ]
-    .iter()
-    .find_map(|format| NaiveTime::parse_from_str(&normalized_time, format).ok())?;
-    let time = time.with_nanosecond((time.nanosecond() / 1_000) * 1_000)?;
+    let clock = parse_clock(&normalized_time)?;
     Some(ParsedDateTime {
-        local: date.and_time(time),
+        local: PrimitiveDateTime::new(date, clock),
         offset_micros,
     })
+}
+
+/// Microseconds since the Unix epoch, reading the wall-clock value as UTC.
+fn local_micros(local: PrimitiveDateTime) -> Option<i64> {
+    i64::try_from(local.assume_utc().unix_timestamp_nanos() / 1_000).ok()
+}
+
+fn ascii_number(text: &str) -> Option<u32> {
+    if text.is_empty() || !text.bytes().all(|byte| byte.is_ascii_digit()) {
+        return None;
+    }
+    text.parse().ok()
+}
+
+fn calendar_date(year: &str, month: &str, day: &str) -> Option<Date> {
+    if year.len() != 4 || month.len() != 2 || day.len() != 2 {
+        return None;
+    }
+    let year = i32::try_from(ascii_number(year)?).ok()?;
+    let month = Month::try_from(u8::try_from(ascii_number(month)?).ok()?).ok()?;
+    let day = u8::try_from(ascii_number(day)?).ok()?;
+    Date::from_calendar_date(year, month, day).ok()
+}
+
+/// Parse `HH:MM[:SS[.f]]` or `HHMM[SS[.f]]`. Fractions keep microseconds.
+fn parse_clock(text: &str) -> Option<Time> {
+    let (clock, fraction) = match text.split_once('.') {
+        Some((clock, fraction)) => (clock, Some(fraction)),
+        None => (text, None),
+    };
+    let fields: Vec<&str> = if clock.contains(':') {
+        clock.split(':').collect()
+    } else {
+        clock
+            .as_bytes()
+            .chunks(2)
+            .map(|chunk| std::str::from_utf8(chunk).ok())
+            .collect::<Option<_>>()?
+    };
+    if !(2..=3).contains(&fields.len()) || fields.iter().any(|field| field.len() != 2) {
+        return None;
+    }
+    if fraction.is_some() && fields.len() != 3 {
+        return None;
+    }
+    let field = |index: usize| -> Option<u8> {
+        fields
+            .get(index)
+            .map_or(Some(0), |text| u8::try_from(ascii_number(text)?).ok())
+    };
+    let micros = match fraction {
+        None => 0,
+        Some(digits) => {
+            ascii_number(digits.get(..1)?)?;
+            if !digits.bytes().all(|byte| byte.is_ascii_digit()) {
+                return None;
+            }
+            let kept: String = digits.chars().take(6).collect();
+            ascii_number(&format!("{kept:0<6}"))?
+        }
+    };
+    Time::from_hms_micro(field(0)?, field(1)?, field(2)?, micros).ok()
 }
 
 fn parse_utc_offset(text: &str) -> Option<i64> {
@@ -308,7 +368,7 @@ pub fn infra_failure(tasks: &[Value], now: &ParsedDateTime) -> Option<String> {
         };
         now.compare(&timestamp)?;
         let delta = now.epoch_micros()?.checked_sub(timestamp.epoch_micros()?)?;
-        if delta <= WINDOW.num_microseconds()? {
+        if i128::from(delta) <= WINDOW.whole_microseconds() {
             recent.push((timestamp, task));
         }
     }
@@ -465,7 +525,7 @@ mod tests {
             TERMINAL,
             &["completed", "failed", "error", "cancelled", "canceled"]
         );
-        assert_eq!(WINDOW.num_hours(), 3);
+        assert_eq!(WINDOW.whole_hours(), 3);
     }
 
     #[test]
@@ -475,5 +535,25 @@ mod tests {
         let aware = parse(&json!("2026-11-12T10:00:00Z")).expect("valid aware timestamp");
         assert_eq!(aware.isoformat(), "2026-11-12T10:00:00+00:00");
         assert!(parse(&json!("not-a-timestamp")).is_none());
+    }
+
+    #[test]
+    fn parsing_matches_python_fromisoformat_forms() {
+        for (input, expected) in [
+            ("20261112T1000", "2026-11-12T10:00:00"),
+            ("2026-11-12", "2026-11-12T00:00:00"),
+            (
+                "2026-11-12T10:00:00.5+09:00",
+                "2026-11-12T10:00:00.500000+09:00",
+            ),
+            ("2026-11-12 10:00:00,25", "2026-11-12T10:00:00.250000"),
+            ("20261112T101500.123", "2026-11-12T10:15:00.123000"),
+        ] {
+            let parsed = parse(&json!(input)).expect("valid timestamp");
+            assert_eq!(parsed.isoformat(), expected, "{input}");
+        }
+        for input in ["2026-13-01", "2026-11-12T1:00", "2026-11-12T10:00.5"] {
+            assert!(parse(&json!(input)).is_none(), "{input}");
+        }
     }
 }

@@ -1,0 +1,23 @@
+{
+  "operation": "evaluate",
+  "model": "opencode/example-alpha",
+  "meta": {
+    "id": "example-alpha",
+    "family": "example",
+    "release_date": "2026-11-01",
+    "tool_call": "true",
+    "cost": {
+      "input": 0,
+      "output": 0
+    },
+    "limit": {
+      "context": 200000,
+      "output": 32000
+    }
+  },
+  "available": [
+    "opencode/example-alpha"
+  ],
+  "exhausted": [],
+  "zero_cost": true
+}

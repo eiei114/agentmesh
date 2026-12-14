@@ -1,0 +1,15 @@
+{
+  "actions": [
+    {
+      "issue_id": "id-scope-a-2026-W01",
+      "issue_key": "AM-SCOPE-A-2026W01",
+      "metadata": {
+        "superseded_at": "2026-01-02T03:04:05.500000+09:00",
+        "superseded_by_week": "2026-W02",
+        "superseded_reason": "older weekly-portfolio-maintenance week 2026-W01 superseded by 2026-W02"
+      },
+      "reason": "superseded_by_newer_week",
+      "set_status": "done"
+    }
+  ]
+}

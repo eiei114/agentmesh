@@ -1,0 +1,11 @@
+{
+  "operation": "handoff_cooldown_hours",
+  "issue": {
+    "metadata": {
+      "review_handoff_quality": "missing",
+      "verification_scenario_quality": "missing",
+      "review_handoff_checked_at": "2026-07-06T00:00:00Z",
+      "review_handoff_repair_needed": true
+    }
+  }
+}

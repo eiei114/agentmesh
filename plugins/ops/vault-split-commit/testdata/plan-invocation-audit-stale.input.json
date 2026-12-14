@@ -1,0 +1,7 @@
+{
+  "op": "plan_invocation",
+  "args": [
+    "--audit-stale",
+    "--json"
+  ]
+}
