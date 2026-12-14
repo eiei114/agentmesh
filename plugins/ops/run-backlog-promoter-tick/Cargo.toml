@@ -1,0 +1,15 @@
+[package]
+name = "agentmesh-ops-run-backlog-promoter-tick"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+rust-version.workspace = true
+description = "Offline backlog-promoter tick compact step counts and outcome labels"
+
+[lints]
+workspace = true
+
+[dependencies]
+agentmesh-ops-kit = { path = "../kit" }
+serde_json.workspace = true
