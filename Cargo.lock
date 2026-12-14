@@ -346,6 +346,7 @@ dependencies = [
  "agentmesh-ops-autopilot-common",
  "agentmesh-ops-kit",
  "serde_json",
+ "sha2",
 ]
 
 [[package]]
