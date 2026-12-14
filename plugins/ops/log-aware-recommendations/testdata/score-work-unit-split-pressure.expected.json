@@ -1,0 +1,1 @@
+[{"controller": "todo-runner", "kind": "work_unit_split_pressure", "evidence": "split_required=5", "suggested_action": "Split repeated mixed scopes at issue authoring time and keep each run to one verification path."}]

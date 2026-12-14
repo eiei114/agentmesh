@@ -1,0 +1,18 @@
+{
+  "op": "collect_log_smells",
+  "since": "2026-11-10T00:00:00Z",
+  "files": {
+    "b-controller.err": {
+      "mtime": "2026-11-11T07:00:00Z",
+      "text": "could not resolve assignee: no member, agent, or squad found\nmatching \"Second Agent\"\n"
+    },
+    "a-controller.err": {
+      "mtime": "2026-11-11T06:00:00Z",
+      "text": "could not resolve assignee: no member, agent, or squad found\nmatching \"First Agent\"\n"
+    },
+    "c-other.err": {
+      "mtime": "2026-11-11T08:00:00Z",
+      "text": "nothing to see here\n"
+    }
+  }
+}

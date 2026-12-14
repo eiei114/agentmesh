@@ -1,0 +1,15 @@
+[package]
+name = "agentmesh-ops-repo-identity"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+rust-version.workspace = true
+description = "Repository identity across GitHub renames: slugs, canonical URLs and equivalence predicates (unstable)"
+
+[lints]
+workspace = true
+
+[dependencies]
+agentmesh-ops-kit = { path = "../kit" }
+serde_json.workspace = true

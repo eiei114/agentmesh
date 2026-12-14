@@ -1,0 +1,146 @@
+[
+  {
+    "id": "agent-0",
+    "name": "Agent 0",
+    "tier": "core",
+    "target": {
+      "runtime_id": "88eb84fe-5f4f-458c-ae60-db4d82af877a",
+      "model": "synthetic/m00",
+      "thinking_level": "",
+      "custom_args": []
+    },
+    "reason": "weekly_rank"
+  },
+  {
+    "id": "agent-1",
+    "name": "Agent 1",
+    "tier": "core",
+    "target": {
+      "runtime_id": "88eb84fe-5f4f-458c-ae60-db4d82af877a",
+      "model": "synthetic/m01",
+      "thinking_level": "",
+      "custom_args": []
+    },
+    "reason": "weekly_rank"
+  },
+  {
+    "id": "agent-2",
+    "name": "Agent 2",
+    "tier": "routine",
+    "target": {
+      "runtime_id": "88eb84fe-5f4f-458c-ae60-db4d82af877a",
+      "model": "synthetic/m02",
+      "thinking_level": "",
+      "custom_args": []
+    },
+    "reason": "weekly_rank"
+  },
+  {
+    "id": "agent-3",
+    "name": "Agent 3",
+    "tier": "routine",
+    "target": {
+      "runtime_id": "88eb84fe-5f4f-458c-ae60-db4d82af877a",
+      "model": "synthetic/m03",
+      "thinking_level": "",
+      "custom_args": []
+    },
+    "reason": "weekly_rank"
+  },
+  {
+    "id": "agent-4",
+    "name": "Agent 4",
+    "tier": "routine",
+    "target": {
+      "runtime_id": "88eb84fe-5f4f-458c-ae60-db4d82af877a",
+      "model": "synthetic/m04",
+      "thinking_level": "",
+      "custom_args": []
+    },
+    "reason": "weekly_rank"
+  },
+  {
+    "id": "agent-5",
+    "name": "Agent 5",
+    "tier": "routine",
+    "target": {
+      "runtime_id": "88eb84fe-5f4f-458c-ae60-db4d82af877a",
+      "model": "synthetic/m05",
+      "thinking_level": "",
+      "custom_args": []
+    },
+    "reason": "weekly_rank"
+  },
+  {
+    "id": "agent-6",
+    "name": "Agent 6",
+    "tier": "routine",
+    "target": {
+      "runtime_id": "88eb84fe-5f4f-458c-ae60-db4d82af877a",
+      "model": "synthetic/m06",
+      "thinking_level": "",
+      "custom_args": []
+    },
+    "reason": "weekly_rank"
+  },
+  {
+    "id": "agent-7",
+    "name": "Agent 7",
+    "tier": "routine",
+    "target": {
+      "runtime_id": "88eb84fe-5f4f-458c-ae60-db4d82af877a",
+      "model": "synthetic/m07",
+      "thinking_level": "",
+      "custom_args": []
+    },
+    "reason": "weekly_rank"
+  },
+  {
+    "id": "agent-8",
+    "name": "Agent 8",
+    "tier": "routine",
+    "target": {
+      "runtime_id": "88eb84fe-5f4f-458c-ae60-db4d82af877a",
+      "model": "synthetic/m00",
+      "thinking_level": "",
+      "custom_args": []
+    },
+    "reason": "weekly_rank"
+  },
+  {
+    "id": "agent-9",
+    "name": "Agent 9",
+    "tier": "routine",
+    "target": {
+      "runtime_id": "88eb84fe-5f4f-458c-ae60-db4d82af877a",
+      "model": "synthetic/m01",
+      "thinking_level": "",
+      "custom_args": []
+    },
+    "reason": "weekly_rank"
+  },
+  {
+    "id": "agent-10",
+    "name": "Agent 10",
+    "tier": "routine",
+    "target": {
+      "runtime_id": "88eb84fe-5f4f-458c-ae60-db4d82af877a",
+      "model": "synthetic/m02",
+      "thinking_level": "",
+      "custom_args": []
+    },
+    "reason": "weekly_rank"
+  },
+  {
+    "id": "agent-11",
+    "name": "Agent 11",
+    "tier": "routine",
+    "target": {
+      "runtime_id": "88eb84fe-5f4f-458c-ae60-db4d82af877a",
+      "model": "synthetic/m03",
+      "thinking_level": "",
+      "custom_args": []
+    },
+    "reason": "weekly_rank"
+  }
+]

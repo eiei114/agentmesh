@@ -1,0 +1,8 @@
+{
+  "classification_matches": [
+    "schema"
+  ],
+  "immediate_candidate": false,
+  "immediate_risk_matches": [],
+  "normalized_guardrail_key": "G3-schema-runtime-contract"
+}

@@ -1,0 +1,18 @@
+[package]
+name = "agentmesh-ops-autopilot-failure-classification"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+rust-version.workspace = true
+description = "Offline Autopilot failure classification and compact feedback-event shaping"
+
+[lints]
+workspace = true
+
+[dependencies]
+agentmesh-ops-kit = { path = "../kit" }
+agentmesh-ops-autopilot-common = { path = "../autopilot-common" }
+agentmesh-autopilot-heartbeat = { path = "../autopilot-heartbeat" }
+serde.workspace = true
+serde_json.workspace = true

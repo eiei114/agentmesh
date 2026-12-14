@@ -1,0 +1,9 @@
+{
+  "op": "normalize_work_unit_terminal",
+  "payload": {
+    "duration_seconds": 30,
+    "terminal_result": {
+      "signal": "completed"
+    }
+  }
+}

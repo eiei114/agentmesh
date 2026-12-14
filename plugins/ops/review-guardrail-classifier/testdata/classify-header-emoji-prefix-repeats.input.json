@@ -1,0 +1,6 @@
+{
+  "op": "classify_guardrail",
+  "values": [
+    "⚠️⚠️ Potential issue | 🟠 🔴 Major Bound the retry loop with a timeout"
+  ]
+}

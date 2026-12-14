@@ -1,0 +1,10 @@
+{
+  "issue": {
+    "description": "---\nsource_prd: docs/research/coderabbit-review-patterns.md\n---\n## What to build\n\nImplement the first deterministic prevention target for G9-bounded-work.\n",
+    "metadata": {
+      "task_kind": "implementation"
+    },
+    "title": "Mechanize repeated review guardrail G9-bounded-work"
+  },
+  "op": "evaluate_work_unit_admission"
+}

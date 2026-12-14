@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "pr_outside_owned_repo_allowlist"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "daemon_status": "stopped",
+  "online_runtime_count": 1,
+  "log_counts": {
+    "heartbeat": 1,
+    "reconnect": 2,
+    "warning": 1,
+    "error": 1
+  },
+  "heartbeat_noise": false,
+  "sample_lines": {},
+  "log_scope": "bounded_tail_unscoped",
+  "since": null,
+  "until": null,
+  "undated_line_count": 0,
+  "out_of_window_line_count": 0,
+  "log_bytes_scanned": 209,
+  "log_scan_truncated": false,
+  "scoped_line_count": 5,
+  "time_scope_status": "unscoped",
+  "findings": [
+    {
+      "code": "daemon_not_running",
+      "severity": "warning",
+      "detail": {
+        "daemon_status": "stopped",
+        "online_runtime_count": 1
+      },
+      "downgraded": false,
+      "suggested_action": "Verify this host's daemon/runtime identity; unrelated online runtimes do not prove local health. Do not restart automatically."
+    },
+    {
+      "code": "daemon_error_noise",
+      "severity": "warning",
+      "detail": {
+        "error_count": 1
+      },
+      "downgraded": false,
+      "suggested_action": "Investigate scoped daemon errors; online remote runtimes do not dismiss local errors."
+    }
+  ],
+  "false_positive_patterns": [],
+  "warnings": []
+}

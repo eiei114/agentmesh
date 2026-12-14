@@ -1,0 +1,50 @@
+{
+  "policy": {
+    "schema_version": 1,
+    "template_id": "synthetic-template",
+    "top_n": 0.5,
+    "per_lane_cap": 2,
+    "global_free_cap": 6,
+    "name_prefix": "OpenCode Free Runner "
+  },
+  "inventory": {
+    "schema_version": 1,
+    "ranking_at": "2026-11-18T01:00:00+00:00",
+    "lanes": [
+      {
+        "id": "lane-charlie",
+        "model": "opencode/charlie-free",
+        "name": "OpenCode Free Runner charlie",
+        "state": "active",
+        "rank": 3
+      },
+      {
+        "id": "lane-alpha",
+        "model": "opencode/alpha-free",
+        "name": "OpenCode Free Runner alpha",
+        "state": "active",
+        "rank": 1
+      },
+      {
+        "id": "lane-delta",
+        "model": "opencode/delta-free",
+        "name": "OpenCode Free Runner delta",
+        "state": "draining"
+      },
+      {
+        "id": "lane-bravo",
+        "model": "opencode/bravo-free",
+        "name": "OpenCode Free Runner bravo",
+        "state": "active",
+        "rank": 2
+      },
+      {
+        "id": "lane-echo",
+        "model": "opencode/echo-free",
+        "name": "OpenCode Free Runner echo",
+        "state": "archived"
+      }
+    ]
+  },
+  "exhausted_models": {}
+}

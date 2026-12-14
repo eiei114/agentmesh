@@ -1,0 +1,10 @@
+{
+  "op": "issue_signatures",
+  "issue": {
+    "metadata": {
+      "same_scope_key": "weekly-fixture-family:synthetic-scope:2026-W32",
+      "source_issue_id": "synthetic-parent",
+      "pr_url": "  https://github.com/synthetic-owner/synthetic-repo/pull/11\n"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+[package]
+name = "agentmesh-ops-portfolio-week-supersede"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+rust-version.workspace = true
+description = "Offline weekly-portfolio supersede decisions (scope, ISO week, action list)"
+
+[lints]
+workspace = true
+
+[dependencies]
+agentmesh-ops-kit = { path = "../kit" }
+agentmesh-ops-autopilot-common = { path = "../autopilot-common" }
+serde_json.workspace = true

@@ -1,0 +1,4 @@
+{
+  "op": "classify_failure_code",
+  "evidence_text": "idle watchdog terminated run after assigned-but-idle threshold\nMULTICA_HEARTBEAT {\"controller\":\"fixture-controller\",\"detail\":\"synthetic phase start\",\"event\":\"phase_start\",\"phase\":\"fixture_collect\",\"ts\":\"2026-07-12T00:00:00Z\"}\n"
+}

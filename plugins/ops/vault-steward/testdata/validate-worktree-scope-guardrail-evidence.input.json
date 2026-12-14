@@ -1,0 +1,6 @@
+{
+  "op": "validate_worktree_scope",
+  "scope": [
+    "4_Project/Multica-Agent-Strategy/Data/review-guardrail-evidence/evidence.md"
+  ]
+}

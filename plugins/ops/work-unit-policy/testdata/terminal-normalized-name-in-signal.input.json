@@ -1,0 +1,6 @@
+{
+  "op": "normalize_work_unit_terminal",
+  "payload": {
+    "work_unit_terminal": "{\"signal\":\"SPLIT_REQUIRED\",\"message_count\":5}"
+  }
+}

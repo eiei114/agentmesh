@@ -1,0 +1,12 @@
+{
+  "op": "review_scope_findings",
+  "managed_ids": [],
+  "issues": [
+    {
+      "id": "synthetic-uuid-1",
+      "status": "in_review",
+      "project_id": "proj-foreign-a"
+    }
+  ],
+  "ci": {}
+}

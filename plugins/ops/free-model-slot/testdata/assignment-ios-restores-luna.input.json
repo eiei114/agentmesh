@@ -1,0 +1,26 @@
+{
+  "op": "assignment",
+  "slot": {
+    "agents": [
+      {
+        "id": "agent-ios",
+        "name": "Agent ios",
+        "tier": "core",
+        "luna_fallback": {
+          "runtime_id": "synthetic-mac-strong-runtime",
+          "model": "synthetic/strong",
+          "thinking_level": "medium",
+          "custom_args": [
+            "--no-session",
+            "-e",
+            "synthetic"
+          ]
+        },
+        "runtime_constraint": "mac-mini-ios"
+      }
+    ]
+  },
+  "ranking": {
+    "models": []
+  }
+}

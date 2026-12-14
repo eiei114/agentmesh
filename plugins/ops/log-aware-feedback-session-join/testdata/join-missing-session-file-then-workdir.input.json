@@ -1,0 +1,24 @@
+{
+  "op": "join_sessions_with_feedback",
+  "session_records": [
+    {
+      "session_id": "20260829T000000-ef56ab",
+      "session_file": "sessions/dot-1639-ab12cd/workdir/20260829T000000-ef56ab.jsonl",
+      "total_tokens": 31200,
+      "estimated_cost_usd": 0.31,
+      "cost_status": "known",
+      "issue_key": "DOT-1639",
+      "modified_at": "2026-08-29T00:00:30+00:00",
+      "warnings": []
+    }
+  ],
+  "events": [
+    {
+      "controller": "todo-runner",
+      "issue_key": "DOT-1639",
+      "session_file": "sessions/stale/20260829T000000-ef56ab.jsonl",
+      "result_type": "selected"
+    }
+  ],
+  "top_n": 5
+}

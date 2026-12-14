@@ -1,0 +1,22 @@
+{
+  "category": null,
+  "classification_matches": [
+    "runtime validation"
+  ],
+  "comment_id": "c-45",
+  "evidence_id": "sha256:3dcb31fbcff61879a6be7ebb90d7976edd4142da3411abe79736dcc1068bad0a",
+  "finding_url": null,
+  "immediate_candidate": false,
+  "immediate_risk_matches": [],
+  "normalized_guardrail_key": "G3-schema-runtime-contract",
+  "observed_at": "2026-11-20T01:02:03+00:00",
+  "path": null,
+  "pr_number": 7,
+  "pr_url": "https://example.test/demo/pull/7",
+  "repo": "example-org/café-demo",
+  "schema_version": 1,
+  "source": "coderabbit-monitor",
+  "source_issue_key": "DEMO-1",
+  "summary": "runtime validation requires the field",
+  "title": "スキーマの不一致 — café"
+}

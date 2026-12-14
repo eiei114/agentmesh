@@ -1,0 +1,11 @@
+{
+  "recent_files": 3,
+  "status_counts": {
+    "running": 2,
+    "skipped": 1
+  },
+  "skip_reason_counts": {
+    "quota": 1,
+    "duplicate": 1
+  }
+}

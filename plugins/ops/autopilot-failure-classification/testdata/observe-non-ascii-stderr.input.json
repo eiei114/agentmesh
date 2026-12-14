@@ -1,0 +1,9 @@
+{
+  "op": "observe_autopilot_failure",
+  "run": {
+    "id": "run-8",
+    "status": "failed",
+    "error": "idle watchdog 失敗 → assigned but idle で終了"
+  },
+  "now": "2026-07-12T01:00:00Z"
+}

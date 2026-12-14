@@ -1,0 +1,4 @@
+{
+  "op": "classify_daemon_line",
+  "line": "{\"severity\":\"warn\",\"message\":\"retrying the control plane\"}"
+}

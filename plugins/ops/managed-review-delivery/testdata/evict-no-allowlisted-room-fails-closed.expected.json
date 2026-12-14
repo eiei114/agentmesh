@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "metadata_eviction_insufficient"
+  }
+}

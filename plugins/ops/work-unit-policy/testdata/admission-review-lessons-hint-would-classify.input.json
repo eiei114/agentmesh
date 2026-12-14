@@ -1,0 +1,10 @@
+{
+  "issue": {
+    "description": "---\ntitle: Prepare crate metadata\n---\nImplement crate metadata so publish is a one-line operation.\n\n<!-- review-lessons:start -->\n## Relevant review lessons\n\n- Recurring investigation: run a market scan before the code change.\n- Roll the evidence aggregation into the report update.\n<!-- review-lessons:end -->\n",
+    "metadata": {
+      "task_kind": "implementation"
+    },
+    "title": "Prepare crate metadata for a future publish"
+  },
+  "op": "evaluate_work_unit_admission"
+}

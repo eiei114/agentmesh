@@ -1,0 +1,10 @@
+{
+  "classification_matches": [
+    "align the",
+    "helper contract",
+    "procedure"
+  ],
+  "immediate_candidate": false,
+  "immediate_risk_matches": [],
+  "normalized_guardrail_key": "G11-docs-implementation-contract"
+}

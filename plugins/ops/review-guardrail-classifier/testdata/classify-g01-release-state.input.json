@@ -1,0 +1,6 @@
+{
+  "op": "classify_guardrail",
+  "values": [
+    "package.json version differs from package-lock root version"
+  ]
+}

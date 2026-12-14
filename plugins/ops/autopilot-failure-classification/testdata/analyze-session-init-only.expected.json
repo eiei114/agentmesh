@@ -1,0 +1,16 @@
+{
+  "session_file": "session-init-only.jsonl",
+  "line_count": 3,
+  "record_types": [
+    "model_change",
+    "session",
+    "thinking_level_change"
+  ],
+  "has_user_progress": false,
+  "has_assistant_progress": false,
+  "init_only": true,
+  "model_provider": "fixture-provider",
+  "model_name": "fixture-model-spark",
+  "malformed_line_count": 0,
+  "warning": null
+}

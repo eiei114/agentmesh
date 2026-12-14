@@ -1,0 +1,10 @@
+{
+  "op": "run_failure_evidence",
+  "run": {
+    "error": " boom ",
+    "result": {
+      "stderr": " err ",
+      "output": " out "
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "op": "projectless_review_issues",
+  "issues": [
+    {
+      "identifier": "SYN-1",
+      "status": "done",
+      "title": "CodeRabbit: address review",
+      "metadata": {}
+    }
+  ]
+}

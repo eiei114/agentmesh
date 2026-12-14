@@ -1,0 +1,19 @@
+{
+  "join_method": "issue_key_workdir",
+  "controller": "scheduler",
+  "pr_url": "https://github.com/example/repo/pull/9",
+  "same_scope_key": "scope-x",
+  "routed_agent": "Example Builder A",
+  "result_type": "rerouted",
+  "run_id": "run-9",
+  "session_file": "sessions/sess-1.jsonl",
+  "session_id": "sess-1",
+  "event_total_tokens": 1200,
+  "local_total_tokens": 4000,
+  "event_estimated_cost_usd": 0.05,
+  "local_estimated_cost_usd": 0.5,
+  "warnings": [
+    "w1",
+    "w2"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "op": "normalize_work_unit_terminal",
+  "payload": {
+    "terminal_result": {
+      "hypothesis_attempt_count": 4.9,
+      "message_count": -5,
+      "nonproductive_cycle_count": "abc",
+      "productive_event_count": "7"
+    }
+  }
+}

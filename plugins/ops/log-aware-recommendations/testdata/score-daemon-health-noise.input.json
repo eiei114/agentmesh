@@ -1,0 +1,1 @@
+{"op": "score_log_aware_recommendations", "controller_summary": {}, "daemon_health": {"log_counts": {"warning": 3, "error": 0, "reconnect": 0}, "findings": [{"code": "daemon_not_running_but_runtimes_online", "downgraded": true, "detail": {"daemon_status": "stopped", "runtimes_online": 2}}]}}

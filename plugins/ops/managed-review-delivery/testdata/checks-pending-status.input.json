@@ -1,0 +1,9 @@
+{
+  "op": "checks_reason",
+  "rollup": [
+    {
+      "name": "CI",
+      "status": "IN_PROGRESS"
+    }
+  ]
+}

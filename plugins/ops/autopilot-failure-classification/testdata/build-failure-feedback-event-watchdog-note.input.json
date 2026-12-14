@@ -1,0 +1,44 @@
+{
+  "op": "build_failure_feedback_event",
+  "observation": {
+    "failure_code": "watchdog_idle",
+    "exit_code": null,
+    "stderr_summary": "idle watchdog terminated run after assigned-but-idle threshold MULTICA_HEARTBEAT {\"controller\":\"fixture-controller\",\"detail\":\"synthetic phase start\",\"event\":\"phase_start\",\"phase\":\"fixture_collect\",\"ts\":\"2026-07-12T00:00:00Z\"}",
+    "model_provider": "fixture-provider",
+    "model_name": "fixture-model-spark",
+    "runtime_id": "runtime-5",
+    "run_id": "run-5",
+    "task_id": "run-5",
+    "agent_id": null,
+    "session_path": "session-init-only.jsonl",
+    "session_progress": {
+      "line_count": 3,
+      "record_types": [
+        "model_change",
+        "session",
+        "thinking_level_change"
+      ],
+      "has_user_progress": false,
+      "has_assistant_progress": false,
+      "init_only": true,
+      "malformed_line_count": 0,
+      "warning": null
+    },
+    "run_status": "failed",
+    "watchdog_detail": {
+      "last_phase": "fixture_collect",
+      "last_event": "phase_start",
+      "last_tool": null,
+      "last_detail": "synthetic phase start",
+      "elapsed_seconds": 3600.0,
+      "threshold_seconds": 900,
+      "session_path": "session-init-only.jsonl",
+      "watchdog_state": "idle",
+      "heartbeat_count": 1
+    }
+  },
+  "controller": "todo-runner",
+  "project_key": "fixture-project",
+  "issue_key": "FIX-842",
+  "ts": "2026-07-12T00:00:00+09:00"
+}

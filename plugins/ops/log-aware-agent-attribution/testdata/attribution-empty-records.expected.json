@@ -1,0 +1,22 @@
+{
+  "session_count": 0,
+  "matched_session_count": 0,
+  "matched_session_rate": 0.0,
+  "total_tokens": 0,
+  "matched_tokens": 0,
+  "matched_token_rate": 0.0,
+  "estimated_cost_usd": null,
+  "known_cost_usd": 0,
+  "unknown_cost_record_count": 0,
+  "cost_status": "unknown",
+  "matched_cost_usd": null,
+  "matched_cost_rate": null,
+  "unmatched_session_count": 0,
+  "unmatched_tokens": 0,
+  "unmatched_cost_usd": null,
+  "duplicate_session_task_links": 0,
+  "window_error_code_counts": {},
+  "agent_summary": [],
+  "unmatched_top_sessions": [],
+  "raw_conversation_fields_collected": false
+}

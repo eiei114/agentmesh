@@ -1,0 +1,4 @@
+# The renderer fixtures are Python's exact text, compared byte for byte in
+# tests/parity.rs. Pin LF for every checkout, including Windows ones, so a
+# line-ending conversion cannot turn a match into a failure.
+*.md text eol=lf

@@ -277,12 +277,66 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-agentmesh-shadow-ledger"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+]
+
+[[package]]
+name = "agentmesh-ops-agentmesh-weekly-summary"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+]
+
+[[package]]
+name = "agentmesh-ops-audit-stalled-work"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+]
+
+[[package]]
 name = "agentmesh-ops-autopilot-common"
 version = "0.1.0"
 dependencies = [
  "agentmesh-ops-kit",
  "serde",
  "serde_json",
+]
+
+[[package]]
+name = "agentmesh-ops-autopilot-failure-classification"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-autopilot-heartbeat",
+ "agentmesh-ops-autopilot-common",
+ "agentmesh-ops-kit",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "agentmesh-ops-backlog-candidate-index"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+]
+
+[[package]]
+name = "agentmesh-ops-backlog-promoter-snapshot"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "hex",
+ "serde",
+ "serde_json",
+ "sha2",
 ]
 
 [[package]]
@@ -296,6 +350,14 @@ dependencies = [
 
 [[package]]
 name = "agentmesh-ops-blocked-recovery-common"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+]
+
+[[package]]
+name = "agentmesh-ops-capability-routing-common"
 version = "0.1.0"
 dependencies = [
  "agentmesh-ops-kit",
@@ -339,10 +401,43 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-direct-tick-common"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+]
+
+[[package]]
+name = "agentmesh-ops-direct-tick-status"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+]
+
+[[package]]
 name = "agentmesh-ops-escape-sensitive-edits"
 version = "0.1.0"
 dependencies = [
  "agentmesh-ops-kit",
+ "serde_json",
+]
+
+[[package]]
+name = "agentmesh-ops-free-implementation-lanes"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+]
+
+[[package]]
+name = "agentmesh-ops-free-model-benchmarks"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde",
  "serde_json",
 ]
 
@@ -352,6 +447,7 @@ version = "0.1.0"
 dependencies = [
  "agentmesh-ops-kit",
  "serde_json",
+ "time",
 ]
 
 [[package]]
@@ -380,6 +476,46 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-log-aware-agent-attribution"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+]
+
+[[package]]
+name = "agentmesh-ops-log-aware-daemon-health"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+]
+
+[[package]]
+name = "agentmesh-ops-log-aware-feedback-session-join"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+]
+
+[[package]]
+name = "agentmesh-ops-log-aware-recommendations"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+]
+
+[[package]]
+name = "agentmesh-ops-log-aware-session-usage"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+]
+
+[[package]]
 name = "agentmesh-ops-maintenance-requests"
 version = "0.1.0"
 dependencies = [
@@ -388,10 +524,40 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-managed-project-resolution"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
 name = "agentmesh-ops-managed-projects-registry"
 version = "0.1.0"
 dependencies = [
  "agentmesh-ops-kit",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "agentmesh-ops-managed-repair-scope"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-autopilot-common",
+ "agentmesh-ops-kit",
+ "agentmesh-ops-repo-identity",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "agentmesh-ops-managed-review-delivery"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "agentmesh-ops-resume-review-repairs",
  "serde",
  "serde_json",
 ]
@@ -429,6 +595,15 @@ version = "0.1.0"
 dependencies = [
  "agentmesh-ops-kit",
  "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "agentmesh-ops-portfolio-week-supersede"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-autopilot-common",
+ "agentmesh-ops-kit",
  "serde_json",
 ]
 
@@ -511,6 +686,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-repo-identity"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+]
+
+[[package]]
 name = "agentmesh-ops-requeue-provider-quota-holds"
 version = "0.1.0"
 dependencies = [
@@ -538,6 +721,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-review-completion-native"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "hex",
+ "serde_json",
+ "sha2",
+]
+
+[[package]]
 name = "agentmesh-ops-review-drain-common"
 version = "0.1.0"
 dependencies = [
@@ -552,6 +745,16 @@ version = "0.1.0"
 dependencies = [
  "agentmesh-ops-kit",
  "serde_json",
+]
+
+[[package]]
+name = "agentmesh-ops-review-guardrail-classifier"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "hex",
+ "serde_json",
+ "sha2",
 ]
 
 [[package]]
@@ -581,7 +784,50 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-review-thread-common"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "hex",
+ "serde_json",
+ "sha2",
+]
+
+[[package]]
+name = "agentmesh-ops-run-backlog-promoter-tick"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+]
+
+[[package]]
 name = "agentmesh-ops-run-controller-recipe"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+]
+
+[[package]]
+name = "agentmesh-ops-run-review-sentinel-tick"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+]
+
+[[package]]
+name = "agentmesh-ops-run-scheduled-work-queues"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+ "time",
+]
+
+[[package]]
+name = "agentmesh-ops-shadow-precedence"
 version = "0.1.0"
 dependencies = [
  "agentmesh-ops-kit",
@@ -673,6 +919,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-work-unit-policy"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "regex",
+ "serde_json",
+]
+
+[[package]]
 name = "agentmesh-ops-workflow-finding-state-common"
 version = "0.1.0"
 dependencies = [
@@ -680,6 +935,17 @@ dependencies = [
  "serde_json",
  "sha2",
  "time",
+]
+
+[[package]]
+name = "agentmesh-ops-workflow-health-audit"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-autopilot-common",
+ "agentmesh-ops-kit",
+ "agentmesh-ops-workflow-finding-state-common",
+ "serde",
+ "serde_json",
 ]
 
 [[package]]
@@ -1359,9 +1625,9 @@ checksum = "384b8ab6d37215f3c5301a95a4accb5d64aa607f1fcb26a11b5303878451b4fe"
 
 [[package]]
 name = "pin-project-lite"
-version = "0.2.17"
+version = "0.2.19"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a89322df9ebe1c1578d689c92318e070967d1042b512afbe49518723f4e6d5cd"
+checksum = "f120c8d5021b34abd2f2ffd7ee96687cbcd6c54a3e68d86b6169f4a5cd480ffe"
 
 [[package]]
 name = "pkg-config"
@@ -1636,9 +1902,9 @@ dependencies = [
 
 [[package]]
 name = "serde"
-version = "1.0.229"
+version = "1.0.230"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba"
+checksum = "8437a8b4601ee770ce0c773480d21c760ee62f8fd64acfa662c4ab70a984f7a9"
 dependencies = [
  "serde_core",
  "serde_derive",
@@ -1646,18 +1912,18 @@ dependencies = [
 
 [[package]]
 name = "serde_core"
-version = "1.0.229"
+version = "1.0.230"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "67dca2c9c51e58a4791a4b1ed58308b39c64224d349a935ab5039aa360942a48"
+checksum = "10d1b8f4d9b0d838d1d99669695e4f1624eee663c864b8082bf19e9ee97d9d28"
 dependencies = [
  "serde_derive",
 ]
 
 [[package]]
 name = "serde_derive"
-version = "1.0.229"
+version = "1.0.230"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348"
+checksum = "b0ae7ca74a3d1f19b1f0505dd53c9be96d8f4b54175516764124da7422cfb85e"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -1677,9 +1943,9 @@ dependencies = [
 
 [[package]]
 name = "serde_json"
-version = "1.0.154"
+version = "1.0.157"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6"
+checksum = "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc"
 dependencies = [
  "itoa",
  "memchr",
@@ -1712,9 +1978,9 @@ dependencies = [
 
 [[package]]
 name = "sha2"
-version = "0.11.1"
+version = "0.11.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "47d7069beb7d6ac7b9acd1039986e73443f24234f41074da099d6f994ac9ad19"
+checksum = "820083d430c52864bf834423fc988cbcf61685d6f9d22a765a64e3f6cfe3521c"
 dependencies = [
  "cfg-if",
  "cpufeatures",
@@ -2128,9 +2394,9 @@ dependencies = [
 
 [[package]]
 name = "which"
-version = "8.0.6"
+version = "8.0.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "bae2f2b2b816647a1cab1acc91f5bd20812d53cb344382635ec2181940c8034f"
+checksum = "02dcfab1bfc27ac683a5d3575510a6790986484b7ff56ccfc0aece0ec490f7db"
 dependencies = [
  "libc",
 ]
