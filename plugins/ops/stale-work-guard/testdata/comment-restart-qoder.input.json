@@ -1,0 +1,12 @@
+{
+  "action": "restart",
+  "age": 8.04,
+  "dest": "qoder_patch",
+  "issue": {
+    "status": "blocked"
+  },
+  "op": "comment",
+  "prs": [],
+  "reason": "blocked_8d_first_restart",
+  "sweep_policy": {}
+}

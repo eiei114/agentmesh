@@ -1,0 +1,9 @@
+{
+  "issue": {
+    "assignee_type": "agent",
+    "metadata": {
+      "work_owner": "Owner"
+    }
+  },
+  "op": "human_owned"
+}

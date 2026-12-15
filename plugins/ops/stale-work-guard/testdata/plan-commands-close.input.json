@@ -1,0 +1,16 @@
+{
+  "action": "close",
+  "dest": "cancelled",
+  "issue": {
+    "id": "i1",
+    "metadata": {
+      "blocked_reason": "x",
+      "keep": "y",
+      "next_owner_action": "x",
+      "waiting_on": "x"
+    }
+  },
+  "now": "2026-11-18T04:00:00+00:00",
+  "op": "plan_commands",
+  "text": "放置防止（Stale Work Guard）: `blocked` のまま 8.0 日たったので、キャンセルしました（reason）。\n\n本人指示（2026-12-02）「10日以上放置されたままにしない」による自動の回収です。\n\nまだ必要な作業なら、保守 seed planner が origin/main の現状から作り直します。この issue を再開する必要はありません。"
+}

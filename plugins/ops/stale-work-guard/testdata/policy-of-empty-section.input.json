@@ -1,0 +1,6 @@
+{
+  "op": "policy_of",
+  "sweep_policy": {
+    "stale_work": {}
+  }
+}

@@ -1,0 +1,1 @@
+"放置防止（Stale Work Guard）: `blocked` のまま 3.5 日たったので、キャンセルしました（blocked_again_after_stale_restart）。\n\n本人指示（2026-12-02）「10日以上放置されたままにしない」による自動の回収です。\n\nまだ必要な作業なら、保守 seed planner が origin/main の現状から作り直します。この issue を再開する必要はありません。"

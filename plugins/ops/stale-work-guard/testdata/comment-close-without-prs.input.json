@@ -1,0 +1,12 @@
+{
+  "action": "close",
+  "age": 3.5,
+  "dest": "cancelled",
+  "issue": {
+    "status": "blocked"
+  },
+  "op": "comment",
+  "prs": [],
+  "reason": "blocked_again_after_stale_restart",
+  "sweep_policy": {}
+}

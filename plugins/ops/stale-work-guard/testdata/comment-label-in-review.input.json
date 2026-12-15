@@ -1,0 +1,12 @@
+{
+  "action": "close",
+  "age": 12.0,
+  "dest": "cancelled",
+  "issue": {
+    "status": "in_review"
+  },
+  "op": "comment",
+  "prs": [],
+  "reason": "in_review_12d",
+  "sweep_policy": {}
+}

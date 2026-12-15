@@ -1,0 +1,11 @@
+{
+  "op": "policy_of",
+  "sweep_policy": {
+    "stale_work": {
+      "close_days": 4,
+      "steps": [
+        "todo"
+      ]
+    }
+  }
+}
