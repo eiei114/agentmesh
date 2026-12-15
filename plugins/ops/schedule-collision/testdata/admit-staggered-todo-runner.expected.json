@@ -1,0 +1,13 @@
+{
+  "admit": true,
+  "reason": null,
+  "controller_key": "todo-runner",
+  "runtime_lane": "spark-router",
+  "valve_tick_start_jst": "2026-07-11T08:30:00+09:00",
+  "same_runtime_concurrency_limit": 1,
+  "scheduled_controllers_in_tick": [
+    "Schedule - CodeRabbit PR Fix Monitor",
+    "Schedule - Todo Runner"
+  ],
+  "admission_policy": "one_admission_per_valve_tick_when_runtime_active"
+}

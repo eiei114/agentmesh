@@ -1,0 +1,98 @@
+{
+  "op": "flatten_autopilot_inventory",
+  "agent_name_by_id": {
+    "a1": "Pi Ace",
+    "a2": "Codex"
+  },
+  "autopilots": [
+    {
+      "id": "ap-cron-only",
+      "title": "Schedule - Todo Runner",
+      "status": "active",
+      "assignee_id": "a1",
+      "cron_expression": "0 * * * *",
+      "trigger_id": "t-synth",
+      "trigger_label": "synth",
+      "last_run_status": "RUNNING",
+      "last_run_at": "2026-07-11T08:00:00+09:00",
+      "next_run_at": "2026-07-11T09:00:00+09:00"
+    },
+    {
+      "id": "ap-paused",
+      "title": "Schedule - Paused",
+      "status": "paused",
+      "assignee_id": "a2",
+      "triggers": [
+        {
+          "id": "t1",
+          "enabled": true,
+          "kind": "schedule",
+          "cron_expression": "5 5 * * *"
+        }
+      ]
+    },
+    {
+      "id": "ap-unknown-agent",
+      "title": "Custom Backlog Promoter",
+      "status": "active",
+      "assignee_id": "ghost",
+      "triggers": [
+        {
+          "id": "t2",
+          "enabled": true,
+          "kind": "schedule",
+          "cron_expression": "1 1 * * *",
+          "timezone": "Asia/Tokyo",
+          "next_run_at": "2026-07-12T01:01:00+09:00"
+        }
+      ]
+    },
+    {
+      "id": "ap-no-assignee",
+      "title": "Plain",
+      "status": "active",
+      "triggers": [
+        {
+          "id": "t3",
+          "enabled": true,
+          "cron_expression": "2 2 * * *"
+        }
+      ]
+    },
+    {
+      "id": "ap-disabled",
+      "title": "Disabled",
+      "status": "active",
+      "assignee_id": "a1",
+      "triggers": [
+        {
+          "id": "t4",
+          "enabled": false,
+          "kind": "schedule",
+          "cron_expression": "3 3 * * *"
+        }
+      ]
+    },
+    {
+      "id": "ap-webhook",
+      "title": "Webhook",
+      "status": "active",
+      "assignee_id": "a1",
+      "triggers": [
+        {
+          "id": "t5",
+          "enabled": true,
+          "kind": "webhook",
+          "cron_expression": "4 4 * * *"
+        }
+      ]
+    },
+    {
+      "id": "ap-no-triggers",
+      "title": "Nothing",
+      "status": "active",
+      "assignee_id": "a1"
+    },
+    "not-an-autopilot"
+  ]
+}

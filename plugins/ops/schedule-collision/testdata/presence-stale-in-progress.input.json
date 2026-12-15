@@ -1,0 +1,14 @@
+{
+  "op": "classify_issue_run_presence",
+  "issue": {
+    "status": "in_progress"
+  },
+  "runs": [
+    {
+      "id": "run-3",
+      "status": "failed",
+      "started_at": "2026-07-11T10:00:00+09:00"
+    }
+  ],
+  "now": "2026-07-11T16:05:00+09:00"
+}

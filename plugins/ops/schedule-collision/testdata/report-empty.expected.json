@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "day_jst": "2026-07-11",
+  "timezone": "Asia/Tokyo",
+  "valve_tick_minutes": 30,
+  "same_runtime_concurrency_limit": 1,
+  "active_trigger_count": 0,
+  "active_autopilot_count": 0,
+  "schedule_rows": [],
+  "duplicate_triggers": [],
+  "overlapping_controller_windows": [],
+  "collision_count": 0
+}

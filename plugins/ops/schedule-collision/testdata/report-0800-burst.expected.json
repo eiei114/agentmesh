@@ -1,0 +1,755 @@
+{
+  "schema_version": 1,
+  "day_jst": "2026-07-11",
+  "timezone": "Asia/Tokyo",
+  "valve_tick_minutes": 30,
+  "same_runtime_concurrency_limit": 1,
+  "active_trigger_count": 6,
+  "active_autopilot_count": 5,
+  "schedule_rows": [
+    {
+      "fire_at_jst": "2026-07-11T01:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T01:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T01:10:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T01:00:00+09:00",
+      "autopilot_title": "Schedule - Backlog Promoter",
+      "controller_key": "backlog-promoter",
+      "runtime_lane": "spark-router",
+      "cron_expression": "10 1-5 * * *",
+      "trigger_label": "duplicate sleep trigger (legacy)"
+    },
+    {
+      "fire_at_jst": "2026-07-11T01:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T01:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T01:50:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T01:30:00+09:00",
+      "autopilot_title": "Schedule - Backlog Promoter",
+      "controller_key": "backlog-promoter",
+      "runtime_lane": "spark-router",
+      "cron_expression": "50 1,4,7,10,13,16 * * *",
+      "trigger_label": "legacy JST 10m before Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T02:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T02:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T02:10:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T02:00:00+09:00",
+      "autopilot_title": "Schedule - Backlog Promoter",
+      "controller_key": "backlog-promoter",
+      "runtime_lane": "spark-router",
+      "cron_expression": "10 1-5 * * *",
+      "trigger_label": "duplicate sleep trigger (legacy)"
+    },
+    {
+      "fire_at_jst": "2026-07-11T02:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T02:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T03:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T03:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T03:10:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T03:00:00+09:00",
+      "autopilot_title": "Schedule - Backlog Promoter",
+      "controller_key": "backlog-promoter",
+      "runtime_lane": "spark-router",
+      "cron_expression": "10 1-5 * * *",
+      "trigger_label": "duplicate sleep trigger (legacy)"
+    },
+    {
+      "fire_at_jst": "2026-07-11T03:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T03:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T04:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T04:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T04:10:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T04:00:00+09:00",
+      "autopilot_title": "Schedule - Backlog Promoter",
+      "controller_key": "backlog-promoter",
+      "runtime_lane": "spark-router",
+      "cron_expression": "10 1-5 * * *",
+      "trigger_label": "duplicate sleep trigger (legacy)"
+    },
+    {
+      "fire_at_jst": "2026-07-11T04:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T04:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T04:50:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T04:30:00+09:00",
+      "autopilot_title": "Schedule - Backlog Promoter",
+      "controller_key": "backlog-promoter",
+      "runtime_lane": "spark-router",
+      "cron_expression": "50 1,4,7,10,13,16 * * *",
+      "trigger_label": "legacy JST 10m before Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T05:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T05:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T05:10:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T05:00:00+09:00",
+      "autopilot_title": "Schedule - Backlog Promoter",
+      "controller_key": "backlog-promoter",
+      "runtime_lane": "spark-router",
+      "cron_expression": "10 1-5 * * *",
+      "trigger_label": "duplicate sleep trigger (legacy)"
+    },
+    {
+      "fire_at_jst": "2026-07-11T05:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T05:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T06:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T06:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T06:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T06:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T07:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T07:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T07:15:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T07:00:00+09:00",
+      "autopilot_title": "Schedule - Workflow Audit Sentinel",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "15 7,12,17 * * *",
+      "trigger_label": "morning-noon-evening audit"
+    },
+    {
+      "fire_at_jst": "2026-07-11T07:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T07:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T07:50:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T07:30:00+09:00",
+      "autopilot_title": "Schedule - Backlog Promoter",
+      "controller_key": "backlog-promoter",
+      "runtime_lane": "spark-router",
+      "cron_expression": "50 1,4,7,10,13,16 * * *",
+      "trigger_label": "legacy JST 10m before Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T08:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T08:00:00+09:00",
+      "autopilot_title": "Schedule - Local Issue Import Seeder",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "0 8 * * *",
+      "trigger_label": "pre-hotfix 08:00 import on router lane"
+    },
+    {
+      "fire_at_jst": "2026-07-11T08:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T08:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T08:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T08:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T09:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T09:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T09:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T09:00:00+09:00",
+      "autopilot_title": "Schedule - 4h Collection Round",
+      "controller_key": null,
+      "runtime_lane": "spark-scout",
+      "cron_expression": "0 9,13,17 * * *",
+      "trigger_label": "scout lane collection"
+    },
+    {
+      "fire_at_jst": "2026-07-11T09:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T09:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T10:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T10:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T10:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T10:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T10:50:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T10:30:00+09:00",
+      "autopilot_title": "Schedule - Backlog Promoter",
+      "controller_key": "backlog-promoter",
+      "runtime_lane": "spark-router",
+      "cron_expression": "50 1,4,7,10,13,16 * * *",
+      "trigger_label": "legacy JST 10m before Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T11:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T11:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T11:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T11:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T12:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T12:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T12:15:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T12:00:00+09:00",
+      "autopilot_title": "Schedule - Workflow Audit Sentinel",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "15 7,12,17 * * *",
+      "trigger_label": "morning-noon-evening audit"
+    },
+    {
+      "fire_at_jst": "2026-07-11T12:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T12:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T13:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T13:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T13:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T13:00:00+09:00",
+      "autopilot_title": "Schedule - 4h Collection Round",
+      "controller_key": null,
+      "runtime_lane": "spark-scout",
+      "cron_expression": "0 9,13,17 * * *",
+      "trigger_label": "scout lane collection"
+    },
+    {
+      "fire_at_jst": "2026-07-11T13:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T13:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T13:50:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T13:30:00+09:00",
+      "autopilot_title": "Schedule - Backlog Promoter",
+      "controller_key": "backlog-promoter",
+      "runtime_lane": "spark-router",
+      "cron_expression": "50 1,4,7,10,13,16 * * *",
+      "trigger_label": "legacy JST 10m before Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T14:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T14:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T14:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T14:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T15:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T15:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T15:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T15:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T16:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T16:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T16:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T16:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T16:50:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T16:30:00+09:00",
+      "autopilot_title": "Schedule - Backlog Promoter",
+      "controller_key": "backlog-promoter",
+      "runtime_lane": "spark-router",
+      "cron_expression": "50 1,4,7,10,13,16 * * *",
+      "trigger_label": "legacy JST 10m before Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T17:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T17:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T17:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T17:00:00+09:00",
+      "autopilot_title": "Schedule - 4h Collection Round",
+      "controller_key": null,
+      "runtime_lane": "spark-scout",
+      "cron_expression": "0 9,13,17 * * *",
+      "trigger_label": "scout lane collection"
+    },
+    {
+      "fire_at_jst": "2026-07-11T17:15:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T17:00:00+09:00",
+      "autopilot_title": "Schedule - Workflow Audit Sentinel",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "15 7,12,17 * * *",
+      "trigger_label": "morning-noon-evening audit"
+    },
+    {
+      "fire_at_jst": "2026-07-11T17:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T17:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve"
+    }
+  ],
+  "duplicate_triggers": [
+    {
+      "autopilot_id": "backlog-promoter",
+      "autopilot_title": "Schedule - Backlog Promoter",
+      "enabled_trigger_count": 2,
+      "trigger_ids": [
+        "promoter-sleep-dup",
+        "promoter-main"
+      ],
+      "cron_expressions": [
+        "10 1-5 * * *",
+        "50 1,4,7,10,13,16 * * *"
+      ],
+      "labels": [
+        "duplicate sleep trigger (legacy)",
+        "legacy JST 10m before Todo Runner slots"
+      ]
+    }
+  ],
+  "overlapping_controller_windows": [
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T01:00:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - Backlog Promoter",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "JST every 30m 01:00-17:30 run-presence start valve",
+        "duplicate sleep trigger (legacy)"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T01:00:00+09:00",
+        "2026-07-11T01:10:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T01:30:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - Backlog Promoter",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "JST every 30m 01:00-17:30 run-presence start valve",
+        "legacy JST 10m before Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T01:30:00+09:00",
+        "2026-07-11T01:50:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T02:00:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - Backlog Promoter",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "JST every 30m 01:00-17:30 run-presence start valve",
+        "duplicate sleep trigger (legacy)"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T02:00:00+09:00",
+        "2026-07-11T02:10:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T03:00:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - Backlog Promoter",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "JST every 30m 01:00-17:30 run-presence start valve",
+        "duplicate sleep trigger (legacy)"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T03:00:00+09:00",
+        "2026-07-11T03:10:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T04:00:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - Backlog Promoter",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "JST every 30m 01:00-17:30 run-presence start valve",
+        "duplicate sleep trigger (legacy)"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T04:00:00+09:00",
+        "2026-07-11T04:10:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T04:30:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - Backlog Promoter",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "JST every 30m 01:00-17:30 run-presence start valve",
+        "legacy JST 10m before Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T04:30:00+09:00",
+        "2026-07-11T04:50:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T05:00:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - Backlog Promoter",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "JST every 30m 01:00-17:30 run-presence start valve",
+        "duplicate sleep trigger (legacy)"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T05:00:00+09:00",
+        "2026-07-11T05:10:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T07:00:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - Todo Runner",
+        "Schedule - Workflow Audit Sentinel"
+      ],
+      "trigger_labels": [
+        "JST every 30m 01:00-17:30 run-presence start valve",
+        "morning-noon-evening audit"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T07:00:00+09:00",
+        "2026-07-11T07:15:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T07:30:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - Backlog Promoter",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "JST every 30m 01:00-17:30 run-presence start valve",
+        "legacy JST 10m before Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T07:30:00+09:00",
+        "2026-07-11T07:50:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T08:00:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - Local Issue Import Seeder",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "pre-hotfix 08:00 import on router lane",
+        "JST every 30m 01:00-17:30 run-presence start valve"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T08:00:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T10:30:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - Backlog Promoter",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "JST every 30m 01:00-17:30 run-presence start valve",
+        "legacy JST 10m before Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T10:30:00+09:00",
+        "2026-07-11T10:50:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T12:00:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - Todo Runner",
+        "Schedule - Workflow Audit Sentinel"
+      ],
+      "trigger_labels": [
+        "JST every 30m 01:00-17:30 run-presence start valve",
+        "morning-noon-evening audit"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T12:00:00+09:00",
+        "2026-07-11T12:15:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T13:30:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - Backlog Promoter",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "JST every 30m 01:00-17:30 run-presence start valve",
+        "legacy JST 10m before Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T13:30:00+09:00",
+        "2026-07-11T13:50:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T16:30:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - Backlog Promoter",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "JST every 30m 01:00-17:30 run-presence start valve",
+        "legacy JST 10m before Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T16:30:00+09:00",
+        "2026-07-11T16:50:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T17:00:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - Todo Runner",
+        "Schedule - Workflow Audit Sentinel"
+      ],
+      "trigger_labels": [
+        "JST every 30m 01:00-17:30 run-presence start valve",
+        "morning-noon-evening audit"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T17:00:00+09:00",
+        "2026-07-11T17:15:00+09:00"
+      ]
+    }
+  ],
+  "collision_count": 15
+}

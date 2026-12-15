@@ -1,0 +1,98 @@
+{
+  "op": "flatten_autopilot_inventory",
+  "autopilots": [
+    {
+      "id": "todo-runner",
+      "title": "Schedule - Todo Runner",
+      "status": "active",
+      "assignee_id": "router-agent",
+      "last_run_status": "completed",
+      "triggers": [
+        {
+          "id": "todo-main",
+          "enabled": true,
+          "cron_expression": "0,30 1-17 * * *",
+          "timezone": "Asia/Tokyo",
+          "label": "JST every 30m 01:00-17:30 run-presence start valve"
+        }
+      ]
+    },
+    {
+      "id": "backlog-promoter",
+      "title": "Schedule - Backlog Promoter",
+      "status": "active",
+      "assignee_id": "router-agent",
+      "last_run_status": "completed",
+      "triggers": [
+        {
+          "id": "promoter-main",
+          "enabled": true,
+          "cron_expression": "50 1,4,7,10,13,16 * * *",
+          "timezone": "Asia/Tokyo",
+          "label": "legacy JST 10m before Todo Runner slots"
+        },
+        {
+          "id": "promoter-sleep-dup",
+          "enabled": true,
+          "cron_expression": "10 1-5 * * *",
+          "timezone": "Asia/Tokyo",
+          "label": "duplicate sleep trigger (legacy)"
+        }
+      ]
+    },
+    {
+      "id": "import-seeder",
+      "title": "Schedule - Local Issue Import Seeder",
+      "status": "active",
+      "assignee_id": "router-agent",
+      "last_run_status": "running",
+      "last_run_at": "2026-07-11T08:02:00+09:00",
+      "triggers": [
+        {
+          "id": "import-main",
+          "enabled": true,
+          "cron_expression": "0 8 * * *",
+          "timezone": "Asia/Tokyo",
+          "label": "pre-hotfix 08:00 import on router lane"
+        }
+      ]
+    },
+    {
+      "id": "workflow-audit",
+      "title": "Schedule - Workflow Audit Sentinel",
+      "status": "active",
+      "assignee_id": "router-agent",
+      "last_run_status": "completed",
+      "triggers": [
+        {
+          "id": "audit-morning",
+          "enabled": true,
+          "cron_expression": "15 7,12,17 * * *",
+          "timezone": "Asia/Tokyo",
+          "label": "morning-noon-evening audit"
+        }
+      ]
+    },
+    {
+      "id": "collection-round",
+      "title": "Schedule - 4h Collection Round",
+      "status": "active",
+      "assignee_id": "scout-agent",
+      "last_run_status": "completed",
+      "triggers": [
+        {
+          "id": "collection-main",
+          "enabled": true,
+          "cron_expression": "0 9,13,17 * * *",
+          "timezone": "Asia/Tokyo",
+          "label": "scout lane collection"
+        }
+      ]
+    }
+  ],
+  "agent_name_by_id": {
+    "router-agent": "Pi Spark Router",
+    "scout-agent": "Pi Spark Scout"
+  },
+  "include_paused": true
+}

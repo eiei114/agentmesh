@@ -1,0 +1,37 @@
+{
+  "op": "flatten_autopilot_inventory",
+  "include_paused": true,
+  "agent_name_by_id": {
+    "a2": "Codex"
+  },
+  "autopilots": [
+    {
+      "id": "ap-paused",
+      "title": "Schedule - Paused",
+      "status": "paused",
+      "assignee_id": "a2",
+      "triggers": [
+        {
+          "id": "t1",
+          "enabled": true,
+          "kind": "schedule",
+          "cron_expression": "5 5 * * *"
+        }
+      ]
+    },
+    {
+      "id": "ap-archived",
+      "title": "Archived",
+      "status": "archived",
+      "assignee_id": "a2",
+      "triggers": [
+        {
+          "id": "t6",
+          "enabled": true,
+          "kind": "schedule",
+          "cron_expression": "6 6 * * *"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+[
+  {
+    "autopilot_id": "ap-paused",
+    "autopilot_title": "Schedule - Paused",
+    "autopilot_status": "paused",
+    "controller_key": null,
+    "controller_class": true,
+    "assignee_id": "a2",
+    "agent_name": "Codex",
+    "runtime_lane": "codex",
+    "trigger_id": "t1",
+    "trigger_label": null,
+    "cron_expression": "5 5 * * *",
+    "timezone": "Asia/Tokyo",
+    "last_run_at": null,
+    "last_run_status": null,
+    "next_run_at": null
+  }
+]

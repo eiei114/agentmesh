@@ -1,0 +1,13 @@
+{
+  "op": "evaluate_controller_admission",
+  "controller_key": "todo-runner",
+  "rows": [
+    {
+      "autopilot_id": "other",
+      "autopilot_title": "Other",
+      "controller_key": null,
+      "runtime_lane": "codex"
+    }
+  ],
+  "now": "2026-07-11T08:03:00+09:00"
+}

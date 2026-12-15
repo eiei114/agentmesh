@@ -1,0 +1,5 @@
+{
+  "op": "expand_cron_fire_times",
+  "cron_expression": "0,,5 8 * * *",
+  "day": "2026-07-11"
+}

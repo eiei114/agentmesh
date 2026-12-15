@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "cron field out of range 0..59: '61'"
+  }
+}

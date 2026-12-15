@@ -1,0 +1,10 @@
+{
+  "issue_status": "todo",
+  "latest_run_status": "queued",
+  "has_active_run": false,
+  "has_queued_run": true,
+  "queued_run_count": 1,
+  "active_run_count": 0,
+  "stale_in_progress": false,
+  "counts_as_active_work": true
+}
