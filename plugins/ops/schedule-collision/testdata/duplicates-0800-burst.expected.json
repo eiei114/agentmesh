@@ -1,0 +1,19 @@
+[
+  {
+    "autopilot_id": "backlog-promoter",
+    "autopilot_title": "Schedule - Backlog Promoter",
+    "enabled_trigger_count": 2,
+    "trigger_ids": [
+      "promoter-sleep-dup",
+      "promoter-main"
+    ],
+    "cron_expressions": [
+      "10 1-5 * * *",
+      "50 1,4,7,10,13,16 * * *"
+    ],
+    "labels": [
+      "duplicate sleep trigger (legacy)",
+      "legacy JST 10m before Todo Runner slots"
+    ]
+  }
+]

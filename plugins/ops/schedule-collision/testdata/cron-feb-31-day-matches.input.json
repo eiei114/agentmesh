@@ -1,0 +1,5 @@
+{
+  "op": "cron_matches_day",
+  "cron_expression": "0 0 31 2 *",
+  "day": "2026-02-28"
+}

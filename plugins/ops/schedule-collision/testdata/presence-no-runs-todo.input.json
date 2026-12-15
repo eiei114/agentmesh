@@ -1,0 +1,8 @@
+{
+  "op": "classify_issue_run_presence",
+  "issue": {
+    "status": "todo"
+  },
+  "runs": [],
+  "now": "2026-07-11T16:05:00+09:00"
+}

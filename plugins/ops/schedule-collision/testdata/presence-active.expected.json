@@ -1,0 +1,10 @@
+{
+  "issue_status": "in_progress",
+  "latest_run_status": "running",
+  "has_active_run": true,
+  "has_queued_run": false,
+  "queued_run_count": 0,
+  "active_run_count": 1,
+  "stale_in_progress": false,
+  "counts_as_active_work": true
+}

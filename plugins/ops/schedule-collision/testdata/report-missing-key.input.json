@@ -1,0 +1,9 @@
+{
+  "op": "build_schedule_collision_report",
+  "rows": [
+    {
+      "cron_expression": "0 9 * * *"
+    }
+  ],
+  "day": "2026-07-11"
+}

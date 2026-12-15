@@ -1,0 +1,1304 @@
+{
+  "schema_version": 1,
+  "day_jst": "2026-07-11",
+  "timezone": "Asia/Tokyo",
+  "valve_tick_minutes": 30,
+  "same_runtime_concurrency_limit": 1,
+  "active_trigger_count": 4,
+  "active_autopilot_count": 4,
+  "schedule_rows": [
+    {
+      "fire_at_jst": "2026-07-11T01:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T01:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T01:10:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T01:00:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T01:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T01:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T01:40:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T01:30:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T01:50:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T01:30:00+09:00",
+      "autopilot_title": "Schedule - Backlog Promoter",
+      "controller_key": "backlog-promoter",
+      "runtime_lane": "spark-router",
+      "cron_expression": "50 1,4,7,10,13,16 * * *",
+      "trigger_label": "legacy promoter"
+    },
+    {
+      "fire_at_jst": "2026-07-11T02:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T02:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T02:10:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T02:00:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T02:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T02:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T02:40:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T02:30:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T03:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T03:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T03:10:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T03:00:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T03:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T03:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T03:40:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T03:30:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T04:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T04:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T04:10:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T04:00:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T04:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T04:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T04:40:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T04:30:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T04:50:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T04:30:00+09:00",
+      "autopilot_title": "Schedule - Backlog Promoter",
+      "controller_key": "backlog-promoter",
+      "runtime_lane": "spark-router",
+      "cron_expression": "50 1,4,7,10,13,16 * * *",
+      "trigger_label": "legacy promoter"
+    },
+    {
+      "fire_at_jst": "2026-07-11T05:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T05:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T05:10:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T05:00:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T05:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T05:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T05:40:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T05:30:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T06:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T06:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T06:10:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T06:00:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T06:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T06:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T06:40:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T06:30:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T07:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T07:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T07:10:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T07:00:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T07:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T07:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T07:40:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T07:30:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T07:50:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T07:30:00+09:00",
+      "autopilot_title": "Schedule - Backlog Promoter",
+      "controller_key": "backlog-promoter",
+      "runtime_lane": "spark-router",
+      "cron_expression": "50 1,4,7,10,13,16 * * *",
+      "trigger_label": "legacy promoter"
+    },
+    {
+      "fire_at_jst": "2026-07-11T08:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T08:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T08:10:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T08:00:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T08:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T08:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T08:40:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T08:30:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T09:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T09:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T09:10:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T09:00:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T09:20:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T09:00:00+09:00",
+      "autopilot_title": "Schedule - 4h Collection Round",
+      "controller_key": null,
+      "runtime_lane": "spark-scout",
+      "cron_expression": "20 9,13,17 * * *",
+      "trigger_label": "staggered collection"
+    },
+    {
+      "fire_at_jst": "2026-07-11T09:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T09:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T09:40:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T09:30:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T10:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T10:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T10:10:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T10:00:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T10:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T10:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T10:40:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T10:30:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T10:50:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T10:30:00+09:00",
+      "autopilot_title": "Schedule - Backlog Promoter",
+      "controller_key": "backlog-promoter",
+      "runtime_lane": "spark-router",
+      "cron_expression": "50 1,4,7,10,13,16 * * *",
+      "trigger_label": "legacy promoter"
+    },
+    {
+      "fire_at_jst": "2026-07-11T11:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T11:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T11:10:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T11:00:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T11:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T11:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T11:40:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T11:30:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T12:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T12:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T12:10:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T12:00:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T12:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T12:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T12:40:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T12:30:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T13:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T13:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T13:10:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T13:00:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T13:20:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T13:00:00+09:00",
+      "autopilot_title": "Schedule - 4h Collection Round",
+      "controller_key": null,
+      "runtime_lane": "spark-scout",
+      "cron_expression": "20 9,13,17 * * *",
+      "trigger_label": "staggered collection"
+    },
+    {
+      "fire_at_jst": "2026-07-11T13:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T13:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T13:40:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T13:30:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T13:50:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T13:30:00+09:00",
+      "autopilot_title": "Schedule - Backlog Promoter",
+      "controller_key": "backlog-promoter",
+      "runtime_lane": "spark-router",
+      "cron_expression": "50 1,4,7,10,13,16 * * *",
+      "trigger_label": "legacy promoter"
+    },
+    {
+      "fire_at_jst": "2026-07-11T14:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T14:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T14:10:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T14:00:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T14:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T14:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T14:40:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T14:30:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T15:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T15:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T15:10:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T15:00:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T15:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T15:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T15:40:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T15:30:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T16:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T16:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T16:10:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T16:00:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T16:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T16:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T16:40:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T16:30:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T16:50:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T16:30:00+09:00",
+      "autopilot_title": "Schedule - Backlog Promoter",
+      "controller_key": "backlog-promoter",
+      "runtime_lane": "spark-router",
+      "cron_expression": "50 1,4,7,10,13,16 * * *",
+      "trigger_label": "legacy promoter"
+    },
+    {
+      "fire_at_jst": "2026-07-11T17:00:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T17:00:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T17:10:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T17:00:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    },
+    {
+      "fire_at_jst": "2026-07-11T17:20:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T17:00:00+09:00",
+      "autopilot_title": "Schedule - 4h Collection Round",
+      "controller_key": null,
+      "runtime_lane": "spark-scout",
+      "cron_expression": "20 9,13,17 * * *",
+      "trigger_label": "staggered collection"
+    },
+    {
+      "fire_at_jst": "2026-07-11T17:30:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T17:30:00+09:00",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "runtime_lane": "spark-router",
+      "cron_expression": "0,30 1-17 * * *",
+      "trigger_label": "run-presence start valve"
+    },
+    {
+      "fire_at_jst": "2026-07-11T17:40:00+09:00",
+      "valve_tick_start_jst": "2026-07-11T17:30:00+09:00",
+      "autopilot_title": "Schedule - CodeRabbit PR Fix Monitor",
+      "controller_key": null,
+      "runtime_lane": "spark-router",
+      "cron_expression": "10,40 1-17 * * *",
+      "trigger_label": "10/40min after Todo Runner slots"
+    }
+  ],
+  "duplicate_triggers": [],
+  "overlapping_controller_windows": [
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T01:00:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T01:00:00+09:00",
+        "2026-07-11T01:10:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T01:30:00+09:00",
+      "controller_count": 3,
+      "autopilot_titles": [
+        "Schedule - Backlog Promoter",
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots",
+        "legacy promoter"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T01:30:00+09:00",
+        "2026-07-11T01:40:00+09:00",
+        "2026-07-11T01:50:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T02:00:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T02:00:00+09:00",
+        "2026-07-11T02:10:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T02:30:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T02:30:00+09:00",
+        "2026-07-11T02:40:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T03:00:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T03:00:00+09:00",
+        "2026-07-11T03:10:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T03:30:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T03:30:00+09:00",
+        "2026-07-11T03:40:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T04:00:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T04:00:00+09:00",
+        "2026-07-11T04:10:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T04:30:00+09:00",
+      "controller_count": 3,
+      "autopilot_titles": [
+        "Schedule - Backlog Promoter",
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots",
+        "legacy promoter"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T04:30:00+09:00",
+        "2026-07-11T04:40:00+09:00",
+        "2026-07-11T04:50:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T05:00:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T05:00:00+09:00",
+        "2026-07-11T05:10:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T05:30:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T05:30:00+09:00",
+        "2026-07-11T05:40:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T06:00:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T06:00:00+09:00",
+        "2026-07-11T06:10:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T06:30:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T06:30:00+09:00",
+        "2026-07-11T06:40:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T07:00:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T07:00:00+09:00",
+        "2026-07-11T07:10:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T07:30:00+09:00",
+      "controller_count": 3,
+      "autopilot_titles": [
+        "Schedule - Backlog Promoter",
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots",
+        "legacy promoter"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T07:30:00+09:00",
+        "2026-07-11T07:40:00+09:00",
+        "2026-07-11T07:50:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T08:00:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T08:00:00+09:00",
+        "2026-07-11T08:10:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T08:30:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T08:30:00+09:00",
+        "2026-07-11T08:40:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T09:00:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T09:00:00+09:00",
+        "2026-07-11T09:10:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T09:30:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T09:30:00+09:00",
+        "2026-07-11T09:40:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T10:00:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T10:00:00+09:00",
+        "2026-07-11T10:10:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T10:30:00+09:00",
+      "controller_count": 3,
+      "autopilot_titles": [
+        "Schedule - Backlog Promoter",
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots",
+        "legacy promoter"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T10:30:00+09:00",
+        "2026-07-11T10:40:00+09:00",
+        "2026-07-11T10:50:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T11:00:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T11:00:00+09:00",
+        "2026-07-11T11:10:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T11:30:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T11:30:00+09:00",
+        "2026-07-11T11:40:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T12:00:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T12:00:00+09:00",
+        "2026-07-11T12:10:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T12:30:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T12:30:00+09:00",
+        "2026-07-11T12:40:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T13:00:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T13:00:00+09:00",
+        "2026-07-11T13:10:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T13:30:00+09:00",
+      "controller_count": 3,
+      "autopilot_titles": [
+        "Schedule - Backlog Promoter",
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots",
+        "legacy promoter"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T13:30:00+09:00",
+        "2026-07-11T13:40:00+09:00",
+        "2026-07-11T13:50:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T14:00:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T14:00:00+09:00",
+        "2026-07-11T14:10:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T14:30:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T14:30:00+09:00",
+        "2026-07-11T14:40:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T15:00:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T15:00:00+09:00",
+        "2026-07-11T15:10:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T15:30:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T15:30:00+09:00",
+        "2026-07-11T15:40:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T16:00:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T16:00:00+09:00",
+        "2026-07-11T16:10:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T16:30:00+09:00",
+      "controller_count": 3,
+      "autopilot_titles": [
+        "Schedule - Backlog Promoter",
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots",
+        "legacy promoter"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T16:30:00+09:00",
+        "2026-07-11T16:40:00+09:00",
+        "2026-07-11T16:50:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T17:00:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T17:00:00+09:00",
+        "2026-07-11T17:10:00+09:00"
+      ]
+    },
+    {
+      "runtime_lane": "spark-router",
+      "valve_tick_start_jst": "2026-07-11T17:30:00+09:00",
+      "controller_count": 2,
+      "autopilot_titles": [
+        "Schedule - CodeRabbit PR Fix Monitor",
+        "Schedule - Todo Runner"
+      ],
+      "trigger_labels": [
+        "run-presence start valve",
+        "10/40min after Todo Runner slots"
+      ],
+      "fire_times_jst": [
+        "2026-07-11T17:30:00+09:00",
+        "2026-07-11T17:40:00+09:00"
+      ]
+    }
+  ],
+  "collision_count": 34
+}

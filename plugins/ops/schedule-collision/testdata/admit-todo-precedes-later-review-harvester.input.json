@@ -1,0 +1,29 @@
+{
+  "op": "evaluate_controller_admission",
+  "controller_key": "todo-runner",
+  "rows": [
+    {
+      "autopilot_id": "todo",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "controller_class": true,
+      "runtime_lane": "spark-router",
+      "cron_expression": "30 1-17 * * *",
+      "timezone": "Asia/Tokyo",
+      "last_run_at": null,
+      "last_run_status": null
+    },
+    {
+      "autopilot_id": "harvester",
+      "autopilot_title": "Schedule - Review Feedback Harvester",
+      "controller_key": null,
+      "controller_class": true,
+      "runtime_lane": "spark-router",
+      "cron_expression": "50 9-17/2 * * *",
+      "timezone": "Asia/Tokyo",
+      "last_run_at": null,
+      "last_run_status": null
+    }
+  ],
+  "now": "2026-07-11T09:30:00+09:00"
+}

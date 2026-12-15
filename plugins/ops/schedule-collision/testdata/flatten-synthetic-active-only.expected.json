@@ -1,0 +1,53 @@
+[
+  {
+    "autopilot_id": "ap-unknown-agent",
+    "autopilot_title": "Custom Backlog Promoter",
+    "autopilot_status": "active",
+    "controller_key": "backlog-promoter",
+    "controller_class": true,
+    "assignee_id": "ghost",
+    "agent_name": "ghost",
+    "runtime_lane": "ghost",
+    "trigger_id": "t2",
+    "trigger_label": null,
+    "cron_expression": "1 1 * * *",
+    "timezone": "Asia/Tokyo",
+    "last_run_at": null,
+    "last_run_status": null,
+    "next_run_at": "2026-07-12T01:01:00+09:00"
+  },
+  {
+    "autopilot_id": "ap-cron-only",
+    "autopilot_title": "Schedule - Todo Runner",
+    "autopilot_status": "active",
+    "controller_key": "todo-runner",
+    "controller_class": true,
+    "assignee_id": "a1",
+    "agent_name": "Pi Ace",
+    "runtime_lane": "pi-ace",
+    "trigger_id": "t-synth",
+    "trigger_label": "synth",
+    "cron_expression": "0 * * * *",
+    "timezone": "Asia/Tokyo",
+    "last_run_at": "2026-07-11T08:00:00+09:00",
+    "last_run_status": "running",
+    "next_run_at": "2026-07-11T09:00:00+09:00"
+  },
+  {
+    "autopilot_id": "ap-no-assignee",
+    "autopilot_title": "Plain",
+    "autopilot_status": "active",
+    "controller_key": null,
+    "controller_class": false,
+    "assignee_id": "",
+    "agent_name": "unknown",
+    "runtime_lane": "unknown",
+    "trigger_id": "t3",
+    "trigger_label": null,
+    "cron_expression": "2 2 * * *",
+    "timezone": "Asia/Tokyo",
+    "last_run_at": null,
+    "last_run_status": null,
+    "next_run_at": null
+  }
+]

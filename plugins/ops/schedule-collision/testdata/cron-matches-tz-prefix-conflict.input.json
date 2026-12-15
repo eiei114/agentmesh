@@ -1,0 +1,5 @@
+{
+  "op": "cron_matches_day",
+  "cron_expression": "CRON_TZ=UTC 0 9 * * *",
+  "day": "2026-07-11"
+}

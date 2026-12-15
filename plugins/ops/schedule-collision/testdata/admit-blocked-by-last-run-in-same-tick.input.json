@@ -1,0 +1,27 @@
+{
+  "op": "evaluate_controller_admission",
+  "controller_key": "backlog-promoter",
+  "rows": [
+    {
+      "autopilot_id": "p",
+      "autopilot_title": "Schedule - Backlog Promoter",
+      "controller_key": "backlog-promoter",
+      "controller_class": true,
+      "runtime_lane": "codex",
+      "cron_expression": "20 8 * * *",
+      "timezone": "Asia/Tokyo"
+    },
+    {
+      "autopilot_id": "q",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "controller_class": true,
+      "runtime_lane": "codex",
+      "cron_expression": "30 8 * * *",
+      "timezone": "Asia/Tokyo",
+      "last_run_status": "completed",
+      "last_run_at": "2026-07-11T08:05:00+09:00"
+    }
+  ],
+  "now": "2026-07-11T08:20:00+09:00"
+}

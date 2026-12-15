@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "only Asia/Tokyo normalization is supported in v1"
+  }
+}

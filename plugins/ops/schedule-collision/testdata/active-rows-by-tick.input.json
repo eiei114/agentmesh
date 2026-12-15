@@ -1,0 +1,29 @@
+{
+  "op": "active_runtime_controller_rows",
+  "rows": [
+    {
+      "autopilot_id": "x",
+      "runtime_lane": "spark-router",
+      "last_run_status": "completed",
+      "last_run_at": "2026-07-11T08:10:00+09:00"
+    },
+    {
+      "autopilot_id": "y",
+      "runtime_lane": "spark-router",
+      "last_run_status": "completed",
+      "last_run_at": "2026-07-11T07:59:00+09:00"
+    },
+    {
+      "autopilot_id": "z",
+      "runtime_lane": "spark-router",
+      "last_run_at": "not a time"
+    },
+    {
+      "autopilot_id": "w",
+      "runtime_lane": "spark-router",
+      "last_run_at": null
+    }
+  ],
+  "runtime_lane": "spark-router",
+  "now": "2026-07-10T23:20:00Z"
+}

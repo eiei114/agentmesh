@@ -1,0 +1,16 @@
+{
+  "op": "evaluate_controller_admission",
+  "controller_key": "todo-runner",
+  "rows": [
+    {
+      "autopilot_id": "t",
+      "autopilot_title": "Schedule - Todo Runner",
+      "controller_key": "todo-runner",
+      "controller_class": true,
+      "runtime_lane": "codex",
+      "cron_expression": "61 * * * *",
+      "timezone": "Asia/Tokyo"
+    }
+  ],
+  "now": "2026-07-11T08:20:00+09:00"
+}
