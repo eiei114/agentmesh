@@ -1,0 +1,143 @@
+{
+  "apply": true,
+  "board": [
+    {
+      "assignee_id": "free",
+      "assignee_type": "agent",
+      "busy": null,
+      "created_at": "2026-11-16T04:00:00+00:00",
+      "current": {
+        "assignee_id": "free",
+        "assignee_type": "agent",
+        "created_at": "2026-11-16T04:00:00+00:00",
+        "description": "Acceptance: tests pass.",
+        "id": "young",
+        "identifier": "DOT-young",
+        "metadata": {
+          "blocked_reason": "証拠不足E: admission/lease evidence missing; no publish or paid activation.",
+          "next_owner_action": "Run existing regression and fix this one failure.",
+          "task_kind": "implementation",
+          "work_owner": "ai"
+        },
+        "project_id": "legacy",
+        "status": "todo",
+        "title": "Implement bounded tests"
+      },
+      "description": "Acceptance: tests pass.",
+      "entered_at": "2026-11-07T04:00:00+00:00",
+      "id": "young",
+      "identifier": "DOT-young",
+      "metadata": {
+        "blocked_reason": "証拠不足E: admission/lease evidence missing; no publish or paid activation.",
+        "next_owner_action": "Run existing regression and fix this one failure.",
+        "task_kind": "implementation",
+        "work_owner": "ai"
+      },
+      "open_prs": [],
+      "project_id": "legacy",
+      "restart_step": "todo",
+      "status": "todo",
+      "title": "Implement bounded tests"
+    },
+    {
+      "assignee_id": "free",
+      "assignee_type": "agent",
+      "busy": null,
+      "created_at": "not-a-time",
+      "current": {
+        "assignee_id": "free",
+        "assignee_type": "agent",
+        "created_at": "not-a-time",
+        "description": "Acceptance: tests pass.",
+        "id": "badtime",
+        "identifier": "DOT-badtime",
+        "metadata": {
+          "blocked_reason": "証拠不足E: admission/lease evidence missing; no publish or paid activation.",
+          "next_owner_action": "Run existing regression and fix this one failure.",
+          "task_kind": "implementation",
+          "work_owner": "ai"
+        },
+        "project_id": "legacy",
+        "status": "todo",
+        "title": "Implement bounded tests"
+      },
+      "description": "Acceptance: tests pass.",
+      "entered_at": "2026-11-07T04:00:00+00:00",
+      "id": "badtime",
+      "identifier": "DOT-badtime",
+      "metadata": {
+        "blocked_reason": "証拠不足E: admission/lease evidence missing; no publish or paid activation.",
+        "next_owner_action": "Run existing regression and fix this one failure.",
+        "task_kind": "implementation",
+        "work_owner": "ai"
+      },
+      "open_prs": [],
+      "project_id": "legacy",
+      "restart_step": "todo",
+      "status": "todo",
+      "title": "Implement bounded tests"
+    },
+    {
+      "assignee_id": "free",
+      "assignee_type": "agent",
+      "busy": null,
+      "created_at": "2026-10-29T04:00:00+00:00",
+      "current": {
+        "assignee_id": "free",
+        "assignee_type": "agent",
+        "created_at": "2026-10-29T04:00:00+00:00",
+        "description": "Acceptance: tests pass.",
+        "id": "old",
+        "identifier": "DOT-old",
+        "metadata": {
+          "blocked_reason": "証拠不足E: admission/lease evidence missing; no publish or paid activation.",
+          "next_owner_action": "Run existing regression and fix this one failure.",
+          "task_kind": "implementation",
+          "work_owner": "ai"
+        },
+        "project_id": "legacy",
+        "status": "todo",
+        "title": "Implement bounded tests"
+      },
+      "description": "Acceptance: tests pass.",
+      "entered_at": "2026-11-07T04:00:00+00:00",
+      "id": "old",
+      "identifier": "DOT-old",
+      "metadata": {
+        "blocked_reason": "証拠不足E: admission/lease evidence missing; no publish or paid activation.",
+        "next_owner_action": "Run existing regression and fix this one failure.",
+        "task_kind": "implementation",
+        "work_owner": "ai"
+      },
+      "open_prs": [],
+      "project_id": "legacy",
+      "restart_step": "todo",
+      "status": "todo",
+      "title": "Implement bounded tests"
+    }
+  ],
+  "now": "2026-11-18T04:00:00+00:00",
+  "op": "sweep",
+  "processed": [],
+  "states": {
+    "badtime": {
+      "attempts": [],
+      "legacy_attempts": 0,
+      "legacy_repairs": {},
+      "resumed_at": null
+    },
+    "old": {
+      "attempts": [],
+      "legacy_attempts": 0,
+      "legacy_repairs": {},
+      "resumed_at": null
+    },
+    "young": {
+      "attempts": [],
+      "legacy_attempts": 0,
+      "legacy_repairs": {},
+      "resumed_at": null
+    }
+  },
+  "sweep_policy": {}
+}

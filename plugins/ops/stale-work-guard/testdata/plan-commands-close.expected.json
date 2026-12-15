@@ -1,0 +1,29 @@
+[
+  [
+    "issue",
+    "comment",
+    "add",
+    "i1",
+    "--content",
+    "放置防止（Stale Work Guard）: `blocked` のまま 8.0 日たったので、キャンセルしました（reason）。\n\n本人指示（2026-12-02）「10日以上放置されたままにしない」による自動の回収です。\n\nまだ必要な作業なら、保守 seed planner が origin/main の現状から作り直します。この issue を再開する必要はありません。"
+  ],
+  [
+    "issue",
+    "metadata",
+    "set",
+    "i1",
+    "--key",
+    "stale_auto_closed",
+    "--value",
+    "2026-11-18T04:00:00+00:00",
+    "--type",
+    "string"
+  ],
+  [
+    "issue",
+    "status",
+    "i1",
+    "cancelled",
+    "--no-start"
+  ]
+]

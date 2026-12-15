@@ -854,6 +854,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-stale-work-guard"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-autopilot-common",
+ "agentmesh-ops-kit",
+ "serde_json",
+ "time",
+]
+
+[[package]]
 name = "agentmesh-ops-sweep-blocked-issues"
 version = "0.1.0"
 dependencies = [

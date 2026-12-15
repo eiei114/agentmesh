@@ -1,0 +1,14 @@
+{
+  "action": "restart",
+  "age": 7.0,
+  "issue": {
+    "status": "blocked"
+  },
+  "op": "comment",
+  "reason": "r",
+  "sweep_policy": {
+    "stale_work": {
+      "close_after_restart_days": 5
+    }
+  }
+}

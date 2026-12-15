@@ -1,0 +1,12 @@
+{
+  "action": "close",
+  "age": 10.0,
+  "dest": "cancelled",
+  "issue": {
+    "status": "backlog"
+  },
+  "op": "comment",
+  "prs": [],
+  "reason": "backlog_10d",
+  "sweep_policy": {}
+}

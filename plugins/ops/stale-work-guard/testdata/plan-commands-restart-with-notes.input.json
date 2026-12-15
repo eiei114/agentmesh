@@ -1,0 +1,16 @@
+{
+  "action": "restart",
+  "dest": "todo",
+  "issue": {
+    "id": "i1",
+    "metadata": {
+      "blocked_reason": "x",
+      "keep": "y",
+      "next_owner_action": "x",
+      "waiting_on": "x"
+    }
+  },
+  "now": "2026-11-18T04:00:00+00:00",
+  "op": "plan_commands",
+  "text": "放置防止（Stale Work Guard）: `blocked` のまま 8.0 日たったので、止まった理由のメモを外して todo に戻しました。担当が最初からやり直します。もう一度 blocked になり 3 日たつと、自動でキャンセルします。"
+}

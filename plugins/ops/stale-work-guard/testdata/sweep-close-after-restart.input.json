@@ -1,0 +1,63 @@
+{
+  "apply": true,
+  "board": [
+    {
+      "assignee_id": "free",
+      "assignee_type": "agent",
+      "busy": null,
+      "created_at": "2026-11-06T04:00:00+00:00",
+      "current": {
+        "assignee_id": "free",
+        "assignee_type": "agent",
+        "created_at": "2026-11-06T04:00:00+00:00",
+        "description": "Acceptance: tests pass.",
+        "id": "b2",
+        "identifier": "DOT-b2",
+        "metadata": {
+          "blocked_reason": "証拠不足E: admission/lease evidence missing; no publish or paid activation.",
+          "next_owner_action": "Run existing regression and fix this one failure.",
+          "task_kind": "implementation",
+          "work_owner": "ai"
+        },
+        "project_id": "legacy",
+        "status": "blocked",
+        "title": "Implement bounded tests"
+      },
+      "description": "Acceptance: tests pass.",
+      "entered_at": "2026-11-14T16:00:00+00:00",
+      "id": "b2",
+      "identifier": "DOT-b2",
+      "metadata": {
+        "blocked_reason": "証拠不足E: admission/lease evidence missing; no publish or paid activation.",
+        "next_owner_action": "Run existing regression and fix this one failure.",
+        "task_kind": "implementation",
+        "work_owner": "ai"
+      },
+      "open_prs": [
+        "https://github.com/eiei114/example/pull/42",
+        "https://github.com/eiei114/example/pull/421"
+      ],
+      "project_id": "legacy",
+      "restart_step": "todo",
+      "status": "blocked",
+      "title": "Implement bounded tests"
+    }
+  ],
+  "now": "2026-11-18T04:00:00+00:00",
+  "op": "sweep",
+  "processed": [],
+  "states": {
+    "b2": {
+      "native_cycles": {
+        "e": {
+          "dispatches": [],
+          "status": "assessing"
+        }
+      },
+      "stale_restart": {
+        "at": "2026-11-13T04:00:00+00:00"
+      }
+    }
+  },
+  "sweep_policy": {}
+}

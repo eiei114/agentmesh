@@ -1,0 +1,10 @@
+{
+  "entered": "2026-11-10T18:24:00+00:00",
+  "issue": {
+    "status": "blocked"
+  },
+  "now": "2026-11-18T04:00:00+00:00",
+  "op": "decide",
+  "state": {},
+  "sweep_policy": {}
+}

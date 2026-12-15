@@ -1,0 +1,64 @@
+{
+  "applied": [
+    {
+      "action": "restart",
+      "key": "DOT-b1",
+      "to": "todo"
+    }
+  ],
+  "checked": 1,
+  "enabled": true,
+  "errors": [],
+  "plans": [
+    {
+      "action": "restart",
+      "age_days": 8.0,
+      "commands": [
+        [
+          "issue",
+          "comment",
+          "add",
+          "b1",
+          "--content",
+          "放置防止（Stale Work Guard）: `blocked` のまま 8.0 日たったので、止まった理由のメモを外して todo に戻しました。担当が最初からやり直します。もう一度 blocked になり 3 日たつと、自動でキャンセルします。"
+        ],
+        [
+          "issue",
+          "metadata",
+          "delete",
+          "b1",
+          "--key",
+          "blocked_reason"
+        ],
+        [
+          "issue",
+          "metadata",
+          "delete",
+          "b1",
+          "--key",
+          "next_owner_action"
+        ],
+        [
+          "issue",
+          "status",
+          "b1",
+          "todo"
+        ]
+      ],
+      "entered_at": "2026-11-10T04:00:00+00:00",
+      "issue": "b1",
+      "key": "DOT-b1",
+      "open_prs": [],
+      "reason": "blocked_8d_first_restart",
+      "status": "blocked",
+      "title": "Implement bounded tests"
+    }
+  ],
+  "policy": {
+    "close_after_restart_days": 3,
+    "close_days": 10,
+    "max_actions_per_tick": 5,
+    "restart_blocked_days": 7
+  },
+  "skipped": {}
+}

@@ -1,0 +1,40 @@
+[
+  [
+    "issue",
+    "comment",
+    "add",
+    "i1",
+    "--content",
+    "放置防止（Stale Work Guard）: `blocked` のまま 8.0 日たったので、止まった理由のメモを外して todo に戻しました。担当が最初からやり直します。もう一度 blocked になり 3 日たつと、自動でキャンセルします。"
+  ],
+  [
+    "issue",
+    "metadata",
+    "delete",
+    "i1",
+    "--key",
+    "blocked_reason"
+  ],
+  [
+    "issue",
+    "metadata",
+    "delete",
+    "i1",
+    "--key",
+    "next_owner_action"
+  ],
+  [
+    "issue",
+    "metadata",
+    "delete",
+    "i1",
+    "--key",
+    "waiting_on"
+  ],
+  [
+    "issue",
+    "status",
+    "i1",
+    "todo"
+  ]
+]

@@ -1,0 +1,18 @@
+[package]
+name = "agentmesh-ops-stale-work-guard"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+rust-version.workspace = true
+description = "Stale AI work guard plan and decision core (unstable)"
+
+[lints]
+workspace = true
+
+[dependencies]
+agentmesh-ops-autopilot-common = { path = "../autopilot-common" }
+agentmesh-ops-kit = { path = "../kit" }
+serde_json = { workspace = true, features = ["float_roundtrip"] }
+# Only for the calendar arithmetic behind Python's `datetime.isoformat()`.
+time.workspace = true

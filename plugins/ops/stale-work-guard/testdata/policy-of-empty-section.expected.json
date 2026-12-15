@@ -1,0 +1,15 @@
+{
+  "close_after_restart_days": 3,
+  "close_days": 10,
+  "enabled": true,
+  "max_actions_per_tick": 5,
+  "restart_blocked_days": 7,
+  "steps": [
+    "blocked",
+    "todo",
+    "qoder_patch",
+    "in_review",
+    "started_2",
+    "started_3"
+  ]
+}

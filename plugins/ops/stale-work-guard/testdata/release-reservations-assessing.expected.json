@@ -1,0 +1,11 @@
+{
+  "keep": 1,
+  "native_cycles": {
+    "a": {
+      "status": "abandoned_by_stale_guard"
+    },
+    "b": {
+      "status": "done"
+    }
+  }
+}

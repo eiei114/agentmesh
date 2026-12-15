@@ -1,0 +1,1 @@
+"放置防止（Stale Work Guard）: `todo` のまま 11.3 日たったので、キャンセルしました（todo_11d）。\n\n本人指示（2026-12-02）「10日以上放置されたままにしない」による自動の回収です。\n\n紐づく PR は閉じていません: https://github.com/eiei114/example/pull/42, https://github.com/eiei114/example/pull/427\n\nまだ必要な作業なら、保守 seed planner が origin/main の現状から作り直します。この issue を再開する必要はありません。"
