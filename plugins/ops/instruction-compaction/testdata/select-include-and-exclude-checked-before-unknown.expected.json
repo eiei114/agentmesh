@@ -1,0 +1,5 @@
+{
+  "error": "--agent-id and --exclude-agent-id are mutually exclusive",
+  "error_code": "compaction",
+  "ok": false
+}

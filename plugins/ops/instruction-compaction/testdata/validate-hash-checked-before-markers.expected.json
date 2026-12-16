@@ -1,0 +1,5 @@
+{
+  "error": "golden output hash mismatch: agent-a",
+  "error_code": "compaction",
+  "ok": false
+}

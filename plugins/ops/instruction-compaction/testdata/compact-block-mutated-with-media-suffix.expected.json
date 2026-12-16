@@ -1,0 +1,5 @@
+{
+  "error": "old productive progress block changed; refusing lossy replacement",
+  "error_code": "compaction",
+  "ok": false
+}

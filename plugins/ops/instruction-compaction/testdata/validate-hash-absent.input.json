@@ -1,0 +1,10 @@
+{
+  "agent_id": "agent-a",
+  "compacted": "PRODUCTIVE PROGRESS CONTRACT v2\n\nDomain safety rule:",
+  "op": "validate_compacted_output",
+  "target": {
+    "required_markers": [
+      "x"
+    ]
+  }
+}
