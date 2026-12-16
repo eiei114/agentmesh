@@ -1,0 +1,7 @@
+{
+  "key": "True-x",
+  "op": "in_scope",
+  "policy": {
+    "project_key_prefix": true
+  }
+}

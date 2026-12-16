@@ -628,6 +628,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-pi-maintenance-policy"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+]
+
+[[package]]
 name = "agentmesh-ops-plan-maintenance-seeds"
 version = "0.1.0"
 dependencies = [

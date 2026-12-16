@@ -1,0 +1,12 @@
+{
+  "key": "agentmesh",
+  "op": "new_work_allowed",
+  "policy": {
+    "dependabot_weekly": {
+      "day": "monday",
+      "enabled": true
+    },
+    "project_key_prefix": "pi-",
+    "schema_version": 1
+  }
+}
