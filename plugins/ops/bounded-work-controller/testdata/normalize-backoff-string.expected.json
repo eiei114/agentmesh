@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "invalid_request",
+    "message": "backoff_seconds must be an integer or list of integers"
+  }
+}

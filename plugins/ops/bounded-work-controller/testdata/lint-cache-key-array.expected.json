@@ -1,0 +1,11 @@
+[
+  {
+    "code": "cache_key_missing",
+    "detail": "cache reuse must declare an explicit cache key",
+    "subject": "cache_key",
+    "value": [
+      "a",
+      "b"
+    ]
+  }
+]

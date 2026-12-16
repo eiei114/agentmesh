@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "bounded-work controller contract invalid (1): cache_key_missing:cache_key"
+  }
+}

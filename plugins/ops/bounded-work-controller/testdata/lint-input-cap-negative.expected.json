@@ -1,0 +1,8 @@
+[
+  {
+    "code": "input_cap_unbounded",
+    "detail": "controller must cap scanned or fetched input items",
+    "subject": "input_cap",
+    "value": -3
+  }
+]

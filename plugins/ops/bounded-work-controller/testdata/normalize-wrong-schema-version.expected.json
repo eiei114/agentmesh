@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "invalid_request",
+    "message": "schema_version must be 'bounded-work-controller.v1'"
+  }
+}

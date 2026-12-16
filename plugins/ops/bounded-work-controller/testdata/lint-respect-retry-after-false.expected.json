@@ -1,0 +1,8 @@
+[
+  {
+    "code": "retry_after_not_respected",
+    "detail": "controllers must honor Retry-After/backoff signals instead of tight loops",
+    "subject": "respect_retry_after",
+    "value": false
+  }
+]

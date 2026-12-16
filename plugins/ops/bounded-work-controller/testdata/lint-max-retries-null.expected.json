@@ -1,0 +1,8 @@
+[
+  {
+    "code": "retry_unbounded",
+    "detail": "retry loops must declare a finite retry ceiling",
+    "subject": "max_retries",
+    "value": null
+  }
+]

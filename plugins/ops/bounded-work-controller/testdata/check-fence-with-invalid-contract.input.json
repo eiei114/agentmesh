@@ -1,0 +1,4 @@
+{
+  "op": "check",
+  "text": "# Controller\n\nBefore.\n\n```bounded-work-controller-json\n{\"schema_version\": \"bounded-work-controller.v1\", \"name\": \"unbounded-scan\", \"input_cap\": 0, \"output_cap\": 0, \"timeout_seconds\": 0, \"max_retries\": 999999, \"respect_retry_after\": false, \"backoff_seconds\": [], \"cache_key\": \"\", \"cache_staleness_seconds\": 0, \"early_stop_reason_field\": \"\", \"cleanup_failure_policy\": \"silent\"}\n```\n\nAfter.\n"
+}

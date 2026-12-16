@@ -1,0 +1,8 @@
+[
+  {
+    "code": "cleanup_policy_missing",
+    "detail": "cleanup failure handling must be declared explicitly",
+    "subject": "cleanup_failure_policy",
+    "value": null
+  }
+]

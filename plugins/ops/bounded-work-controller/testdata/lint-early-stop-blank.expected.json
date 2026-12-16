@@ -1,0 +1,8 @@
+[
+  {
+    "code": "early_stop_reason_missing",
+    "detail": "bounded scans must record why they stopped early",
+    "subject": "early_stop_reason_field",
+    "value": "\t "
+  }
+]
