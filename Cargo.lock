@@ -417,6 +417,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-docs-implementation-contract"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "regex",
+ "serde_json",
+]
+
+[[package]]
 name = "agentmesh-ops-escape-sensitive-edits"
 version = "0.1.0"
 dependencies = [

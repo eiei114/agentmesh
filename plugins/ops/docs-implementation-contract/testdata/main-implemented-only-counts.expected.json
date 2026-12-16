@@ -1,0 +1,13 @@
+{
+  "ok": false,
+  "violation_count": 1,
+  "violations": [
+    {
+      "code": "implemented_count_not_documented",
+      "detail": "implementation exposes count that docs contract omits: n",
+      "documented": null,
+      "implemented": 2,
+      "subject": "n"
+    }
+  ]
+}

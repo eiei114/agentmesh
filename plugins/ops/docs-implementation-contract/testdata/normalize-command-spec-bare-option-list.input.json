@@ -1,0 +1,12 @@
+{
+  "op": "normalize_contract",
+  "contract": {
+    "commands": {
+      "run": [
+        "--b",
+        "--a",
+        "--b"
+      ]
+    }
+  }
+}

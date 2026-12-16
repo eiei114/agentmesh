@@ -1,0 +1,30 @@
+[
+  {
+    "code": "documented_field_not_implemented",
+    "detail": "docs declare field that implementation contract does not expose: Z",
+    "documented": "Z",
+    "implemented": null,
+    "subject": "Z"
+  },
+  {
+    "code": "documented_field_not_implemented",
+    "detail": "docs declare field that implementation contract does not expose: a",
+    "documented": "a",
+    "implemented": null,
+    "subject": "a"
+  },
+  {
+    "code": "documented_field_not_implemented",
+    "detail": "docs declare field that implementation contract does not expose: é",
+    "documented": "é",
+    "implemented": null,
+    "subject": "é"
+  },
+  {
+    "code": "documented_field_not_implemented",
+    "detail": "docs declare field that implementation contract does not expose: あ",
+    "documented": "あ",
+    "implemented": null,
+    "subject": "あ"
+  }
+]

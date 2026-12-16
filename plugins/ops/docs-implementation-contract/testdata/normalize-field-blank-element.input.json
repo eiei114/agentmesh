@@ -1,0 +1,9 @@
+{
+  "op": "normalize_contract",
+  "contract": {
+    "targets": [
+      "ok",
+      "   "
+    ]
+  }
+}

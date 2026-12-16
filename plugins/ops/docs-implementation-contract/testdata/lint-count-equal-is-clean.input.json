@@ -1,0 +1,15 @@
+{
+  "op": "lint_docs_implementation_contract",
+  "documented": {
+    "counts": {
+      "n": 2,
+      "z": 0
+    }
+  },
+  "implemented": {
+    "counts": {
+      "n": 2,
+      "z": 0
+    }
+  }
+}

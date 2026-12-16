@@ -1,0 +1,23 @@
+{
+  "op": "lint_docs_implementation_contract",
+  "documented": {
+    "commands": {
+      "run": {
+        "preconditions": [
+          "docs_only",
+          "both"
+        ]
+      }
+    }
+  },
+  "implemented": {
+    "commands": {
+      "run": {
+        "preconditions": [
+          "impl_only",
+          "both"
+        ]
+      }
+    }
+  }
+}

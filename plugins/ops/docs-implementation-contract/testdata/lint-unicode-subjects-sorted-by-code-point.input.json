@@ -1,0 +1,12 @@
+{
+  "op": "lint_docs_implementation_contract",
+  "documented": {
+    "fields": [
+      "é",
+      "Z",
+      "a",
+      "あ"
+    ]
+  },
+  "implemented": {}
+}

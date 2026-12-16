@@ -1,0 +1,13 @@
+{
+  "ok": false,
+  "violation_count": 1,
+  "violations": [
+    {
+      "code": "count_mismatch",
+      "detail": "docs declare count 1 but implementation exposes 2",
+      "documented": 1,
+      "implemented": 2,
+      "subject": "n"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "code": "documented_field_not_implemented",
+    "detail": "docs declare field that implementation contract does not expose: b",
+    "documented": "b",
+    "implemented": null,
+    "subject": "b"
+  },
+  {
+    "code": "documented_field_not_implemented",
+    "detail": "docs declare field that implementation contract does not expose: d",
+    "documented": "d",
+    "implemented": null,
+    "subject": "d"
+  },
+  {
+    "code": "implemented_field_not_documented",
+    "detail": "implementation exposes field that docs contract omits: c",
+    "documented": null,
+    "implemented": "c",
+    "subject": "c"
+  },
+  {
+    "code": "implemented_field_not_documented",
+    "detail": "implementation exposes field that docs contract omits: e",
+    "documented": null,
+    "implemented": "e",
+    "subject": "e"
+  },
+  {
+    "code": "documented_target_not_implemented",
+    "detail": "docs declare target that implementation contract does not expose: z",
+    "documented": "z",
+    "implemented": null,
+    "subject": "z"
+  },
+  {
+    "code": "implemented_target_not_documented",
+    "detail": "implementation exposes target that docs contract omits: x",
+    "documented": null,
+    "implemented": "x",
+    "subject": "x"
+  }
+]

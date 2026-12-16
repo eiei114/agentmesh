@@ -1,0 +1,5 @@
+{
+  "error": "fields must be a string or list of strings",
+  "error_code": "contract_format",
+  "ok": false
+}

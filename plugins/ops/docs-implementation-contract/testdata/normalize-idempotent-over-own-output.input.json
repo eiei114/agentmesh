@@ -1,0 +1,32 @@
+{
+  "op": "normalize_contract",
+  "contract": {
+    "schema_version": "docs-implementation-contract.v1",
+    "name": "n",
+    "commands": {
+      "a": {
+        "options": [
+          "--x"
+        ],
+        "preconditions": [
+          "p"
+        ]
+      }
+    },
+    "counts": {
+      "c": 1
+    },
+    "fields": [
+      "f"
+    ],
+    "preconditions": [
+      "p"
+    ],
+    "targets": [
+      "t"
+    ],
+    "routes": [
+      "r"
+    ]
+  }
+}

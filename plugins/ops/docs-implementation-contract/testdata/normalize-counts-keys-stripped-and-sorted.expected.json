@@ -1,0 +1,15 @@
+{
+  "commands": {},
+  "counts": {
+    "a": 1,
+    "b": 2,
+    "big": 9007199254740993,
+    "c": -3
+  },
+  "fields": [],
+  "name": "",
+  "preconditions": [],
+  "routes": [],
+  "schema_version": "docs-implementation-contract.v1",
+  "targets": []
+}

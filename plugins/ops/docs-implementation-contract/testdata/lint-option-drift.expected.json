@@ -1,0 +1,16 @@
+[
+  {
+    "code": "documented_option_not_implemented",
+    "detail": "docs declare option that implementation contract does not expose: --docs",
+    "documented": "--docs",
+    "implemented": null,
+    "subject": "run --docs"
+  },
+  {
+    "code": "implemented_option_not_documented",
+    "detail": "implementation exposes option that docs contract omits: --impl",
+    "documented": null,
+    "implemented": "--impl",
+    "subject": "run --impl"
+  }
+]

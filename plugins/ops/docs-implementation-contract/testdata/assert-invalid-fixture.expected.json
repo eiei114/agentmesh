@@ -1,0 +1,4 @@
+{
+  "drift": true,
+  "message": "docs/implementation contract drift (14): documented_command_not_implemented:gh pr checks --watch; implemented_command_not_documented:multica issue status; documented_option_not_implemented:multica issue comment add --content-stdin; implemented_option_not_documented:multica issue comment add --content-file; implemented_precondition_not_documented:multica issue comment add requires utf8_body_file; documented_field_not_implemented:raw_session_log; implemented_field_not_documented:pr_head_sha; implemented_precondition_not_documented:working_tree_clean"
+}

@@ -1,0 +1,15 @@
+{
+  "op": "lint_docs_implementation_contract",
+  "documented": {
+    "commands": [
+      "only-docs",
+      "both"
+    ]
+  },
+  "implemented": {
+    "commands": [
+      "only-impl",
+      "both"
+    ]
+  }
+}

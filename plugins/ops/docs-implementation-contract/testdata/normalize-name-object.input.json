@@ -1,0 +1,8 @@
+{
+  "op": "normalize_contract",
+  "contract": {
+    "name": {
+      "k": "it's"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "op": "main",
+  "documented": {
+    "commands": [
+      "a",
+      "b"
+    ]
+  },
+  "implemented": {
+    "commands": {
+      "a": null
+    }
+  }
+}
