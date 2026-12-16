@@ -1,0 +1,13 @@
+{
+  "op": "rejection_dedupe",
+  "issue": {
+    "metadata": {
+      "delivery_review_contexts": {
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": []
+      }
+    }
+  },
+  "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "fingerprint": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "now": "2026-01-02T12:00:00+09:00"
+}

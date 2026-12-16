@@ -24,7 +24,7 @@ fn stdio(input: &[u8]) -> Output {
 #[test]
 fn library_matches_python() {
     let count = check_parity(&testdata(), handle).unwrap();
-    assert!(count >= 4);
+    assert!(count >= 60);
 }
 
 #[test]

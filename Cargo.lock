@@ -817,8 +817,14 @@ dependencies = [
 name = "agentmesh-ops-review-queue-common"
 version = "0.1.0"
 dependencies = [
+ "agentmesh-autopilot-heartbeat",
+ "agentmesh-ops-autopilot-common",
  "agentmesh-ops-kit",
+ "agentmesh-ops-review-completion-native",
+ "hex",
  "serde_json",
+ "sha2",
+ "time",
 ]
 
 [[package]]

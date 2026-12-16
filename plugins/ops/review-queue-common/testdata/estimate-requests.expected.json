@@ -1,0 +1,12 @@
+{
+  "costs": [
+    5,
+    2,
+    10,
+    7,
+    6
+  ],
+  "total": 30,
+  "budget": 768,
+  "within_budget": true
+}

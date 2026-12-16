@@ -1,0 +1,68 @@
+[
+  {
+    "issue": "ready",
+    "key": "ready",
+    "project": "p",
+    "status": "in_review",
+    "role": "source",
+    "reason": null,
+    "independent_reviewed": true,
+    "sdk_baseline": false,
+    "issue_age_hours": 1
+  },
+  {
+    "issue": "sdk1",
+    "key": "sdk1",
+    "project": "p",
+    "status": "in_review",
+    "role": "source",
+    "reason": null,
+    "independent_reviewed": false,
+    "sdk_baseline": true,
+    "issue_age_hours": 1
+  },
+  {
+    "issue": "aged",
+    "key": "aged",
+    "project": "p",
+    "status": "in_review",
+    "role": "source",
+    "reason": null,
+    "independent_reviewed": false,
+    "sdk_baseline": false,
+    "issue_age_hours": 100
+  },
+  {
+    "issue": "sdk2",
+    "key": "sdk2",
+    "project": "p",
+    "status": "in_review",
+    "role": "source",
+    "reason": null,
+    "independent_reviewed": false,
+    "sdk_baseline": true,
+    "issue_age_hours": 1
+  },
+  {
+    "issue": "blocked",
+    "key": "blocked",
+    "project": "p",
+    "status": "in_review",
+    "role": "source",
+    "reason": "protected_publication_requires_separation",
+    "independent_reviewed": false,
+    "sdk_baseline": false,
+    "issue_age_hours": 1
+  },
+  {
+    "issue": "child",
+    "key": "child",
+    "project": "p",
+    "status": "in_review",
+    "role": "child",
+    "reason": null,
+    "independent_reviewed": false,
+    "sdk_baseline": false,
+    "issue_age_hours": 1000
+  }
+]

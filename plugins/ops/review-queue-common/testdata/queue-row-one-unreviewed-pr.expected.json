@@ -1,0 +1,26 @@
+{
+  "issue": "s",
+  "key": "SYN-1",
+  "project": "p",
+  "status": "in_review",
+  "role": "source",
+  "parent": "parent",
+  "reason": "unresolved_review_threads",
+  "deferral_budget": null,
+  "independent_reviewed": false,
+  "sdk_baseline": true,
+  "issue_age_hours": 50.0,
+  "inactivity_hours": 3.46,
+  "review_entered_at": null,
+  "review_wait_coverage": "unknown_native_transition_time",
+  "pr_heads": [
+    {
+      "url": "https://example.invalid/pr/1",
+      "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "url": "u",
+      "head": "h"
+    }
+  ]
+}

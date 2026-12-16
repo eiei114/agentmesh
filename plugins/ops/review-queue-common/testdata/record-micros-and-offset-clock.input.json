@@ -1,0 +1,7 @@
+{
+  "op": "record_scan_usage",
+  "ledger": {},
+  "source": "a",
+  "cost": 1,
+  "now": "2026-01-02T03:00:00.123456Z"
+}

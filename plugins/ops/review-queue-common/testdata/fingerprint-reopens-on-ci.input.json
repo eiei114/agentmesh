@@ -1,0 +1,31 @@
+{
+  "op": "input_fingerprint",
+  "issue": {
+    "id": "s",
+    "project_id": "p",
+    "description": "actual scope",
+    "metadata": {}
+  },
+  "view": {
+    "headRefOid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "baseRefOid": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "statusCheckRollup": [
+      {
+        "name": "Windows",
+        "conclusion": "FAILURE"
+      }
+    ]
+  },
+  "runs": [
+    {
+      "id": "run",
+      "status": "completed"
+    }
+  ],
+  "repairs": [
+    {
+      "id": "child",
+      "run": "repair"
+    }
+  ]
+}

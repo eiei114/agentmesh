@@ -5,11 +5,18 @@ edition.workspace = true
 license.workspace = true
 publish = false
 rust-version.workspace = true
-description = "Advisory summaries of already classified review queue rows"
+description = "Advisory summaries and scan-budget decisions for already classified review queue rows"
 
 [lints]
 workspace = true
 
 [dependencies]
+agentmesh-autopilot-heartbeat = { path = "../autopilot-heartbeat" }
+agentmesh-ops-autopilot-common = { path = "../autopilot-common" }
 agentmesh-ops-kit = { path = "../kit" }
-serde_json.workspace = true
+agentmesh-ops-review-completion-native = { path = "../review-completion-native" }
+# float_roundtrip keeps a parsed ledger float bit-identical to Python's float.
+serde_json = { workspace = true, features = ["float_roundtrip"] }
+hex.workspace = true
+sha2.workspace = true
+time.workspace = true
