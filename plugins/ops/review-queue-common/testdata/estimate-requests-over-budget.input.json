@@ -1,0 +1,15 @@
+{
+  "op": "estimate_scan_requests",
+  "rows": [
+    {
+      "issue": "a",
+      "pr_heads": [
+        {
+          "url": "https://example.invalid/pr/0",
+          "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ]
+    }
+  ],
+  "budget": 4
+}

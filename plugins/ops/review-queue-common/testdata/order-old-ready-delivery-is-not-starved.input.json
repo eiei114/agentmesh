@@ -1,0 +1,28 @@
+{
+  "op": "ordered_queue",
+  "now": "2026-01-02T12:00:00+09:00",
+  "rows": [
+    {
+      "issue": "fresh_review",
+      "key": "fresh_review",
+      "project": "p",
+      "status": "in_review",
+      "role": "source",
+      "reason": null,
+      "independent_reviewed": false,
+      "sdk_baseline": false,
+      "issue_age_hours": 1
+    },
+    {
+      "issue": "old_ready",
+      "key": "old_ready",
+      "project": "p",
+      "status": "in_review",
+      "role": "source",
+      "reason": null,
+      "independent_reviewed": true,
+      "sdk_baseline": false,
+      "issue_age_hours": 200
+    }
+  ]
+}

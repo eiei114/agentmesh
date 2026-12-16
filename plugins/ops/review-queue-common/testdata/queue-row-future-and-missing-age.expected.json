@@ -1,0 +1,17 @@
+{
+  "issue": "s",
+  "key": "SYN-2",
+  "project": "p",
+  "status": "in_review",
+  "role": "source",
+  "parent": null,
+  "reason": "no_linked_pr",
+  "deferral_budget": null,
+  "independent_reviewed": false,
+  "sdk_baseline": false,
+  "issue_age_hours": null,
+  "inactivity_hours": null,
+  "review_entered_at": null,
+  "review_wait_coverage": "unknown_native_transition_time",
+  "pr_heads": []
+}

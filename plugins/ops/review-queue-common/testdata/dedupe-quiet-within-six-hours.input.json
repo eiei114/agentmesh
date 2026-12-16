@@ -1,0 +1,17 @@
+{
+  "op": "rejection_dedupe",
+  "issue": {
+    "metadata": {
+      "delivery_review_contexts": {
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": {
+          "input_sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "verdict": "changes_requested",
+          "recorded_at": "2026-01-02T12:00:00+09:00"
+        }
+      }
+    }
+  },
+  "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "fingerprint": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "now": "2026-01-02T17:00:00+09:00"
+}
