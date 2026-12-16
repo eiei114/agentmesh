@@ -1,0 +1,13 @@
+{
+  "ok": false,
+  "violation_count": 1,
+  "violations": [
+    {
+      "code": "documented_command_not_implemented",
+      "detail": "docs declare command that implementation contract does not expose: b",
+      "documented": "b",
+      "implemented": null,
+      "subject": "b"
+    }
+  ]
+}

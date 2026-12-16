@@ -1,0 +1,5 @@
+{
+  "error": "counts keys must be non-empty strings",
+  "error_code": "contract_format",
+  "ok": false
+}

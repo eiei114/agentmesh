@@ -1,0 +1,17 @@
+{
+  "op": "assert_docs_implementation_contract",
+  "documented": {
+    "fields": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h",
+      "i"
+    ]
+  },
+  "implemented": {}
+}

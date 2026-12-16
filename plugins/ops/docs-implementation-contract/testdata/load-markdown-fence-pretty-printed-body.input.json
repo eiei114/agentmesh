@@ -1,0 +1,5 @@
+{
+  "op": "load_contract",
+  "text": "intro\n```docs-implementation-contract-json\n{\n  \"schema_version\": \"docs-implementation-contract.v1\",\n  \"name\": \"work-agent-pr-handoff\",\n  \"commands\": {\n    \"multica issue comment add\": {\n      \"options\": [\n        \"--content-file\",\n        \"--parent\"\n      ],\n      \"preconditions\": [\n        \"issue_id_present\",\n        \"utf8_body_file\"\n      ]\n    },\n    \"multica issue status\": {\n      \"options\": [\n        \"--no-start\"\n      ],\n      \"preconditions\": [\n        \"non_terminal_issue\"\n      ]\n    }\n  },\n  \"fields\": [\n    \"pr_branch\",\n    \"pr_head_sha\",\n    \"pr_number\",\n    \"pr_url\"\n  ],\n  \"preconditions\": [\n    \"source_issue_bound\",\n    \"working_tree_clean\"\n  ],\n  \"targets\": [\n    \"windows-bash\",\n    \"windows-powershell\"\n  ],\n  \"routes\": [\n    \"Codex Release Engineer\",\n    \"Cursor Composer Builder\"\n  ],\n  \"counts\": {\n    \"comment_per_run\": 1,\n    \"max_expanded_comment_threads\": 30\n  }\n}\n```\ntail\n",
+  "label": "doc.md"
+}

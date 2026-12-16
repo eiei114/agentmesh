@@ -1,0 +1,9 @@
+{
+  "op": "normalize_contract",
+  "contract": {
+    "it's": 1,
+    "say \"hi\"": 2,
+    "both ' and \"": 3,
+    "tab\there": 4
+  }
+}

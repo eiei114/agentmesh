@@ -1,0 +1,27 @@
+{
+  "op": "lint_docs_implementation_contract",
+  "documented": {
+    "fields": [
+      " a ",
+      "a",
+      "b"
+    ],
+    "commands": [
+      " run "
+    ],
+    "counts": {
+      " n ": 1
+    }
+  },
+  "implemented": {
+    "fields": [
+      "a"
+    ],
+    "commands": {
+      "run": null
+    },
+    "counts": {
+      "n": 1
+    }
+  }
+}

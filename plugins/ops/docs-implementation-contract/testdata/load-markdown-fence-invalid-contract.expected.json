@@ -1,0 +1,5 @@
+{
+  "error": "contract has unsupported keys: ['bogus']",
+  "error_code": "contract_format",
+  "ok": false
+}

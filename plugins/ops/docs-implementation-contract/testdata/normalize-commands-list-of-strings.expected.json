@@ -1,0 +1,19 @@
+{
+  "commands": {
+    "multica a": {
+      "options": [],
+      "preconditions": []
+    },
+    "multica b": {
+      "options": [],
+      "preconditions": []
+    }
+  },
+  "counts": {},
+  "fields": [],
+  "name": "",
+  "preconditions": [],
+  "routes": [],
+  "schema_version": "docs-implementation-contract.v1",
+  "targets": []
+}

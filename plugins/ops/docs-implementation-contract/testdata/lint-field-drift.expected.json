@@ -1,0 +1,16 @@
+[
+  {
+    "code": "documented_field_not_implemented",
+    "detail": "docs declare field that implementation contract does not expose: docs_only",
+    "documented": "docs_only",
+    "implemented": null,
+    "subject": "docs_only"
+  },
+  {
+    "code": "implemented_field_not_documented",
+    "detail": "implementation exposes field that docs contract omits: impl_only",
+    "documented": null,
+    "implemented": "impl_only",
+    "subject": "impl_only"
+  }
+]

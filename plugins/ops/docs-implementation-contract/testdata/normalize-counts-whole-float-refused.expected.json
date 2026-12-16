@@ -1,0 +1,5 @@
+{
+  "error": "counts.ratio must be an integer",
+  "error_code": "contract_format",
+  "ok": false
+}

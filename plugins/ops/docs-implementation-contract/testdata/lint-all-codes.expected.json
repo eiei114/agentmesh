@@ -1,0 +1,121 @@
+[
+  {
+    "code": "documented_command_not_implemented",
+    "detail": "docs declare command that implementation contract does not expose: docs-cmd",
+    "documented": "docs-cmd",
+    "implemented": null,
+    "subject": "docs-cmd"
+  },
+  {
+    "code": "implemented_command_not_documented",
+    "detail": "implementation exposes command that docs contract omits: impl-cmd",
+    "documented": null,
+    "implemented": "impl-cmd",
+    "subject": "impl-cmd"
+  },
+  {
+    "code": "documented_option_not_implemented",
+    "detail": "docs declare option that implementation contract does not expose: --docs-opt",
+    "documented": "--docs-opt",
+    "implemented": null,
+    "subject": "shared --docs-opt"
+  },
+  {
+    "code": "implemented_option_not_documented",
+    "detail": "implementation exposes option that docs contract omits: --impl-opt",
+    "documented": null,
+    "implemented": "--impl-opt",
+    "subject": "shared --impl-opt"
+  },
+  {
+    "code": "documented_precondition_not_implemented",
+    "detail": "docs declare precondition that implementation contract does not expose: docs_cmd_pre",
+    "documented": "docs_cmd_pre",
+    "implemented": null,
+    "subject": "shared requires docs_cmd_pre"
+  },
+  {
+    "code": "implemented_precondition_not_documented",
+    "detail": "implementation exposes precondition that docs contract omits: impl_cmd_pre",
+    "documented": null,
+    "implemented": "impl_cmd_pre",
+    "subject": "shared requires impl_cmd_pre"
+  },
+  {
+    "code": "documented_field_not_implemented",
+    "detail": "docs declare field that implementation contract does not expose: docs_field",
+    "documented": "docs_field",
+    "implemented": null,
+    "subject": "docs_field"
+  },
+  {
+    "code": "implemented_field_not_documented",
+    "detail": "implementation exposes field that docs contract omits: impl_field",
+    "documented": null,
+    "implemented": "impl_field",
+    "subject": "impl_field"
+  },
+  {
+    "code": "documented_precondition_not_implemented",
+    "detail": "docs declare precondition that implementation contract does not expose: docs_pre",
+    "documented": "docs_pre",
+    "implemented": null,
+    "subject": "docs_pre"
+  },
+  {
+    "code": "implemented_precondition_not_documented",
+    "detail": "implementation exposes precondition that docs contract omits: impl_pre",
+    "documented": null,
+    "implemented": "impl_pre",
+    "subject": "impl_pre"
+  },
+  {
+    "code": "documented_target_not_implemented",
+    "detail": "docs declare target that implementation contract does not expose: docs-target",
+    "documented": "docs-target",
+    "implemented": null,
+    "subject": "docs-target"
+  },
+  {
+    "code": "implemented_target_not_documented",
+    "detail": "implementation exposes target that docs contract omits: impl-target",
+    "documented": null,
+    "implemented": "impl-target",
+    "subject": "impl-target"
+  },
+  {
+    "code": "documented_route_not_implemented",
+    "detail": "docs declare route that implementation contract does not expose: Docs Route",
+    "documented": "Docs Route",
+    "implemented": null,
+    "subject": "Docs Route"
+  },
+  {
+    "code": "implemented_route_not_documented",
+    "detail": "implementation exposes route that docs contract omits: Impl Route",
+    "documented": null,
+    "implemented": "Impl Route",
+    "subject": "Impl Route"
+  },
+  {
+    "code": "documented_count_not_implemented",
+    "detail": "docs declare count that implementation contract does not expose: docs_count",
+    "documented": 1,
+    "implemented": null,
+    "subject": "docs_count"
+  },
+  {
+    "code": "implemented_count_not_documented",
+    "detail": "implementation exposes count that docs contract omits: impl_count",
+    "documented": null,
+    "implemented": 2,
+    "subject": "impl_count"
+  },
+  {
+    "code": "count_mismatch",
+    "detail": "docs declare count 1 but implementation exposes 3",
+    "documented": 1,
+    "implemented": 3,
+    "subject": "shared_count"
+  }
+]

@@ -1,0 +1,4 @@
+{
+  "op": "load_contract",
+  "text": "{\"name\": \"a ```docs-implementation-contract-json\\nx\\n``` b\"}"
+}

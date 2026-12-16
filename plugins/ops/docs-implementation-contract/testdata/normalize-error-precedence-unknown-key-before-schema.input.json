@@ -1,0 +1,7 @@
+{
+  "op": "normalize_contract",
+  "contract": {
+    "bogus": 1,
+    "schema_version": "x"
+  }
+}

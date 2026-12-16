@@ -1,0 +1,9 @@
+[
+  {
+    "code": "implemented_count_not_documented",
+    "detail": "implementation exposes count that docs contract omits: impl_only",
+    "documented": null,
+    "implemented": 4,
+    "subject": "impl_only"
+  }
+]

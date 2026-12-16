@@ -1,0 +1,14 @@
+{
+  "op": "normalize_contract",
+  "contract": {
+    "name": [
+      "a",
+      1,
+      null,
+      true,
+      {
+        "k": "v"
+      }
+    ]
+  }
+}

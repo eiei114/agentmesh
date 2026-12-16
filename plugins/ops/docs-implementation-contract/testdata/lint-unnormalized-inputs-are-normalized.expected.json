@@ -1,0 +1,9 @@
+[
+  {
+    "code": "documented_field_not_implemented",
+    "detail": "docs declare field that implementation contract does not expose: b",
+    "documented": "b",
+    "implemented": null,
+    "subject": "b"
+  }
+]

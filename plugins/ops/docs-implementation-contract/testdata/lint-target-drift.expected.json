@@ -1,0 +1,16 @@
+[
+  {
+    "code": "documented_target_not_implemented",
+    "detail": "docs declare target that implementation contract does not expose: docs-only",
+    "documented": "docs-only",
+    "implemented": null,
+    "subject": "docs-only"
+  },
+  {
+    "code": "implemented_target_not_documented",
+    "detail": "implementation exposes target that docs contract omits: impl-only",
+    "documented": null,
+    "implemented": "impl-only",
+    "subject": "impl-only"
+  }
+]

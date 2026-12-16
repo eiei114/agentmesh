@@ -1,0 +1,21 @@
+{
+  "op": "lint_docs_implementation_contract",
+  "documented": {
+    "commands": {
+      "run": {
+        "preconditions": [
+          "shared_name"
+        ]
+      }
+    },
+    "preconditions": []
+  },
+  "implemented": {
+    "commands": {
+      "run": {}
+    },
+    "preconditions": [
+      "shared_name"
+    ]
+  }
+}

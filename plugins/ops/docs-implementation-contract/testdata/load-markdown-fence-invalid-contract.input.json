@@ -1,0 +1,5 @@
+{
+  "op": "load_contract",
+  "text": "# Runbook\n\n```docs-implementation-contract-json\n{\"bogus\": 1}\n```\n",
+  "label": "runbook.md"
+}

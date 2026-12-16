@@ -1,0 +1,25 @@
+{
+  "op": "lint_docs_implementation_contract",
+  "documented": {
+    "fields": [
+      "d",
+      "b",
+      "a"
+    ],
+    "targets": [
+      "z",
+      "y"
+    ]
+  },
+  "implemented": {
+    "fields": [
+      "e",
+      "c",
+      "a"
+    ],
+    "targets": [
+      "x",
+      "y"
+    ]
+  }
+}

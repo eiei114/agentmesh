@@ -1,0 +1,65 @@
+{
+  "op": "lint_docs_implementation_contract",
+  "documented": {
+    "commands": {
+      "docs-cmd": [
+        "--x"
+      ],
+      "shared": {
+        "options": [
+          "--docs-opt"
+        ],
+        "preconditions": [
+          "docs_cmd_pre"
+        ]
+      }
+    },
+    "fields": [
+      "docs_field"
+    ],
+    "preconditions": [
+      "docs_pre"
+    ],
+    "targets": [
+      "docs-target"
+    ],
+    "routes": [
+      "Docs Route"
+    ],
+    "counts": {
+      "docs_count": 1,
+      "shared_count": 1
+    }
+  },
+  "implemented": {
+    "commands": {
+      "impl-cmd": [
+        "--y"
+      ],
+      "shared": {
+        "options": [
+          "--impl-opt"
+        ],
+        "preconditions": [
+          "impl_cmd_pre"
+        ]
+      }
+    },
+    "fields": [
+      "impl_field"
+    ],
+    "preconditions": [
+      "impl_pre"
+    ],
+    "targets": [
+      "impl-target"
+    ],
+    "routes": [
+      "Impl Route"
+    ],
+    "counts": {
+      "impl_count": 2,
+      "shared_count": 3
+    }
+  }
+}

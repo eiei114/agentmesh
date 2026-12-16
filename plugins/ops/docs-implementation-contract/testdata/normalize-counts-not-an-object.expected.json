@@ -1,0 +1,5 @@
+{
+  "error": "counts must be an object",
+  "error_code": "contract_format",
+  "ok": false
+}
