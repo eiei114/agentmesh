@@ -1,0 +1,17 @@
+{
+  "contract": {
+    "backoff_seconds": [],
+    "cache_key": "",
+    "cache_staleness_seconds": 0,
+    "cleanup_failure_policy": "silent",
+    "early_stop_reason_field": "",
+    "input_cap": 0,
+    "max_retries": 999999,
+    "name": "unbounded-scan",
+    "output_cap": 0,
+    "respect_retry_after": false,
+    "schema_version": "bounded-work-controller.v1",
+    "timeout_seconds": 0
+  },
+  "op": "assert"
+}

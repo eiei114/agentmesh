@@ -1,0 +1,62 @@
+[
+  {
+    "code": "input_cap_unbounded",
+    "detail": "controller must cap scanned or fetched input items",
+    "subject": "input_cap",
+    "value": null
+  },
+  {
+    "code": "output_cap_unbounded",
+    "detail": "controller must cap emitted or persisted output items separately from input",
+    "subject": "output_cap",
+    "value": null
+  },
+  {
+    "code": "timeout_missing",
+    "detail": "external I/O and scan loops must declare a positive timeout",
+    "subject": "timeout_seconds",
+    "value": null
+  },
+  {
+    "code": "retry_unbounded",
+    "detail": "retry loops must declare a finite retry ceiling",
+    "subject": "max_retries",
+    "value": null
+  },
+  {
+    "code": "retry_after_not_respected",
+    "detail": "controllers must honor Retry-After/backoff signals instead of tight loops",
+    "subject": "respect_retry_after",
+    "value": null
+  },
+  {
+    "code": "backoff_missing",
+    "detail": "retry controllers must declare a backoff schedule",
+    "subject": "backoff_seconds",
+    "value": []
+  },
+  {
+    "code": "cache_key_missing",
+    "detail": "cache reuse must declare an explicit cache key",
+    "subject": "cache_key",
+    "value": null
+  },
+  {
+    "code": "cache_staleness_missing",
+    "detail": "cache reuse must declare positive staleness bounds",
+    "subject": "cache_staleness_seconds",
+    "value": null
+  },
+  {
+    "code": "early_stop_reason_missing",
+    "detail": "bounded scans must record why they stopped early",
+    "subject": "early_stop_reason_field",
+    "value": null
+  },
+  {
+    "code": "cleanup_policy_missing",
+    "detail": "cleanup failure handling must be declared explicitly",
+    "subject": "cleanup_failure_policy",
+    "value": null
+  }
+]

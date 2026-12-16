@@ -1,0 +1,60 @@
+{
+  "ok": false,
+  "violation_count": 9,
+  "violations": [
+    {
+      "code": "input_cap_unbounded",
+      "detail": "controller must cap scanned or fetched input items",
+      "subject": "input_cap",
+      "value": 0
+    },
+    {
+      "code": "output_cap_unbounded",
+      "detail": "controller must cap emitted or persisted output items separately from input",
+      "subject": "output_cap",
+      "value": 0
+    },
+    {
+      "code": "timeout_missing",
+      "detail": "external I/O and scan loops must declare a positive timeout",
+      "subject": "timeout_seconds",
+      "value": 0.0
+    },
+    {
+      "code": "retry_after_not_respected",
+      "detail": "controllers must honor Retry-After/backoff signals instead of tight loops",
+      "subject": "respect_retry_after",
+      "value": false
+    },
+    {
+      "code": "backoff_missing",
+      "detail": "retry controllers must declare a backoff schedule",
+      "subject": "backoff_seconds",
+      "value": []
+    },
+    {
+      "code": "cache_key_missing",
+      "detail": "cache reuse must declare an explicit cache key",
+      "subject": "cache_key",
+      "value": ""
+    },
+    {
+      "code": "cache_staleness_missing",
+      "detail": "cache reuse must declare positive staleness bounds",
+      "subject": "cache_staleness_seconds",
+      "value": 0.0
+    },
+    {
+      "code": "early_stop_reason_missing",
+      "detail": "bounded scans must record why they stopped early",
+      "subject": "early_stop_reason_field",
+      "value": ""
+    },
+    {
+      "code": "cleanup_failure_silent",
+      "detail": "cleanup failures must not be swallowed silently",
+      "subject": "cleanup_failure_policy",
+      "value": "silent"
+    }
+  ]
+}

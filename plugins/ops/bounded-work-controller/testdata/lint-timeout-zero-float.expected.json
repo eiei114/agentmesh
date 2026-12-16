@@ -1,0 +1,8 @@
+[
+  {
+    "code": "timeout_missing",
+    "detail": "external I/O and scan loops must declare a positive timeout",
+    "subject": "timeout_seconds",
+    "value": 0.0
+  }
+]

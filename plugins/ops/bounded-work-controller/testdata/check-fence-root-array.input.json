@@ -1,0 +1,4 @@
+{
+  "op": "check",
+  "text": "# Controller\n\nBefore.\n\n```bounded-work-controller-json\n[1, 2]\n```\n\nAfter.\n"
+}

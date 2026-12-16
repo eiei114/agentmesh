@@ -1,0 +1,8 @@
+[
+  {
+    "code": "backoff_missing",
+    "detail": "retry controllers must declare a backoff schedule",
+    "subject": "backoff_seconds",
+    "value": []
+  }
+]

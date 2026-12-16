@@ -1,0 +1,4 @@
+{
+  "op": "load",
+  "text": "\n  {\"schema_version\": \"bounded-work-controller.v1\", \"name\": \"review-signal-prefilter\", \"input_cap\": 500, \"output_cap\": 120, \"timeout_seconds\": 30, \"max_retries\": 3, \"respect_retry_after\": true, \"backoff_seconds\": [1, 2, 4], \"cache_key\": \"review-signals:repo:{repo}:since:{since}\", \"cache_staleness_seconds\": 900, \"early_stop_reason_field\": \"stop_reason\", \"cleanup_failure_policy\": \"surface_error\"}"
+}

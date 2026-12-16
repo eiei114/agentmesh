@@ -1,0 +1,6 @@
+{
+  "contract": {
+    "name": "bare"
+  },
+  "op": "lint"
+}
