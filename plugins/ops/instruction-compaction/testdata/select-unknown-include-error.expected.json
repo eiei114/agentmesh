@@ -1,0 +1,5 @@
+{
+  "error": "agent id is not in compaction policy: zzz",
+  "error_code": "compaction",
+  "ok": false
+}

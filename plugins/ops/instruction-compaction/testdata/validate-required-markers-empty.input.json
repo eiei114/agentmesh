@@ -1,0 +1,9 @@
+{
+  "agent_id": "agent-a",
+  "compacted": "PRODUCTIVE PROGRESS CONTRACT v2\n\nDomain safety rule:",
+  "op": "validate_compacted_output",
+  "target": {
+    "expected_after_sha256": "f6d12d2146a194db320a5a4535949699e4ffe8f3519196f564d0bedd2d07ccba",
+    "required_markers": []
+  }
+}

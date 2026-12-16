@@ -1,0 +1,13 @@
+{
+  "exclude_ids": [],
+  "include_ids": [],
+  "op": "select_targets",
+  "targets": [
+    {
+      "name": "x"
+    },
+    {
+      "agent_id": "agent-a"
+    }
+  ]
+}

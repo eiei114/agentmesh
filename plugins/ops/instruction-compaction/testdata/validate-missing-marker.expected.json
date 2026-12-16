@@ -1,0 +1,5 @@
+{
+  "error": "domain invariant missing for agent-a: Missing rule:",
+  "error_code": "compaction",
+  "ok": false
+}

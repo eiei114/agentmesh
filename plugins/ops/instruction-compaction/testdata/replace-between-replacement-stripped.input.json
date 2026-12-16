@@ -1,0 +1,7 @@
+{
+  "end_marker": "Y:",
+  "op": "replace_between",
+  "replacement": "  \n new body \n",
+  "start_marker": "X:",
+  "text": "head\n\nX:\n- drop\n\nY: tail"
+}

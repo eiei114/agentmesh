@@ -1,0 +1,5 @@
+{
+  "error": "old productive progress marker is missing",
+  "error_code": "compaction",
+  "ok": false
+}

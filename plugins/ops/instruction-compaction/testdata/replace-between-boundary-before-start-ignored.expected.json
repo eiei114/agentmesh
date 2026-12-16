@@ -1,0 +1,5 @@
+{
+  "error": "found 'X:' without boundary 'Y:'",
+  "error_code": "compaction",
+  "ok": false
+}

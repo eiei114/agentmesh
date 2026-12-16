@@ -1,0 +1,5 @@
+{
+  "error": "found \"it's:\" without boundary 'Y\\\\n'",
+  "error_code": "compaction",
+  "ok": false
+}
