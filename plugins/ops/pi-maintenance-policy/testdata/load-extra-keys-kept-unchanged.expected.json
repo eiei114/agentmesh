@@ -1,0 +1,16 @@
+{
+  "dependabot_weekly": {
+    "day": "monday",
+    "enabled": true
+  },
+  "extra": [
+    1,
+    {
+      "a": null
+    }
+  ],
+  "new_work": false,
+  "note": "kept",
+  "project_key_prefix": "pi-",
+  "schema_version": 1
+}

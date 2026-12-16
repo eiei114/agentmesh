@@ -1,0 +1,7 @@
+{
+  "key": "5-x",
+  "op": "in_scope",
+  "policy": {
+    "project_key_prefix": 5
+  }
+}

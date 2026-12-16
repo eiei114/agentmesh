@@ -1,0 +1,4 @@
+{
+  "op": "load_policy",
+  "text": "{\"project_key_prefix\": \"pi-\", \"new_work\": false, \"dependabot_weekly\": {\"enabled\": true, \"day\": \"monday\"}}"
+}

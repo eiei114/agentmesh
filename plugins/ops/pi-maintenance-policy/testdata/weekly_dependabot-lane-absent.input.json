@@ -1,0 +1,9 @@
+{
+  "key": "pi-sdk-bump",
+  "op": "weekly_dependabot",
+  "policy": {
+    "new_work": false,
+    "project_key_prefix": "pi-",
+    "schema_version": 1
+  }
+}

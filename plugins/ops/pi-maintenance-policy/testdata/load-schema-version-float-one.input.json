@@ -1,0 +1,4 @@
+{
+  "op": "load_policy",
+  "text": "{\"schema_version\": 1.0, \"project_key_prefix\": \"pi-\", \"new_work\": false}"
+}

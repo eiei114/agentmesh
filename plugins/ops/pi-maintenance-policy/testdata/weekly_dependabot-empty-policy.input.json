@@ -1,0 +1,5 @@
+{
+  "key": "pi-sdk-bump",
+  "op": "weekly_dependabot",
+  "policy": {}
+}
