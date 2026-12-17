@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "'bool' object is not iterable"
+  }
+}

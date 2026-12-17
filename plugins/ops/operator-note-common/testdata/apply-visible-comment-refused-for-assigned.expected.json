@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "visible operator note refused: assigned issues retrigger comment-triggered runs; use metadata-only mode or pass --unassign-first / safe-operator-stop.py"
+  }
+}

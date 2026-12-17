@@ -1,0 +1,29 @@
+{
+  "op": "cancel_non_terminal_runs",
+  "runs": [
+    {
+      "id": 42,
+      "status": "running"
+    },
+    {
+      "id": 1.5,
+      "status": "queued"
+    },
+    {
+      "id": 1.0,
+      "status": "queued"
+    },
+    {
+      "id": true,
+      "status": "running"
+    },
+    {
+      "id": 1e+16,
+      "status": "running"
+    },
+    {
+      "id": 1e-05,
+      "status": "running"
+    }
+  ]
+}

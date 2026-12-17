@@ -1,0 +1,37 @@
+{
+  "op": "plan_operator_note",
+  "issue": {
+    "identifier": "SYN-1",
+    "id": "issue-1",
+    "assignee_id": "agent-1"
+  },
+  "kind": "note",
+  "body": "  scope drift  ",
+  "source": "test",
+  "visible_comment": true,
+  "unassign_first": true,
+  "runs": [
+    {
+      "id": "r1",
+      "status": "running"
+    },
+    {
+      "id": "r2",
+      "status": "completed"
+    },
+    {
+      "id": "r3",
+      "status": "queued"
+    }
+  ],
+  "generated_at": "2026-06-30T00:00:00+00:00",
+  "extra_visible_lines": [
+    "- stop: `requested`"
+  ],
+  "extra_metadata": [
+    [
+      "safe_stop",
+      "yes"
+    ]
+  ]
+}

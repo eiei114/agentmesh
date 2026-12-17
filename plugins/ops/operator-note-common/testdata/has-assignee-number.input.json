@@ -1,0 +1,6 @@
+{
+  "op": "issue_has_assignee",
+  "issue": {
+    "assignee_id": 7
+  }
+}

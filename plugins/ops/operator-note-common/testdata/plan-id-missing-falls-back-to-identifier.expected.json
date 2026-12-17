@@ -1,0 +1,55 @@
+{
+  "result": {
+    "assignee_cleared": true,
+    "cancelled_runs": [
+      "r1"
+    ],
+    "issue_key": "SYN-6",
+    "kind": "note",
+    "metadata_only": true,
+    "recorded_at": "2026-06-30T00:00:00+00:00",
+    "visibility_reason": "unassign_first",
+    "visible_comment": false
+  },
+  "steps": [
+    {
+      "issue_id": "SYN-6",
+      "run_id": "r1",
+      "step": "cancel_task"
+    },
+    {
+      "issue_key": "SYN-6",
+      "step": "unassign"
+    },
+    {
+      "issue_key": "SYN-6",
+      "key": "operator_note_last_at",
+      "step": "metadata_set",
+      "value": "2026-06-30T00:00:00+00:00"
+    },
+    {
+      "issue_key": "SYN-6",
+      "key": "operator_note_kind",
+      "step": "metadata_set",
+      "value": "note"
+    },
+    {
+      "issue_key": "SYN-6",
+      "key": "operator_note_body",
+      "step": "metadata_set",
+      "value": "  scope drift  "
+    },
+    {
+      "issue_key": "SYN-6",
+      "key": "operator_note_source",
+      "step": "metadata_set",
+      "value": "test"
+    },
+    {
+      "issue_key": "SYN-6",
+      "key": "operator_note_previous_assignee",
+      "step": "metadata_set",
+      "value": "a"
+    }
+  ]
+}

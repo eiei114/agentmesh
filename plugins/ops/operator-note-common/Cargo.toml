@@ -1,0 +1,15 @@
+[package]
+name = "agentmesh-ops-operator-note-common"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+rust-version.workspace = true
+description = "Operator-note decision core port: visibility, comment format, metadata and cancel plans (unstable)"
+
+[lints]
+workspace = true
+
+[dependencies]
+agentmesh-ops-kit = { path = "../kit" }
+serde_json.workspace = true
