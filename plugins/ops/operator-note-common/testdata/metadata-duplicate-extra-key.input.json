@@ -1,0 +1,21 @@
+{
+  "op": "record_operator_note_metadata",
+  "kind": "stop",
+  "body": "b",
+  "source": "s",
+  "generated_at": "2026-06-30T00:00:00+00:00",
+  "extra_metadata": [
+    [
+      "a",
+      "first"
+    ],
+    [
+      "b",
+      "x"
+    ],
+    [
+      "a",
+      "last"
+    ]
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "op": "plan_operator_note",
+  "issue": {
+    "identifier": "SYN-4",
+    "id": "issue-4",
+    "assignee_id": 12
+  },
+  "kind": "note",
+  "body": "  scope drift  ",
+  "source": "test",
+  "visible_comment": false,
+  "unassign_first": true,
+  "runs": [],
+  "generated_at": "2026-06-30T00:00:00+00:00"
+}

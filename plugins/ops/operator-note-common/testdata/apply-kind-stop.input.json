@@ -1,0 +1,15 @@
+{
+  "op": "apply_operator_note",
+  "issue": {
+    "identifier": "SYN-1",
+    "id": "issue-1",
+    "assignee_id": "agent-1"
+  },
+  "kind": "stop",
+  "body": "  scope drift  ",
+  "source": "test",
+  "visible_comment": false,
+  "unassign_first": false,
+  "runs": [],
+  "generated_at": "2026-06-30T00:00:00+00:00"
+}

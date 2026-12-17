@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "'str' object has no attribute 'get'"
+  }
+}

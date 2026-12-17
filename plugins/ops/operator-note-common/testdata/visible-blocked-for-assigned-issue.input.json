@@ -1,0 +1,7 @@
+{
+  "op": "visible_comment_allowed",
+  "issue": {
+    "assignee_id": "agent-1"
+  },
+  "unassign_first": false
+}

@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "unsupported operator note kind: diagnosis\n"
+  }
+}

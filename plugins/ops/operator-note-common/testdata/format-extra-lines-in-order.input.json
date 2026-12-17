@@ -1,0 +1,12 @@
+{
+  "op": "format_operator_note_visible_comment",
+  "kind": "split",
+  "body": "split it",
+  "source": "s",
+  "generated_at": "2026-06-30T00:00:00+00:00",
+  "extra_lines": [
+    "- task: `t-1`",
+    "- previous_assignee: `agent-1`",
+    "- task: `t-1`"
+  ]
+}
