@@ -1,0 +1,21 @@
+{
+  "parsed": {
+    "base_branch": null,
+    "base_sha": null,
+    "branch": null,
+    "closed": true,
+    "comment_at": "2026-01-01T00:00:00Z",
+    "comment_id": "c1",
+    "file_sha256": {},
+    "head_sha": null,
+    "patch": "diff --git a/src/lib.rs b/src/lib.rs\n--- a/src/lib.rs\n+++ b/src/lib.rs\n@@ -1 +1 @@\n-old\n+new\n",
+    "pr_url": null,
+    "pushed": false,
+    "qoder_result": "success",
+    "repository": null
+  },
+  "reasons": [
+    "missing_base_sha"
+  ],
+  "usable": false
+}

@@ -1,0 +1,13 @@
+{
+  "base_branch": "main",
+  "base_sha": null,
+  "branch": null,
+  "closed": true,
+  "file_sha256": {},
+  "head_sha": null,
+  "patch": "diff --git a/日本.txt b/日本.txt\n+語\n",
+  "pr_url": null,
+  "pushed": false,
+  "qoder_result": "success",
+  "repository": "例/リポジトリ"
+}
