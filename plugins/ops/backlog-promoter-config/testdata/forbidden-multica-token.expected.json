@@ -1,0 +1,7 @@
+{
+  "error": {
+    "message": "forbidden config key `multica_token` (secret/path/shell fields rejected)",
+    "type": "ConfigError"
+  },
+  "ok": false
+}

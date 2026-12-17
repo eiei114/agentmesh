@@ -329,6 +329,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-backlog-promoter-config"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+ "toml",
+]
+
+[[package]]
 name = "agentmesh-ops-backlog-promoter-snapshot"
 version = "0.1.0"
 dependencies = [

@@ -1,0 +1,7 @@
+{
+  "error": {
+    "message": "canary.max_normal_promotions_per_run out of range",
+    "type": "ConfigError"
+  },
+  "ok": false
+}

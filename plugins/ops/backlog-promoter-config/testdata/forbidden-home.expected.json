@@ -1,0 +1,7 @@
+{
+  "error": {
+    "message": "forbidden config key `paths.home` (secret/path/shell fields rejected)",
+    "type": "ConfigError"
+  },
+  "ok": false
+}

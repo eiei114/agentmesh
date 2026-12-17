@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "cannot expand `~`: home directory is not available"
+  }
+}

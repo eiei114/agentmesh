@@ -1,0 +1,7 @@
+{
+  "error": {
+    "message": "forbidden config key `shadow.zz_secret` (secret/path/shell fields rejected)",
+    "type": "ConfigError"
+  },
+  "ok": false
+}

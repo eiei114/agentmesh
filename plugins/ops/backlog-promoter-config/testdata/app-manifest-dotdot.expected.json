@@ -1,0 +1,7 @@
+{
+  "error": {
+    "message": "app_manifest/pin_file must not contain '..'",
+    "type": "ConfigError"
+  },
+  "ok": false
+}

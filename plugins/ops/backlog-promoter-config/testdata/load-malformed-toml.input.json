@@ -1,0 +1,5 @@
+{
+  "op": "load_config",
+  "toml_text": "schema_version = \n[pins\n",
+  "home": "/home/synthetic"
+}

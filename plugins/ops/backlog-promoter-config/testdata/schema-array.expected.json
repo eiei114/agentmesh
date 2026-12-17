@@ -1,0 +1,7 @@
+{
+  "error": {
+    "message": "unsupported schema_version: \"['a', 'b']\" (expected agentmesh-backlog-promoter-config.v0)",
+    "type": "ConfigError"
+  },
+  "ok": false
+}

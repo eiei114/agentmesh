@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "config value has an unexpected type or format"
+  }
+}
