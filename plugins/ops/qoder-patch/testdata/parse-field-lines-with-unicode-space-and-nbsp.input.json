@@ -1,0 +1,4 @@
+{
+  "op": "parse",
+  "text": "QODER_RESULT: success \nBASE_BRANCH:　main\nQODER_PATCH_BEGIN\n```diff\ndiff --git a/src/lib.rs b/src/lib.rs\n--- a/src/lib.rs\n+++ b/src/lib.rs\n@@ -1 +1 @@\n-old\n+new\n```\nQODER_PATCH_END\n"
+}

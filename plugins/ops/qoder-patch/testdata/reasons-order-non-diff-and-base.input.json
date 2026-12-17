@@ -1,0 +1,16 @@
+{
+  "op": "usable_reasons",
+  "parsed": {
+    "base_branch": "main",
+    "base_sha": "abc",
+    "branch": null,
+    "closed": false,
+    "file_sha256": {},
+    "head_sha": null,
+    "patch": "words",
+    "pr_url": null,
+    "pushed": false,
+    "qoder_result": "partial",
+    "repository": "example/repo"
+  }
+}

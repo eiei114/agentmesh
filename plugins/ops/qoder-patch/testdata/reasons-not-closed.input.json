@@ -1,0 +1,16 @@
+{
+  "op": "usable_reasons",
+  "parsed": {
+    "base_branch": "main",
+    "base_sha": "89abcdef0123456789abcdef0123456789abcdef",
+    "branch": null,
+    "closed": false,
+    "file_sha256": {},
+    "head_sha": null,
+    "patch": "diff --git a/src/lib.rs b/src/lib.rs\n--- a/src/lib.rs\n+++ b/src/lib.rs\n@@ -1 +1 @@\n-old\n+new\n",
+    "pr_url": null,
+    "pushed": false,
+    "qoder_result": "success",
+    "repository": "example/repo"
+  }
+}

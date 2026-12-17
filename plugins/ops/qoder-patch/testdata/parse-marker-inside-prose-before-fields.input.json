@@ -1,0 +1,4 @@
+{
+  "op": "parse",
+  "text": "Intro mentions QODER_PATCH_BEGIN inline.\nQODER_RESULT: success\nQODER_PATCH_BEGIN\ndiff --git a/src/lib.rs b/src/lib.rs\n--- a/src/lib.rs\n+++ b/src/lib.rs\n@@ -1 +1 @@\n-old\n+new\n"
+}
