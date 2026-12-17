@@ -1,0 +1,7 @@
+{
+  "error": {
+    "message": "paths.pin_file is required",
+    "type": "ConfigError"
+  },
+  "ok": false
+}

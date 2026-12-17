@@ -1,0 +1,7 @@
+{
+  "error": {
+    "message": "app_manifest/pin_file must be relative to agentmesh_root",
+    "type": "ConfigError"
+  },
+  "ok": false
+}

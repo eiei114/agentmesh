@@ -1,0 +1,7 @@
+{
+  "error": {
+    "message": "pins.current_tag must start with v or agentmesh-",
+    "type": "ConfigError"
+  },
+  "ok": false
+}

@@ -1,0 +1,7 @@
+{
+  "error": {
+    "message": "unsupported pins.current_target: bad",
+    "type": "ConfigError"
+  },
+  "ok": false
+}

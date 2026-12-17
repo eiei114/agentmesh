@@ -1,0 +1,7 @@
+{
+  "error": {
+    "message": "pins.current_release_manifest_sha256 must be 64-char lowercase hex",
+    "type": "ConfigError"
+  },
+  "ok": false
+}

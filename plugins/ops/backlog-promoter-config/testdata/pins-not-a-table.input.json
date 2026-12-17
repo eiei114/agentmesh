@@ -1,0 +1,5 @@
+{
+  "op": "load_config",
+  "toml_text": "schema_version = \"agentmesh-backlog-promoter-config.v0\"\npins = \"x\"\n\n[paths]\nagentmesh_root = \"/synthetic/agentmesh\"\npin_file = \"pins/agentmesh.pin\"\n\n",
+  "home": "/home/synthetic"
+}

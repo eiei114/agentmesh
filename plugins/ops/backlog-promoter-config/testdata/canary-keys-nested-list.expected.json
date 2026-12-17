@@ -1,0 +1,7 @@
+{
+  "error": {
+    "message": "canary.project_keys must be a list of strings",
+    "type": "ConfigError"
+  },
+  "ok": false
+}
