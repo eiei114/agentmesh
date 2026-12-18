@@ -1,0 +1,7 @@
+{
+  "agentmesh_available": false,
+  "contract_exists": true,
+  "force_kind": "Decision",
+  "op": "evaluate_route",
+  "query": "判断の根拠"
+}

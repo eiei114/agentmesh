@@ -1,0 +1,11 @@
+{
+  "agentmesh_available": true,
+  "contract_exists": true,
+  "op": "evaluate_route",
+  "query": "Why did the AgentMesh decision change?",
+  "runner": {
+    "outcome": "completed",
+    "returncode": 0,
+    "stdout": "{\"mode_used\": \"hybrid\", \"evidence\": [{\"title\": \"\\u5224\\u65ad\\u30e1\\u30e2\", \"tags\": [\"a\", \"b\"], \"n\": null, \"ok\": true}], \"extra\": {\"x\": 1.0}}"
+  }
+}

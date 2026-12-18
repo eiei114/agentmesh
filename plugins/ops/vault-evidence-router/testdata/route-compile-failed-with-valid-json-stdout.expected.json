@@ -1,0 +1,6 @@
+{
+  "exit_code": 1,
+  "fallback_required": true,
+  "reason": "agentmesh_compile_failed",
+  "route": "qmd"
+}

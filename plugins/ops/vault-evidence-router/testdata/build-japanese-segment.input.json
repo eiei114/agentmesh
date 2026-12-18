@@ -1,0 +1,7 @@
+{
+  "executable": "agentmesh-test",
+  "kind": "Decision",
+  "op": "build_compile_command",
+  "query_path": "/synthetic/vault/メモ/q.txt",
+  "root": "/synthetic/vault"
+}

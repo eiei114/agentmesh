@@ -1,0 +1,11 @@
+{
+  "fallback_required": true,
+  "graph_used": false,
+  "kind": "Decision",
+  "packet": {
+    "evidence": null,
+    "mode_used": "lexical"
+  },
+  "reason": "decision_evidence_intent",
+  "route": "agentmesh_evidence"
+}

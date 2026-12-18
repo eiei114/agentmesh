@@ -1,0 +1,17 @@
+{
+  "fallback_required": false,
+  "graph_used": true,
+  "kind": "Decision",
+  "packet": {
+    "evidence": [
+      {
+        "rank": 2,
+        "score": 1.5,
+        "source_path": "a.md"
+      }
+    ],
+    "mode_used": "hybrid"
+  },
+  "reason": "decision_evidence_intent",
+  "route": "agentmesh_evidence"
+}

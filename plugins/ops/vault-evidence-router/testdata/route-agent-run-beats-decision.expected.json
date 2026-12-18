@@ -1,0 +1,13 @@
+{
+  "fallback_required": false,
+  "graph_used": false,
+  "kind": "AgentRun",
+  "packet": {
+    "evidence": [
+      1
+    ],
+    "mode_used": "lexical"
+  },
+  "reason": "agent_run_evidence_intent",
+  "route": "agentmesh_evidence"
+}

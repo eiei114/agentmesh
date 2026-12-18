@@ -1,0 +1,11 @@
+{
+  "agentmesh_available": true,
+  "contract_exists": true,
+  "op": "evaluate_route",
+  "query": "agentrun handoff",
+  "runner": {
+    "outcome": "completed",
+    "returncode": 0,
+    "stdout": "{\"mode_used\": \"hybrid\", \"evidence\": [1]}"
+  }
+}

@@ -1,0 +1,19 @@
+[
+  "agentmesh-test",
+  "evidence",
+  "compile",
+  "--root",
+  "/synthetic/vault",
+  "--contract",
+  "4_Project/Multica-Agent-Strategy/Research/okf-evidence-compiler-contract-v2.md",
+  "--query-file",
+  ".pi-subagents/evidence-query-0123.txt",
+  "--kind",
+  "Decision",
+  "--namespace",
+  "lane:multica-agent-strategy",
+  "--mode",
+  "hybrid",
+  "--graph",
+  "4_Project/Multica-Agent-Strategy/Data/okf-evidence-derived-graph-v2.json"
+]

@@ -1,0 +1,9 @@
+{
+  "agentmesh_available": true,
+  "contract_exists": true,
+  "op": "evaluate_route",
+  "query": "Why did the AgentMesh decision change?",
+  "runner": {
+    "outcome": "start_failed"
+  }
+}
