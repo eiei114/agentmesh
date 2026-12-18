@@ -1,0 +1,16 @@
+{
+  "fallback_required": false,
+  "graph_used": true,
+  "kind": "Decision",
+  "packet": {
+    "evidence": [
+      {
+        "source_path": "docs/decision.md"
+      }
+    ],
+    "mode_used": "hybrid",
+    "status": "ok"
+  },
+  "reason": "caller_forced_evidence",
+  "route": "agentmesh_evidence"
+}

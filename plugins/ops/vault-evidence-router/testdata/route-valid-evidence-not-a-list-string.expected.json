@@ -1,0 +1,10 @@
+{
+  "fallback_required": true,
+  "graph_used": false,
+  "kind": "Decision",
+  "packet": {
+    "evidence": "a.md"
+  },
+  "reason": "decision_evidence_intent",
+  "route": "agentmesh_evidence"
+}

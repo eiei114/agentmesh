@@ -1,0 +1,8 @@
+{
+  "executable": "agentmesh-test",
+  "kind": "AgentRun",
+  "namespace": "lane:other",
+  "op": "build_compile_command",
+  "query_path": "/synthetic/vault/.pi-subagents/evidence-query-0123.txt",
+  "root": "/synthetic/vault"
+}

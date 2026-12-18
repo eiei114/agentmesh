@@ -1,0 +1,11 @@
+{
+  "fallback_required": true,
+  "graph_used": true,
+  "kind": "Decision",
+  "packet": {
+    "mode_used": "hybrid",
+    "status": "ok"
+  },
+  "reason": "decision_evidence_intent",
+  "route": "agentmesh_evidence"
+}

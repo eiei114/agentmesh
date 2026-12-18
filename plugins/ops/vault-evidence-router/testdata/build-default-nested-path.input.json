@@ -1,0 +1,8 @@
+{
+  "executable": "agentmesh-test",
+  "kind": "Decision",
+  "namespace": "lane:synthetic",
+  "op": "build_compile_command",
+  "query_path": "/synthetic/vault/.pi-subagents/evidence-query-0123.txt",
+  "root": "/synthetic/vault"
+}
