@@ -1,0 +1,368 @@
+{
+  "calls": [
+    {
+      "argv": [
+        "autopilot",
+        "list",
+        "--output",
+        "json"
+      ],
+      "tool": "api"
+    },
+    {
+      "argv": [
+        "issue",
+        "list",
+        "--status",
+        "backlog",
+        "--limit",
+        "100",
+        "--offset",
+        "0",
+        "--output",
+        "json",
+        "--fields",
+        "id,project_id,assignee_type"
+      ],
+      "tool": "api"
+    },
+    {
+      "argv": [
+        "project",
+        "resource",
+        "list",
+        "p-z",
+        "--output",
+        "json"
+      ],
+      "tool": "api"
+    },
+    {
+      "argv": [
+        "project",
+        "resource",
+        "list",
+        "p-a",
+        "--output",
+        "json"
+      ],
+      "tool": "api"
+    },
+    {
+      "argv": [
+        "project",
+        "resource",
+        "list",
+        "p-m",
+        "--output",
+        "json"
+      ],
+      "tool": "api"
+    },
+    {
+      "argv": [
+        "project",
+        "resource",
+        "list",
+        "p-b",
+        "--output",
+        "json"
+      ],
+      "tool": "api"
+    },
+    {
+      "argv": [
+        "autopilot",
+        "trigger-list",
+        "ap-a",
+        "--output",
+        "json"
+      ],
+      "tool": "api"
+    },
+    {
+      "argv": [
+        "autopilot",
+        "trigger-update",
+        "ap-a",
+        "t-ap-a",
+        "--enabled=false",
+        "--output",
+        "json"
+      ],
+      "tool": "api"
+    },
+    {
+      "argv": [
+        "autopilot",
+        "trigger-list",
+        "ap-a",
+        "--output",
+        "json"
+      ],
+      "tool": "api"
+    },
+    {
+      "argv": [
+        "autopilot",
+        "trigger-list",
+        "ap-b",
+        "--output",
+        "json"
+      ],
+      "tool": "api"
+    },
+    {
+      "argv": [
+        "autopilot",
+        "trigger-update",
+        "ap-b",
+        "t-ap-b",
+        "--enabled=false",
+        "--output",
+        "json"
+      ],
+      "tool": "api"
+    },
+    {
+      "argv": [
+        "autopilot",
+        "trigger-list",
+        "ap-b",
+        "--output",
+        "json"
+      ],
+      "tool": "api"
+    },
+    {
+      "argv": [
+        "autopilot",
+        "trigger-list",
+        "ap-m",
+        "--output",
+        "json"
+      ],
+      "tool": "api"
+    },
+    {
+      "argv": [
+        "autopilot",
+        "trigger-update",
+        "ap-m",
+        "t-ap-m",
+        "--enabled=false",
+        "--output",
+        "json"
+      ],
+      "tool": "api"
+    },
+    {
+      "argv": [
+        "autopilot",
+        "trigger-list",
+        "ap-m",
+        "--output",
+        "json"
+      ],
+      "tool": "api"
+    },
+    {
+      "argv": [
+        "autopilot",
+        "trigger-list",
+        "ap-z",
+        "--output",
+        "json"
+      ],
+      "tool": "api"
+    },
+    {
+      "argv": [
+        "autopilot",
+        "trigger-update",
+        "ap-z",
+        "t-ap-z",
+        "--enabled=false",
+        "--output",
+        "json"
+      ],
+      "tool": "api"
+    },
+    {
+      "argv": [
+        "autopilot",
+        "trigger-list",
+        "ap-z",
+        "--output",
+        "json"
+      ],
+      "tool": "api"
+    }
+  ],
+  "result": {
+    "apply": true,
+    "closed": [
+      {
+        "action": "closed",
+        "autopilot": "ap-a",
+        "requested": 1,
+        "title": "V2 intake - alpha",
+        "triggers": [
+          "t-ap-a"
+        ]
+      },
+      {
+        "action": "closed",
+        "autopilot": "ap-b",
+        "requested": 1,
+        "title": "V2 intake - alpha",
+        "triggers": [
+          "t-ap-b"
+        ]
+      },
+      {
+        "action": "closed",
+        "autopilot": "ap-m",
+        "requested": 1,
+        "title": "V2 intake - mu",
+        "triggers": [
+          "t-ap-m"
+        ]
+      },
+      {
+        "action": "closed",
+        "autopilot": "ap-z",
+        "requested": 1,
+        "title": "V2 intake - zeta",
+        "triggers": [
+          "t-ap-z"
+        ]
+      }
+    ],
+    "errors": [],
+    "held": 4,
+    "ok": true,
+    "opened": [],
+    "reads": {
+      "backlog_projects": 0,
+      "dependency_repos": 0,
+      "intakes": 4
+    }
+  },
+  "state": {
+    "gated": {
+      "ap-a": {
+        "project_id": "p-a",
+        "since": "2026-12-05T10:00:00+00:00",
+        "title": "V2 intake - alpha",
+        "triggers": [
+          {
+            "cron_expression": "31 1,5,7,15 * * *",
+            "id": "t-ap-a",
+            "label": null,
+            "timezone": "Asia/Tokyo"
+          }
+        ]
+      },
+      "ap-b": {
+        "project_id": "p-b",
+        "since": "2026-12-05T10:00:00+00:00",
+        "title": "V2 intake - alpha",
+        "triggers": [
+          {
+            "cron_expression": "31 1,5,7,15 * * *",
+            "id": "t-ap-b",
+            "label": null,
+            "timezone": "Asia/Tokyo"
+          }
+        ]
+      },
+      "ap-m": {
+        "project_id": "p-m",
+        "since": "2026-12-05T10:00:00+00:00",
+        "title": "V2 intake - mu",
+        "triggers": [
+          {
+            "cron_expression": "31 1,5,7,15 * * *",
+            "id": "t-ap-m",
+            "label": null,
+            "timezone": "Asia/Tokyo"
+          }
+        ]
+      },
+      "ap-z": {
+        "project_id": "p-z",
+        "since": "2026-12-05T10:00:00+00:00",
+        "title": "V2 intake - zeta",
+        "triggers": [
+          {
+            "cron_expression": "31 1,5,7,15 * * *",
+            "id": "t-ap-z",
+            "label": null,
+            "timezone": "Asia/Tokyo"
+          }
+        ]
+      }
+    },
+    "repos": {
+      "p-a": {
+        "at": "2026-12-05T10:00:00+00:00",
+        "repos": []
+      },
+      "p-b": {
+        "at": "2026-12-05T10:00:00+00:00",
+        "repos": []
+      },
+      "p-m": {
+        "at": "2026-12-05T10:00:00+00:00",
+        "repos": []
+      },
+      "p-z": {
+        "at": "2026-12-05T10:00:00+00:00",
+        "repos": []
+      }
+    }
+  },
+  "triggers": {
+    "ap-a": [
+      {
+        "cron_expression": "31 1,5,7,15 * * *",
+        "enabled": false,
+        "id": "t-ap-a",
+        "kind": "schedule",
+        "label": null,
+        "timezone": "Asia/Tokyo"
+      }
+    ],
+    "ap-b": [
+      {
+        "cron_expression": "31 1,5,7,15 * * *",
+        "enabled": false,
+        "id": "t-ap-b",
+        "kind": "schedule",
+        "label": null,
+        "timezone": "Asia/Tokyo"
+      }
+    ],
+    "ap-m": [
+      {
+        "cron_expression": "31 1,5,7,15 * * *",
+        "enabled": false,
+        "id": "t-ap-m",
+        "kind": "schedule",
+        "label": null,
+        "timezone": "Asia/Tokyo"
+      }
+    ],
+    "ap-z": [
+      {
+        "cron_expression": "31 1,5,7,15 * * *",
+        "enabled": false,
+        "id": "t-ap-z",
+        "kind": "schedule",
+        "label": null,
+        "timezone": "Asia/Tokyo"
+      }
+    ]
+  }
+}

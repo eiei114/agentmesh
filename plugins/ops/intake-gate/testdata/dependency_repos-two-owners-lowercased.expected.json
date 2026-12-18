@@ -1,0 +1,42 @@
+{
+  "calls": [
+    {
+      "argv": [
+        "search",
+        "prs",
+        "--owner",
+        "owner-a",
+        "--state",
+        "open",
+        "--author",
+        "app/dependabot",
+        "--limit",
+        "200",
+        "--json",
+        "repository"
+      ],
+      "tool": "gh"
+    },
+    {
+      "argv": [
+        "search",
+        "prs",
+        "--owner",
+        "owner-b",
+        "--state",
+        "open",
+        "--author",
+        "app/dependabot",
+        "--limit",
+        "200",
+        "--json",
+        "repository"
+      ],
+      "tool": "gh"
+    }
+  ],
+  "repos": [
+    "owner-a/repo-one",
+    "owner-b/repo-two"
+  ]
+}

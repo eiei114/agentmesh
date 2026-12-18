@@ -1,0 +1,17 @@
+{
+  "calls": [],
+  "repos": [
+    "cached/repo"
+  ],
+  "state": {
+    "gated": {},
+    "repos": {
+      "p-a": {
+        "at": "2026-12-05T09:30:00.250000Z",
+        "repos": [
+          "cached/repo"
+        ]
+      }
+    }
+  }
+}

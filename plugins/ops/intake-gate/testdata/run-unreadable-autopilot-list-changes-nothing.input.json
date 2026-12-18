@@ -1,0 +1,173 @@
+{
+  "apply": true,
+  "cfg": {
+    "dependency_pr_authors": [
+      "app/dependabot"
+    ],
+    "enabled": true,
+    "max_changes_per_run": 60,
+    "repo_cache_hours": 24,
+    "title_prefix": "V2 intake - "
+  },
+  "maintenance": null,
+  "now": "2026-12-05T10:00:00+00:00",
+  "op": "run",
+  "reads": {
+    "autopilots": {
+      "error": "boom autopilot list"
+    },
+    "backlog_pages": [
+      {
+        "ok": {
+          "has_more": false,
+          "issues": []
+        }
+      }
+    ],
+    "dependency_searches": {
+      "eiei114": {
+        "app/dependabot": {
+          "ok": []
+        }
+      }
+    },
+    "resources": {
+      "p-a": {
+        "ok": [
+          {
+            "resource_ref": {
+              "url": "https://github.com/eiei114/pi-a"
+            },
+            "resource_type": "github_repo"
+          }
+        ]
+      },
+      "p-b": {
+        "ok": [
+          {
+            "resource_ref": {
+              "url": "https://github.com/eiei114/pi-b"
+            },
+            "resource_type": "github_repo"
+          }
+        ]
+      },
+      "p-ops": {
+        "ok": []
+      }
+    }
+  },
+  "state": {
+    "gated": {
+      "ap-a": {
+        "project_id": "p-a",
+        "since": "2026-12-05T10:00:00+00:00",
+        "title": "V2 intake - pi-a",
+        "triggers": [
+          {
+            "cron_expression": "31 1,5,7,15 * * *",
+            "id": "t-a1",
+            "label": null,
+            "timezone": "Asia/Tokyo"
+          }
+        ]
+      },
+      "ap-b": {
+        "project_id": "p-b",
+        "since": "2026-12-05T10:00:00+00:00",
+        "title": "V2 intake - pi-b",
+        "triggers": [
+          {
+            "cron_expression": "31 1,5,7,15 * * *",
+            "id": "t-b1",
+            "label": null,
+            "timezone": "Asia/Tokyo"
+          }
+        ]
+      },
+      "ap-ops": {
+        "project_id": "p-ops",
+        "since": "2026-12-05T10:00:00+00:00",
+        "title": "V2 intake - vault",
+        "triggers": [
+          {
+            "cron_expression": "31 1,5,7,15 * * *",
+            "id": "t-o1",
+            "label": null,
+            "timezone": "Asia/Tokyo"
+          }
+        ]
+      }
+    },
+    "repos": {
+      "p-a": {
+        "at": "2026-12-05T10:00:00+00:00",
+        "repos": [
+          "eiei114/pi-a"
+        ]
+      },
+      "p-b": {
+        "at": "2026-12-05T10:00:00+00:00",
+        "repos": [
+          "eiei114/pi-b"
+        ]
+      },
+      "p-ops": {
+        "at": "2026-12-05T10:00:00+00:00",
+        "repos": []
+      }
+    }
+  },
+  "trigger_list_errors": {},
+  "trigger_scripts": {},
+  "triggers": {
+    "ap-a": [
+      {
+        "cron_expression": "31 1,5,7,15 * * *",
+        "enabled": false,
+        "id": "t-a1",
+        "kind": "schedule",
+        "label": null,
+        "timezone": "Asia/Tokyo"
+      },
+      {
+        "cron_expression": "31 1,5,7,15 * * *",
+        "enabled": false,
+        "id": "t-a2",
+        "kind": "schedule",
+        "label": null,
+        "timezone": "Asia/Tokyo"
+      }
+    ],
+    "ap-b": [
+      {
+        "cron_expression": "31 1,5,7,15 * * *",
+        "enabled": false,
+        "id": "t-b1",
+        "kind": "schedule",
+        "label": null,
+        "timezone": "Asia/Tokyo"
+      }
+    ],
+    "ap-ops": [
+      {
+        "cron_expression": "31 1,5,7,15 * * *",
+        "enabled": false,
+        "id": "t-o1",
+        "kind": "schedule",
+        "label": null,
+        "timezone": "Asia/Tokyo"
+      }
+    ],
+    "ap-x": [
+      {
+        "cron_expression": "31 1,5,7,15 * * *",
+        "enabled": true,
+        "id": "t-x1",
+        "kind": "schedule",
+        "label": null,
+        "timezone": "Asia/Tokyo"
+      }
+    ]
+  }
+}

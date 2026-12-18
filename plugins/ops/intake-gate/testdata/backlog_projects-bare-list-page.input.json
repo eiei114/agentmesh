@@ -1,0 +1,29 @@
+{
+  "cfg": {
+    "dependency_pr_authors": [
+      "app/dependabot"
+    ],
+    "enabled": true,
+    "max_changes_per_run": 60,
+    "repo_cache_hours": 24,
+    "title_prefix": "V2 intake - "
+  },
+  "now": "2026-12-05T10:00:00+00:00",
+  "op": "backlog_projects",
+  "reads": {
+    "backlog_pages": [
+      {
+        "ok": [
+          {
+            "assignee_type": null,
+            "project_id": "p1"
+          },
+          {
+            "assignee_type": "member",
+            "project_id": "p2"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "cfg": {
+    "dependency_pr_authors": [
+      "app/dependabot"
+    ],
+    "enabled": true,
+    "max_changes_per_run": 60,
+    "repo_cache_hours": 24,
+    "title_prefix": "V2 intake - "
+  },
+  "now": "2026-12-05T10:00:00+00:00",
+  "op": "project_repos",
+  "project_id": "p-a",
+  "reads": {
+    "resources": {
+      "p-a": {
+        "ok": [
+          {
+            "resource_ref": {
+              "url": "https://github.com/Eiei114/Pi-A"
+            },
+            "resource_type": "github_repo"
+          },
+          {
+            "resource_ref": {
+              "url": "https://github.com/eiei114/pi-a.git"
+            },
+            "resource_type": "github_repo"
+          },
+          {
+            "resource_ref": {
+              "url": "https://github.com/eiei114/pi-c"
+            },
+            "resource_type": "github_repo"
+          },
+          {
+            "resource_ref": {
+              "url": "https://github.com/x/y"
+            },
+            "resource_type": "docs"
+          },
+          {
+            "resource_ref": {
+              "url": "https://example.com/x"
+            },
+            "resource_type": "github_repo"
+          },
+          {
+            "resource_ref": null,
+            "resource_type": "github_repo"
+          },
+          {
+            "resource_type": "github_repo"
+          }
+        ]
+      }
+    }
+  },
+  "state": {
+    "repos": {
+      "p-a": {
+        "at": "2026-12-04T09:59:59+00:00",
+        "repos": [
+          "old/repo"
+        ]
+      }
+    }
+  }
+}

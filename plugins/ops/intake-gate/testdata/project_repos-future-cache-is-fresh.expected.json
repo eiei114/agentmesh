@@ -1,0 +1,17 @@
+{
+  "calls": [],
+  "repos": [
+    "future/repo"
+  ],
+  "state": {
+    "gated": {},
+    "repos": {
+      "p-a": {
+        "at": "2026-12-06T10:00:00+00:00",
+        "repos": [
+          "future/repo"
+        ]
+      }
+    }
+  }
+}
