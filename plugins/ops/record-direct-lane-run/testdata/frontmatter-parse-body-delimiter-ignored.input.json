@@ -1,0 +1,4 @@
+{
+  "op": "parse_frontmatter",
+  "text": "---\na: 1\n---\nb: 2\n---\nc: 3\n"
+}

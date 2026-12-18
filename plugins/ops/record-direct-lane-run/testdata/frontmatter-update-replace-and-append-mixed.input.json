@@ -1,0 +1,18 @@
+{
+  "op": "update_frontmatter_scalars",
+  "text": "---\ntitle: Demo\nstatus: todo\nwork_owner: multica\n---\n\n# Body\n\nText.\n",
+  "updates": [
+    [
+      "new_one",
+      "x"
+    ],
+    [
+      "status",
+      "done"
+    ],
+    [
+      "new_two",
+      "y"
+    ]
+  ]
+}

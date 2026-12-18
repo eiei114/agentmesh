@@ -1,0 +1,7 @@
+{
+  "op": "build_direct_lane_event",
+  "repo": "demo-repo",
+  "source_issue": "Issues/01-demo.md",
+  "ts": "2026-08-22T10:00:00+09:00",
+  "result": ""
+}

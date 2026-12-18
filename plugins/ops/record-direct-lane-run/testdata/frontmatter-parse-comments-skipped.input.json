@@ -1,0 +1,4 @@
+{
+  "op": "parse_frontmatter",
+  "text": "---\n# top comment\n  # indented comment\na: 1\n#b: 2\n---\n"
+}

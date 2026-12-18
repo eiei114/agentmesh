@@ -750,6 +750,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-record-direct-lane-run"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+]
+
+[[package]]
 name = "agentmesh-ops-release-lane-drift"
 version = "0.1.0"
 dependencies = [

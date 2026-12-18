@@ -1,0 +1,4 @@
+{
+  "changed": true,
+  "text": "---\ntitle: \"Demo slice\"\nready_for_multica: true\nstatus: todo\nproject_key: demo-repo\nwork_owner: direct-session\nimplementation_lane: direct-session\ndirect_run_result: done\ndirect_run_at: 2026-08-22\n---\n\n# Demo slice\n\nDo one bounded thing.\n\n## Notes\n\n- Direct Session Lane run: result=done; at=2026-08-22T10:00:00+09:00; session=C:/tmp/s9.jsonl; pr=https://example.test/pr/9.\n"
+}

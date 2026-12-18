@@ -1,0 +1,4 @@
+{
+  "op": "parse_frontmatter",
+  "text": "---\n  key  :   spaced value   \n\tkey2:\tvalue2\t\n---\n"
+}

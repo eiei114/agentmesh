@@ -1,0 +1,4 @@
+{
+  "op": "parse_frontmatter",
+  "text": "---\ntitle: \"Quoted: yes\"\nstatus: todo # trailing\nsingle: 'x'\n---\n"
+}
