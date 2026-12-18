@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "path_escape: absolute path escapes vault root: C:\\outside\\secret.md"
+  }
+}

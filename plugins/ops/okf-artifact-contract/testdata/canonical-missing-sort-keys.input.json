@@ -1,0 +1,27 @@
+{
+  "graph": {
+    "edges": [
+      {
+        "from_id": "q"
+      },
+      {
+        "edge_id": "a"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "b"
+      },
+      {
+        "title": "no id"
+      },
+      {
+        "id": "a"
+      },
+      {
+        "title": "no id 2"
+      }
+    ]
+  },
+  "op": "canonical_graph_payload"
+}

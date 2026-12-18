@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "invalid_graph: v2 node lacks namespace/sensitivity: n2"
+  }
+}

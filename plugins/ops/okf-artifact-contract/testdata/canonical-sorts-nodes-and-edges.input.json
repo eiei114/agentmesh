@@ -1,0 +1,24 @@
+{
+  "graph": {
+    "edges": [
+      {
+        "edge_id": "z"
+      },
+      {
+        "edge_id": "y"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "c"
+      },
+      {
+        "id": "a"
+      },
+      {
+        "id": "b"
+      }
+    ]
+  },
+  "op": "canonical_graph_payload"
+}

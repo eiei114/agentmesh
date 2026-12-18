@@ -1,0 +1,14 @@
+{
+  "graph": {
+    "edges": [],
+    "nodes": [
+      {
+        "id": "a",
+        "n": 12345678901234,
+        "neg": -5,
+        "zero": 0
+      }
+    ]
+  },
+  "op": "normalized_graph_hash"
+}

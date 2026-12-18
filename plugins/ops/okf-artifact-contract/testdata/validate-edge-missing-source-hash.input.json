@@ -1,0 +1,48 @@
+{
+  "graph": {
+    "edge_count": 1,
+    "edges": [
+      {
+        "edge_id": "e1",
+        "from_id": "n1",
+        "origin": "explicit",
+        "relation_type": "links",
+        "review_status": "accepted",
+        "source_path": "docs/a.md",
+        "to_id": "n2"
+      }
+    ],
+    "generated_at": "2026-01-01T00:00:00Z",
+    "node_count": 2,
+    "nodes": [
+      {
+        "id": "n1",
+        "namespace": "ns",
+        "sensitivity": "internal",
+        "source_hash": "sha256:d6fd57a21644b6f9bafab524c891b54eab59f568118de49f910b2607143e2881",
+        "source_path": "docs/a.md",
+        "title": "Title n1",
+        "type": "Note"
+      },
+      {
+        "id": "n2",
+        "namespace": "ns",
+        "sensitivity": "internal",
+        "source_hash": "sha256:b8c655302b0d54785c64bceb7d7e534d192057d50b78f5a4e5c065d25fc1f283",
+        "source_path": "docs/deep/b.md",
+        "title": "Title n2",
+        "type": "Note"
+      }
+    ],
+    "normalized_graph_hash": "sha256:0ee185cee6738f9c6792d86423eb3216b22766db2cc78e832f1a9e6e2957b27c",
+    "schema_version": "okf-derived-graph.v2",
+    "warning_count": 0,
+    "warnings": []
+  },
+  "op": "validate_graph",
+  "source_files": {
+    "docs/a.md": "# A\nalpha\n",
+    "docs/deep/b.md": "# B\nbeta\n",
+    "notes/c.md": "# C\n"
+  }
+}

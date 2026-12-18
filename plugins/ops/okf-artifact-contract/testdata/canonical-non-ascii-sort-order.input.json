@@ -1,0 +1,23 @@
+{
+  "graph": {
+    "edges": [],
+    "nodes": [
+      {
+        "id": "é"
+      },
+      {
+        "id": "z"
+      },
+      {
+        "id": "日"
+      },
+      {
+        "id": "Z"
+      },
+      {
+        "id": "😀"
+      }
+    ]
+  },
+  "op": "canonical_graph_payload"
+}

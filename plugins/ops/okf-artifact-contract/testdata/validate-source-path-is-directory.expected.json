@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "invalid_file: path is not a regular file: docs"
+  }
+}

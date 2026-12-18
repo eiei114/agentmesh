@@ -1,0 +1,13 @@
+{
+  "graph": {
+    "edges": [],
+    "nodes": [
+      {
+        "id": "a"
+      }
+    ],
+    "normalized_graph_hash": "sha256:anything",
+    "schema_version": "okf-derived-graph.v2"
+  },
+  "op": "normalized_graph_hash"
+}

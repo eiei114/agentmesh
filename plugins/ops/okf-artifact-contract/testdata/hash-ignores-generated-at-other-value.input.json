@@ -1,0 +1,13 @@
+{
+  "graph": {
+    "edges": [],
+    "generated_at": "2030-12-31",
+    "nodes": [
+      {
+        "id": "a"
+      }
+    ],
+    "schema_version": "okf-derived-graph.v2"
+  },
+  "op": "normalized_graph_hash"
+}
