@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "unsafe_graph: candidate edge cannot be served: e1"
+  }
+}

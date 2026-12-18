@@ -1,0 +1,24 @@
+{
+  "graph": {
+    "edges": [
+      {
+        "edge_id": "e1"
+      },
+      {
+        "edge_id": "e2"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "a",
+        "title": "A"
+      },
+      {
+        "id": "b",
+        "title": "B"
+      }
+    ],
+    "schema_version": "okf-derived-graph.v2"
+  },
+  "op": "normalized_graph_hash"
+}

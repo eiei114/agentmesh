@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "unsafe_graph: candidate Decision Record cannot create served edge: e1"
+  }
+}

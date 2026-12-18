@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "stale_graph: graph contains source warnings"
+  }
+}

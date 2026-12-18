@@ -1,0 +1,15 @@
+{
+  "custom": {
+    "a": [
+      3,
+      2,
+      1
+    ],
+    "b": 1
+  },
+  "edges": [],
+  "flag": true,
+  "nodes": [],
+  "none": null,
+  "schema_version": "okf-derived-graph.v2"
+}

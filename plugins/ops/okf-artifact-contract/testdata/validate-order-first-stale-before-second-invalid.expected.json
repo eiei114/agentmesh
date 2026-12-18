@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "stale_graph: source hash differs: docs/a.md"
+  }
+}

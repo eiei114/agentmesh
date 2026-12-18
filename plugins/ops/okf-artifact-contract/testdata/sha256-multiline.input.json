@@ -1,0 +1,4 @@
+{
+  "op": "sha256_bytes",
+  "text": "line1\nline2\r\nline3\n"
+}

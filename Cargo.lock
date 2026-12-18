@@ -638,6 +638,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-okf-artifact-contract"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "hex",
+ "serde_json",
+ "sha2",
+]
+
+[[package]]
 name = "agentmesh-ops-operator-note-common"
 version = "0.1.0"
 dependencies = [

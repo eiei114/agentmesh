@@ -1,0 +1,13 @@
+{
+  "graph": {
+    "edges": [],
+    "nodes": [
+      {
+        "id": "a",
+        "title": "日本語 é 🚀   "
+      }
+    ],
+    "schema_version": "okf-derived-graph.v2"
+  },
+  "op": "normalized_graph_hash"
+}
