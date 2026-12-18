@@ -26,9 +26,10 @@ plugins/ops/<module-kebab>/
 The parity test lives in `tests/parity.rs` by default. An inline
 `#[cfg(test)] mod tests` in `src/lib.rs` is the accepted alternative when the
 crate keeps its tests in-module; `autopilot-heartbeat` and
-`daily-session-inventory` do this. Add exactly one parity test per crate, in one
-of the two places, never both. `kit` is a library-only crate with no `testdata/`
-pairs of its own, so it has no parity test and is not non-conformant.
+`daily-session-inventory` have such an inline parity test in `src/lib.rs`
+(they also carry a `tests/parity.rs`, which a new port should not copy). A new
+port adds exactly one parity test, in one of the two places, never both.
+`kit` is a library-only crate with no `testdata/` pairs of its own, so it has no parity test and is not non-conformant.
 
 - The `plugins/ops/*` member glob in the root `Cargo.toml` picks the crate up;
   do not edit the root `Cargo.toml`.
