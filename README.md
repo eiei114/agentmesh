@@ -52,6 +52,16 @@ The public 0.x readiness report App (`agentmesh-public-0x-readiness-report`) con
 
 Still out of scope: Todo Runner parity, live Multica credentials/production cutover (foundation uses fakes for CLI contract tests), daemon/TUI, WorkItem promotion into core, polyglot evidence.
 
+## Python port workspace (plugins/ops)
+
+The crates under [`plugins/ops/`](plugins/ops) are deterministic Rust ports of the vault's Python controller modules. One Python module (or one function group of a large module) becomes one crate `plugins/ops/<module-kebab>/`. Python stays authoritative; no controller has switched authority.
+
+Crate layout, stdio JSON shape, parity fixtures and checks are in [`docs/python-migration-v0.md`](docs/python-migration-v0.md); the shared harness is [`plugins/ops/kit`](plugins/ops/kit).
+
+Parallel rule: a port PR touches only its own `plugins/ops/<crate>/` plus its own `Cargo.lock` entries; root `Cargo.toml`, `deny.toml`, CI workflows, `docs/` and `plugins/ops/kit` are serial changes.
+
+Every crate is `publish = false` and is reached through the vault dispatcher later, so nothing here is published to crates.io.
+
 ## Supported targets (exact)
 
 | Target | Required |
