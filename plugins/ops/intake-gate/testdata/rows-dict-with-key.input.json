@@ -1,0 +1,16 @@
+{
+  "key": "autopilots",
+  "op": "rows",
+  "value": {
+    "autopilots": [
+      {
+        "id": 1
+      },
+      "x",
+      null,
+      {
+        "id": 2
+      }
+    ]
+  }
+}

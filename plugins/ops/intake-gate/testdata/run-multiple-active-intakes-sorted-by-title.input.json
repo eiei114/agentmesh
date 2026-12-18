@@ -1,0 +1,115 @@
+{
+  "apply": true,
+  "cfg": {
+    "dependency_pr_authors": [
+      "app/dependabot"
+    ],
+    "enabled": true,
+    "max_changes_per_run": 60,
+    "repo_cache_hours": 24,
+    "title_prefix": "V2 intake - "
+  },
+  "maintenance": null,
+  "now": "2026-12-05T10:00:00+00:00",
+  "op": "run",
+  "reads": {
+    "autopilots": {
+      "ok": {
+        "autopilots": [
+          {
+            "id": "ap-z",
+            "project_id": "p-z",
+            "status": "active",
+            "title": "V2 intake - zeta"
+          },
+          {
+            "id": "ap-a",
+            "project_id": "p-a",
+            "status": "active",
+            "title": "V2 intake - alpha"
+          },
+          {
+            "id": "ap-m",
+            "project_id": "p-m",
+            "status": "active",
+            "title": "V2 intake - mu"
+          },
+          {
+            "id": "ap-b",
+            "project_id": "p-b",
+            "status": "active",
+            "title": "V2 intake - alpha"
+          }
+        ]
+      }
+    },
+    "backlog_pages": [
+      {
+        "ok": {
+          "has_more": false,
+          "issues": []
+        }
+      }
+    ],
+    "dependency_searches": {},
+    "resources": {
+      "p-a": {
+        "ok": []
+      },
+      "p-b": {
+        "ok": []
+      },
+      "p-m": {
+        "ok": []
+      },
+      "p-z": {
+        "ok": []
+      }
+    }
+  },
+  "state": {},
+  "trigger_list_errors": {},
+  "trigger_scripts": {},
+  "triggers": {
+    "ap-a": [
+      {
+        "cron_expression": "31 1,5,7,15 * * *",
+        "enabled": true,
+        "id": "t-ap-a",
+        "kind": "schedule",
+        "label": null,
+        "timezone": "Asia/Tokyo"
+      }
+    ],
+    "ap-b": [
+      {
+        "cron_expression": "31 1,5,7,15 * * *",
+        "enabled": true,
+        "id": "t-ap-b",
+        "kind": "schedule",
+        "label": null,
+        "timezone": "Asia/Tokyo"
+      }
+    ],
+    "ap-m": [
+      {
+        "cron_expression": "31 1,5,7,15 * * *",
+        "enabled": true,
+        "id": "t-ap-m",
+        "kind": "schedule",
+        "label": null,
+        "timezone": "Asia/Tokyo"
+      }
+    ],
+    "ap-z": [
+      {
+        "cron_expression": "31 1,5,7,15 * * *",
+        "enabled": true,
+        "id": "t-ap-z",
+        "kind": "schedule",
+        "label": null,
+        "timezone": "Asia/Tokyo"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "calls": [
+    {
+      "argv": [
+        "search",
+        "prs",
+        "--owner",
+        "o",
+        "--state",
+        "open",
+        "--author",
+        "app/dependabot",
+        "--limit",
+        "200",
+        "--json",
+        "repository"
+      ],
+      "tool": "gh"
+    }
+  ],
+  "repos": [
+    "o/kept"
+  ]
+}

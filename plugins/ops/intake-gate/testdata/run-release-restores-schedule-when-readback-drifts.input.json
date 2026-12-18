@@ -1,0 +1,201 @@
+{
+  "apply": true,
+  "cfg": {
+    "dependency_pr_authors": [
+      "app/dependabot"
+    ],
+    "enabled": true,
+    "max_changes_per_run": 60,
+    "repo_cache_hours": 24,
+    "title_prefix": "V2 intake - "
+  },
+  "maintenance": null,
+  "now": "2026-12-05T10:00:00+00:00",
+  "op": "run",
+  "reads": {
+    "autopilots": {
+      "ok": {
+        "autopilots": [
+          {
+            "id": "ap-a",
+            "project_id": "p-a",
+            "status": "active",
+            "title": "V2 intake - pi-a"
+          },
+          {
+            "id": "ap-b",
+            "project_id": "p-b",
+            "status": "active",
+            "title": "V2 intake - pi-b"
+          },
+          {
+            "id": "ap-ops",
+            "project_id": "p-ops",
+            "status": "active",
+            "title": "V2 intake - vault"
+          },
+          {
+            "id": "ap-x",
+            "project_id": "p-a",
+            "status": "active",
+            "title": "Schedule - something else"
+          }
+        ]
+      }
+    },
+    "backlog_pages": [
+      {
+        "ok": {
+          "has_more": false,
+          "issues": [
+            {
+              "assignee_type": null,
+              "project_id": "p-a"
+            },
+            {
+              "assignee_type": null,
+              "project_id": "p-b"
+            },
+            {
+              "assignee_type": null,
+              "project_id": "p-ops"
+            }
+          ]
+        }
+      }
+    ],
+    "dependency_searches": {
+      "eiei114": {
+        "app/dependabot": {
+          "ok": []
+        }
+      }
+    },
+    "resources": {
+      "p-a": {
+        "ok": [
+          {
+            "resource_ref": {
+              "url": "https://github.com/eiei114/pi-a"
+            },
+            "resource_type": "github_repo"
+          }
+        ]
+      },
+      "p-b": {
+        "ok": [
+          {
+            "resource_ref": {
+              "url": "https://github.com/eiei114/pi-b"
+            },
+            "resource_type": "github_repo"
+          }
+        ]
+      },
+      "p-ops": {
+        "ok": []
+      }
+    }
+  },
+  "state": {
+    "gated": {
+      "ap-a": {
+        "project_id": "p-a",
+        "since": "2026-12-04T00:00:00+00:00",
+        "title": "V2 intake - pi-a",
+        "triggers": [
+          {
+            "cron_expression": "31 1,5,7,15 * * *",
+            "enabled": false,
+            "id": "t-1",
+            "kind": "schedule",
+            "label": null,
+            "timezone": "Asia/Tokyo"
+          },
+          {
+            "cron_expression": "0 9 * * *",
+            "enabled": false,
+            "id": "t-2",
+            "kind": "schedule",
+            "label": null,
+            "timezone": "Asia/Tokyo"
+          },
+          {
+            "cron_expression": "31 1,5,7,15 * * *",
+            "enabled": false,
+            "id": "t-3",
+            "kind": "schedule",
+            "label": null,
+            "timezone": "Asia/Tokyo"
+          },
+          {
+            "cron_expression": "31 1,5,7,15 * * *",
+            "enabled": false,
+            "id": "t-4",
+            "kind": "schedule",
+            "label": null,
+            "timezone": "Asia/Tokyo"
+          },
+          {
+            "label": "no id"
+          }
+        ]
+      }
+    }
+  },
+  "trigger_list_errors": {},
+  "trigger_scripts": {
+    "t-1": {
+      "readback_cron_expression": "* * * * *"
+    }
+  },
+  "triggers": {
+    "ap-a": [
+      {
+        "cron_expression": "31 1,5,7,15 * * *",
+        "enabled": false,
+        "id": "t-1",
+        "kind": "schedule",
+        "label": null,
+        "timezone": "Asia/Tokyo"
+      },
+      {
+        "cron_expression": "0 9 * * *",
+        "enabled": true,
+        "id": "t-2",
+        "kind": "schedule",
+        "label": null,
+        "timezone": "Asia/Tokyo"
+      },
+      {
+        "cron_expression": "31 1,5,7,15 * * *",
+        "enabled": false,
+        "id": "t-4",
+        "kind": "schedule",
+        "label": null,
+        "timezone": "Asia/Tokyo"
+      }
+    ],
+    "ap-b": [
+      {
+        "cron_expression": "31 1,5,7,15 * * *",
+        "enabled": true,
+        "id": "t-b1",
+        "kind": "schedule",
+        "label": null,
+        "timezone": "Asia/Tokyo"
+      }
+    ],
+    "ap-ops": [
+      {
+        "cron_expression": "31 1,5,7,15 * * *",
+        "enabled": true,
+        "id": "t-o1",
+        "kind": "schedule",
+        "label": null,
+        "timezone": "Asia/Tokyo"
+      }
+    ],
+    "ap-x": []
+  }
+}

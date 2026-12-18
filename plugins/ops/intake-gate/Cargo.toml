@@ -1,0 +1,16 @@
+[package]
+name = "agentmesh-ops-intake-gate"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+rust-version.workspace = true
+description = "V2 intake gate open/closed decisions and trigger state port (unstable)"
+
+[lints]
+workspace = true
+
+[dependencies]
+agentmesh-ops-kit = { path = "../kit" }
+agentmesh-ops-pi-maintenance-policy = { path = "../pi-maintenance-policy" }
+serde_json.workspace = true

@@ -1,0 +1,17 @@
+{
+  "backlog": [],
+  "dependency_repos": [
+    "o/r"
+  ],
+  "key": "pi-a",
+  "maintenance": {
+    "dependabot_weekly": {
+      "enabled": true
+    },
+    "project_key_prefix": "pi-",
+    "schema_version": 1
+  },
+  "op": "why_open",
+  "project_id": "p",
+  "repos": null
+}
