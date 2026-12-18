@@ -1,0 +1,12 @@
+{
+  "frontmatter": {
+    "decision_kind": "tool",
+    "decision_status": "adopted",
+    "impact": "production",
+    "recorded_by": "ai",
+    "source_refs": [
+      "Demo/Issues/1.md"
+    ]
+  },
+  "op": "normalize_decision_metadata"
+}

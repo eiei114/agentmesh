@@ -1,0 +1,6 @@
+{
+  "frontmatter": {
+    "decision_status": "candidate"
+  },
+  "op": "normalize_decision_metadata"
+}

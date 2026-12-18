@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "adopted Decision Record cannot use adoption_mode: candidate"
+  }
+}

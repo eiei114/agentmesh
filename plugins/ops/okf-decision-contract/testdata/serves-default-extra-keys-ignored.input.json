@@ -1,0 +1,12 @@
+{
+  "metadata": {
+    "adoption_mode": "candidate",
+    "decision_status": "adopted",
+    "extra": [
+      1,
+      2
+    ],
+    "impact": "paid"
+  },
+  "op": "serves_default"
+}

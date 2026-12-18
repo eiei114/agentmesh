@@ -1,0 +1,10 @@
+{
+  "frontmatter": {
+    "source_refs": "Issue-1",
+    "supersedes": [
+      "ADR-1",
+      "ADR-2"
+    ]
+  },
+  "op": "normalize_decision_metadata"
+}

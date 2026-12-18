@@ -1,0 +1,13 @@
+{
+  "frontmatter": {
+    "source_refs": [
+      "a",
+      " ",
+      "a",
+      "",
+      "b ",
+      "a"
+    ]
+  },
+  "op": "normalize_decision_metadata"
+}
