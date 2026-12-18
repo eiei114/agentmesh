@@ -1,0 +1,6 @@
+{
+  "frontmatter": {
+    "decision_kind": "tool"
+  },
+  "op": "normalize_decision_metadata"
+}

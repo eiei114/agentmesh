@@ -1,0 +1,22 @@
+{
+  "frontmatter": {
+    "source_refs": [
+      {},
+      {
+        "other": "x"
+      },
+      {
+        "value": ""
+      },
+      {
+        "target": "t",
+        "value": ""
+      },
+      {
+        "value": "  "
+      },
+      "keep"
+    ]
+  },
+  "op": "normalize_decision_metadata"
+}

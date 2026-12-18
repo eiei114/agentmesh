@@ -1,0 +1,7 @@
+{
+  "frontmatter": {
+    "adoption_mode": "human",
+    "decision_status": "rejected"
+  },
+  "op": "normalize_decision_metadata"
+}

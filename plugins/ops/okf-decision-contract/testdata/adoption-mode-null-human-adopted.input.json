@@ -1,0 +1,7 @@
+{
+  "frontmatter": {
+    "adoption_mode": null,
+    "decision_status": "adopted"
+  },
+  "op": "normalize_decision_metadata"
+}

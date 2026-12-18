@@ -1,0 +1,14 @@
+{
+  "op": "_string_tuple",
+  "value": [
+    "a",
+    {
+      "value": "b"
+    },
+    {
+      "path": "c"
+    },
+    "",
+    3
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "frontmatter": {
+    "adoption_mode": "bad",
+    "impact": "bad"
+  },
+  "op": "normalize_decision_metadata"
+}
