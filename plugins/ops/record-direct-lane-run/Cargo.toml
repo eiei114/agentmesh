@@ -1,0 +1,15 @@
+[package]
+name = "agentmesh-ops-record-direct-lane-run"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+rust-version.workspace = true
+description = "Direct Session Lane run ledger core port (unstable)"
+
+[lints]
+workspace = true
+
+[dependencies]
+agentmesh-ops-kit = { path = "../kit" }
+serde_json.workspace = true

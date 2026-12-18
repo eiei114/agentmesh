@@ -1,0 +1,4 @@
+{
+  "op": "parse_frontmatter",
+  "text": "---\nempty:\n: nokey\nnext: v\n---\n"
+}

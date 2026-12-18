@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "work_owner='human' conflicts with direct-session stamping"
+  }
+}

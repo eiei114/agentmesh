@@ -1,0 +1,4 @@
+{
+  "op": "parse_frontmatter",
+  "text": "---\r\ntitle: Demo\r\nstatus: todo\r\n---\r\n# Body\r\n"
+}

@@ -1,0 +1,14 @@
+{
+  "controller": "session",
+  "event_type": "direct_session_lane_run",
+  "feedback_code": "direct_lane_done",
+  "feedback_note": "direct-session-lane result=done repo=デモ-repo source_issue=Issues/01-demo.md 完了 ✓ 日本語メモ 🚀",
+  "feedback_version": 1,
+  "lane": "direct",
+  "project_key": "デモ-repo",
+  "repo": "デモ-repo",
+  "result_type": "done",
+  "run_source": "cli",
+  "source_issue": "Issues/01-demo.md",
+  "ts": "2026-08-22T10:00:00+09:00"
+}

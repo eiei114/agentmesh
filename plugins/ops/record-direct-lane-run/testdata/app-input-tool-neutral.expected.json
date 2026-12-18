@@ -1,0 +1,12 @@
+{
+  "operation": "record",
+  "record": {
+    "note": "ok",
+    "pr_url": "https://example.test/pr/1",
+    "result": "done",
+    "scope_key": "demo:01",
+    "session_ref": "C:/tmp/s1.jsonl",
+    "ts": "2026-08-22T10:00:00+09:00"
+  },
+  "schema_version": "lane-run-ledger-input.v0"
+}

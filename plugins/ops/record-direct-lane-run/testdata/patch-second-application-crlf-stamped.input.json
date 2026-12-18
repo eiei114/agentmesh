@@ -1,0 +1,6 @@
+{
+  "op": "patch_source_issue",
+  "text": "---\r\ntitle: \"Demo slice\"\r\nready_for_multica: true\r\nstatus: todo\r\nproject_key: demo-repo\r\nwork_owner: direct-session\r\nimplementation_lane: direct-session\r\ndirect_run_result: done\r\ndirect_run_at: 2026-08-22\r\n---\r\n\r\n# Demo slice\r\n\r\nDo one bounded thing.\r\n\r\n## Notes\r\n\r\n- Direct Session Lane run: result=done; at=2026-08-22T10:00:00+09:00.\r\n",
+  "result": "done",
+  "ts": "2026-08-22T10:00:00+09:00"
+}
