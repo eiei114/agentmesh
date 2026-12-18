@@ -6,6 +6,9 @@ use std::fs;
 use std::io::Write;
 use std::path::{Path, PathBuf};
 
+#[path = "build_support/docs_coverage.rs"]
+mod docs_coverage;
+
 const EXPECTED_SCHEMA_VERSION: &str = "agentmesh-docs.v0";
 const DOCS_PREFIX: &str = "docs/";
 
@@ -13,6 +16,14 @@ const DOCS_PREFIX: &str = "docs/";
 struct Catalog {
     schema_version: String,
     documents: Vec<CatalogDocument>,
+    #[serde(default)]
+    excluded: Vec<ExcludedDocument>,
+}
+
+#[derive(Debug, serde::Deserialize)]
+struct ExcludedDocument {
+    source: String,
+    reason: String,
 }
 
 #[derive(Debug, serde::Deserialize)]
@@ -28,6 +39,11 @@ fn main() {
     let catalog_path = workspace_root.join("docs/agentmesh-docs.toml");
 
     println!("cargo:rerun-if-changed={}", catalog_path.display());
+    // Re-run when a docs file is added or removed so the coverage check sees it.
+    println!(
+        "cargo:rerun-if-changed={}",
+        workspace_root.join("docs").display()
+    );
     println!(
         "cargo:rustc-env=AGENTMESH_WORKSPACE_ROOT={}",
         workspace_root.display()
@@ -74,6 +90,22 @@ fn validate_catalog(catalog: &Catalog, workspace_root: &Path) {
             panic!("catalog document {:?} has empty description", document.name);
         }
         validate_source(&document.name, &document.source, workspace_root);
+    }
+
+    let sources: Vec<&str> = catalog
+        .documents
+        .iter()
+        .map(|document| document.source.as_str())
+        .collect();
+    let excluded: Vec<(&str, &str)> = catalog
+        .excluded
+        .iter()
+        .map(|entry| (entry.source.as_str(), entry.reason.as_str()))
+        .collect();
+    if let Err(message) =
+        docs_coverage::check_docs_coverage(&workspace_root.join("docs"), &sources, &excluded)
+    {
+        panic!("docs catalog coverage check failed:\n{message}");
     }
 }
 

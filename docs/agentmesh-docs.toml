@@ -64,3 +64,48 @@ source = "docs/request-revision-delta-v0.md"
 name = "threat-model-v0"
 description = "AgentMesh Phase 0 threat model"
 source = "docs/threat-model-v0.md"
+
+[[documents]]
+name = "evidence-compiler-v0"
+description = "Evidence Compiler v0 runtime contract (ADR 0002)"
+source = "docs/evidence-compiler-v0.md"
+
+[[documents]]
+name = "local-production-control-v0"
+description = "Local production control v0 foundation contract (ADR 0003)"
+source = "docs/local-production-control-v0.md"
+
+[[documents]]
+name = "python-migration-v0"
+description = "Python port conventions v0: the implementer-facing contract every ops crate port PR must follow"
+source = "docs/python-migration-v0.md"
+
+[[documents]]
+name = "request-artifact-admission-gate-v0"
+description = "Request artifact admission gate App contract for the pure join over upstream request artifacts"
+source = "docs/request-artifact-admission-gate-v0.md"
+
+[[documents]]
+name = "request-materialization-receipt-v0"
+description = "Request materialization receipt contract for deterministic materialization records"
+source = "docs/request-materialization-receipt-v0.md"
+
+[[documents]]
+name = "request-revision-lineage-resolver-v0"
+description = "Request revision lineage resolver App contract for deciding the current request revision"
+source = "docs/request-revision-lineage-resolver-v0.md"
+
+[[documents]]
+name = "request-source-neutrality-gate-v0"
+description = "Request source neutrality gate App contract for tool-neutral canonical requests"
+source = "docs/request-source-neutrality-gate-v0.md"
+
+# Documents under docs/ deliberately kept out of the embedded catalog.
+# Every docs/*.md (depth 1) must be a [[documents]] source or listed here with a reason.
+[[excluded]]
+source = "docs/phase0-exit-review.md"
+reason = "Dated Phase 0 exit review record (historical PASS verdict), not a living contract"
+
+[[excluded]]
+source = "docs/private-prerelease-v0.md"
+reason = "Private prerelease channel policy for maintainers, not an agent-facing contract"
