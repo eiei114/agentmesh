@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "high-cost policy must be a JSON object"
+  }
+}

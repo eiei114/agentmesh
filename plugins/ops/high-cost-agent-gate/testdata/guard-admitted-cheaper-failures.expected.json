@@ -1,0 +1,24 @@
+{
+  "alternative_agents": [
+    "Alt A",
+    "Cursor Patch Runner"
+  ],
+  "extra": true,
+  "high_cost_admission": {
+    "admission_mode": "after_cheaper_failures",
+    "admitted": true,
+    "applicable": true,
+    "fallback_agents": [
+      "Cursor Composer Builder"
+    ],
+    "reason": "both_cheaper_lanes_failed",
+    "requested_agent": "Codex Release Engineer",
+    "required_failed_agents": [
+      "Cursor Composer Builder",
+      "Cursor Patch Runner"
+    ],
+    "suggested_agent": "Codex Release Engineer"
+  },
+  "route_reason": "needs release engineer",
+  "suggested_agent": "Codex Release Engineer"
+}

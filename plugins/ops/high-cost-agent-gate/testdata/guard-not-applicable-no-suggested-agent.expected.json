@@ -1,0 +1,10 @@
+{
+  "alternative_agents": [],
+  "high_cost_admission": {
+    "admitted": true,
+    "applicable": false,
+    "reason": "not_high_cost_agent",
+    "requested_agent": null,
+    "suggested_agent": null
+  }
+}
