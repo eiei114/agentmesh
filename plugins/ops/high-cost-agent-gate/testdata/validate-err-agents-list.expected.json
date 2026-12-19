@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "high-cost policy agents must be a non-empty object"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "agent_name_by_id": {
+    "agent-cursor": "Cursor Composer Builder",
+    "agent-patch": "Cursor Patch Runner"
+  },
+  "issue": {
+    "id": "issue-id-1",
+    "identifier": "SYN-900",
+    "metadata": {
+      "task_kind": "implementation"
+    },
+    "title": "Fix CI regression"
+  },
+  "op": "guard_route_hint",
+  "policy": {
+    "agents": {},
+    "schema_version": 1
+  },
+  "route_hint": {
+    "suggested_agent": "Cursor Composer Builder"
+  },
+  "runs": []
+}

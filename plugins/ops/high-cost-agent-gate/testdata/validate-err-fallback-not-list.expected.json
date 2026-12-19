@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "high-cost policy Codex Release Engineer.fallback_agents must be a non-empty list"
+  }
+}

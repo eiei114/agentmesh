@@ -1,0 +1,15 @@
+{
+  "admission_mode": "explicit_override",
+  "admitted": true,
+  "applicable": true,
+  "fallback_agents": [
+    "Cursor Composer Builder"
+  ],
+  "reason": "explicit_issue_scoped_override",
+  "requested_agent": "Codex Release Engineer",
+  "required_failed_agents": [
+    "Cursor Composer Builder",
+    "Cursor Patch Runner"
+  ],
+  "suggested_agent": "Codex Release Engineer"
+}

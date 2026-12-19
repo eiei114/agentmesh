@@ -1,0 +1,7 @@
+{
+  "op": "validate_policy",
+  "policy": {
+    "agents": {},
+    "schema_version": 1
+  }
+}
