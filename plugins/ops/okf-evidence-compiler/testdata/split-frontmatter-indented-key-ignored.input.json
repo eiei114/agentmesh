@@ -1,0 +1,4 @@
+{
+  "op": "split_note",
+  "text": "---\n  indented: v\nplain: w\n---\n"
+}

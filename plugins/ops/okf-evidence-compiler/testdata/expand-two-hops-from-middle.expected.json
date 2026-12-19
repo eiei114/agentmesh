@@ -1,0 +1,44 @@
+{
+  "edges": [
+    {
+      "edge_id": "e1",
+      "from_id": "n1",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "n2"
+    },
+    {
+      "edge_id": "e2",
+      "from_id": "n2",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "n3"
+    },
+    {
+      "edge_id": "e0",
+      "from_id": "n0",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "n1"
+    },
+    {
+      "edge_id": "e3",
+      "from_id": "n3",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "n4"
+    }
+  ],
+  "limited": false,
+  "paths": [
+    "4_Project/Demo/n2.md",
+    "4_Project/Demo/n1.md",
+    "4_Project/Demo/n3.md",
+    "4_Project/Demo/n0.md",
+    "4_Project/Demo/n4.md"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "kind": "Decision",
+  "op": "extract_fields",
+  "text": "---\r\ndecision_status: adopted\r\n---\r\n# T\r\n\r\n## Decision\r\n\r\nUse it.\r\n"
+}

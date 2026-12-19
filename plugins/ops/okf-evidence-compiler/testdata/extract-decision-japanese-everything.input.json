@@ -1,0 +1,5 @@
+{
+  "kind": "Decision",
+  "op": "extract_fields",
+  "text": "---\ndecision_status: adopted\n---\n# 決定記録\n\n## 決定\n\nこれを使う。\n\n## 理由\n\n簡単。\n\n## 代替案\n\n別案。\n\n## 影響\n\n小さい。\n"
+}

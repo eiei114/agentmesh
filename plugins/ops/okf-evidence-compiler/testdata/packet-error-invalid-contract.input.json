@@ -1,0 +1,16 @@
+{
+  "contract_text": "no yaml here",
+  "discovery": {
+    "seeds": []
+  },
+  "duration_ms": 7,
+  "generated_at": "2026-01-02T03:04:05Z",
+  "graph": null,
+  "notes": [],
+  "op": "compile_packet",
+  "request": {
+    "kind": "Decision",
+    "namespace": "project:demo",
+    "query": "local JSON"
+  }
+}

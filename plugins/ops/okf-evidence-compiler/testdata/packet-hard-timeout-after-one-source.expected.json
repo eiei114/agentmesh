@@ -1,0 +1,80 @@
+{
+  "claims": [
+    {
+      "claim": "decision: D0.",
+      "claim_id": "decision",
+      "evidence_refs": [
+        "ev-997a37442df0"
+      ],
+      "support_status": "supported"
+    },
+    {
+      "claim": "record_status: adopted",
+      "claim_id": "record_status",
+      "evidence_refs": [
+        "ev-997a37442df0"
+      ],
+      "support_status": "supported"
+    },
+    {
+      "claim": "rationale: not recorded",
+      "claim_id": "rationale",
+      "evidence_refs": [],
+      "support_status": "unresolved"
+    },
+    {
+      "claim": "alternatives: not recorded",
+      "claim_id": "alternatives",
+      "evidence_refs": [],
+      "support_status": "unresolved"
+    }
+  ],
+  "decision_scope": "current",
+  "duration_ms": 7,
+  "evidence": [
+    {
+      "adoption_mode": "human",
+      "anchor": null,
+      "content_hash": "sha256:659d1fbbc8d444c1c4d4e329ef7126783afd9412179fd4063b739434ac9bda33",
+      "decision_status": "adopted",
+      "evidence_id": "ev-997a37442df0",
+      "excerpt": "D0.",
+      "freshness": "fresh",
+      "heading": null,
+      "impact": "normal",
+      "record_status": "adopted",
+      "recorded_by": "human",
+      "review_status": "reviewed",
+      "sensitivity": "internal",
+      "source_hash": "sha256:659d1fbbc8d444c1c4d4e329ef7126783afd9412179fd4063b739434ac9bda33",
+      "source_path": "4_Project/Demo/n0.md",
+      "source_type": "Decision"
+    }
+  ],
+  "fallback_reason": "hard_timeout",
+  "generated_at": "2026-01-02T03:04:05Z",
+  "health": {
+    "cache_fresh": false,
+    "graph_fresh": false,
+    "provenance_complete": true,
+    "qmd_available": true
+  },
+  "mode_used": "qmd_only",
+  "namespace": "project:demo",
+  "packet_kind": "Decision",
+  "relations": [],
+  "schema_version": "evidence-packet.v1",
+  "status": "partial",
+  "summary": "Decision evidence: 2/4 required fields supported",
+  "trace": {
+    "stages": [
+      {
+        "duration_ms": 0,
+        "input_count": 4,
+        "output_count": 4,
+        "reason_codes": [],
+        "stage": "filter"
+      }
+    ]
+  }
+}

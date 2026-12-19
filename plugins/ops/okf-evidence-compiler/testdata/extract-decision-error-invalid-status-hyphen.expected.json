@@ -1,0 +1,9 @@
+{
+  "error": {
+    "cause": "invalid_decision_record",
+    "code": "invalid_decision_record",
+    "fix": "Fix Decision Record lifecycle metadata.",
+    "problem": "invalid decision_status: not-a-status"
+  },
+  "ok": false
+}

@@ -1,0 +1,303 @@
+{
+  "graph": {
+    "edges": [
+      {
+        "edge_id": "e00",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "s00"
+      },
+      {
+        "edge_id": "e01",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "s01"
+      },
+      {
+        "edge_id": "e02",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "s02"
+      },
+      {
+        "edge_id": "e03",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "s03"
+      },
+      {
+        "edge_id": "e04",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "s04"
+      },
+      {
+        "edge_id": "e05",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "s05"
+      },
+      {
+        "edge_id": "e06",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "s06"
+      },
+      {
+        "edge_id": "e07",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "s07"
+      },
+      {
+        "edge_id": "e08",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "s08"
+      },
+      {
+        "edge_id": "e09",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "s09"
+      },
+      {
+        "edge_id": "e10",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "s10"
+      },
+      {
+        "edge_id": "e11",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "s11"
+      },
+      {
+        "edge_id": "e12",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "s12"
+      },
+      {
+        "edge_id": "e13",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "s13"
+      },
+      {
+        "edge_id": "e14",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "s14"
+      },
+      {
+        "edge_id": "e15",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "s15"
+      },
+      {
+        "edge_id": "e16",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "s16"
+      },
+      {
+        "edge_id": "e17",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "s17"
+      },
+      {
+        "edge_id": "e18",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "s18"
+      },
+      {
+        "edge_id": "e19",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "s19"
+      },
+      {
+        "edge_id": "e20",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "s20"
+      },
+      {
+        "edge_id": "e21",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "s21"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "hub",
+        "source_path": "4_Project/Demo/hub.md",
+        "type": "Concept"
+      },
+      {
+        "id": "s00",
+        "source_path": "4_Project/Demo/s00.md",
+        "type": "Concept"
+      },
+      {
+        "id": "s01",
+        "source_path": "4_Project/Demo/s01.md",
+        "type": "Concept"
+      },
+      {
+        "id": "s02",
+        "source_path": "4_Project/Demo/s02.md",
+        "type": "Concept"
+      },
+      {
+        "id": "s03",
+        "source_path": "4_Project/Demo/s03.md",
+        "type": "Concept"
+      },
+      {
+        "id": "s04",
+        "source_path": "4_Project/Demo/s04.md",
+        "type": "Concept"
+      },
+      {
+        "id": "s05",
+        "source_path": "4_Project/Demo/s05.md",
+        "type": "Concept"
+      },
+      {
+        "id": "s06",
+        "source_path": "4_Project/Demo/s06.md",
+        "type": "Concept"
+      },
+      {
+        "id": "s07",
+        "source_path": "4_Project/Demo/s07.md",
+        "type": "Concept"
+      },
+      {
+        "id": "s08",
+        "source_path": "4_Project/Demo/s08.md",
+        "type": "Concept"
+      },
+      {
+        "id": "s09",
+        "source_path": "4_Project/Demo/s09.md",
+        "type": "Concept"
+      },
+      {
+        "id": "s10",
+        "source_path": "4_Project/Demo/s10.md",
+        "type": "Concept"
+      },
+      {
+        "id": "s11",
+        "source_path": "4_Project/Demo/s11.md",
+        "type": "Concept"
+      },
+      {
+        "id": "s12",
+        "source_path": "4_Project/Demo/s12.md",
+        "type": "Concept"
+      },
+      {
+        "id": "s13",
+        "source_path": "4_Project/Demo/s13.md",
+        "type": "Concept"
+      },
+      {
+        "id": "s14",
+        "source_path": "4_Project/Demo/s14.md",
+        "type": "Concept"
+      },
+      {
+        "id": "s15",
+        "source_path": "4_Project/Demo/s15.md",
+        "type": "Concept"
+      },
+      {
+        "id": "s16",
+        "source_path": "4_Project/Demo/s16.md",
+        "type": "Concept"
+      },
+      {
+        "id": "s17",
+        "source_path": "4_Project/Demo/s17.md",
+        "type": "Concept"
+      },
+      {
+        "id": "s18",
+        "source_path": "4_Project/Demo/s18.md",
+        "type": "Concept"
+      },
+      {
+        "id": "s19",
+        "source_path": "4_Project/Demo/s19.md",
+        "type": "Concept"
+      },
+      {
+        "id": "s20",
+        "source_path": "4_Project/Demo/s20.md",
+        "type": "Concept"
+      },
+      {
+        "id": "s21",
+        "source_path": "4_Project/Demo/s21.md",
+        "type": "Concept"
+      }
+    ]
+  },
+  "op": "graph_expand",
+  "seeds": [
+    "4_Project/Demo/hub.md"
+  ]
+}

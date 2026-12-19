@@ -1,0 +1,83 @@
+{
+  "fanout": 5,
+  "graph": {
+    "edges": [
+      {
+        "edge_id": "e0",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "s0"
+      },
+      {
+        "edge_id": "e1",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "s1"
+      },
+      {
+        "edge_id": "e2",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "s2"
+      },
+      {
+        "edge_id": "e3",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "s3"
+      },
+      {
+        "edge_id": "e4",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "s4"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "hub",
+        "source_path": "4_Project/Demo/hub.md",
+        "type": "Concept"
+      },
+      {
+        "id": "s0",
+        "source_path": "4_Project/Demo/s0.md",
+        "type": "Concept"
+      },
+      {
+        "id": "s1",
+        "source_path": "4_Project/Demo/s1.md",
+        "type": "Concept"
+      },
+      {
+        "id": "s2",
+        "source_path": "4_Project/Demo/s2.md",
+        "type": "Concept"
+      },
+      {
+        "id": "s3",
+        "source_path": "4_Project/Demo/s3.md",
+        "type": "Concept"
+      },
+      {
+        "id": "s4",
+        "source_path": "4_Project/Demo/s4.md",
+        "type": "Concept"
+      }
+    ]
+  },
+  "op": "graph_expand",
+  "seeds": [
+    "4_Project/Demo/hub.md"
+  ]
+}

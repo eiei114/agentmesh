@@ -1,0 +1,5 @@
+{
+  "kind": "Decision",
+  "op": "extract_fields",
+  "text": "---\nadoption_mode: human\n---\n# T\n"
+}

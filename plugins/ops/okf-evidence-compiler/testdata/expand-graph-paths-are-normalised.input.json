@@ -1,0 +1,30 @@
+{
+  "graph": {
+    "edges": [
+      {
+        "edge_id": "e1",
+        "from_id": "a",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "b"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "a",
+        "source_path": "4-Project/Demo/a.md",
+        "type": "Concept"
+      },
+      {
+        "id": "b",
+        "source_path": "qmd://v/4-Project/Demo/b.md:3",
+        "type": "Concept"
+      }
+    ]
+  },
+  "op": "graph_expand",
+  "seeds": [
+    "4_Project/Demo/a.md"
+  ]
+}

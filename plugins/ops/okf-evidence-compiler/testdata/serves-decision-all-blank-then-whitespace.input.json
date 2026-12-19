@@ -1,0 +1,9 @@
+{
+  "node": {
+    "decision_status": "",
+    "record_status": "",
+    "status": " ",
+    "type": "Decision"
+  },
+  "op": "node_serves_default"
+}

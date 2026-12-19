@@ -1,0 +1,17 @@
+{
+  "edges": [
+    {
+      "edge_id": "e0",
+      "from_id": "hub",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "s0"
+    }
+  ],
+  "limited": true,
+  "paths": [
+    "4_Project/Demo/hub.md",
+    "4_Project/Demo/s0.md"
+  ]
+}

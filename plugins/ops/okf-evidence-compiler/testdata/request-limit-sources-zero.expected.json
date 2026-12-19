@@ -1,0 +1,9 @@
+{
+  "error": {
+    "cause": "invalid_limit",
+    "code": "invalid_limit",
+    "fix": "Use 1..12 sources and 1000..30000 ms.",
+    "problem": "max_sources or timeout is outside the pilot bounds"
+  },
+  "ok": false
+}

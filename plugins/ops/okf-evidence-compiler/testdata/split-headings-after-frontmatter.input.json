@@ -1,0 +1,4 @@
+{
+  "op": "split_note",
+  "text": "---\na: b\n---\n# A\nx\n"
+}

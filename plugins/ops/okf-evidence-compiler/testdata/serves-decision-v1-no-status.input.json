@@ -1,0 +1,6 @@
+{
+  "node": {
+    "type": "Decision"
+  },
+  "op": "node_serves_default"
+}

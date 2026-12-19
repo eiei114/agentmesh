@@ -1,0 +1,553 @@
+{
+  "contract_text": "# Contract\n```yaml\nevidence_compiler_contract:\n  schema_version: okf-evidence-contract.v2\n  namespace_registry:\n    - namespace: project:demo\n      roots:\n        - 4_Project/Demo\n      default_sensitivity: internal\n  restricted_path_fragments:\n    - secret\n    - token\n  evaluation:\n    source_contract: fixture.md\n    fixture_ids: [Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19, Q20]\n    agent_run_fixture_ids: [Q18, Q19, Q20]\n```\n",
+  "discovery": {
+    "seeds": [
+      "4_Project/Demo/hub.md"
+    ]
+  },
+  "duration_ms": 7,
+  "generated_at": "2026-01-02T03:04:05Z",
+  "graph": {
+    "bundle_hash": "sha256:bundle",
+    "bundle_path": "bundle",
+    "edge_count": 22,
+    "edges": [
+      {
+        "edge_id": "e00",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "source_hash": "sha256:a66844f0e80c8ad3f732fd25ecd19333a707f315c7a2b7ee9ef7805c47e34a99",
+        "source_path": "4_Project/Demo/hub.md",
+        "to_id": "s00"
+      },
+      {
+        "edge_id": "e01",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "source_hash": "sha256:a66844f0e80c8ad3f732fd25ecd19333a707f315c7a2b7ee9ef7805c47e34a99",
+        "source_path": "4_Project/Demo/hub.md",
+        "to_id": "s01"
+      },
+      {
+        "edge_id": "e02",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "source_hash": "sha256:a66844f0e80c8ad3f732fd25ecd19333a707f315c7a2b7ee9ef7805c47e34a99",
+        "source_path": "4_Project/Demo/hub.md",
+        "to_id": "s02"
+      },
+      {
+        "edge_id": "e03",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "source_hash": "sha256:a66844f0e80c8ad3f732fd25ecd19333a707f315c7a2b7ee9ef7805c47e34a99",
+        "source_path": "4_Project/Demo/hub.md",
+        "to_id": "s03"
+      },
+      {
+        "edge_id": "e04",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "source_hash": "sha256:a66844f0e80c8ad3f732fd25ecd19333a707f315c7a2b7ee9ef7805c47e34a99",
+        "source_path": "4_Project/Demo/hub.md",
+        "to_id": "s04"
+      },
+      {
+        "edge_id": "e05",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "source_hash": "sha256:a66844f0e80c8ad3f732fd25ecd19333a707f315c7a2b7ee9ef7805c47e34a99",
+        "source_path": "4_Project/Demo/hub.md",
+        "to_id": "s05"
+      },
+      {
+        "edge_id": "e06",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "source_hash": "sha256:a66844f0e80c8ad3f732fd25ecd19333a707f315c7a2b7ee9ef7805c47e34a99",
+        "source_path": "4_Project/Demo/hub.md",
+        "to_id": "s06"
+      },
+      {
+        "edge_id": "e07",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "source_hash": "sha256:a66844f0e80c8ad3f732fd25ecd19333a707f315c7a2b7ee9ef7805c47e34a99",
+        "source_path": "4_Project/Demo/hub.md",
+        "to_id": "s07"
+      },
+      {
+        "edge_id": "e08",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "source_hash": "sha256:a66844f0e80c8ad3f732fd25ecd19333a707f315c7a2b7ee9ef7805c47e34a99",
+        "source_path": "4_Project/Demo/hub.md",
+        "to_id": "s08"
+      },
+      {
+        "edge_id": "e09",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "source_hash": "sha256:a66844f0e80c8ad3f732fd25ecd19333a707f315c7a2b7ee9ef7805c47e34a99",
+        "source_path": "4_Project/Demo/hub.md",
+        "to_id": "s09"
+      },
+      {
+        "edge_id": "e10",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "source_hash": "sha256:a66844f0e80c8ad3f732fd25ecd19333a707f315c7a2b7ee9ef7805c47e34a99",
+        "source_path": "4_Project/Demo/hub.md",
+        "to_id": "s10"
+      },
+      {
+        "edge_id": "e11",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "source_hash": "sha256:a66844f0e80c8ad3f732fd25ecd19333a707f315c7a2b7ee9ef7805c47e34a99",
+        "source_path": "4_Project/Demo/hub.md",
+        "to_id": "s11"
+      },
+      {
+        "edge_id": "e12",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "source_hash": "sha256:a66844f0e80c8ad3f732fd25ecd19333a707f315c7a2b7ee9ef7805c47e34a99",
+        "source_path": "4_Project/Demo/hub.md",
+        "to_id": "s12"
+      },
+      {
+        "edge_id": "e13",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "source_hash": "sha256:a66844f0e80c8ad3f732fd25ecd19333a707f315c7a2b7ee9ef7805c47e34a99",
+        "source_path": "4_Project/Demo/hub.md",
+        "to_id": "s13"
+      },
+      {
+        "edge_id": "e14",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "source_hash": "sha256:a66844f0e80c8ad3f732fd25ecd19333a707f315c7a2b7ee9ef7805c47e34a99",
+        "source_path": "4_Project/Demo/hub.md",
+        "to_id": "s14"
+      },
+      {
+        "edge_id": "e15",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "source_hash": "sha256:a66844f0e80c8ad3f732fd25ecd19333a707f315c7a2b7ee9ef7805c47e34a99",
+        "source_path": "4_Project/Demo/hub.md",
+        "to_id": "s15"
+      },
+      {
+        "edge_id": "e16",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "source_hash": "sha256:a66844f0e80c8ad3f732fd25ecd19333a707f315c7a2b7ee9ef7805c47e34a99",
+        "source_path": "4_Project/Demo/hub.md",
+        "to_id": "s16"
+      },
+      {
+        "edge_id": "e17",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "source_hash": "sha256:a66844f0e80c8ad3f732fd25ecd19333a707f315c7a2b7ee9ef7805c47e34a99",
+        "source_path": "4_Project/Demo/hub.md",
+        "to_id": "s17"
+      },
+      {
+        "edge_id": "e18",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "source_hash": "sha256:a66844f0e80c8ad3f732fd25ecd19333a707f315c7a2b7ee9ef7805c47e34a99",
+        "source_path": "4_Project/Demo/hub.md",
+        "to_id": "s18"
+      },
+      {
+        "edge_id": "e19",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "source_hash": "sha256:a66844f0e80c8ad3f732fd25ecd19333a707f315c7a2b7ee9ef7805c47e34a99",
+        "source_path": "4_Project/Demo/hub.md",
+        "to_id": "s19"
+      },
+      {
+        "edge_id": "e20",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "source_hash": "sha256:a66844f0e80c8ad3f732fd25ecd19333a707f315c7a2b7ee9ef7805c47e34a99",
+        "source_path": "4_Project/Demo/hub.md",
+        "to_id": "s20"
+      },
+      {
+        "edge_id": "e21",
+        "from_id": "hub",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "source_hash": "sha256:a66844f0e80c8ad3f732fd25ecd19333a707f315c7a2b7ee9ef7805c47e34a99",
+        "source_path": "4_Project/Demo/hub.md",
+        "to_id": "s21"
+      }
+    ],
+    "generated_at": "2026-08-09T00:00:00Z",
+    "node_count": 23,
+    "nodes": [
+      {
+        "id": "hub",
+        "namespace": "project:demo",
+        "sensitivity": "internal",
+        "source_hash": "sha256:a66844f0e80c8ad3f732fd25ecd19333a707f315c7a2b7ee9ef7805c47e34a99",
+        "source_path": "4_Project/Demo/hub.md",
+        "title": "HUB",
+        "type": "Decision"
+      },
+      {
+        "id": "s00",
+        "namespace": "project:demo",
+        "sensitivity": "internal",
+        "source_hash": "sha256:ab70ad85a31eede06436dde58ef0e1957007989f03de7c3fa9c184d73f4555de",
+        "source_path": "4_Project/Demo/s00.md",
+        "title": "S00",
+        "type": "Decision"
+      },
+      {
+        "id": "s01",
+        "namespace": "project:demo",
+        "sensitivity": "internal",
+        "source_hash": "sha256:b39d458b090f28005c6915bac697b536a69ff59d0d30d99a93f312eb8971ec4f",
+        "source_path": "4_Project/Demo/s01.md",
+        "title": "S01",
+        "type": "Decision"
+      },
+      {
+        "id": "s02",
+        "namespace": "project:demo",
+        "sensitivity": "internal",
+        "source_hash": "sha256:e2bdd2ced181bf6b18a6e9930d2385aba6bbc66ab6ae90ce241ac1b24ee47a71",
+        "source_path": "4_Project/Demo/s02.md",
+        "title": "S02",
+        "type": "Decision"
+      },
+      {
+        "id": "s03",
+        "namespace": "project:demo",
+        "sensitivity": "internal",
+        "source_hash": "sha256:3465d0c4b3a05ea14bd17fca818e95dedb066d75d374b3a9db8624e8452b0037",
+        "source_path": "4_Project/Demo/s03.md",
+        "title": "S03",
+        "type": "Decision"
+      },
+      {
+        "id": "s04",
+        "namespace": "project:demo",
+        "sensitivity": "internal",
+        "source_hash": "sha256:4bda991955a0772c9bd416257fbc828f37cfe32c77ed2718f3c5078b41f4b359",
+        "source_path": "4_Project/Demo/s04.md",
+        "title": "S04",
+        "type": "Decision"
+      },
+      {
+        "id": "s05",
+        "namespace": "project:demo",
+        "sensitivity": "internal",
+        "source_hash": "sha256:7aaac6462b3f6c8b436a0985d68639f5afc2c2230cf94d48e86fca5d423b1278",
+        "source_path": "4_Project/Demo/s05.md",
+        "title": "S05",
+        "type": "Decision"
+      },
+      {
+        "id": "s06",
+        "namespace": "project:demo",
+        "sensitivity": "internal",
+        "source_hash": "sha256:637a598c60dd5571c063c2345b446e8995b806cec330fa08b43885de474cced9",
+        "source_path": "4_Project/Demo/s06.md",
+        "title": "S06",
+        "type": "Decision"
+      },
+      {
+        "id": "s07",
+        "namespace": "project:demo",
+        "sensitivity": "internal",
+        "source_hash": "sha256:91d94f6ff899cbaa2e6508501d4990ddceccbeb88694cb8e4e8d350b3ef563fd",
+        "source_path": "4_Project/Demo/s07.md",
+        "title": "S07",
+        "type": "Decision"
+      },
+      {
+        "id": "s08",
+        "namespace": "project:demo",
+        "sensitivity": "internal",
+        "source_hash": "sha256:6cc0896a640e406213d31fd734470a4d16eecb049b70771f8fae314e668887ff",
+        "source_path": "4_Project/Demo/s08.md",
+        "title": "S08",
+        "type": "Decision"
+      },
+      {
+        "id": "s09",
+        "namespace": "project:demo",
+        "sensitivity": "internal",
+        "source_hash": "sha256:4869ddf96888370d2c2b851435cb42a96d90c22784667670fb9026e4515d0a9f",
+        "source_path": "4_Project/Demo/s09.md",
+        "title": "S09",
+        "type": "Decision"
+      },
+      {
+        "id": "s10",
+        "namespace": "project:demo",
+        "sensitivity": "internal",
+        "source_hash": "sha256:003d4ae027462e6e96b39d118351712680f2d38e59e11c355a2fa7adfd69b37b",
+        "source_path": "4_Project/Demo/s10.md",
+        "title": "S10",
+        "type": "Decision"
+      },
+      {
+        "id": "s11",
+        "namespace": "project:demo",
+        "sensitivity": "internal",
+        "source_hash": "sha256:b7d58ab57ef79eaf66881904011bf761bfe3b40c92534450cebfbb933b74659f",
+        "source_path": "4_Project/Demo/s11.md",
+        "title": "S11",
+        "type": "Decision"
+      },
+      {
+        "id": "s12",
+        "namespace": "project:demo",
+        "sensitivity": "internal",
+        "source_hash": "sha256:62f56a809b5e0cd73153cf1d86cc0877f6014a1f48628489adb9cbf6ff4b22e0",
+        "source_path": "4_Project/Demo/s12.md",
+        "title": "S12",
+        "type": "Decision"
+      },
+      {
+        "id": "s13",
+        "namespace": "project:demo",
+        "sensitivity": "internal",
+        "source_hash": "sha256:4db9c897e0d56255235fbc73185bd226e9926fab05a01d801ed2b23db66e116a",
+        "source_path": "4_Project/Demo/s13.md",
+        "title": "S13",
+        "type": "Decision"
+      },
+      {
+        "id": "s14",
+        "namespace": "project:demo",
+        "sensitivity": "internal",
+        "source_hash": "sha256:833a30c45f0a1dcb6eaee87b458930fbc1c00e0b8868bea9dd832a89b9e2ec7e",
+        "source_path": "4_Project/Demo/s14.md",
+        "title": "S14",
+        "type": "Decision"
+      },
+      {
+        "id": "s15",
+        "namespace": "project:demo",
+        "sensitivity": "internal",
+        "source_hash": "sha256:148a26551a4075a3b1282cccaa08ffd66f079e45479e89f55a134e80662abc36",
+        "source_path": "4_Project/Demo/s15.md",
+        "title": "S15",
+        "type": "Decision"
+      },
+      {
+        "id": "s16",
+        "namespace": "project:demo",
+        "sensitivity": "internal",
+        "source_hash": "sha256:700d29af01d2629adadf53510f67bbc607dfac12351086ac5fc7e106330c97dd",
+        "source_path": "4_Project/Demo/s16.md",
+        "title": "S16",
+        "type": "Decision"
+      },
+      {
+        "id": "s17",
+        "namespace": "project:demo",
+        "sensitivity": "internal",
+        "source_hash": "sha256:5d614fcd15800de5234593947632f085da1be5d882bcd2f4ef02eec7afaa2519",
+        "source_path": "4_Project/Demo/s17.md",
+        "title": "S17",
+        "type": "Decision"
+      },
+      {
+        "id": "s18",
+        "namespace": "project:demo",
+        "sensitivity": "internal",
+        "source_hash": "sha256:9dd3637bb07e5b77d5ee044241ae4eb5544811e4bbc15b1858fc302e1c035264",
+        "source_path": "4_Project/Demo/s18.md",
+        "title": "S18",
+        "type": "Decision"
+      },
+      {
+        "id": "s19",
+        "namespace": "project:demo",
+        "sensitivity": "internal",
+        "source_hash": "sha256:210e94deb5839ac682ead075f034b2b5f74251cadcb3092b3707b57c959f8420",
+        "source_path": "4_Project/Demo/s19.md",
+        "title": "S19",
+        "type": "Decision"
+      },
+      {
+        "id": "s20",
+        "namespace": "project:demo",
+        "sensitivity": "internal",
+        "source_hash": "sha256:38e27a15710e2ee67f1564bf885abdc024369525fdc47c148c99123768b69445",
+        "source_path": "4_Project/Demo/s20.md",
+        "title": "S20",
+        "type": "Decision"
+      },
+      {
+        "id": "s21",
+        "namespace": "project:demo",
+        "sensitivity": "internal",
+        "source_hash": "sha256:c7fcd0de48c49b5e0c2b451da4592f62dc34419618ad72fdea94e1e2e4d13dc4",
+        "source_path": "4_Project/Demo/s21.md",
+        "title": "S21",
+        "type": "Decision"
+      }
+    ],
+    "normalized_graph_hash": "sha256:91d895ff367964016d2d58846bd18fd2f5452e5434d0877d7ab08308ddcd3eae",
+    "schema_version": "okf-derived-graph.v2",
+    "warning_count": 0,
+    "warnings": []
+  },
+  "notes": [
+    {
+      "path": "4_Project/Demo/hub.md",
+      "text": "---\ndecision_status: adopted\n---\n# Hub\n\n## Decision\n\nH.\n"
+    },
+    {
+      "path": "4_Project/Demo/s00.md",
+      "text": "---\ndecision_status: adopted\n---\n# S0\n\n## Decision\n\nD0.\n"
+    },
+    {
+      "path": "4_Project/Demo/s01.md",
+      "text": "---\ndecision_status: adopted\n---\n# S1\n\n## Decision\n\nD1.\n"
+    },
+    {
+      "path": "4_Project/Demo/s02.md",
+      "text": "---\ndecision_status: adopted\n---\n# S2\n\n## Decision\n\nD2.\n"
+    },
+    {
+      "path": "4_Project/Demo/s03.md",
+      "text": "---\ndecision_status: adopted\n---\n# S3\n\n## Decision\n\nD3.\n"
+    },
+    {
+      "path": "4_Project/Demo/s04.md",
+      "text": "---\ndecision_status: adopted\n---\n# S4\n\n## Decision\n\nD4.\n"
+    },
+    {
+      "path": "4_Project/Demo/s05.md",
+      "text": "---\ndecision_status: adopted\n---\n# S5\n\n## Decision\n\nD5.\n"
+    },
+    {
+      "path": "4_Project/Demo/s06.md",
+      "text": "---\ndecision_status: adopted\n---\n# S6\n\n## Decision\n\nD6.\n"
+    },
+    {
+      "path": "4_Project/Demo/s07.md",
+      "text": "---\ndecision_status: adopted\n---\n# S7\n\n## Decision\n\nD7.\n"
+    },
+    {
+      "path": "4_Project/Demo/s08.md",
+      "text": "---\ndecision_status: adopted\n---\n# S8\n\n## Decision\n\nD8.\n"
+    },
+    {
+      "path": "4_Project/Demo/s09.md",
+      "text": "---\ndecision_status: adopted\n---\n# S9\n\n## Decision\n\nD9.\n"
+    },
+    {
+      "path": "4_Project/Demo/s10.md",
+      "text": "---\ndecision_status: adopted\n---\n# S10\n\n## Decision\n\nD10.\n"
+    },
+    {
+      "path": "4_Project/Demo/s11.md",
+      "text": "---\ndecision_status: adopted\n---\n# S11\n\n## Decision\n\nD11.\n"
+    },
+    {
+      "path": "4_Project/Demo/s12.md",
+      "text": "---\ndecision_status: adopted\n---\n# S12\n\n## Decision\n\nD12.\n"
+    },
+    {
+      "path": "4_Project/Demo/s13.md",
+      "text": "---\ndecision_status: adopted\n---\n# S13\n\n## Decision\n\nD13.\n"
+    },
+    {
+      "path": "4_Project/Demo/s14.md",
+      "text": "---\ndecision_status: adopted\n---\n# S14\n\n## Decision\n\nD14.\n"
+    },
+    {
+      "path": "4_Project/Demo/s15.md",
+      "text": "---\ndecision_status: adopted\n---\n# S15\n\n## Decision\n\nD15.\n"
+    },
+    {
+      "path": "4_Project/Demo/s16.md",
+      "text": "---\ndecision_status: adopted\n---\n# S16\n\n## Decision\n\nD16.\n"
+    },
+    {
+      "path": "4_Project/Demo/s17.md",
+      "text": "---\ndecision_status: adopted\n---\n# S17\n\n## Decision\n\nD17.\n"
+    },
+    {
+      "path": "4_Project/Demo/s18.md",
+      "text": "---\ndecision_status: adopted\n---\n# S18\n\n## Decision\n\nD18.\n"
+    },
+    {
+      "path": "4_Project/Demo/s19.md",
+      "text": "---\ndecision_status: adopted\n---\n# S19\n\n## Decision\n\nD19.\n"
+    },
+    {
+      "path": "4_Project/Demo/s20.md",
+      "text": "---\ndecision_status: adopted\n---\n# S20\n\n## Decision\n\nD20.\n"
+    },
+    {
+      "path": "4_Project/Demo/s21.md",
+      "text": "---\ndecision_status: adopted\n---\n# S21\n\n## Decision\n\nD21.\n"
+    }
+  ],
+  "op": "compile_packet",
+  "request": {
+    "kind": "Decision",
+    "max_sources": 12,
+    "namespace": "project:demo",
+    "query": "local JSON"
+  }
+}

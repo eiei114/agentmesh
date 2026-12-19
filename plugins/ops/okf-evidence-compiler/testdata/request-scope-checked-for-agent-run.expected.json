@@ -1,0 +1,9 @@
+{
+  "error": {
+    "cause": "invalid_decision_scope",
+    "code": "invalid_decision_scope",
+    "fix": "Use current, historical, or review.",
+    "problem": "unknown decision scope: all"
+  },
+  "ok": false
+}

@@ -1,0 +1,5 @@
+{
+  "kind": "AgentRun",
+  "op": "extract_fields",
+  "text": "---\nattempt: 3\nrun_id: r-1\n---\n# Run\n"
+}

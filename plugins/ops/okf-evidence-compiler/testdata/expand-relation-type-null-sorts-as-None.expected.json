@@ -1,0 +1,35 @@
+{
+  "edges": [
+    {
+      "edge_id": "e3",
+      "from_id": "a",
+      "origin": "explicit",
+      "relation_type": "A",
+      "review_status": "accepted",
+      "to_id": "d"
+    },
+    {
+      "edge_id": "e1",
+      "from_id": "a",
+      "origin": "explicit",
+      "relation_type": null,
+      "review_status": "accepted",
+      "to_id": "b"
+    },
+    {
+      "edge_id": "e2",
+      "from_id": "a",
+      "origin": "explicit",
+      "relation_type": "None",
+      "review_status": "accepted",
+      "to_id": "c"
+    }
+  ],
+  "limited": false,
+  "paths": [
+    "4_Project/Demo/a.md",
+    "4_Project/Demo/d.md",
+    "4_Project/Demo/b.md",
+    "4_Project/Demo/c.md"
+  ]
+}

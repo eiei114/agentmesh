@@ -1,0 +1,9 @@
+{
+  "error": {
+    "cause": "invalid_sensitivity",
+    "code": "invalid_sensitivity",
+    "fix": "Use an allowed local ceiling.",
+    "problem": "sensitivity ceiling must be public, internal, or private"
+  },
+  "ok": false
+}

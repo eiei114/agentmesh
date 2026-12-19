@@ -1,0 +1,7 @@
+{
+  "fields": {
+    "record_status": "candidate"
+  },
+  "op": "decision_scope_allows",
+  "scope": "current"
+}

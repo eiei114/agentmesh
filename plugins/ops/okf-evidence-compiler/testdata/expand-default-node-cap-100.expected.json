@@ -1,0 +1,907 @@
+{
+  "edges": [
+    {
+      "edge_id": "e0",
+      "from_id": "c0",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c1"
+    },
+    {
+      "edge_id": "e1",
+      "from_id": "c1",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c2"
+    },
+    {
+      "edge_id": "e2",
+      "from_id": "c2",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c3"
+    },
+    {
+      "edge_id": "e3",
+      "from_id": "c3",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c4"
+    },
+    {
+      "edge_id": "e4",
+      "from_id": "c4",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c5"
+    },
+    {
+      "edge_id": "e5",
+      "from_id": "c5",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c6"
+    },
+    {
+      "edge_id": "e6",
+      "from_id": "c6",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c7"
+    },
+    {
+      "edge_id": "e7",
+      "from_id": "c7",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c8"
+    },
+    {
+      "edge_id": "e8",
+      "from_id": "c8",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c9"
+    },
+    {
+      "edge_id": "e9",
+      "from_id": "c9",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c10"
+    },
+    {
+      "edge_id": "e10",
+      "from_id": "c10",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c11"
+    },
+    {
+      "edge_id": "e11",
+      "from_id": "c11",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c12"
+    },
+    {
+      "edge_id": "e12",
+      "from_id": "c12",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c13"
+    },
+    {
+      "edge_id": "e13",
+      "from_id": "c13",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c14"
+    },
+    {
+      "edge_id": "e14",
+      "from_id": "c14",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c15"
+    },
+    {
+      "edge_id": "e15",
+      "from_id": "c15",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c16"
+    },
+    {
+      "edge_id": "e16",
+      "from_id": "c16",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c17"
+    },
+    {
+      "edge_id": "e17",
+      "from_id": "c17",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c18"
+    },
+    {
+      "edge_id": "e18",
+      "from_id": "c18",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c19"
+    },
+    {
+      "edge_id": "e19",
+      "from_id": "c19",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c20"
+    },
+    {
+      "edge_id": "e20",
+      "from_id": "c20",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c21"
+    },
+    {
+      "edge_id": "e21",
+      "from_id": "c21",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c22"
+    },
+    {
+      "edge_id": "e22",
+      "from_id": "c22",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c23"
+    },
+    {
+      "edge_id": "e23",
+      "from_id": "c23",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c24"
+    },
+    {
+      "edge_id": "e24",
+      "from_id": "c24",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c25"
+    },
+    {
+      "edge_id": "e25",
+      "from_id": "c25",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c26"
+    },
+    {
+      "edge_id": "e26",
+      "from_id": "c26",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c27"
+    },
+    {
+      "edge_id": "e27",
+      "from_id": "c27",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c28"
+    },
+    {
+      "edge_id": "e28",
+      "from_id": "c28",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c29"
+    },
+    {
+      "edge_id": "e29",
+      "from_id": "c29",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c30"
+    },
+    {
+      "edge_id": "e30",
+      "from_id": "c30",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c31"
+    },
+    {
+      "edge_id": "e31",
+      "from_id": "c31",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c32"
+    },
+    {
+      "edge_id": "e32",
+      "from_id": "c32",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c33"
+    },
+    {
+      "edge_id": "e33",
+      "from_id": "c33",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c34"
+    },
+    {
+      "edge_id": "e34",
+      "from_id": "c34",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c35"
+    },
+    {
+      "edge_id": "e35",
+      "from_id": "c35",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c36"
+    },
+    {
+      "edge_id": "e36",
+      "from_id": "c36",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c37"
+    },
+    {
+      "edge_id": "e37",
+      "from_id": "c37",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c38"
+    },
+    {
+      "edge_id": "e38",
+      "from_id": "c38",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c39"
+    },
+    {
+      "edge_id": "e39",
+      "from_id": "c39",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c40"
+    },
+    {
+      "edge_id": "e40",
+      "from_id": "c40",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c41"
+    },
+    {
+      "edge_id": "e41",
+      "from_id": "c41",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c42"
+    },
+    {
+      "edge_id": "e42",
+      "from_id": "c42",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c43"
+    },
+    {
+      "edge_id": "e43",
+      "from_id": "c43",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c44"
+    },
+    {
+      "edge_id": "e44",
+      "from_id": "c44",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c45"
+    },
+    {
+      "edge_id": "e45",
+      "from_id": "c45",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c46"
+    },
+    {
+      "edge_id": "e46",
+      "from_id": "c46",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c47"
+    },
+    {
+      "edge_id": "e47",
+      "from_id": "c47",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c48"
+    },
+    {
+      "edge_id": "e48",
+      "from_id": "c48",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c49"
+    },
+    {
+      "edge_id": "e49",
+      "from_id": "c49",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c50"
+    },
+    {
+      "edge_id": "e50",
+      "from_id": "c50",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c51"
+    },
+    {
+      "edge_id": "e51",
+      "from_id": "c51",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c52"
+    },
+    {
+      "edge_id": "e52",
+      "from_id": "c52",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c53"
+    },
+    {
+      "edge_id": "e53",
+      "from_id": "c53",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c54"
+    },
+    {
+      "edge_id": "e54",
+      "from_id": "c54",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c55"
+    },
+    {
+      "edge_id": "e55",
+      "from_id": "c55",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c56"
+    },
+    {
+      "edge_id": "e56",
+      "from_id": "c56",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c57"
+    },
+    {
+      "edge_id": "e57",
+      "from_id": "c57",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c58"
+    },
+    {
+      "edge_id": "e58",
+      "from_id": "c58",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c59"
+    },
+    {
+      "edge_id": "e59",
+      "from_id": "c59",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c60"
+    },
+    {
+      "edge_id": "e60",
+      "from_id": "c60",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c61"
+    },
+    {
+      "edge_id": "e61",
+      "from_id": "c61",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c62"
+    },
+    {
+      "edge_id": "e62",
+      "from_id": "c62",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c63"
+    },
+    {
+      "edge_id": "e63",
+      "from_id": "c63",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c64"
+    },
+    {
+      "edge_id": "e64",
+      "from_id": "c64",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c65"
+    },
+    {
+      "edge_id": "e65",
+      "from_id": "c65",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c66"
+    },
+    {
+      "edge_id": "e66",
+      "from_id": "c66",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c67"
+    },
+    {
+      "edge_id": "e67",
+      "from_id": "c67",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c68"
+    },
+    {
+      "edge_id": "e68",
+      "from_id": "c68",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c69"
+    },
+    {
+      "edge_id": "e69",
+      "from_id": "c69",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c70"
+    },
+    {
+      "edge_id": "e70",
+      "from_id": "c70",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c71"
+    },
+    {
+      "edge_id": "e71",
+      "from_id": "c71",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c72"
+    },
+    {
+      "edge_id": "e72",
+      "from_id": "c72",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c73"
+    },
+    {
+      "edge_id": "e73",
+      "from_id": "c73",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c74"
+    },
+    {
+      "edge_id": "e74",
+      "from_id": "c74",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c75"
+    },
+    {
+      "edge_id": "e75",
+      "from_id": "c75",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c76"
+    },
+    {
+      "edge_id": "e76",
+      "from_id": "c76",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c77"
+    },
+    {
+      "edge_id": "e77",
+      "from_id": "c77",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c78"
+    },
+    {
+      "edge_id": "e78",
+      "from_id": "c78",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c79"
+    },
+    {
+      "edge_id": "e79",
+      "from_id": "c79",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c80"
+    },
+    {
+      "edge_id": "e80",
+      "from_id": "c80",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c81"
+    },
+    {
+      "edge_id": "e81",
+      "from_id": "c81",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c82"
+    },
+    {
+      "edge_id": "e82",
+      "from_id": "c82",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c83"
+    },
+    {
+      "edge_id": "e83",
+      "from_id": "c83",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c84"
+    },
+    {
+      "edge_id": "e84",
+      "from_id": "c84",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c85"
+    },
+    {
+      "edge_id": "e85",
+      "from_id": "c85",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c86"
+    },
+    {
+      "edge_id": "e86",
+      "from_id": "c86",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c87"
+    },
+    {
+      "edge_id": "e87",
+      "from_id": "c87",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c88"
+    },
+    {
+      "edge_id": "e88",
+      "from_id": "c88",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c89"
+    },
+    {
+      "edge_id": "e89",
+      "from_id": "c89",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c90"
+    },
+    {
+      "edge_id": "e90",
+      "from_id": "c90",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c91"
+    },
+    {
+      "edge_id": "e91",
+      "from_id": "c91",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c92"
+    },
+    {
+      "edge_id": "e92",
+      "from_id": "c92",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c93"
+    },
+    {
+      "edge_id": "e93",
+      "from_id": "c93",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c94"
+    },
+    {
+      "edge_id": "e94",
+      "from_id": "c94",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c95"
+    },
+    {
+      "edge_id": "e95",
+      "from_id": "c95",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c96"
+    },
+    {
+      "edge_id": "e96",
+      "from_id": "c96",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c97"
+    },
+    {
+      "edge_id": "e97",
+      "from_id": "c97",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c98"
+    },
+    {
+      "edge_id": "e98",
+      "from_id": "c98",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c99"
+    },
+    {
+      "edge_id": "e99",
+      "from_id": "c99",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "c100"
+    }
+  ],
+  "limited": true,
+  "paths": [
+    "4_Project/Demo/c0.md",
+    "4_Project/Demo/c1.md",
+    "4_Project/Demo/c2.md",
+    "4_Project/Demo/c3.md",
+    "4_Project/Demo/c4.md",
+    "4_Project/Demo/c5.md",
+    "4_Project/Demo/c6.md",
+    "4_Project/Demo/c7.md",
+    "4_Project/Demo/c8.md",
+    "4_Project/Demo/c9.md",
+    "4_Project/Demo/c10.md",
+    "4_Project/Demo/c11.md",
+    "4_Project/Demo/c12.md",
+    "4_Project/Demo/c13.md",
+    "4_Project/Demo/c14.md",
+    "4_Project/Demo/c15.md",
+    "4_Project/Demo/c16.md",
+    "4_Project/Demo/c17.md",
+    "4_Project/Demo/c18.md",
+    "4_Project/Demo/c19.md",
+    "4_Project/Demo/c20.md",
+    "4_Project/Demo/c21.md",
+    "4_Project/Demo/c22.md",
+    "4_Project/Demo/c23.md",
+    "4_Project/Demo/c24.md",
+    "4_Project/Demo/c25.md",
+    "4_Project/Demo/c26.md",
+    "4_Project/Demo/c27.md",
+    "4_Project/Demo/c28.md",
+    "4_Project/Demo/c29.md",
+    "4_Project/Demo/c30.md",
+    "4_Project/Demo/c31.md",
+    "4_Project/Demo/c32.md",
+    "4_Project/Demo/c33.md",
+    "4_Project/Demo/c34.md",
+    "4_Project/Demo/c35.md",
+    "4_Project/Demo/c36.md",
+    "4_Project/Demo/c37.md",
+    "4_Project/Demo/c38.md",
+    "4_Project/Demo/c39.md",
+    "4_Project/Demo/c40.md",
+    "4_Project/Demo/c41.md",
+    "4_Project/Demo/c42.md",
+    "4_Project/Demo/c43.md",
+    "4_Project/Demo/c44.md",
+    "4_Project/Demo/c45.md",
+    "4_Project/Demo/c46.md",
+    "4_Project/Demo/c47.md",
+    "4_Project/Demo/c48.md",
+    "4_Project/Demo/c49.md",
+    "4_Project/Demo/c50.md",
+    "4_Project/Demo/c51.md",
+    "4_Project/Demo/c52.md",
+    "4_Project/Demo/c53.md",
+    "4_Project/Demo/c54.md",
+    "4_Project/Demo/c55.md",
+    "4_Project/Demo/c56.md",
+    "4_Project/Demo/c57.md",
+    "4_Project/Demo/c58.md",
+    "4_Project/Demo/c59.md",
+    "4_Project/Demo/c60.md",
+    "4_Project/Demo/c61.md",
+    "4_Project/Demo/c62.md",
+    "4_Project/Demo/c63.md",
+    "4_Project/Demo/c64.md",
+    "4_Project/Demo/c65.md",
+    "4_Project/Demo/c66.md",
+    "4_Project/Demo/c67.md",
+    "4_Project/Demo/c68.md",
+    "4_Project/Demo/c69.md",
+    "4_Project/Demo/c70.md",
+    "4_Project/Demo/c71.md",
+    "4_Project/Demo/c72.md",
+    "4_Project/Demo/c73.md",
+    "4_Project/Demo/c74.md",
+    "4_Project/Demo/c75.md",
+    "4_Project/Demo/c76.md",
+    "4_Project/Demo/c77.md",
+    "4_Project/Demo/c78.md",
+    "4_Project/Demo/c79.md",
+    "4_Project/Demo/c80.md",
+    "4_Project/Demo/c81.md",
+    "4_Project/Demo/c82.md",
+    "4_Project/Demo/c83.md",
+    "4_Project/Demo/c84.md",
+    "4_Project/Demo/c85.md",
+    "4_Project/Demo/c86.md",
+    "4_Project/Demo/c87.md",
+    "4_Project/Demo/c88.md",
+    "4_Project/Demo/c89.md",
+    "4_Project/Demo/c90.md",
+    "4_Project/Demo/c91.md",
+    "4_Project/Demo/c92.md",
+    "4_Project/Demo/c93.md",
+    "4_Project/Demo/c94.md",
+    "4_Project/Demo/c95.md",
+    "4_Project/Demo/c96.md",
+    "4_Project/Demo/c97.md",
+    "4_Project/Demo/c98.md",
+    "4_Project/Demo/c99.md"
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "contract_text": "# Contract\n```yaml\nevidence_compiler_contract:\n  schema_version: okf-evidence-contract.v2\n  namespace_registry:\n    - namespace: project:demo\n      roots:\n        - 4_Project/Demo\n      default_sensitivity: internal\n  restricted_path_fragments:\n    - secret\n    - token\n  evaluation:\n    source_contract: fixture.md\n    fixture_ids: [Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19, Q20]\n    agent_run_fixture_ids: [Q18, Q19, Q20]\n```\n",
+  "discovery": {
+    "seeds": [
+      "4_Project/Demo/a.md"
+    ]
+  },
+  "duration_ms": 7,
+  "generated_at": "2026-01-02T03:04:05Z",
+  "graph": {
+    "bundle_hash": "sha256:bundle",
+    "bundle_path": "bundle",
+    "edge_count": 2,
+    "edges": [
+      {
+        "edge_id": "e0",
+        "from_id": "a",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "source_hash": "sha256:173247fd20b639df136437a085efc3fd92712374c1058ac430280b8ec16f27ca",
+        "source_path": "4_Project/Demo/a.md",
+        "to_id": "b"
+      },
+      {
+        "edge_id": "e1",
+        "from_id": "b",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "source_hash": "sha256:8d19149f104415958e7808f4bad62d70a3b739037373da2ce0b46a21e59713c2",
+        "source_path": "4_Project/Demo/b.md",
+        "to_id": "c"
+      }
+    ],
+    "generated_at": "2026-08-09T00:00:00Z",
+    "node_count": 9,
+    "nodes": [
+      {
+        "id": "a",
+        "namespace": "project:demo",
+        "sensitivity": "internal",
+        "source_hash": "sha256:173247fd20b639df136437a085efc3fd92712374c1058ac430280b8ec16f27ca",
+        "source_path": "4_Project/Demo/a.md",
+        "title": "A",
+        "type": "Decision"
+      },
+      {
+        "id": "b",
+        "namespace": "project:demo",
+        "sensitivity": "internal",
+        "source_hash": "sha256:8d19149f104415958e7808f4bad62d70a3b739037373da2ce0b46a21e59713c2",
+        "source_path": "4_Project/Demo/b.md",
+        "title": "B",
+        "type": "Decision"
+      },
+      {
+        "id": "c",
+        "namespace": "project:demo",
+        "sensitivity": "internal",
+        "source_hash": "sha256:8b5b3df9fde8c6e2fe0795c67572964d7d14325b50653a3f259e7d4f51598eea",
+        "source_path": "4_Project/Demo/c.md",
+        "title": "C",
+        "type": "Decision"
+      }
+    ],
+    "normalized_graph_hash": "sha256:35cf37e7b7b744b88ad0c5f13710a645c9f910d4942afa322d025bdf2d8f8984",
+    "schema_version": "okf-derived-graph.v2",
+    "warning_count": 0,
+    "warnings": []
+  },
+  "notes": [
+    {
+      "path": "4_Project/Demo/a.md",
+      "text": "# A\n\n## Decision\n\nUse local JSON.\n\n## Rationale\n\nPortable.\n\n## Alternatives\n\nAWS.\n\n## Status\n\nadopted\n"
+    },
+    {
+      "path": "4_Project/Demo/b.md",
+      "text": "# B\n\n## Decision\n\nUse cache.\n"
+    },
+    {
+      "path": "4_Project/Demo/c.md",
+      "text": "# C\n\n## Decision\n\nUse adapter.\n"
+    }
+  ],
+  "op": "compile_packet",
+  "request": {
+    "kind": "Decision",
+    "namespace": "project:demo",
+    "query": "local JSON"
+  }
+}

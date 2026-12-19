@@ -1,0 +1,5 @@
+{
+  "kind": "Decision",
+  "op": "extract_fields",
+  "text": "---\ndecision_status: maybe\nimpact: huge\n---\n# T\n"
+}

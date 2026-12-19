@@ -1,0 +1,9 @@
+{
+  "node": {
+    "decision_status": "candidate",
+    "record_status": "adopted",
+    "status": "rejected",
+    "type": "Decision"
+  },
+  "op": "node_serves_default"
+}

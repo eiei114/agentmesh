@@ -1,0 +1,57 @@
+{
+  "claims": [
+    {
+      "claim": "decision: not recorded",
+      "claim_id": "decision",
+      "evidence_refs": [],
+      "support_status": "unresolved"
+    },
+    {
+      "claim": "record_status: not recorded",
+      "claim_id": "record_status",
+      "evidence_refs": [],
+      "support_status": "unresolved"
+    },
+    {
+      "claim": "rationale: not recorded",
+      "claim_id": "rationale",
+      "evidence_refs": [],
+      "support_status": "unresolved"
+    },
+    {
+      "claim": "alternatives: not recorded",
+      "claim_id": "alternatives",
+      "evidence_refs": [],
+      "support_status": "unresolved"
+    }
+  ],
+  "decision_scope": "current",
+  "duration_ms": 7,
+  "evidence": [],
+  "fallback_reason": "no_graph_seed",
+  "generated_at": "2026-01-02T03:04:05Z",
+  "health": {
+    "cache_fresh": false,
+    "graph_fresh": false,
+    "provenance_complete": true,
+    "qmd_available": true
+  },
+  "mode_used": "qmd_only",
+  "namespace": "project:demo",
+  "packet_kind": "Decision",
+  "relations": [],
+  "schema_version": "evidence-packet.v1",
+  "status": "no_evidence",
+  "summary": "Decision evidence: 0/4 required fields supported",
+  "trace": {
+    "stages": [
+      {
+        "duration_ms": 0,
+        "input_count": 0,
+        "output_count": 0,
+        "reason_codes": [],
+        "stage": "filter"
+      }
+    ]
+  }
+}

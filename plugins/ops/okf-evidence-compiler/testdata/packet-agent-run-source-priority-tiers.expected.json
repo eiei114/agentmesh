@@ -1,0 +1,137 @@
+{
+  "claims": [
+    {
+      "claim": "source_issue: not recorded",
+      "claim_id": "source_issue",
+      "evidence_refs": [],
+      "support_status": "unresolved"
+    },
+    {
+      "claim": "run_id: r2",
+      "claim_id": "run_id",
+      "evidence_refs": [
+        "ev-ea5a91b7460a",
+        "ev-d3d36f62b287",
+        "ev-a9a7a85983b0",
+        "ev-e1e64440da84",
+        "ev-409b91419b6c",
+        "ev-d6452ef3292b"
+      ],
+      "support_status": "conflicting"
+    },
+    {
+      "claim": "artifact: not recorded",
+      "claim_id": "artifact",
+      "evidence_refs": [],
+      "support_status": "unresolved"
+    },
+    {
+      "claim": "outcome: not recorded",
+      "claim_id": "outcome",
+      "evidence_refs": [],
+      "support_status": "unresolved"
+    }
+  ],
+  "decision_scope": null,
+  "duration_ms": 7,
+  "evidence": [
+    {
+      "anchor": null,
+      "content_hash": "sha256:7fde66f681108ac74fb0cf0c3a8451064f2beb17b3dc75791ec85db8a044df65",
+      "evidence_id": "ev-ea5a91b7460a",
+      "excerpt": "I",
+      "freshness": "fresh",
+      "heading": null,
+      "sensitivity": "internal",
+      "source_hash": "sha256:7fde66f681108ac74fb0cf0c3a8451064f2beb17b3dc75791ec85db8a044df65",
+      "source_path": "4_Project/Demo/Issues/i.md",
+      "source_type": "AgentRun"
+    },
+    {
+      "anchor": null,
+      "content_hash": "sha256:74e9a88506218c7ed2e272ed0a764ceab29daa84bf47b2e6fe4c1518dad44716",
+      "evidence_id": "ev-d3d36f62b287",
+      "excerpt": "P",
+      "freshness": "fresh",
+      "heading": null,
+      "sensitivity": "internal",
+      "source_hash": "sha256:74e9a88506218c7ed2e272ed0a764ceab29daa84bf47b2e6fe4c1518dad44716",
+      "source_path": "4_Project/Demo/Progress/p.md",
+      "source_type": "AgentRun"
+    },
+    {
+      "anchor": null,
+      "content_hash": "sha256:ba81b8c3c7f6681fba1f5815255165523d47fe4bc5f4e5d9908e59251218decd",
+      "evidence_id": "ev-a9a7a85983b0",
+      "excerpt": "D",
+      "freshness": "fresh",
+      "heading": null,
+      "sensitivity": "internal",
+      "source_hash": "sha256:ba81b8c3c7f6681fba1f5815255165523d47fe4bc5f4e5d9908e59251218decd",
+      "source_path": "4_Project/Demo/Design/d.md",
+      "source_type": "AgentRun"
+    },
+    {
+      "anchor": null,
+      "content_hash": "sha256:6166f55110511dd415208340795abe12a6bb34ff0bcc5f25db50345a26782522",
+      "evidence_id": "ev-e1e64440da84",
+      "excerpt": "C",
+      "freshness": "fresh",
+      "heading": null,
+      "sensitivity": "internal",
+      "source_hash": "sha256:6166f55110511dd415208340795abe12a6bb34ff0bcc5f25db50345a26782522",
+      "source_path": "4_Project/Demo/CONTEXT.md",
+      "source_type": "AgentRun"
+    },
+    {
+      "anchor": null,
+      "content_hash": "sha256:82714b9e26428072b1eef16b792c16c9dc4bf0e32664597929dc15b204a6bc55",
+      "evidence_id": "ev-409b91419b6c",
+      "excerpt": "R",
+      "freshness": "fresh",
+      "heading": null,
+      "sensitivity": "internal",
+      "source_hash": "sha256:82714b9e26428072b1eef16b792c16c9dc4bf0e32664597929dc15b204a6bc55",
+      "source_path": "4_Project/Demo/rest.md",
+      "source_type": "AgentRun"
+    },
+    {
+      "anchor": null,
+      "content_hash": "sha256:2bd414e48fe33e16465b04dff9f832ed3a2a9ce514ba49dddd41acdf27aa11ba",
+      "evidence_id": "ev-d6452ef3292b",
+      "excerpt": "Re",
+      "freshness": "fresh",
+      "heading": null,
+      "sensitivity": "internal",
+      "source_hash": "sha256:2bd414e48fe33e16465b04dff9f832ed3a2a9ce514ba49dddd41acdf27aa11ba",
+      "source_path": "4_Project/Demo/Research/r.md",
+      "source_type": "AgentRun"
+    }
+  ],
+  "fallback_reason": null,
+  "generated_at": "2026-01-02T03:04:05Z",
+  "health": {
+    "cache_fresh": false,
+    "graph_fresh": false,
+    "provenance_complete": true,
+    "qmd_available": true
+  },
+  "mode_used": "hybrid",
+  "namespace": "project:demo",
+  "packet_kind": "AgentRun",
+  "relations": [],
+  "schema_version": "evidence-packet.v1",
+  "status": "partial",
+  "summary": "AgentRun evidence: 0/4 required fields supported",
+  "trace": {
+    "stages": [
+      {
+        "duration_ms": 0,
+        "input_count": 6,
+        "output_count": 6,
+        "reason_codes": [],
+        "stage": "filter"
+      }
+    ]
+  }
+}

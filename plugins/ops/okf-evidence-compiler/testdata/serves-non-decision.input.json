@@ -1,0 +1,7 @@
+{
+  "node": {
+    "status": "rejected",
+    "type": "Concept"
+  },
+  "op": "node_serves_default"
+}
