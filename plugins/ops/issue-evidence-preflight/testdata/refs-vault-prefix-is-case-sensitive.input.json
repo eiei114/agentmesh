@@ -1,0 +1,5 @@
+{
+  "mode": "evidence",
+  "op": "extract_references",
+  "text": "## Evidence\n`assets/a.ts` `4_project/a.ts` `Docs/agents/a.ts`"
+}

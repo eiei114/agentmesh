@@ -1,0 +1,5 @@
+{
+  "mode": "evidence",
+  "op": "extract_references",
+  "text": "## Evidence\n`src/a` `src-tauri/a` `app/a` `lib/a` `tests/a` `test/a` `scripts/a` `crates/a` `packages/a`"
+}

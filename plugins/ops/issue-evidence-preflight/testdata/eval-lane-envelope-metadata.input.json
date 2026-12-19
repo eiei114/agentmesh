@@ -1,0 +1,19 @@
+{
+  "evidence_facts": {
+    "existing_paths": [],
+    "orphaned_paths": [],
+    "rename_map": {}
+  },
+  "issue": {
+    "issue": {
+      "metadata": {
+        "release_lane_state": "pending"
+      }
+    },
+    "title": "t"
+  },
+  "op": "evaluate",
+  "project": null,
+  "source": "issue_description",
+  "text": "x"
+}

@@ -1,0 +1,21 @@
+{
+  "evidence_facts": {
+    "existing_paths": [],
+    "orphaned_paths": [],
+    "rename_map": {},
+    "workspace_exists": false
+  },
+  "issue": {
+    "description": "## Evidence\n`src/lib/components/Chat/ChatPanel.svelte`",
+    "metadata": {
+      "project_key": "synnoia"
+    }
+  },
+  "op": "evaluate",
+  "project": {
+    "project_key": "synnoia",
+    "workspace_path": "repo-fixture"
+  },
+  "source": "課題/メモ.md",
+  "text": "## Evidence\n`src/lib/components/Chat/ChatPanel.svelte`"
+}

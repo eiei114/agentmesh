@@ -1,0 +1,6 @@
+{
+  "missing_paths": [
+    "pkg/a.go"
+  ],
+  "op": "split_hints"
+}

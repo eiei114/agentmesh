@@ -1,0 +1,5 @@
+{
+  "mode": "evidence",
+  "op": "extract_references",
+  "text": "---\nstatus: ready\n---\n## Evidence\n`src/a.ts`\n## Acceptance criteria\n`src/b.ts`\n"
+}

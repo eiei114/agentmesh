@@ -527,6 +527,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-issue-evidence-preflight"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde_json",
+]
+
+[[package]]
 name = "agentmesh-ops-kit"
 version = "0.1.0"
 dependencies = [

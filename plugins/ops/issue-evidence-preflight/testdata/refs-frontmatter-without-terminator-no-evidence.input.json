@@ -1,0 +1,5 @@
+{
+  "mode": "text",
+  "op": "extract_references",
+  "text": "---\ntitle: x\nsource: `src/front.ts`\nbody\n"
+}

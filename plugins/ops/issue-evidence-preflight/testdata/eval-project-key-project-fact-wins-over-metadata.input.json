@@ -1,0 +1,21 @@
+{
+  "evidence_facts": {
+    "existing_paths": [],
+    "orphaned_paths": [],
+    "rename_map": {}
+  },
+  "issue": {
+    "description": "x",
+    "metadata": {
+      "project_key": "meta-key"
+    },
+    "title": "title-key: t"
+  },
+  "op": "evaluate",
+  "project": {
+    "project_key": "fact-key",
+    "workspace_path": null
+  },
+  "source": "issue_description",
+  "text": "x"
+}

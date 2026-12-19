@@ -1,0 +1,30 @@
+{
+  "blocker_state": "no_blockers",
+  "missing_paths": [
+    "src/c/AlphaPanel.svelte",
+    "src/d/BetaPanel.svelte"
+  ],
+  "ok": false,
+  "project_key": "synnoia",
+  "reason_code": "renamed_surface",
+  "referenced_paths": [
+    "src/c/AlphaPanel.svelte",
+    "src/d/BetaPanel.svelte"
+  ],
+  "renamed_surfaces": [
+    {
+      "from": "src/c/AlphaPanel.svelte",
+      "to": "src/c/AlphaDrawer.svelte"
+    },
+    {
+      "from": "src/d/BetaPanel.svelte",
+      "to": "src/d/BetaDrawer.svelte"
+    }
+  ],
+  "requires_repo_workspace": false,
+  "source": "issue_description",
+  "split_hints": [
+    "ui/rendering"
+  ],
+  "workspace_path": "repo-fixture"
+}

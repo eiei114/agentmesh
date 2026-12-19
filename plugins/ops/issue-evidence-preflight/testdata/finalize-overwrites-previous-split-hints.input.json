@@ -1,0 +1,17 @@
+{
+  "blocker": "no_blockers",
+  "missing_paths": [
+    "notes/a.yml"
+  ],
+  "op": "finalize_failure",
+  "reason_code": "missing_repo_paths",
+  "result": {
+    "ok": true,
+    "referenced_paths": [
+      "notes/a.yml"
+    ],
+    "split_hints": [
+      "ui/rendering"
+    ]
+  }
+}

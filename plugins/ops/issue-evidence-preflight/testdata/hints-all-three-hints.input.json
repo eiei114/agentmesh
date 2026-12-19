@@ -1,0 +1,8 @@
+{
+  "missing_paths": [
+    "x/c.ts",
+    "y.rs",
+    "z.svelte"
+  ],
+  "op": "split_hints"
+}

@@ -1,0 +1,21 @@
+{
+  "evidence_facts": {
+    "existing_paths": [],
+    "orphaned_paths": [],
+    "rename_map": {},
+    "workspace_exists": true
+  },
+  "issue": {
+    "description": "## Evidence\n`src/gone.ts` `src/gone.ts` `src\\gone.ts`",
+    "metadata": {
+      "project_key": "synnoia"
+    }
+  },
+  "op": "evaluate",
+  "project": {
+    "project_key": "synnoia",
+    "workspace_path": "repo-fixture"
+  },
+  "source": "issue_description",
+  "text": "## Evidence\n`src/gone.ts` `src/gone.ts` `src\\gone.ts`"
+}

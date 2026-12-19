@@ -1,0 +1,15 @@
+{
+  "evidence_facts": {
+    "existing_paths": [],
+    "orphaned_paths": [],
+    "rename_map": {}
+  },
+  "issue": {
+    "description": "Please check the repository metadata today.",
+    "metadata": {}
+  },
+  "op": "evaluate",
+  "project": null,
+  "source": "issue_description",
+  "text": "Please check the repository metadata today."
+}

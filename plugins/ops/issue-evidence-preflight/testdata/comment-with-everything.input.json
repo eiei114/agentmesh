@@ -1,0 +1,27 @@
+{
+  "finding": {
+    "blocker_state": "blockers_done",
+    "missing_paths": [
+      "a/x.svelte",
+      "a/y.ts"
+    ],
+    "reason_code": "stale_evidence_after_blocker_done",
+    "renamed_surfaces": [
+      {
+        "from": "a/x.svelte",
+        "to": "a/x2.svelte"
+      },
+      {
+        "from": "a/y.ts",
+        "to": "a/y2.ts"
+      }
+    ],
+    "source": "issue_description",
+    "split_hints": [
+      "ui/rendering",
+      "command/state integration"
+    ],
+    "underlying_reason_code": "duplicate_already_implemented"
+  },
+  "op": "format_comment"
+}

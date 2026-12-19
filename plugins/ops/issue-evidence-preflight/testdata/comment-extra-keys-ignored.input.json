@@ -1,0 +1,13 @@
+{
+  "finding": {
+    "blocker_state": "b",
+    "ok": false,
+    "reason_code": "r",
+    "referenced_paths": [
+      "a/b.ts"
+    ],
+    "source": "s",
+    "workspace_path": "/x"
+  },
+  "op": "format_comment"
+}

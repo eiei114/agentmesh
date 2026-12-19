@@ -1,0 +1,22 @@
+{
+  "blocker_state": "no_blockers",
+  "missing_paths": [
+    "src/b.svelte"
+  ],
+  "ok": false,
+  "reason_code": "duplicate_already_implemented",
+  "referenced_paths": [
+    "src/a.ts",
+    "src/b.svelte"
+  ],
+  "renamed_surfaces": [
+    {
+      "from": "src/b.svelte",
+      "to": "src/c.svelte"
+    }
+  ],
+  "source": "issue_description",
+  "split_hints": [
+    "ui/rendering"
+  ]
+}

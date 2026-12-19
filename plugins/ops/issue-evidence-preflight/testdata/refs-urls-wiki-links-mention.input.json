@@ -1,0 +1,5 @@
+{
+  "mode": "evidence",
+  "op": "extract_references",
+  "text": "## Evidence\n`https://example.test/a/b.ts` `http://example.test/src/a.ts` `[[note/a.ts]]` `mention://issue/abc` `src/real.ts`"
+}

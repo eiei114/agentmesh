@@ -1,0 +1,16 @@
+{
+  "blocker_state": "no_blockers",
+  "missing_paths": [],
+  "ok": true,
+  "project_key": "synnoia",
+  "reason_code": "references_exist",
+  "referenced_paths": [
+    ".github/workflows/publish.yml",
+    ".changeset/config.json"
+  ],
+  "renamed_surfaces": [],
+  "requires_repo_workspace": false,
+  "source": "issue_description",
+  "split_hints": [],
+  "workspace_path": "repo-fixture"
+}

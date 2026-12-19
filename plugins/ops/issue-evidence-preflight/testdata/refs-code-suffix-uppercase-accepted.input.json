@@ -1,0 +1,5 @@
+{
+  "mode": "evidence",
+  "op": "extract_references",
+  "text": "## Evidence\n`x/A.TS` `x/B.Rs` `x/C.YAML`"
+}

@@ -1,0 +1,24 @@
+{
+  "blocker_state": "no_blockers",
+  "missing_paths": [
+    "src/lib/components/Chat/ChatPanel.svelte"
+  ],
+  "ok": false,
+  "project_key": "synnoia",
+  "reason_code": "duplicate_already_implemented",
+  "referenced_paths": [
+    "src/lib/components/Chat/ChatPanel.svelte"
+  ],
+  "renamed_surfaces": [
+    {
+      "from": "src/lib/components/Chat/ChatPanel.svelte",
+      "to": "src/lib/components/Chat/ChatDrawer.svelte"
+    }
+  ],
+  "requires_repo_workspace": false,
+  "source": "issue_description",
+  "split_hints": [
+    "ui/rendering"
+  ],
+  "workspace_path": "repo-fixture"
+}

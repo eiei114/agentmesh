@@ -1,0 +1,5 @@
+{
+  "mode": "evidence",
+  "op": "extract_references",
+  "text": "## Evidence\n`x/./a.ts` `x/a.ts/.` `x/../a.ts` `./a.ts` `../a.ts`"
+}

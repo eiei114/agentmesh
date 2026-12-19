@@ -1,0 +1,21 @@
+{
+  "blocker": "blocked_local",
+  "missing_paths": [
+    "src/b.svelte"
+  ],
+  "op": "finalize_failure",
+  "reason_code": "renamed_surface",
+  "result": {
+    "blocker_state": "blocked_local",
+    "missing_paths": [],
+    "ok": true,
+    "reason_code": null,
+    "referenced_paths": [
+      "src/a.ts",
+      "src/b.svelte"
+    ],
+    "renamed_surfaces": [],
+    "source": "issue_description",
+    "split_hints": []
+  }
+}

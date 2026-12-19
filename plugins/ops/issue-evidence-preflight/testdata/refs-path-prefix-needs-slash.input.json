@@ -1,0 +1,5 @@
+{
+  "mode": "evidence",
+  "op": "extract_references",
+  "text": "## Evidence\n`srcx/a` `src` `tests` `lib-x/a` `libs/a`"
+}

@@ -1,0 +1,5 @@
+{
+  "mode": "evidence",
+  "op": "extract_references",
+  "text": "## Evidence\n根拠は `src/日本語/ファイル.ts` と `src/a.ts` です。"
+}

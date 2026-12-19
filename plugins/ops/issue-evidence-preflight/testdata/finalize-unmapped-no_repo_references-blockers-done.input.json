@@ -1,0 +1,18 @@
+{
+  "blocker": "blockers_done",
+  "op": "finalize_failure",
+  "reason_code": "no_repo_references",
+  "result": {
+    "blocker_state": "blockers_done",
+    "missing_paths": [],
+    "ok": true,
+    "reason_code": null,
+    "referenced_paths": [
+      "src/a.ts",
+      "src/b.svelte"
+    ],
+    "renamed_surfaces": [],
+    "source": "issue_description",
+    "split_hints": []
+  }
+}

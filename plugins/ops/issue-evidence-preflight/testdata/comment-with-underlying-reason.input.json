@@ -1,0 +1,15 @@
+{
+  "finding": {
+    "blocker_state": "blockers_done",
+    "missing_paths": [
+      "src/a.ts"
+    ],
+    "reason_code": "stale_evidence_after_blocker_done",
+    "source": "Issues/synthetic.md",
+    "split_hints": [
+      "command/state integration"
+    ],
+    "underlying_reason_code": "missing_repo_paths"
+  },
+  "op": "format_comment"
+}

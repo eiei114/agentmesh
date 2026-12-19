@@ -1,0 +1,15 @@
+{
+  "blocker": "no_blockers",
+  "missing_paths": [
+    "a/b.ts"
+  ],
+  "op": "finalize_failure",
+  "reason_code": "missing_repo_paths",
+  "result": {
+    "ok": true,
+    "referenced_paths": [
+      "a/b.ts"
+    ],
+    "underlying_reason_code": "stale"
+  }
+}

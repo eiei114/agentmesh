@@ -1,0 +1,8 @@
+{
+  "finding": {
+    "blocker_state": "blockers_done",
+    "source": "s",
+    "underlying_reason_code": "renamed_surface"
+  },
+  "op": "format_comment"
+}

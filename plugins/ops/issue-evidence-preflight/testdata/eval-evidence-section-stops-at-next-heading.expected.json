@@ -1,0 +1,19 @@
+{
+  "blocker_state": "no_blockers",
+  "missing_paths": [
+    "src/gone.ts"
+  ],
+  "ok": false,
+  "project_key": "synnoia",
+  "reason_code": "missing_repo_paths",
+  "referenced_paths": [
+    "src/gone.ts"
+  ],
+  "renamed_surfaces": [],
+  "requires_repo_workspace": false,
+  "source": "issue_description",
+  "split_hints": [
+    "command/state integration"
+  ],
+  "workspace_path": "repo-fixture"
+}

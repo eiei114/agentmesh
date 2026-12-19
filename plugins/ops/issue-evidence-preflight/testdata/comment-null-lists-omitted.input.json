@@ -1,0 +1,11 @@
+{
+  "finding": {
+    "blocker_state": "no_blockers",
+    "missing_paths": null,
+    "reason_code": "x",
+    "renamed_surfaces": null,
+    "source": "s",
+    "split_hints": null
+  },
+  "op": "format_comment"
+}

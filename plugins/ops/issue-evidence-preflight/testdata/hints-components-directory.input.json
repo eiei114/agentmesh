@@ -1,0 +1,6 @@
+{
+  "missing_paths": [
+    "src/components/Foo.css"
+  ],
+  "op": "split_hints"
+}

@@ -1,0 +1,30 @@
+{
+  "evidence_facts": {
+    "existing_paths": [],
+    "orphaned_paths": [],
+    "rename_map": {
+      "src/c/AlphaPanel.svelte": {
+        "implements_acceptance": false,
+        "to": "src/c/AlphaDrawer.svelte"
+      },
+      "src/d/BetaPanel.svelte": {
+        "implements_acceptance": false,
+        "to": "src/d/BetaDrawer.svelte"
+      }
+    },
+    "workspace_exists": true
+  },
+  "issue": {
+    "description": "## Evidence\n`src/c/AlphaPanel.svelte` `src/d/BetaPanel.svelte`\n\n## Acceptance criteria\n- [ ] `ChatPanel` renders `DiffCard` for proposal messages\n- [ ] `accept_proposal` executes tool calls\n- [ ] `reject_proposal` discards proposals\n",
+    "metadata": {
+      "project_key": "synnoia"
+    }
+  },
+  "op": "evaluate",
+  "project": {
+    "project_key": "synnoia",
+    "workspace_path": "repo-fixture"
+  },
+  "source": "issue_description",
+  "text": "## Evidence\n`src/c/AlphaPanel.svelte` `src/d/BetaPanel.svelte`\n\n## Acceptance criteria\n- [ ] `ChatPanel` renders `DiffCard` for proposal messages\n- [ ] `accept_proposal` executes tool calls\n- [ ] `reject_proposal` discards proposals\n"
+}

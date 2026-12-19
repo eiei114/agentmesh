@@ -1,0 +1,18 @@
+{
+  "evidence_facts": {
+    "existing_paths": [],
+    "orphaned_paths": [],
+    "rename_map": {}
+  },
+  "issue": {
+    "description": "plain text",
+    "metadata": {
+      "project_key": "explicit-key"
+    },
+    "title": "acme-tool: do it"
+  },
+  "op": "evaluate",
+  "project": null,
+  "source": "issue_description",
+  "text": "plain text"
+}
