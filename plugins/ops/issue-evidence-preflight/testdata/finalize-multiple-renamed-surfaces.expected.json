@@ -1,0 +1,29 @@
+{
+  "blocker_state": "blockers_done",
+  "missing_paths": [
+    "src/a.ts",
+    "src/b.svelte"
+  ],
+  "ok": false,
+  "reason_code": "stale_evidence_after_blocker_done",
+  "referenced_paths": [
+    "src/a.ts",
+    "src/b.svelte"
+  ],
+  "renamed_surfaces": [
+    {
+      "from": "src/a.ts",
+      "to": "src/a2.ts"
+    },
+    {
+      "from": "src/b.svelte",
+      "to": "src/c.svelte"
+    }
+  ],
+  "source": "issue_description",
+  "split_hints": [
+    "command/state integration",
+    "ui/rendering"
+  ],
+  "underlying_reason_code": "renamed_surface"
+}

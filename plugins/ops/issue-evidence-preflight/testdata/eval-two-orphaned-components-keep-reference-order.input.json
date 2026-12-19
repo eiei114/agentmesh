@@ -1,0 +1,28 @@
+{
+  "evidence_facts": {
+    "existing_paths": [
+      "src/b/Second.svelte",
+      "src/a/First.svelte",
+      "src/state.ts"
+    ],
+    "orphaned_paths": [
+      "src/a/First.svelte",
+      "src/b/Second.svelte"
+    ],
+    "rename_map": {},
+    "workspace_exists": true
+  },
+  "issue": {
+    "description": "## Evidence\n`src/b/Second.svelte` `src/a/First.svelte` `src/state.ts`",
+    "metadata": {
+      "project_key": "synnoia"
+    }
+  },
+  "op": "evaluate",
+  "project": {
+    "project_key": "synnoia",
+    "workspace_path": "repo-fixture"
+  },
+  "source": "issue_description",
+  "text": "## Evidence\n`src/b/Second.svelte` `src/a/First.svelte` `src/state.ts`"
+}

@@ -1,0 +1,18 @@
+{
+  "blocker_state": "blockers_done",
+  "missing_paths": [
+    "src/b.svelte"
+  ],
+  "ok": false,
+  "reason_code": "stale_evidence_after_blocker_done",
+  "referenced_paths": [
+    "src/a.ts",
+    "src/b.svelte"
+  ],
+  "renamed_surfaces": [],
+  "source": "issue_description",
+  "split_hints": [
+    "ui/rendering"
+  ],
+  "underlying_reason_code": "orphaned_component_reference"
+}

@@ -1,0 +1,6 @@
+{
+  "missing_paths": [
+    "src/components/Foo.tsx"
+  ],
+  "op": "split_hints"
+}

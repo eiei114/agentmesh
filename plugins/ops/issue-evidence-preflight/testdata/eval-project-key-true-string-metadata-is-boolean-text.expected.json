@@ -1,0 +1,13 @@
+{
+  "blocker_state": "no_blockers",
+  "missing_paths": [],
+  "ok": false,
+  "project_key": "True",
+  "reason_code": "workspace_unavailable",
+  "referenced_paths": [],
+  "renamed_surfaces": [],
+  "requires_repo_workspace": false,
+  "source": "issue_description",
+  "split_hints": [],
+  "workspace_path": null
+}

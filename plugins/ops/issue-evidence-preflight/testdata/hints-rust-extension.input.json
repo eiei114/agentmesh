@@ -1,0 +1,6 @@
+{
+  "missing_paths": [
+    "crates/a/src/lib.rs"
+  ],
+  "op": "split_hints"
+}

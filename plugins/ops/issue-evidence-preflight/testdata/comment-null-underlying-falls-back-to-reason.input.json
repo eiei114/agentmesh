@@ -1,0 +1,9 @@
+{
+  "finding": {
+    "blocker_state": "no_blockers",
+    "reason_code": "workspace_missing",
+    "source": "s",
+    "underlying_reason_code": null
+  },
+  "op": "format_comment"
+}

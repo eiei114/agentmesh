@@ -1,0 +1,5 @@
+{
+  "mode": "evidence",
+  "op": "extract_references",
+  "text": "## Evidence\nsrc/a.ts without backticks\n"
+}

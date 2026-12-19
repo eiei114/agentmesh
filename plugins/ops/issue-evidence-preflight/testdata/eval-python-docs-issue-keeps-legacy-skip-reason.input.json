@@ -1,0 +1,16 @@
+{
+  "evidence_facts": {
+    "existing_paths": [],
+    "orphaned_paths": [],
+    "rename_map": {}
+  },
+  "issue": {
+    "description": "既存issueのテーマを要約してコメントする。",
+    "metadata": {},
+    "title": "maintenance-portfolio: summarize backlog themes"
+  },
+  "op": "evaluate",
+  "project": null,
+  "source": "issue_description",
+  "text": "既存issueのテーマを要約してコメントする。"
+}

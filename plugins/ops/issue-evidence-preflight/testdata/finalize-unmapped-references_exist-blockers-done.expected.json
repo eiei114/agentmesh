@@ -1,0 +1,13 @@
+{
+  "blocker_state": "blockers_done",
+  "missing_paths": [],
+  "ok": false,
+  "reason_code": "references_exist",
+  "referenced_paths": [
+    "src/a.ts",
+    "src/b.svelte"
+  ],
+  "renamed_surfaces": [],
+  "source": "issue_description",
+  "split_hints": []
+}

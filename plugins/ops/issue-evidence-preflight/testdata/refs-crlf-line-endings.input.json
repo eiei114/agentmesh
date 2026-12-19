@@ -1,0 +1,5 @@
+{
+  "mode": "evidence",
+  "op": "extract_references",
+  "text": "## Evidence\r\n`src/a.ts`\r\n## Notes\r\n`src/b.ts`\r\n"
+}

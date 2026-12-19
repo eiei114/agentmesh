@@ -1,0 +1,4 @@
+[
+  "src/lib/components/Chat/ChatPanel.svelte",
+  "src-tauri/src/lib.rs"
+]

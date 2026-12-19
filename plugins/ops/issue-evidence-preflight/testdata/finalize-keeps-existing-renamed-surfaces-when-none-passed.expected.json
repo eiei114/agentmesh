@@ -1,0 +1,19 @@
+{
+  "missing_paths": [
+    "a/b.ts"
+  ],
+  "ok": false,
+  "reason_code": "missing_repo_paths",
+  "referenced_paths": [
+    "a/b.ts"
+  ],
+  "renamed_surfaces": [
+    {
+      "from": "x",
+      "to": "y"
+    }
+  ],
+  "split_hints": [
+    "command/state integration"
+  ]
+}

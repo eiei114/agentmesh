@@ -1,0 +1,4 @@
+{
+  "op": "symbols",
+  "text": "`src/a.ts` `a/b` `plain` `x\\y`"
+}

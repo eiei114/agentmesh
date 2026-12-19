@@ -1,0 +1,22 @@
+{
+  "evidence_facts": {
+    "existing_paths": [],
+    "orphaned_paths": [],
+    "rename_map": {}
+  },
+  "issue": {
+    "description": "## What to build\nRun the Gate 0 evidence pass.\n",
+    "metadata": {
+      "pr_required": false,
+      "project_key": "laundry-tag-translator-ios"
+    },
+    "title": "Run Gate 0 evidence and accessibility QA"
+  },
+  "op": "evaluate",
+  "project": {
+    "project_key": "laundry-tag-translator-ios",
+    "workspace_path": null
+  },
+  "source": "issue_description",
+  "text": "## What to build\nRun the Gate 0 evidence pass.\n"
+}

@@ -1,0 +1,6 @@
+[
+  ".foo/bar.ts",
+  "src/.hidden",
+  "src/.hidden.ts",
+  ".github/workflows/x.yml"
+]

@@ -1,0 +1,7 @@
+{
+  "missing_paths": [
+    "b.rs",
+    "c.ts"
+  ],
+  "op": "split_hints"
+}

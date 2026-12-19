@@ -1,0 +1,15 @@
+{
+  "blocker_state": "blockers_done",
+  "missing_paths": [],
+  "ok": false,
+  "project_key": "synnoia",
+  "reason_code": "workspace_unavailable",
+  "referenced_paths": [
+    "src/lib/components/Chat/ChatPanel.svelte"
+  ],
+  "renamed_surfaces": [],
+  "requires_repo_workspace": false,
+  "source": "issue_description",
+  "split_hints": [],
+  "workspace_path": null
+}

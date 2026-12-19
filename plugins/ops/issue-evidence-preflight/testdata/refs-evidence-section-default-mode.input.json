@@ -1,0 +1,4 @@
+{
+  "op": "extract_references",
+  "text": "## What to build\n`src/ignored.ts`\n\n## Evidence\n`src/seen.ts`\n"
+}

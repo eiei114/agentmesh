@@ -1,0 +1,17 @@
+{
+  "blocker_state": "no_blockers",
+  "missing_paths": [
+    "src/b.svelte"
+  ],
+  "ok": false,
+  "reason_code": "missing_repo_paths",
+  "referenced_paths": [
+    "src/a.ts",
+    "src/b.svelte"
+  ],
+  "renamed_surfaces": [],
+  "source": "issue_description",
+  "split_hints": [
+    "ui/rendering"
+  ]
+}

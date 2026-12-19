@@ -1,0 +1,32 @@
+{
+  "evidence_facts": {
+    "existing_paths": [
+      "src/lib/components/Lonely.svelte",
+      "src/lib/state.ts"
+    ],
+    "orphaned_paths": [
+      "src/lib/components/Lonely.svelte"
+    ],
+    "rename_map": {},
+    "workspace_exists": true
+  },
+  "issue": {
+    "description": "## Evidence\n`src/lib/components/Lonely.svelte` `src/lib/state.ts`",
+    "metadata": {
+      "blocked_by_issue_ids": [
+        "b1"
+      ],
+      "project_key": "synnoia"
+    }
+  },
+  "op": "evaluate",
+  "project": {
+    "project_key": "synnoia",
+    "workspace_path": "repo-fixture"
+  },
+  "source": "issue_description",
+  "status_by_id": {
+    "b1": "done"
+  },
+  "text": "## Evidence\n`src/lib/components/Lonely.svelte` `src/lib/state.ts`"
+}

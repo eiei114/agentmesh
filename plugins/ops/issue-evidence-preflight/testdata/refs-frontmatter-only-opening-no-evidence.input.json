@@ -1,0 +1,5 @@
+{
+  "mode": "text",
+  "op": "extract_references",
+  "text": "---\nbody `src/a.ts`\n---\nafter `src/b.ts`"
+}

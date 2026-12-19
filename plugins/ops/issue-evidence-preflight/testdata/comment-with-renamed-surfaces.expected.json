@@ -1,0 +1,1 @@
+"Issue Evidence Preflight failed.\n\n- reason: `renamed_surface`\n- blocker_state: `no_blockers`\n- source: `issue_description`\n- missing_paths:\n  - `src/ChatPanel.svelte`\n- renamed_surfaces:\n  - `src/ChatPanel.svelte` -> `src/ChatDrawer.svelte`\n- split_hints: ui/rendering\n\nDo not start this issue until the evidence is refreshed against the current repo state.\n"

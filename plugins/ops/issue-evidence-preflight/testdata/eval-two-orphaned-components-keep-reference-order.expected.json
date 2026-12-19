@@ -1,0 +1,22 @@
+{
+  "blocker_state": "no_blockers",
+  "missing_paths": [
+    "src/b/Second.svelte",
+    "src/a/First.svelte"
+  ],
+  "ok": false,
+  "project_key": "synnoia",
+  "reason_code": "orphaned_component_reference",
+  "referenced_paths": [
+    "src/b/Second.svelte",
+    "src/a/First.svelte",
+    "src/state.ts"
+  ],
+  "renamed_surfaces": [],
+  "requires_repo_workspace": false,
+  "source": "issue_description",
+  "split_hints": [
+    "ui/rendering"
+  ],
+  "workspace_path": "repo-fixture"
+}

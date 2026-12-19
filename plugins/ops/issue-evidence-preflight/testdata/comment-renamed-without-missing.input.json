@@ -1,0 +1,14 @@
+{
+  "finding": {
+    "blocker_state": "no_blockers",
+    "reason_code": "renamed_surface",
+    "renamed_surfaces": [
+      {
+        "from": "a",
+        "to": "b"
+      }
+    ],
+    "source": "s"
+  },
+  "op": "format_comment"
+}

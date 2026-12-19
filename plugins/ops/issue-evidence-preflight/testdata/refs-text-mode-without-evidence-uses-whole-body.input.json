@@ -1,0 +1,5 @@
+{
+  "mode": "text",
+  "op": "extract_references",
+  "text": "Intro `src/a.ts` and `lib/b.go`"
+}

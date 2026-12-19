@@ -1,0 +1,10 @@
+{
+  "issue": {
+    "metadata": {
+      "blocked_by_local": [
+        "x"
+      ]
+    }
+  },
+  "op": "blocker_state"
+}

@@ -1,0 +1,5 @@
+{
+  "mode": "text",
+  "op": "extract_references",
+  "text": "Intro `src/skip.ts`\n## Evidence\n`src/keep.ts`\n## Tail\n`src/skip2.ts`"
+}

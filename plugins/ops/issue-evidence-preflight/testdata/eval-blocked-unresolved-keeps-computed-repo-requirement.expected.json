@@ -1,0 +1,13 @@
+{
+  "blocker_state": "blocked_unresolved",
+  "missing_paths": [],
+  "ok": true,
+  "project_key": "synnoia",
+  "reason_code": "blocked_but_valid",
+  "referenced_paths": [],
+  "renamed_surfaces": [],
+  "requires_repo_workspace": true,
+  "source": "issue_description",
+  "split_hints": [],
+  "workspace_path": null
+}

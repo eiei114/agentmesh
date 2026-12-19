@@ -1,0 +1,6 @@
+{
+  "blocker": "blockers_done",
+  "op": "finalize_failure",
+  "reason_code": "missing_repo_paths",
+  "result": {}
+}

@@ -1,0 +1,6 @@
+{
+  "finding": {
+    "underlying_reason_code": "missing_repo_paths"
+  },
+  "op": "format_comment"
+}

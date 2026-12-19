@@ -1,0 +1,22 @@
+{
+  "evidence_facts": {
+    "existing_paths": [],
+    "orphaned_paths": [],
+    "rename_map": {},
+    "workspace_exists": true
+  },
+  "issue": {
+    "description": "Update `package.json` and CHANGELOG.md.",
+    "metadata": {
+      "project_key": "synnoia"
+    },
+    "title": "release prep"
+  },
+  "op": "evaluate",
+  "project": {
+    "project_key": "synnoia",
+    "workspace_path": "repo-fixture"
+  },
+  "source": "issue_description",
+  "text": "Update `package.json` and CHANGELOG.md."
+}

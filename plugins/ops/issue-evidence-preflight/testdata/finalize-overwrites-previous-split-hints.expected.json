@@ -1,0 +1,13 @@
+{
+  "missing_paths": [
+    "notes/a.yml"
+  ],
+  "ok": false,
+  "reason_code": "missing_repo_paths",
+  "referenced_paths": [
+    "notes/a.yml"
+  ],
+  "split_hints": [
+    "scope-review"
+  ]
+}

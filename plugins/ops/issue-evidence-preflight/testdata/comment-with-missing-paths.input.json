@@ -1,0 +1,16 @@
+{
+  "finding": {
+    "blocker_state": "no_blockers",
+    "missing_paths": [
+      "src/a.ts",
+      "src/b.svelte"
+    ],
+    "reason_code": "missing_repo_paths",
+    "source": "issue_description",
+    "split_hints": [
+      "command/state integration",
+      "ui/rendering"
+    ]
+  },
+  "op": "format_comment"
+}

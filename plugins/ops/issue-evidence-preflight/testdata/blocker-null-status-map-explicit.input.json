@@ -1,0 +1,10 @@
+{
+  "issue": {
+    "metadata": {
+      "blocked_by_issue_ids": [
+        "a"
+      ]
+    }
+  },
+  "op": "blocker_state"
+}

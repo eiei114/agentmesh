@@ -1,0 +1,8 @@
+{
+  "blocker": "blockers_done",
+  "op": "finalize_failure",
+  "reason_code": "renamed_surface",
+  "result": {
+    "ok": false
+  }
+}

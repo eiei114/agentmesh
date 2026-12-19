@@ -1,0 +1,20 @@
+{
+  "blocker_state": "blockers_done",
+  "missing_paths": [
+    "src/lib/components/Chat/ChatPanel.svelte"
+  ],
+  "ok": false,
+  "project_key": "synnoia",
+  "reason_code": "stale_evidence_after_blocker_done",
+  "referenced_paths": [
+    "src/lib/components/Chat/ChatPanel.svelte"
+  ],
+  "renamed_surfaces": [],
+  "requires_repo_workspace": false,
+  "source": "issue_description",
+  "split_hints": [
+    "ui/rendering"
+  ],
+  "underlying_reason_code": "missing_repo_paths",
+  "workspace_path": "repo-fixture"
+}
