@@ -1,0 +1,74 @@
+{
+  "contract_text": "# Contract\n```yaml\nevidence_compiler_contract:\n  schema_version: okf-evidence-contract.v2\n  namespace_registry:\n    - namespace: project:demo\n      roots:\n        - 4_Project/Demo\n      default_sensitivity: internal\n  restricted_path_fragments:\n    - secret\n    - token\n  evaluation:\n    source_contract: fixture.md\n    fixture_ids: [Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19, Q20]\n    agent_run_fixture_ids: [Q18, Q19, Q20]\n```\n",
+  "discovery": {
+    "seeds": [
+      "4_Project/Demo/a.md"
+    ]
+  },
+  "duration_ms": 7,
+  "generated_at": "2026-01-02T03:04:05Z",
+  "graph": {
+    "bundle_hash": "sha256:bundle",
+    "bundle_path": "bundle",
+    "edge_count": 1,
+    "edges": [
+      {
+        "edge_id": "e0",
+        "from_id": "a",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "source_hash": "sha256:18b86b7e2f2d119572a790b623367fc35fc5bcbe2a7be4f7435a64338174739d",
+        "source_path": {
+          "$repeat": [
+            "p",
+            70000
+          ]
+        },
+        "to_id": "b"
+      }
+    ],
+    "generated_at": "2026-08-09T00:00:00Z",
+    "node_count": 2,
+    "nodes": [
+      {
+        "id": "a",
+        "namespace": "project:demo",
+        "sensitivity": "internal",
+        "source_hash": "sha256:18b86b7e2f2d119572a790b623367fc35fc5bcbe2a7be4f7435a64338174739d",
+        "source_path": "4_Project/Demo/a.md",
+        "title": "A",
+        "type": "Decision"
+      },
+      {
+        "id": "b",
+        "namespace": "project:demo",
+        "sensitivity": "internal",
+        "source_hash": "sha256:d72a9eb86f286b91a4645a692664e82cd4ba75f04cc9da87c47ec77f0f3b827c",
+        "source_path": "4_Project/Demo/b.md",
+        "title": "B",
+        "type": "Decision"
+      }
+    ],
+    "normalized_graph_hash": "sha256:ecb6e6020937aefab8f2f32307a75d95aa8135c434b5d29b03f0917a71b48af0",
+    "schema_version": "okf-derived-graph.v2",
+    "warning_count": 0,
+    "warnings": []
+  },
+  "notes": [
+    {
+      "path": "4_Project/Demo/a.md",
+      "text": "---\ndecision_status: adopted\n---\n# A\n\n## Decision\n\nA.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.A.\n"
+    },
+    {
+      "path": "4_Project/Demo/b.md",
+      "text": "---\ndecision_status: adopted\n---\n# B\n\n## Decision\n\nB.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.B.\n"
+    }
+  ],
+  "op": "compile_packet",
+  "request": {
+    "kind": "Decision",
+    "namespace": "project:demo",
+    "query": "local JSON"
+  }
+}

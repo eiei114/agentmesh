@@ -1,0 +1,4 @@
+{
+  "op": "load_contract",
+  "text": "# Contract\n\nschema_version: okf-evidence-contract.v2\n"
+}

@@ -1,0 +1,9 @@
+{
+  "error": {
+    "cause": "invalid_query",
+    "code": "invalid_query",
+    "fix": "Provide a shorter query via --query-file.",
+    "problem": "query must be non-empty and at most 32 KiB"
+  },
+  "ok": false
+}

@@ -1,0 +1,7 @@
+{
+  "fields": {
+    "record_status": ""
+  },
+  "op": "decision_scope_allows",
+  "scope": "current"
+}

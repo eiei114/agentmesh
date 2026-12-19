@@ -1,0 +1,9 @@
+{
+  "error": {
+    "cause": "invalid_mode",
+    "code": "invalid_mode",
+    "fix": "Use hybrid, qmd_only, or graph_only.",
+    "problem": "unknown mode: graph"
+  },
+  "ok": false
+}

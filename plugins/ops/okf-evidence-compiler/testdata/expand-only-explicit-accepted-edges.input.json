@@ -1,0 +1,88 @@
+{
+  "graph": {
+    "edges": [
+      {
+        "edge_id": "e1",
+        "from_id": "a",
+        "origin": "inferred",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "b"
+      },
+      {
+        "edge_id": "e2",
+        "from_id": "a",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "pending",
+        "to_id": "c"
+      },
+      {
+        "edge_id": "e3",
+        "from_id": "a",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "d"
+      },
+      {
+        "edge_id": "e4",
+        "from_id": "a",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "ghost"
+      },
+      {
+        "edge_id": "e5",
+        "from_id": "ghost",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "a"
+      },
+      {
+        "edge_id": "e6",
+        "from_id": "a",
+        "origin": null,
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "d"
+      },
+      {
+        "edge_id": "e7",
+        "from_id": "a",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "Accepted",
+        "to_id": "c"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "a",
+        "source_path": "4_Project/Demo/a.md",
+        "type": "Concept"
+      },
+      {
+        "id": "b",
+        "source_path": "4_Project/Demo/b.md",
+        "type": "Concept"
+      },
+      {
+        "id": "c",
+        "source_path": "4_Project/Demo/c.md",
+        "type": "Concept"
+      },
+      {
+        "id": "d",
+        "source_path": "4_Project/Demo/d.md",
+        "type": "Concept"
+      }
+    ]
+  },
+  "op": "graph_expand",
+  "seeds": [
+    "4_Project/Demo/a.md"
+  ]
+}

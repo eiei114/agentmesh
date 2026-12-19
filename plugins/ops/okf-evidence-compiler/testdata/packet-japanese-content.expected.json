@@ -1,0 +1,84 @@
+{
+  "claims": [
+    {
+      "claim": "decision: ## 決定\n\n日本語で書く。\n\n## 理由\n\n簡単。\n\n## 代替案\n\n英語。",
+      "claim_id": "decision",
+      "evidence_refs": [
+        "ev-10da648e8bd1"
+      ],
+      "support_status": "supported"
+    },
+    {
+      "claim": "record_status: adopted",
+      "claim_id": "record_status",
+      "evidence_refs": [
+        "ev-10da648e8bd1"
+      ],
+      "support_status": "supported"
+    },
+    {
+      "claim": "rationale: 簡単。",
+      "claim_id": "rationale",
+      "evidence_refs": [
+        "ev-10da648e8bd1"
+      ],
+      "support_status": "supported"
+    },
+    {
+      "claim": "alternatives: 英語。",
+      "claim_id": "alternatives",
+      "evidence_refs": [
+        "ev-10da648e8bd1"
+      ],
+      "support_status": "supported"
+    }
+  ],
+  "decision_scope": "current",
+  "duration_ms": 7,
+  "evidence": [
+    {
+      "adoption_mode": "human",
+      "anchor": null,
+      "content_hash": "sha256:45eca1990508a501b76c6c56c830c2b989ae957a937d3350a506c8a5148a459d",
+      "decision_status": "adopted",
+      "evidence_id": "ev-10da648e8bd1",
+      "excerpt": "## 決定\n\n日本語で書く。\n\n## 理由\n\n簡単。\n\n## 代替案\n\n英語。",
+      "freshness": "fresh",
+      "heading": null,
+      "impact": "normal",
+      "record_status": "adopted",
+      "recorded_by": "human",
+      "review_status": "reviewed",
+      "sensitivity": "internal",
+      "source_hash": "sha256:45eca1990508a501b76c6c56c830c2b989ae957a937d3350a506c8a5148a459d",
+      "source_path": "4_Project/Demo/a.md",
+      "source_type": "Decision"
+    }
+  ],
+  "fallback_reason": null,
+  "generated_at": "2026-01-02T03:04:05Z",
+  "health": {
+    "cache_fresh": false,
+    "graph_fresh": false,
+    "provenance_complete": true,
+    "qmd_available": true
+  },
+  "mode_used": "hybrid",
+  "namespace": "project:demo",
+  "packet_kind": "Decision",
+  "relations": [],
+  "schema_version": "evidence-packet.v1",
+  "status": "complete",
+  "summary": "Decision evidence: 4/4 required fields supported",
+  "trace": {
+    "stages": [
+      {
+        "duration_ms": 0,
+        "input_count": 1,
+        "output_count": 1,
+        "reason_codes": [],
+        "stage": "filter"
+      }
+    ]
+  }
+}

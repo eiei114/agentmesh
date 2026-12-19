@@ -1,0 +1,4 @@
+{
+  "op": "split_note",
+  "text": "---\na: 'x'\nb: \"y\"\nc: 'mixed\"\nd: '' \ne: \"\"\n---\n"
+}

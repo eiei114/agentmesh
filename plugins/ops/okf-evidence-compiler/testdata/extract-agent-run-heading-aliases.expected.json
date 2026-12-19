@@ -1,0 +1,6 @@
+{
+  "artifact": "handoff-x",
+  "outcome": "ok",
+  "run_id": "## Issue\n\nISSUE-3\n\n## Run Id\n\nrun-3\n\n## Handoff\n\nhandoff-x\n\n## Result\n\nok",
+  "source_issue": "ISSUE-3"
+}

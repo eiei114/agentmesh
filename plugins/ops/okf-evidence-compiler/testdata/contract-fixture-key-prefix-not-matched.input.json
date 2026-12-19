@@ -1,0 +1,4 @@
+{
+  "op": "load_contract",
+  "text": "# Contract\n```yaml\nevidence_compiler_contract:\n  schema_version: okf-evidence-contract.v2\n  namespace_registry:\n    - namespace: project:demo\n      roots:\n        - 4_Project/Demo\n      default_sensitivity: internal\n  restricted_path_fragments:\n    - secret\n    - token\n  evaluation:\n    source_contract: fixture.md\n    fixture_ids: []\n    xagent_run_fixture_ids: [Q18]\n```\n"
+}

@@ -1,0 +1,9 @@
+{
+  "error": {
+    "cause": "invalid_kind",
+    "code": "invalid_kind",
+    "fix": "Use Decision or AgentRun.",
+    "problem": "unsupported packet kind: decision"
+  },
+  "ok": false
+}

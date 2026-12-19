@@ -1,0 +1,7 @@
+{
+  "fields": {
+    "record_status": "deferred"
+  },
+  "op": "decision_scope_allows",
+  "scope": "historical"
+}

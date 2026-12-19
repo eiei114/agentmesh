@@ -1,0 +1,5 @@
+{
+  "kind": "Decision",
+  "op": "extract_fields",
+  "text": "---\nstatus: rejected\n---\n# T\n\n## Status\n\nadopted\n"
+}

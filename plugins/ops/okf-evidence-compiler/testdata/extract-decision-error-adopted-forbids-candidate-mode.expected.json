@@ -1,0 +1,9 @@
+{
+  "error": {
+    "cause": "invalid_decision_record",
+    "code": "invalid_decision_record",
+    "fix": "Fix Decision Record lifecycle metadata.",
+    "problem": "adopted Decision Record cannot use adoption_mode: candidate"
+  },
+  "ok": false
+}

@@ -1,0 +1,8 @@
+{
+  "node": {
+    "record_status": null,
+    "status": "rejected",
+    "type": "Decision"
+  },
+  "op": "node_serves_default"
+}

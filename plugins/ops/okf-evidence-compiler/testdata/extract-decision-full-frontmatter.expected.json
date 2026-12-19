@@ -1,0 +1,15 @@
+{
+  "adoption_mode": "auto",
+  "alternatives": "B.",
+  "consequences": "Cost.",
+  "decision": "Use A.",
+  "decision_kind": "technical",
+  "decision_status": "adopted",
+  "impact": "security",
+  "rationale": "Because.",
+  "record_status": "adopted",
+  "recorded_by": "ai",
+  "review_status": "reviewed",
+  "source_refs": "docs/a.md",
+  "supersedes": "old-1"
+}

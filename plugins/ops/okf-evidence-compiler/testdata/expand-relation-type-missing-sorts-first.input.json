@@ -1,0 +1,43 @@
+{
+  "graph": {
+    "edges": [
+      {
+        "edge_id": "e1",
+        "from_id": "a",
+        "origin": "explicit",
+        "relation_type": "z",
+        "review_status": "accepted",
+        "to_id": "b"
+      },
+      {
+        "edge_id": "e2",
+        "from_id": "a",
+        "origin": "explicit",
+        "review_status": "accepted",
+        "to_id": "c"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "a",
+        "source_path": "4_Project/Demo/a.md",
+        "type": "Concept"
+      },
+      {
+        "id": "b",
+        "source_path": "4_Project/Demo/b.md",
+        "type": "Concept"
+      },
+      {
+        "id": "c",
+        "source_path": "4_Project/Demo/c.md",
+        "type": "Concept"
+      }
+    ]
+  },
+  "max_hops": 1,
+  "op": "graph_expand",
+  "seeds": [
+    "4_Project/Demo/a.md"
+  ]
+}

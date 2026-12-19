@@ -1,0 +1,7 @@
+{
+  "node": {
+    "decision_status": "deferred",
+    "type": "Decision"
+  },
+  "op": "node_serves_default"
+}

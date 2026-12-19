@@ -1,0 +1,5 @@
+{
+  "kind": "AgentRun",
+  "op": "extract_fields",
+  "text": "---\nsource_issue: ISSUE-1\nrun_id: run-9\nartifact: pr-12\nstatus: done\n---\n# Run\n"
+}

@@ -1,0 +1,5 @@
+{
+  "kind": "AgentRun",
+  "op": "extract_fields",
+  "text": "---\nissue_key: ISSUE-2\n---\n# Run\n"
+}

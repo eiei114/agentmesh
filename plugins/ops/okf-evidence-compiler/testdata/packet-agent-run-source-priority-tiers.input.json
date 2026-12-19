@@ -1,0 +1,49 @@
+{
+  "contract_text": "# Contract\n```yaml\nevidence_compiler_contract:\n  schema_version: okf-evidence-contract.v2\n  namespace_registry:\n    - namespace: project:demo\n      roots:\n        - 4_Project/Demo\n      default_sensitivity: internal\n  restricted_path_fragments:\n    - secret\n    - token\n  evaluation:\n    source_contract: fixture.md\n    fixture_ids: [Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19, Q20]\n    agent_run_fixture_ids: [Q18, Q19, Q20]\n```\n",
+  "discovery": {
+    "seeds": [
+      "4_Project/Demo/rest.md",
+      "4_Project/Demo/Research/r.md",
+      "4_Project/Demo/Design/d.md",
+      "4_Project/Demo/CONTEXT.md",
+      "4_Project/Demo/Issues/i.md",
+      "4_Project/Demo/Progress/p.md"
+    ]
+  },
+  "duration_ms": 7,
+  "generated_at": "2026-01-02T03:04:05Z",
+  "graph": null,
+  "notes": [
+    {
+      "path": "4_Project/Demo/rest.md",
+      "text": "---\nrun_id: r0\n---\n# R\n"
+    },
+    {
+      "path": "4_Project/Demo/Progress/p.md",
+      "text": "---\nrun_id: r1\n---\n# P\n"
+    },
+    {
+      "path": "4_Project/Demo/Issues/i.md",
+      "text": "---\nrun_id: r2\n---\n# I\n"
+    },
+    {
+      "path": "4_Project/Demo/CONTEXT.md",
+      "text": "---\nrun_id: r3\n---\n# C\n"
+    },
+    {
+      "path": "4_Project/Demo/Design/d.md",
+      "text": "---\nrun_id: r4\n---\n# D\n"
+    },
+    {
+      "path": "4_Project/Demo/Research/r.md",
+      "text": "---\nrun_id: r5\n---\n# Re\n"
+    }
+  ],
+  "op": "compile_packet",
+  "request": {
+    "kind": "AgentRun",
+    "max_sources": 12,
+    "namespace": "project:demo",
+    "query": "local JSON"
+  }
+}

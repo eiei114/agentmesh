@@ -1,0 +1,71 @@
+{
+  "contract_text": "# Contract\n```yaml\nevidence_compiler_contract:\n  schema_version: okf-evidence-contract.v2\n  namespace_registry:\n    - namespace: project:demo\n      roots:\n        - 4_Project/Demo\n      default_sensitivity: internal\n  restricted_path_fragments:\n    - secret\n    - token\n  evaluation:\n    source_contract: fixture.md\n    fixture_ids: [Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19, Q20]\n    agent_run_fixture_ids: [Q18, Q19, Q20]\n```\n",
+  "notes": [
+    {
+      "path": "4_Project/Demo/n00.md",
+      "text": "hello"
+    },
+    {
+      "path": "4_Project/Demo/n01.md",
+      "text": "hello"
+    },
+    {
+      "path": "4_Project/Demo/n02.md",
+      "text": "hello"
+    },
+    {
+      "path": "4_Project/Demo/n03.md",
+      "text": "hello"
+    },
+    {
+      "path": "4_Project/Demo/n04.md",
+      "text": "hello"
+    },
+    {
+      "path": "4_Project/Demo/n05.md",
+      "text": "hello"
+    },
+    {
+      "path": "4_Project/Demo/n06.md",
+      "text": "hello"
+    },
+    {
+      "path": "4_Project/Demo/n07.md",
+      "text": "hello"
+    },
+    {
+      "path": "4_Project/Demo/n08.md",
+      "text": "hello"
+    },
+    {
+      "path": "4_Project/Demo/n09.md",
+      "text": "hello"
+    },
+    {
+      "path": "4_Project/Demo/n10.md",
+      "text": "hello"
+    },
+    {
+      "path": "4_Project/Demo/n11.md",
+      "text": "hello"
+    },
+    {
+      "path": "4_Project/Demo/n12.md",
+      "text": "hello"
+    },
+    {
+      "path": "4_Project/Demo/n13.md",
+      "text": "hello"
+    },
+    {
+      "path": "4_Project/Demo/n14.md",
+      "text": "hello"
+    }
+  ],
+  "op": "manifest_scan",
+  "request": {
+    "kind": "Decision",
+    "namespace": "project:demo",
+    "query": "hello"
+  }
+}

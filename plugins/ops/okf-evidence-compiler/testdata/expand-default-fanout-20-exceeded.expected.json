@@ -1,0 +1,188 @@
+{
+  "edges": [
+    {
+      "edge_id": "e00",
+      "from_id": "hub",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "s00"
+    },
+    {
+      "edge_id": "e01",
+      "from_id": "hub",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "s01"
+    },
+    {
+      "edge_id": "e02",
+      "from_id": "hub",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "s02"
+    },
+    {
+      "edge_id": "e03",
+      "from_id": "hub",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "s03"
+    },
+    {
+      "edge_id": "e04",
+      "from_id": "hub",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "s04"
+    },
+    {
+      "edge_id": "e05",
+      "from_id": "hub",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "s05"
+    },
+    {
+      "edge_id": "e06",
+      "from_id": "hub",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "s06"
+    },
+    {
+      "edge_id": "e07",
+      "from_id": "hub",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "s07"
+    },
+    {
+      "edge_id": "e08",
+      "from_id": "hub",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "s08"
+    },
+    {
+      "edge_id": "e09",
+      "from_id": "hub",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "s09"
+    },
+    {
+      "edge_id": "e10",
+      "from_id": "hub",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "s10"
+    },
+    {
+      "edge_id": "e11",
+      "from_id": "hub",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "s11"
+    },
+    {
+      "edge_id": "e12",
+      "from_id": "hub",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "s12"
+    },
+    {
+      "edge_id": "e13",
+      "from_id": "hub",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "s13"
+    },
+    {
+      "edge_id": "e14",
+      "from_id": "hub",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "s14"
+    },
+    {
+      "edge_id": "e15",
+      "from_id": "hub",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "s15"
+    },
+    {
+      "edge_id": "e16",
+      "from_id": "hub",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "s16"
+    },
+    {
+      "edge_id": "e17",
+      "from_id": "hub",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "s17"
+    },
+    {
+      "edge_id": "e18",
+      "from_id": "hub",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "s18"
+    },
+    {
+      "edge_id": "e19",
+      "from_id": "hub",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "to_id": "s19"
+    }
+  ],
+  "limited": true,
+  "paths": [
+    "4_Project/Demo/hub.md",
+    "4_Project/Demo/s00.md",
+    "4_Project/Demo/s01.md",
+    "4_Project/Demo/s02.md",
+    "4_Project/Demo/s03.md",
+    "4_Project/Demo/s04.md",
+    "4_Project/Demo/s05.md",
+    "4_Project/Demo/s06.md",
+    "4_Project/Demo/s07.md",
+    "4_Project/Demo/s08.md",
+    "4_Project/Demo/s09.md",
+    "4_Project/Demo/s10.md",
+    "4_Project/Demo/s11.md",
+    "4_Project/Demo/s12.md",
+    "4_Project/Demo/s13.md",
+    "4_Project/Demo/s14.md",
+    "4_Project/Demo/s15.md",
+    "4_Project/Demo/s16.md",
+    "4_Project/Demo/s17.md",
+    "4_Project/Demo/s18.md",
+    "4_Project/Demo/s19.md"
+  ]
+}

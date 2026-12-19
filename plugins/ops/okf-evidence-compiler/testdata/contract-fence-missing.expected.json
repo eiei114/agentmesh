@@ -1,0 +1,9 @@
+{
+  "error": {
+    "cause": "invalid_contract",
+    "code": "invalid_contract",
+    "fix": "Use the reviewed v2 contract file.",
+    "problem": "v2 YAML contract was not found"
+  },
+  "ok": false
+}

@@ -1,0 +1,7 @@
+{
+  "node": {
+    "status": true,
+    "type": "Decision"
+  },
+  "op": "node_serves_default"
+}

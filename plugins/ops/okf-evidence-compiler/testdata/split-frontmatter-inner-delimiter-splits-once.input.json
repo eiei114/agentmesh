@@ -1,0 +1,4 @@
+{
+  "op": "split_note",
+  "text": "---\na: 1\n---\nbody\n---\nb: 2\n---\n"
+}

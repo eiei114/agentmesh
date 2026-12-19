@@ -1,0 +1,80 @@
+{
+  "claims": [
+    {
+      "claim": "decision: D.",
+      "claim_id": "decision",
+      "evidence_refs": [
+        "ev-7a5034264c38"
+      ],
+      "support_status": "supported"
+    },
+    {
+      "claim": "record_status: adopted",
+      "claim_id": "record_status",
+      "evidence_refs": [
+        "ev-7a5034264c38"
+      ],
+      "support_status": "supported"
+    },
+    {
+      "claim": "rationale: not recorded",
+      "claim_id": "rationale",
+      "evidence_refs": [],
+      "support_status": "unresolved"
+    },
+    {
+      "claim": "alternatives: not recorded",
+      "claim_id": "alternatives",
+      "evidence_refs": [],
+      "support_status": "unresolved"
+    }
+  ],
+  "decision_scope": "current",
+  "duration_ms": 7,
+  "evidence": [
+    {
+      "adoption_mode": "human",
+      "anchor": null,
+      "content_hash": "sha256:2ed87becd78ab0fb7e6bb4b1d5ade26a8513c7e9ff221e270f0620f2c2f5f2ad",
+      "decision_status": "adopted",
+      "evidence_id": "ev-7a5034264c38",
+      "excerpt": "D.",
+      "freshness": "fresh",
+      "heading": null,
+      "impact": "normal",
+      "record_status": "adopted",
+      "recorded_by": "human",
+      "review_status": "reviewed",
+      "sensitivity": "internal",
+      "source_hash": "sha256:2ed87becd78ab0fb7e6bb4b1d5ade26a8513c7e9ff221e270f0620f2c2f5f2ad",
+      "source_path": "4_Project/Demo/a.md",
+      "source_type": "Decision"
+    }
+  ],
+  "fallback_reason": null,
+  "generated_at": "2026-01-02T03:04:05Z",
+  "health": {
+    "cache_fresh": false,
+    "graph_fresh": false,
+    "provenance_complete": true,
+    "qmd_available": true
+  },
+  "mode_used": "hybrid",
+  "namespace": "project:demo",
+  "packet_kind": "Decision",
+  "relations": [],
+  "schema_version": "evidence-packet.v1",
+  "status": "partial",
+  "summary": "Decision evidence: 2/4 required fields supported",
+  "trace": {
+    "stages": [
+      {
+        "duration_ms": 0,
+        "input_count": 1,
+        "output_count": 1,
+        "reason_codes": [],
+        "stage": "filter"
+      }
+    ]
+  }
+}
