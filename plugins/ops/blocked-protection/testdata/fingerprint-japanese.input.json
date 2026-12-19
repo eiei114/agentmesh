@@ -1,0 +1,21 @@
+{
+  "op": "fingerprint",
+  "issue": {
+    "id": "issue-0001",
+    "project_id": "project-0001",
+    "status": "blocked",
+    "title": "保留（人間確認）のサンプル",
+    "description": "日本語の説明\tタブ付き。emoji 😀 と制御文字\u0001",
+    "assignee_id": "agent-0001",
+    "assignee_type": "agent",
+    "metadata": {
+      "work_owner": "ai",
+      "pr_allowed": true,
+      "waiting_on": "blocked_dependency",
+      "task_kind": "implementation"
+    }
+  },
+  "dependencies": [],
+  "runs": [],
+  "prs": []
+}

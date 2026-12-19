@@ -1,0 +1,17 @@
+{
+  "op": "fingerprint",
+  "issue": {
+    "id": "issue-0009",
+    "metadata": "{\"work_owner\": \"multica\", \"pr_allowed\": 0}"
+  },
+  "dependencies": [],
+  "runs": [
+    {
+      "id": "r"
+    },
+    {
+      "status": "queued"
+    }
+  ],
+  "prs": []
+}
