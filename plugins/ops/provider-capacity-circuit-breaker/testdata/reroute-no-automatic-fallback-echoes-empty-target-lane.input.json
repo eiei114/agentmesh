@@ -1,0 +1,13 @@
+{
+  "failure_code": "provider_capacity",
+  "now": "2026-07-14T12:00:00+09:00",
+  "op": "evaluate_fallback_reroute",
+  "source_agent": "Cursor Composer Builder",
+  "source_lane": "cursor-composer-builder::cursor/composer-2.5",
+  "state": {
+    "lanes": {},
+    "schema_version": 1
+  },
+  "target_agent": null,
+  "target_lane": ""
+}

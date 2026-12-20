@@ -1,0 +1,35 @@
+{
+  "result": {
+    "circuit_expires_at": "2026-07-14T13:00:00.123456+09:00",
+    "circuit_open": true,
+    "circuit_reason": "pi_boot_consecutive_threshold",
+    "consecutive_failures": 2,
+    "fallback_lane": null,
+    "fallback_used": false,
+    "lane": "pi-glm::zai/glm-5.2",
+    "last_failure_at": "2026-07-14T12:00:00.123456+09:00",
+    "last_failure_code": "pi_boot",
+    "last_success_at": null,
+    "opened_circuit": true
+  },
+  "state": {
+    "lanes": {
+      "pi-glm::zai/glm-5.2": {
+        "agent_name": null,
+        "circuit_expires_at": "2026-07-14T13:00:00.123456+09:00",
+        "circuit_open": true,
+        "circuit_reason": "pi_boot_consecutive_threshold",
+        "consecutive_failures": 2,
+        "fallback_lane": null,
+        "fallback_used": false,
+        "lane": "pi-glm::zai/glm-5.2",
+        "last_failure_at": "2026-07-14T12:00:00.123456+09:00",
+        "last_failure_code": "pi_boot",
+        "last_success_at": null,
+        "model_name": null,
+        "model_provider": null
+      }
+    },
+    "schema_version": 1
+  }
+}

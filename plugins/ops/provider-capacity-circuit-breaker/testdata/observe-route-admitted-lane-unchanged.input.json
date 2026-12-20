@@ -1,0 +1,12 @@
+{
+  "failure_code": "provider_capacity",
+  "model_name": "glm-5.2",
+  "model_provider": "zai",
+  "now": "2026-07-14T12:00:00+09:00",
+  "op": "observe_route_with_circuit_breaker",
+  "state": {
+    "lanes": {},
+    "schema_version": 1
+  },
+  "suggested_agent": "Pi GLM Builder"
+}

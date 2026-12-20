@@ -1,0 +1,27 @@
+{
+  "agent_name": "Pi GLM Builder",
+  "failure_code": "provider_capacity",
+  "lane": "pi-glm::zai/glm-5.2",
+  "model_name": "glm-5.2",
+  "model_provider": "zai",
+  "now": "2026-07-14T12:00:00+09:00",
+  "op": "record_lane_failure",
+  "state": {
+    "lanes": {
+      "cursor-composer-builder::cursor/composer-2.5": {
+        "circuit_expires_at": null,
+        "circuit_open": false,
+        "circuit_reason": null,
+        "consecutive_failures": 1,
+        "fallback_lane": null,
+        "fallback_used": false,
+        "lane": "cursor-composer-builder::cursor/composer-2.5",
+        "last_failure_at": "2026-07-14T12:00:00+09:00",
+        "last_failure_code": "pi_boot",
+        "last_success_at": null
+      }
+    },
+    "note": "kept",
+    "schema_version": 1
+  }
+}

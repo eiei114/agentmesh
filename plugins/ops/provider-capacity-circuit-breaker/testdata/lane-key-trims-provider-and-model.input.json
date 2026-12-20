@@ -1,0 +1,6 @@
+{
+  "agent_name": "Cursor Composer Builder",
+  "model_name": "\tcomposer-2.5\n",
+  "model_provider": "  cursor ",
+  "op": "lane_key"
+}

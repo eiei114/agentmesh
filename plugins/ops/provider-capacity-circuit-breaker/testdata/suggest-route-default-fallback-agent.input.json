@@ -1,0 +1,25 @@
+{
+  "failure_code": "provider_capacity",
+  "model_name": null,
+  "model_provider": null,
+  "now": "2026-07-14T12:00:00+09:00",
+  "op": "suggest_route_with_circuit_breaker",
+  "state": {
+    "lanes": {
+      "docs-writer::unknown": {
+        "circuit_expires_at": "2026-07-14T15:00:00+09:00",
+        "circuit_open": true,
+        "circuit_reason": "pi_boot_consecutive_threshold",
+        "consecutive_failures": 2,
+        "fallback_lane": null,
+        "fallback_used": false,
+        "lane": "docs-writer::unknown",
+        "last_failure_at": "2026-07-14T12:00:00+09:00",
+        "last_failure_code": "pi_boot",
+        "last_success_at": null
+      }
+    },
+    "schema_version": 1
+  },
+  "suggested_agent": "Docs Writer"
+}

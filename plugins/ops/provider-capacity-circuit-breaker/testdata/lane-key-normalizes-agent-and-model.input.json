@@ -1,0 +1,6 @@
+{
+  "agent_name": "Pi GLM Builder",
+  "model_name": "glm-5.2",
+  "model_provider": "zai",
+  "op": "lane_key"
+}

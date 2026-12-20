@@ -1,0 +1,12 @@
+{
+  "agent_name": "Pi Ace",
+  "now": "2026-07-14T12:00:00+09:00",
+  "observation": {
+    "failure_code": "pi_boot"
+  },
+  "op": "apply_failure_observation",
+  "state": {
+    "lanes": {},
+    "schema_version": 1
+  }
+}

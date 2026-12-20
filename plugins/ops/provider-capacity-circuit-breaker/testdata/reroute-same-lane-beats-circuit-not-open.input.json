@@ -1,0 +1,13 @@
+{
+  "failure_code": "provider_capacity",
+  "now": "2026-07-14T12:00:00+09:00",
+  "op": "evaluate_fallback_reroute",
+  "source_agent": "Pi GLM Builder",
+  "source_lane": "pi-glm::zai/glm-5.2",
+  "state": {
+    "lanes": {},
+    "schema_version": 1
+  },
+  "target_agent": null,
+  "target_lane": "pi-glm::zai/glm-5.2"
+}

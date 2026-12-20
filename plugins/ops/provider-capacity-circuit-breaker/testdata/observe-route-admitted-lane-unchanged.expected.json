@@ -1,0 +1,12 @@
+{
+  "circuit_breaker": {
+    "admit": true,
+    "consecutive_failures": 0,
+    "lane": "pi-glm::zai/glm-5.2",
+    "reason": null
+  },
+  "rerouted": false,
+  "route_reason": "lane_admission_ok",
+  "source_lane": "pi-glm::zai/glm-5.2",
+  "suggested_agent": "Pi GLM Builder"
+}

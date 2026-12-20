@@ -1,0 +1,6 @@
+{
+  "lane": "pi-glm::zai/glm-5.2",
+  "now": "2026-07-14T12:00:00+09:00",
+  "op": "evaluate_lane_admission",
+  "state": {}
+}

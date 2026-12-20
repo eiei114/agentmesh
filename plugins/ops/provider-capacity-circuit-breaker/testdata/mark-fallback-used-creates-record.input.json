@@ -1,0 +1,11 @@
+{
+  "now": "2026-07-14T03:00:00Z",
+  "op": "mark_fallback_used",
+  "reroute_reason": "r",
+  "source_lane": "pi-glm::zai/glm-5.2",
+  "state": {
+    "lanes": {},
+    "schema_version": 1
+  },
+  "target_lane": "t::l"
+}

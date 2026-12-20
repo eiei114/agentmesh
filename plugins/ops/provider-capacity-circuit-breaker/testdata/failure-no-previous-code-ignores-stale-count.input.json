@@ -1,0 +1,26 @@
+{
+  "agent_name": "Pi GLM Builder",
+  "failure_code": "pi_boot",
+  "lane": "pi-glm::zai/glm-5.2",
+  "model_name": "glm-5.2",
+  "model_provider": "zai",
+  "now": "2026-07-14T12:00:00+09:00",
+  "op": "record_lane_failure",
+  "state": {
+    "lanes": {
+      "pi-glm::zai/glm-5.2": {
+        "circuit_expires_at": null,
+        "circuit_open": false,
+        "circuit_reason": null,
+        "consecutive_failures": 4,
+        "fallback_lane": null,
+        "fallback_used": false,
+        "lane": "pi-glm::zai/glm-5.2",
+        "last_failure_at": null,
+        "last_failure_code": null,
+        "last_success_at": null
+      }
+    },
+    "schema_version": 1
+  }
+}

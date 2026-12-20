@@ -1,0 +1,14 @@
+{
+  "agent_name": null,
+  "now": "2026-07-14T12:00:00+09:00",
+  "observation": {
+    "failure_code": "pi_boot",
+    "model_name": null,
+    "model_provider": "zai"
+  },
+  "op": "apply_failure_observation",
+  "state": {
+    "lanes": {},
+    "schema_version": 1
+  }
+}

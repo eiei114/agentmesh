@@ -1,0 +1,9 @@
+{
+  "allow": false,
+  "fallback_used": false,
+  "reason": "same_lane_reroute_forbidden",
+  "reroute_reason": "provider_capacity_circuit_breaker:glm_spillover_lane",
+  "source_lane": "pi-ace::unknown",
+  "target_agent": "Pi Ace",
+  "target_lane": "pi-ace::unknown"
+}

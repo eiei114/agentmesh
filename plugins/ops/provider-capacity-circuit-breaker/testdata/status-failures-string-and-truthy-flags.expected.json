@@ -1,0 +1,12 @@
+{
+  "circuit_expires_at": "2026-07-14T15:00:00+09:00",
+  "circuit_open": true,
+  "circuit_reason": null,
+  "consecutive_failures": 3,
+  "fallback_lane": null,
+  "fallback_used": true,
+  "lane": null,
+  "last_failure_at": null,
+  "last_failure_code": null,
+  "last_success_at": null
+}

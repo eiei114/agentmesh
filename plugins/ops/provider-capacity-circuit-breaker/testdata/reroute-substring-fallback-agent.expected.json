@@ -1,0 +1,9 @@
+{
+  "allow": true,
+  "fallback_used": false,
+  "reason": null,
+  "reroute_reason": "provider_capacity_circuit_breaker:default_spark_fallback",
+  "source_lane": "docs-writer::unknown",
+  "target_agent": "Pi Spark Router",
+  "target_lane": "spark-router::unknown"
+}

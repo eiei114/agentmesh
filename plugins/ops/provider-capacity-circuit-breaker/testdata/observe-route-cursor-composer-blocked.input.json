@@ -1,0 +1,25 @@
+{
+  "failure_code": "provider_capacity",
+  "model_name": "composer-2.5",
+  "model_provider": "cursor",
+  "now": "2026-07-14T12:00:00+09:00",
+  "op": "observe_route_with_circuit_breaker",
+  "state": {
+    "lanes": {
+      "cursor-composer-builder::cursor/composer-2.5": {
+        "circuit_expires_at": "2026-07-14T15:00:00+09:00",
+        "circuit_open": true,
+        "circuit_reason": "provider_capacity_consecutive_threshold",
+        "consecutive_failures": 2,
+        "fallback_lane": null,
+        "fallback_used": false,
+        "lane": "cursor-composer-builder::cursor/composer-2.5",
+        "last_failure_at": "2026-07-14T12:00:00+09:00",
+        "last_failure_code": "provider_capacity",
+        "last_success_at": null
+      }
+    },
+    "schema_version": 1
+  },
+  "suggested_agent": "Cursor Composer Builder"
+}

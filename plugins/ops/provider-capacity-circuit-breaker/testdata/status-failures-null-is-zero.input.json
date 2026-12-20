@@ -1,0 +1,8 @@
+{
+  "now": "2026-07-14T12:00:00+09:00",
+  "op": "circuit_status",
+  "record": {
+    "consecutive_failures": null,
+    "last_success_at": "2026-07-13T09:00:00+09:00"
+  }
+}
