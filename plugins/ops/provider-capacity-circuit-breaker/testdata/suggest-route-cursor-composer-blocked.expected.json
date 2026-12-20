@@ -1,0 +1,24 @@
+{
+  "blocked": true,
+  "circuit_breaker": {
+    "admit": false,
+    "circuit_expires_at": "2026-07-14T15:00:00+09:00",
+    "circuit_reason": "provider_capacity_consecutive_threshold",
+    "consecutive_failures": 2,
+    "lane": "cursor-composer-builder::cursor/composer-2.5",
+    "reason": "provider_capacity_circuit_open"
+  },
+  "fallback": {
+    "allow": false,
+    "fallback_used": false,
+    "reason": "no_automatic_fallback",
+    "reroute_reason": "provider_capacity_circuit_breaker:cursor_no_automatic_fallback",
+    "source_lane": "cursor-composer-builder::cursor/composer-2.5",
+    "target_agent": null,
+    "target_lane": null
+  },
+  "rerouted": false,
+  "route_reason": "no_automatic_fallback",
+  "source_lane": "cursor-composer-builder::cursor/composer-2.5",
+  "suggested_agent": "Cursor Composer Builder"
+}

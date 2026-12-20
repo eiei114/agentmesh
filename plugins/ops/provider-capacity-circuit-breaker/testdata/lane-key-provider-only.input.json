@@ -1,0 +1,6 @@
+{
+  "agent_name": "Codex Spark Patch Runner",
+  "model_name": null,
+  "model_provider": "openai",
+  "op": "lane_key"
+}

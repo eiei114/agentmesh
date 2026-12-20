@@ -1,0 +1,26 @@
+{
+  "failure_code": "provider_capacity",
+  "now": "2026-07-14T12:00:00+09:00",
+  "op": "evaluate_fallback_reroute",
+  "source_agent": "Pi Ace",
+  "source_lane": "pi-ace::unknown",
+  "state": {
+    "lanes": {
+      "pi-ace::unknown": {
+        "circuit_expires_at": null,
+        "circuit_open": false,
+        "circuit_reason": null,
+        "consecutive_failures": 2,
+        "fallback_lane": null,
+        "fallback_used": false,
+        "lane": "pi-ace::unknown",
+        "last_failure_at": "2026-07-14T12:00:00+09:00",
+        "last_failure_code": "provider_capacity",
+        "last_success_at": null
+      }
+    },
+    "schema_version": 1
+  },
+  "target_agent": "Pi Ace",
+  "target_lane": null
+}

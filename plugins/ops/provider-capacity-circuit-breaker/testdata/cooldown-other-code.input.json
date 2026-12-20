@@ -1,0 +1,4 @@
+{
+  "failure_code": "timeout",
+  "op": "cooldown_minutes_for"
+}

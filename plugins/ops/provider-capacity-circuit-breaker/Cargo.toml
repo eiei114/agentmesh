@@ -1,0 +1,16 @@
+[package]
+name = "agentmesh-ops-provider-capacity-circuit-breaker"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+rust-version.workspace = true
+description = "Provider capacity circuit breaker policy core port (unstable)"
+
+[lints]
+workspace = true
+
+[dependencies]
+agentmesh-ops-kit = { path = "../kit" }
+agentmesh-ops-schedule-collision = { path = "../schedule-collision" }
+serde_json.workspace = true

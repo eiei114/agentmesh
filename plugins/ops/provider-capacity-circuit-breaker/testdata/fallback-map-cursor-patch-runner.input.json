@@ -1,0 +1,5 @@
+{
+  "agent_name": "Cursor Patch Runner",
+  "failure_code": "provider_capacity",
+  "op": "fallback_for_agent"
+}

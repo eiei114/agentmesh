@@ -746,6 +746,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-provider-capacity-circuit-breaker"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "agentmesh-ops-schedule-collision",
+ "serde_json",
+]
+
+[[package]]
 name = "agentmesh-ops-provider-quota-common"
 version = "0.1.0"
 dependencies = [

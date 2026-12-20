@@ -1,0 +1,24 @@
+{
+  "circuit_breaker": {
+    "admit": false,
+    "circuit_expires_at": "2026-07-14T15:00:00+09:00",
+    "circuit_reason": "provider_capacity_consecutive_threshold",
+    "consecutive_failures": 2,
+    "lane": "pi-glm::zai/glm-5.2",
+    "reason": "provider_capacity_circuit_open"
+  },
+  "fallback": {
+    "allow": true,
+    "fallback_used": false,
+    "reason": null,
+    "reroute_reason": "provider_capacity_circuit_breaker:pi_glm_builder_cooldown_guard",
+    "source_lane": "pi-glm::zai/glm-5.2",
+    "target_agent": "Cursor Composer Builder",
+    "target_lane": "cursor-composer-builder::unknown"
+  },
+  "rerouted": true,
+  "route_reason": "provider_capacity_circuit_breaker:pi_glm_builder_cooldown_guard",
+  "source_lane": "pi-glm::zai/glm-5.2",
+  "suggested_agent": "Cursor Composer Builder",
+  "target_lane": "cursor-composer-builder::unknown"
+}
