@@ -1,0 +1,16 @@
+[package]
+name = "agentmesh-ops-docs-implementation-contract"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+rust-version.workspace = true
+description = "Docs/implementation contract drift lint port (unstable)"
+
+[lints]
+workspace = true
+
+[dependencies]
+agentmesh-ops-kit = { path = "../kit" }
+regex = "1"
+serde_json.workspace = true

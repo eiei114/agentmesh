@@ -1,0 +1,22 @@
+{
+  "op": "active_runtime_controller_rows",
+  "rows": [
+    {
+      "autopilot_id": "x",
+      "runtime_lane": "spark-router",
+      "last_run_status": "running"
+    },
+    {
+      "autopilot_id": "y",
+      "runtime_lane": "spark-router",
+      "last_run_status": "completed"
+    },
+    {
+      "autopilot_id": "z",
+      "runtime_lane": "codex",
+      "last_run_status": "running"
+    }
+  ],
+  "runtime_lane": "spark-router",
+  "now": "2026-07-11T08:03:00+09:00"
+}

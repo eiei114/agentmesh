@@ -1,0 +1,5 @@
+{
+  "error": "contract has unsupported keys: ['both \\' and \"', \"it's\", 'say \"hi\"', 'tab\\there']",
+  "error_code": "contract_format",
+  "ok": false
+}

@@ -1,0 +1,5 @@
+{
+  "error": "contract root must be a JSON object",
+  "error_code": "contract_format",
+  "ok": false
+}

@@ -1,0 +1,6 @@
+{
+  "frontmatter": {
+    "decision_kind": "Strategy"
+  },
+  "op": "normalize_decision_metadata"
+}

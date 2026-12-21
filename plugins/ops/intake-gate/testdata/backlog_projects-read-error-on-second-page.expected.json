@@ -1,0 +1,39 @@
+{
+  "calls": [
+    {
+      "argv": [
+        "issue",
+        "list",
+        "--status",
+        "backlog",
+        "--limit",
+        "100",
+        "--offset",
+        "0",
+        "--output",
+        "json",
+        "--fields",
+        "id,project_id,assignee_type"
+      ],
+      "tool": "api"
+    },
+    {
+      "argv": [
+        "issue",
+        "list",
+        "--status",
+        "backlog",
+        "--limit",
+        "100",
+        "--offset",
+        "1",
+        "--output",
+        "json",
+        "--fields",
+        "id,project_id,assignee_type"
+      ],
+      "tool": "api"
+    }
+  ],
+  "projects": null
+}

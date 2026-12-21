@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "agentmesh payload result_type disagrees with vault event"
+  }
+}

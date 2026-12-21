@@ -1,0 +1,18 @@
+{
+  "op": "plan_operator_note",
+  "issue": {
+    "assignee_id": "a"
+  },
+  "kind": "note",
+  "body": "  scope drift  ",
+  "source": "test",
+  "visible_comment": false,
+  "unassign_first": true,
+  "runs": [
+    {
+      "id": "r1",
+      "status": "running"
+    }
+  ],
+  "generated_at": "2026-06-30T00:00:00+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "agentmesh_available": true,
+  "contract_exists": true,
+  "force_kind": "Decision",
+  "op": "evaluate_route",
+  "query": "この判断の根拠は？",
+  "runner": {
+    "outcome": "completed",
+    "returncode": 0,
+    "stdout": "{\"status\": \"ok\", \"mode_used\": \"hybrid\", \"evidence\": [{\"source_path\": \"docs/decision.md\"}]}"
+  }
+}

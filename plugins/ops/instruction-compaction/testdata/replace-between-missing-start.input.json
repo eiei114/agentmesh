@@ -1,0 +1,7 @@
+{
+  "end_marker": "Y:",
+  "op": "replace_between",
+  "replacement": "r",
+  "start_marker": "X:",
+  "text": "alpha\n\nbeta"
+}

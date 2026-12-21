@@ -1,0 +1,6 @@
+{
+  "frontmatter": {
+    "decision_status": "proposed"
+  },
+  "op": "normalize_decision_metadata"
+}

@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "high-cost policy contains an invalid agent entry"
+  }
+}

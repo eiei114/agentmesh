@@ -1,0 +1,5 @@
+{
+  "error": "contract has unsupported keys: ['alpha', 'zeta']",
+  "error_code": "contract_format",
+  "ok": false
+}

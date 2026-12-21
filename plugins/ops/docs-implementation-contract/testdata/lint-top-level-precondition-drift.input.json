@@ -1,0 +1,15 @@
+{
+  "op": "lint_docs_implementation_contract",
+  "documented": {
+    "preconditions": [
+      "docs_only",
+      "both"
+    ]
+  },
+  "implemented": {
+    "preconditions": [
+      "impl_only",
+      "both"
+    ]
+  }
+}

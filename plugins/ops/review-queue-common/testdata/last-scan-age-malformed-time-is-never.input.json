@@ -1,0 +1,8 @@
+{
+  "op": "last_scan_age_hours",
+  "entry": {
+    "usage": 1,
+    "at": "nope"
+  },
+  "now": "2026-01-02T12:00:00+09:00"
+}

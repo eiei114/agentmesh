@@ -1,0 +1,30 @@
+{
+  "edge_count": 0,
+  "edges": [],
+  "generated_at": "2026-01-01T00:00:00Z",
+  "node_count": 2,
+  "nodes": [
+    {
+      "id": "n1",
+      "namespace": "ns",
+      "sensitivity": "internal",
+      "source_hash": "sha256:75893e6adce701bd6c7f089a8f29c6692506f182e8b6c8129e5708576261fa8a",
+      "source_path": "docs/../notes/c.md",
+      "title": "Title n1",
+      "type": "Note"
+    },
+    {
+      "id": "n2",
+      "namespace": "ns",
+      "sensitivity": "internal",
+      "source_hash": "sha256:b8c655302b0d54785c64bceb7d7e534d192057d50b78f5a4e5c065d25fc1f283",
+      "source_path": "docs/./deep//b.md",
+      "title": "Title n2",
+      "type": "Note"
+    }
+  ],
+  "normalized_graph_hash": "sha256:6fac867057d53da68559a3a8263129b0157291d212aaeabc352926347d1b6f7c",
+  "schema_version": "okf-derived-graph.v2",
+  "warning_count": 0,
+  "warnings": []
+}

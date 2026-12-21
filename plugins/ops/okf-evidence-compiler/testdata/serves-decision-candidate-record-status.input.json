@@ -1,0 +1,7 @@
+{
+  "node": {
+    "record_status": "candidate",
+    "type": "Decision"
+  },
+  "op": "node_serves_default"
+}

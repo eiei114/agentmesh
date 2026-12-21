@@ -1,0 +1,7 @@
+{
+  "frontmatter": {
+    "adoption_mode": "  ",
+    "decision_status": "candidate"
+  },
+  "op": "normalize_decision_metadata"
+}

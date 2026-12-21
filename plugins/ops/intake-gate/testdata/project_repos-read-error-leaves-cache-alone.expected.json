@@ -1,0 +1,27 @@
+{
+  "calls": [
+    {
+      "argv": [
+        "project",
+        "resource",
+        "list",
+        "p-a",
+        "--output",
+        "json"
+      ],
+      "tool": "api"
+    }
+  ],
+  "repos": null,
+  "state": {
+    "gated": {},
+    "repos": {
+      "p-a": {
+        "at": "2026-12-01T00:00:00+00:00",
+        "repos": [
+          "old/repo"
+        ]
+      }
+    }
+  }
+}

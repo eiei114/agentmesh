@@ -1,0 +1,5 @@
+{
+  "mode": "evidence",
+  "op": "extract_references",
+  "text": "---\n## Evidence\n`src/front.ts`\n---\n## Evidence\n`src/real.ts`\n"
+}

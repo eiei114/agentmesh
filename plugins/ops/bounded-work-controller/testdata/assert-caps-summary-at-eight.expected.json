@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "bounded-work controller contract invalid (10): input_cap_unbounded:input_cap; output_cap_unbounded:output_cap; timeout_missing:timeout_seconds; retry_unbounded:max_retries; retry_after_not_respected:respect_retry_after; backoff_missing:backoff_seconds; cache_key_missing:cache_key; cache_staleness_missing:cache_staleness_seconds"
+  }
+}

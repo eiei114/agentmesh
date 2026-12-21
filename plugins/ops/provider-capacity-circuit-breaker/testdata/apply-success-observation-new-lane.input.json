@@ -1,0 +1,11 @@
+{
+  "agent_name": "Pi Ace",
+  "model_name": null,
+  "model_provider": null,
+  "now": "2026-07-14T12:00:00+09:00",
+  "op": "apply_success_observation",
+  "state": {
+    "lanes": {},
+    "schema_version": 1
+  }
+}

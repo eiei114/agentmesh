@@ -1,0 +1,24 @@
+{
+  "circuit_breaker": {
+    "admit": false,
+    "circuit_expires_at": "2026-07-14T15:00:00+09:00",
+    "circuit_reason": "pi_boot_consecutive_threshold",
+    "consecutive_failures": 2,
+    "lane": "docs-writer::unknown",
+    "reason": "provider_capacity_circuit_open"
+  },
+  "fallback": {
+    "allow": true,
+    "fallback_used": false,
+    "reason": null,
+    "reroute_reason": "provider_capacity_circuit_breaker:default_spark_fallback",
+    "source_lane": "docs-writer::unknown",
+    "target_agent": "Pi Spark Router",
+    "target_lane": "spark-router::unknown"
+  },
+  "rerouted": true,
+  "route_reason": "provider_capacity_circuit_breaker:default_spark_fallback",
+  "source_lane": "docs-writer::unknown",
+  "suggested_agent": "Pi Spark Router",
+  "target_lane": "spark-router::unknown"
+}

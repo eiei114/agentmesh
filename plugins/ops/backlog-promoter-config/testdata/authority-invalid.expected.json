@@ -1,0 +1,7 @@
+{
+  "error": {
+    "message": "unsupported authority_mode: live",
+    "type": "ConfigError"
+  },
+  "ok": false
+}

@@ -1,0 +1,11 @@
+{
+  "finding": {
+    "blocker_state": "no_blockers",
+    "reason_code": "x",
+    "source": "s",
+    "split_hints": [
+      "scope-review"
+    ]
+  },
+  "op": "format_comment"
+}

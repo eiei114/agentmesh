@@ -1,0 +1,16 @@
+[
+  {
+    "code": "documented_precondition_not_implemented",
+    "detail": "docs declare precondition that implementation contract does not expose: shared_name",
+    "documented": "shared_name",
+    "implemented": null,
+    "subject": "run requires shared_name"
+  },
+  {
+    "code": "implemented_precondition_not_documented",
+    "detail": "implementation exposes precondition that docs contract omits: shared_name",
+    "documented": null,
+    "implemented": "shared_name",
+    "subject": "shared_name"
+  }
+]

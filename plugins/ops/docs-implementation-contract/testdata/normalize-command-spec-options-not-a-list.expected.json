@@ -1,0 +1,5 @@
+{
+  "error": "commands.run.options must be a string or list of strings",
+  "error_code": "contract_format",
+  "ok": false
+}

@@ -1,0 +1,4 @@
+{
+  "op": "parse_frontmatter",
+  "text": "---\njust text\na: 1\n- list item\n---\n"
+}

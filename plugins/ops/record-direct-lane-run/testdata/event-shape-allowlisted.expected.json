@@ -1,0 +1,17 @@
+{
+  "controller": "session",
+  "event_type": "direct_session_lane_run",
+  "feedback_code": "direct_lane_done",
+  "feedback_note": "direct-session-lane result=done repo=demo-repo source_issue=Issues/01-demo.md scope=demo-repo:01 pr=https://example.test/pr/1",
+  "feedback_version": 1,
+  "lane": "direct",
+  "pr_url": "https://example.test/pr/1",
+  "project_key": "demo-repo",
+  "repo": "demo-repo",
+  "result_type": "done",
+  "run_source": "cli",
+  "scope_key": "demo-repo:01",
+  "session_file": "C:/tmp/s1.jsonl",
+  "source_issue": "Issues/01-demo.md",
+  "ts": "2026-08-22T10:00:00+09:00"
+}

@@ -1,0 +1,152 @@
+{
+  "claims": [
+    {
+      "claim": "decision: Use local JSON.",
+      "claim_id": "decision",
+      "evidence_refs": [
+        "ev-53d14893b619",
+        "ev-2344ea136f21",
+        "ev-0d187102dbb6"
+      ],
+      "support_status": "conflicting"
+    },
+    {
+      "claim": "record_status: adopted",
+      "claim_id": "record_status",
+      "evidence_refs": [
+        "ev-53d14893b619",
+        "ev-2344ea136f21",
+        "ev-0d187102dbb6"
+      ],
+      "support_status": "supported"
+    },
+    {
+      "claim": "rationale: Portable.",
+      "claim_id": "rationale",
+      "evidence_refs": [
+        "ev-53d14893b619"
+      ],
+      "support_status": "supported"
+    },
+    {
+      "claim": "alternatives: AWS.",
+      "claim_id": "alternatives",
+      "evidence_refs": [
+        "ev-53d14893b619"
+      ],
+      "support_status": "supported"
+    }
+  ],
+  "decision_scope": "current",
+  "duration_ms": 7,
+  "evidence": [
+    {
+      "adoption_mode": "human",
+      "anchor": null,
+      "content_hash": "sha256:173247fd20b639df136437a085efc3fd92712374c1058ac430280b8ec16f27ca",
+      "decision_status": "adopted",
+      "evidence_id": "ev-53d14893b619",
+      "excerpt": "Use local JSON.",
+      "freshness": "fresh",
+      "heading": null,
+      "impact": "normal",
+      "record_status": "adopted",
+      "recorded_by": "human",
+      "review_status": "reviewed",
+      "sensitivity": "internal",
+      "source_hash": "sha256:173247fd20b639df136437a085efc3fd92712374c1058ac430280b8ec16f27ca",
+      "source_path": "4_Project/Demo/a.md",
+      "source_type": "Decision"
+    },
+    {
+      "adoption_mode": "human",
+      "anchor": null,
+      "content_hash": "sha256:8d19149f104415958e7808f4bad62d70a3b739037373da2ce0b46a21e59713c2",
+      "decision_status": "adopted",
+      "evidence_id": "ev-2344ea136f21",
+      "excerpt": "Use cache.",
+      "freshness": "fresh",
+      "heading": null,
+      "impact": "normal",
+      "record_status": "adopted",
+      "recorded_by": "human",
+      "review_status": "reviewed",
+      "sensitivity": "internal",
+      "source_hash": "sha256:8d19149f104415958e7808f4bad62d70a3b739037373da2ce0b46a21e59713c2",
+      "source_path": "4_Project/Demo/b.md",
+      "source_type": "Decision"
+    },
+    {
+      "adoption_mode": "human",
+      "anchor": null,
+      "content_hash": "sha256:8b5b3df9fde8c6e2fe0795c67572964d7d14325b50653a3f259e7d4f51598eea",
+      "decision_status": "adopted",
+      "evidence_id": "ev-0d187102dbb6",
+      "excerpt": "Use adapter.",
+      "freshness": "fresh",
+      "heading": null,
+      "impact": "normal",
+      "record_status": "adopted",
+      "recorded_by": "human",
+      "review_status": "reviewed",
+      "sensitivity": "internal",
+      "source_hash": "sha256:8b5b3df9fde8c6e2fe0795c67572964d7d14325b50653a3f259e7d4f51598eea",
+      "source_path": "4_Project/Demo/c.md",
+      "source_type": "Decision"
+    }
+  ],
+  "fallback_reason": null,
+  "generated_at": "2026-01-02T03:04:05Z",
+  "health": {
+    "cache_fresh": false,
+    "graph_fresh": true,
+    "provenance_complete": true,
+    "qmd_available": true
+  },
+  "mode_used": "graph_only",
+  "namespace": "project:demo",
+  "packet_kind": "Decision",
+  "relations": [
+    {
+      "edge_id": "e0",
+      "from_id": "a",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "source_hash": "sha256:173247fd20b639df136437a085efc3fd92712374c1058ac430280b8ec16f27ca",
+      "source_path": "4_Project/Demo/a.md",
+      "to_id": "b"
+    },
+    {
+      "edge_id": "e1",
+      "from_id": "b",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "source_hash": "sha256:8d19149f104415958e7808f4bad62d70a3b739037373da2ce0b46a21e59713c2",
+      "source_path": "4_Project/Demo/b.md",
+      "to_id": "c"
+    }
+  ],
+  "schema_version": "evidence-packet.v1",
+  "status": "partial",
+  "summary": "Decision evidence: 3/4 required fields supported",
+  "trace": {
+    "stages": [
+      {
+        "duration_ms": 0,
+        "input_count": 1,
+        "output_count": 3,
+        "reason_codes": [],
+        "stage": "expand"
+      },
+      {
+        "duration_ms": 0,
+        "input_count": 3,
+        "output_count": 3,
+        "reason_codes": [],
+        "stage": "filter"
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "kind": "Decision",
+  "op": "extract_fields",
+  "text": "---\ntitle: Full\ndecision_status: adopted\ndecision_kind: technical\nrecorded_by: ai\nreview_status: reviewed\nadoption_mode: auto\nimpact: security\nsource_refs: docs/a.md\nsupersedes: old-1\n---\n# Full\n\n## Decision\n\nUse A.\n\n## Rationale\n\nBecause.\n\n## Alternatives\n\nB.\n\n## Consequences\n\nCost.\n"
+}

@@ -1,0 +1,61 @@
+{
+  "op": "ordered_queue",
+  "now": "2026-01-02T12:00:00+09:00",
+  "rows": [
+    {
+      "issue": "a",
+      "key": "a",
+      "project": "p",
+      "status": "in_review",
+      "role": "source",
+      "reason": null,
+      "independent_reviewed": false,
+      "sdk_baseline": false,
+      "issue_age_hours": 60
+    },
+    {
+      "issue": "b",
+      "key": "b",
+      "project": "p",
+      "status": "in_review",
+      "role": "source",
+      "reason": null,
+      "independent_reviewed": false,
+      "sdk_baseline": false,
+      "issue_age_hours": 60.5
+    },
+    {
+      "issue": "c",
+      "key": "c",
+      "project": "p",
+      "status": "in_review",
+      "role": "source",
+      "reason": null,
+      "independent_reviewed": false,
+      "sdk_baseline": false,
+      "issue_age_hours": 1
+    },
+    {
+      "issue": "d",
+      "key": "d",
+      "project": "p",
+      "status": "in_review",
+      "role": "source",
+      "reason": null,
+      "independent_reviewed": false,
+      "sdk_baseline": false,
+      "issue_age_hours": 1
+    },
+    {
+      "issue": "e",
+      "key": "e",
+      "project": "p",
+      "status": "in_review",
+      "role": "source",
+      "reason": null,
+      "independent_reviewed": false,
+      "sdk_baseline": false,
+      "issue_age_hours": 49
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "fallback_required": false,
+  "graph_used": true,
+  "kind": "AgentRun",
+  "packet": {
+    "evidence": [
+      1
+    ],
+    "mode_used": "hybrid"
+  },
+  "reason": "caller_forced_evidence",
+  "route": "agentmesh_evidence"
+}

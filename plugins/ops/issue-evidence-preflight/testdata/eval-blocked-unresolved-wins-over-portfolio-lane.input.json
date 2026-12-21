@@ -1,0 +1,21 @@
+{
+  "evidence_facts": {
+    "existing_paths": [],
+    "orphaned_paths": [],
+    "rename_map": {}
+  },
+  "issue": {
+    "description": "x",
+    "metadata": {
+      "blocked_by_issue_ids": [
+        "open"
+      ],
+      "release_lane_state": "pending"
+    },
+    "title": "Release lane: publish managed OSS"
+  },
+  "op": "evaluate",
+  "project": null,
+  "source": "issue_description",
+  "text": "x"
+}

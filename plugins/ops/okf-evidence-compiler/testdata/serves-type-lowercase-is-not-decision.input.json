@@ -1,0 +1,7 @@
+{
+  "node": {
+    "status": "rejected",
+    "type": "decision"
+  },
+  "op": "node_serves_default"
+}

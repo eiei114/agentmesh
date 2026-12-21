@@ -1,0 +1,12 @@
+{
+  "outcome": "skipped",
+  "warning": {
+    "code": "pr_url_required_for_live_evidence",
+    "issue_key": "SYNTH-4",
+    "message": "PR URL is required to verify live HEAD and PR body"
+  },
+  "skipped": {
+    "issue_key": "SYNTH-4",
+    "reason": "pr_handoff_evidence_unavailable"
+  }
+}

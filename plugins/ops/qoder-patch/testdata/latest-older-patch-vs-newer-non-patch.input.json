@@ -1,0 +1,15 @@
+{
+  "comments": [
+    {
+      "content": "QODER_RESULT: success\nREPOSITORY: example/repo\nBASE_BRANCH: main\nBASE_SHA: 89abcdef0123456789abcdef0123456789abcdef\nBRANCH: none\nHEAD_SHA: none\nPR_URL: none\nFILE_SHA256:\naaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  src/lib.rs\nQODER_PATCH_BEGIN\n```diff\ndiff --git a/src/lib.rs b/src/lib.rs\n--- a/src/lib.rs\n+++ b/src/lib.rs\n@@ -1 +1 @@\n-old\n+new\n```\nQODER_PATCH_END\n",
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": "c1"
+    },
+    {
+      "content": "thanks, merged soon",
+      "created_at": "2026-01-05T00:00:00Z",
+      "id": "c2"
+    }
+  ],
+  "op": "latest"
+}

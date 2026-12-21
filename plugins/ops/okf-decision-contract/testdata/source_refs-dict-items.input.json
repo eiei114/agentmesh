@@ -1,0 +1,25 @@
+{
+  "frontmatter": {
+    "source_refs": [
+      {
+        "value": "v1"
+      },
+      {
+        "target": "t1"
+      },
+      {
+        "path": "p1"
+      },
+      {
+        "path": "p2",
+        "target": "t2",
+        "value": "v2"
+      },
+      {
+        "path": "p3",
+        "target": "t3"
+      }
+    ]
+  },
+  "op": "normalize_decision_metadata"
+}

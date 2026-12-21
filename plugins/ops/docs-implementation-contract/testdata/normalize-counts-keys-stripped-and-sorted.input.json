@@ -1,0 +1,11 @@
+{
+  "op": "normalize_contract",
+  "contract": {
+    "counts": {
+      " b ": 2,
+      "a": 1,
+      "c": -3,
+      "big": 9007199254740993
+    }
+  }
+}

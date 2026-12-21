@@ -1,0 +1,7 @@
+{
+  "error": {
+    "message": "forbidden config key `token` (secret/path/shell fields rejected)",
+    "type": "ConfigError"
+  },
+  "ok": false
+}

@@ -1,0 +1,11 @@
+{
+  "operation": "is_pr_bound_candidate",
+  "issue": {
+    "status": "in_review",
+    "metadata": {
+      "pr_url": "https://example.invalid/pr/1"
+    }
+  },
+  "now": "2026-07-10T12:00:00+09:00",
+  "completed_within_hours": 72
+}

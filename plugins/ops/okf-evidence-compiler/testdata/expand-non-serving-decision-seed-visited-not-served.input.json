@@ -1,0 +1,68 @@
+{
+  "graph": {
+    "edges": [
+      {
+        "edge_id": "e1",
+        "from_id": "a",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "b"
+      },
+      {
+        "edge_id": "e2",
+        "from_id": "a",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "c"
+      },
+      {
+        "edge_id": "e3",
+        "from_id": "a",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "d"
+      },
+      {
+        "edge_id": "e4",
+        "from_id": "c",
+        "origin": "explicit",
+        "relation_type": "references",
+        "review_status": "accepted",
+        "to_id": "b"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "a",
+        "source_path": "4_Project/Demo/a.md",
+        "status": "adopted",
+        "type": "Decision"
+      },
+      {
+        "id": "b",
+        "source_path": "4_Project/Demo/b.md",
+        "status": "candidate",
+        "type": "Decision"
+      },
+      {
+        "id": "c",
+        "record_status": "adopted",
+        "source_path": "4_Project/Demo/c.md",
+        "type": "Decision"
+      },
+      {
+        "id": "d",
+        "source_path": "4_Project/Demo/d.md",
+        "status": "rejected",
+        "type": "Concept"
+      }
+    ]
+  },
+  "op": "graph_expand",
+  "seeds": [
+    "4_Project/Demo/b.md"
+  ]
+}

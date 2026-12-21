@@ -1,0 +1,7 @@
+{
+  "frontmatter": {
+    "decision_status": "deferred",
+    "status": "approved"
+  },
+  "op": "normalize_decision_metadata"
+}

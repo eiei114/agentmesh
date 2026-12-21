@@ -1,0 +1,7 @@
+{
+  "error": {
+    "message": "forbidden config key `hooks[1].shell` (secret/path/shell fields rejected)",
+    "type": "ConfigError"
+  },
+  "ok": false
+}

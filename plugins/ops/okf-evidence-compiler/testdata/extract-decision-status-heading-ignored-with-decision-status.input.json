@@ -1,0 +1,5 @@
+{
+  "kind": "Decision",
+  "op": "extract_fields",
+  "text": "---\ndecision_status: deferred\n---\n# T\n\n## Status\n\nadopted\n"
+}

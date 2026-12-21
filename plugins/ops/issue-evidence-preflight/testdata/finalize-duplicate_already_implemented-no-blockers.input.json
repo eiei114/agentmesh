@@ -1,0 +1,27 @@
+{
+  "blocker": "no_blockers",
+  "missing_paths": [
+    "src/b.svelte"
+  ],
+  "op": "finalize_failure",
+  "reason_code": "duplicate_already_implemented",
+  "renamed_surfaces": [
+    {
+      "from": "src/b.svelte",
+      "to": "src/c.svelte"
+    }
+  ],
+  "result": {
+    "blocker_state": "no_blockers",
+    "missing_paths": [],
+    "ok": true,
+    "reason_code": null,
+    "referenced_paths": [
+      "src/a.ts",
+      "src/b.svelte"
+    ],
+    "renamed_surfaces": [],
+    "source": "issue_description",
+    "split_hints": []
+  }
+}

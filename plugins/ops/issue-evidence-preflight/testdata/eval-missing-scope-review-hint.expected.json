@@ -1,0 +1,19 @@
+{
+  "blocker_state": "no_blockers",
+  "missing_paths": [
+    ".github/workflows/gone.yml"
+  ],
+  "ok": false,
+  "project_key": "synnoia",
+  "reason_code": "missing_repo_paths",
+  "referenced_paths": [
+    ".github/workflows/gone.yml"
+  ],
+  "renamed_surfaces": [],
+  "requires_repo_workspace": false,
+  "source": "issue_description",
+  "split_hints": [
+    "scope-review"
+  ],
+  "workspace_path": "repo-fixture"
+}

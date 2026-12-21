@@ -1,0 +1,44 @@
+{
+  "cfg": {
+    "dependency_pr_authors": [
+      "app/dependabot",
+      "app/renovate"
+    ],
+    "enabled": true,
+    "max_changes_per_run": 60,
+    "repo_cache_hours": 24,
+    "title_prefix": "V2 intake - "
+  },
+  "now": "2026-12-05T10:00:00+00:00",
+  "op": "dependency_repos",
+  "owners": [
+    "o1",
+    "o2"
+  ],
+  "reads": {
+    "dependency_searches": {
+      "o1": {
+        "app/dependabot": {
+          "ok": [
+            {
+              "repository": {
+                "nameWithOwner": "o1/a"
+              }
+            }
+          ]
+        },
+        "app/renovate": {
+          "error": "gh down"
+        }
+      },
+      "o2": {
+        "app/dependabot": {
+          "ok": []
+        },
+        "app/renovate": {
+          "ok": []
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "finding": {
+    "blocker_state": "b",
+    "missing_paths": [
+      "src/日本語.ts"
+    ],
+    "reason_code": "r",
+    "source": "メモ/課題.md"
+  },
+  "op": "format_comment"
+}

@@ -1,0 +1,4 @@
+{
+  "op": "parse_frontmatter",
+  "text": "---\ntitle: 日本語のタイトル\nowner: ✓\n---\n"
+}

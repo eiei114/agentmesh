@@ -1,0 +1,10 @@
+[
+  {
+    "agent_id": "agent-a",
+    "name": "a"
+  },
+  {
+    "agent_id": "agent-c",
+    "name": "c"
+  }
+]

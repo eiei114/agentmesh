@@ -1,0 +1,5 @@
+{
+  "error": "schema_version must be 'docs-implementation-contract.v1'",
+  "error_code": "contract_format",
+  "ok": false
+}

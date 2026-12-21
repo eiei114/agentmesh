@@ -1,0 +1,7 @@
+{
+  "error": {
+    "message": "unsupported authority_mode: 7",
+    "type": "ConfigError"
+  },
+  "ok": false
+}

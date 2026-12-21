@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "can't subtract offset-naive and offset-aware datetimes"
+  }
+}

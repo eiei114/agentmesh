@@ -1,0 +1,13 @@
+{
+  "operation": "metadata_handoff_is_current",
+  "issue": {
+    "identifier": "SYNTH-1",
+    "metadata": {
+      "review_handoff_quality": "good",
+      "verification_scenario_quality": "good",
+      "review_handoff_repair_needed": false,
+      "pr_head_sha": "head-new",
+      "review_handoff_pr_head_sha": "head-new"
+    }
+  }
+}

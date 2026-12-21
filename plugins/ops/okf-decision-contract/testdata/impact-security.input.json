@@ -1,0 +1,6 @@
+{
+  "frontmatter": {
+    "impact": "security"
+  },
+  "op": "normalize_decision_metadata"
+}

@@ -1,0 +1,9 @@
+{
+  "allow": true,
+  "fallback_used": false,
+  "reason": null,
+  "reroute_reason": "provider_capacity_circuit_breaker:cursor_no_automatic_fallback",
+  "source_lane": "cursor-composer-builder::cursor/composer-2.5",
+  "target_agent": "Pi Spark Scout",
+  "target_lane": "spark-scout::unknown"
+}

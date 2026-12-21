@@ -1,0 +1,14 @@
+{
+  "missing_paths": [
+    "a/b.ts"
+  ],
+  "ok": false,
+  "reason_code": "missing_repo_paths",
+  "referenced_paths": [
+    "a/b.ts"
+  ],
+  "split_hints": [
+    "command/state integration"
+  ],
+  "underlying_reason_code": "stale"
+}

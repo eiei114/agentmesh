@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "work_owner='Multica' conflicts with direct-session stamping"
+  }
+}

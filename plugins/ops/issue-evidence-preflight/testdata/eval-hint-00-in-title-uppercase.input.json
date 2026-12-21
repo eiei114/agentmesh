@@ -1,0 +1,16 @@
+{
+  "evidence_facts": {
+    "existing_paths": [],
+    "orphaned_paths": [],
+    "rename_map": {}
+  },
+  "issue": {
+    "description": "body",
+    "metadata": {},
+    "title": "CHECK THE GITHUB REPO METADATA"
+  },
+  "op": "evaluate",
+  "project": null,
+  "source": "issue_description",
+  "text": "body"
+}

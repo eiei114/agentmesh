@@ -1,0 +1,7 @@
+{
+  "error": {
+    "message": "pins.current_commit_sha must be 40-char lowercase hex",
+    "type": "ConfigError"
+  },
+  "ok": false
+}

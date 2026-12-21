@@ -1,0 +1,15 @@
+{
+  "controller": "session",
+  "event_type": "direct_session_lane_run",
+  "feedback_code": "direct_lane_done",
+  "feedback_note": "direct-session-lane result=done repo=demo-repo source_issue=x.md",
+  "feedback_version": 1,
+  "lane": "direct",
+  "ledger_schema": "lane-run-ledger-input.v0",
+  "project_key": "demo-repo",
+  "repo": "demo-repo",
+  "result_type": "done",
+  "run_source": "cli",
+  "source_issue": "x.md",
+  "ts": "2026-08-22T10:00:00+09:00"
+}

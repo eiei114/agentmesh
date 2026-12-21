@@ -1,0 +1,4 @@
+{
+  "op": "symbols",
+  "text": "`http:x` `https:y` `ftp:z`"
+}

@@ -1,0 +1,7 @@
+{
+  "error": {
+    "message": "pins/paths must be tables",
+    "type": "ConfigError"
+  },
+  "ok": false
+}

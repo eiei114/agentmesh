@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "invalid_graph: nodes, edges, and warnings must be arrays"
+  }
+}

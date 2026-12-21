@@ -1,0 +1,4 @@
+{
+  "op": "parse_frontmatter",
+  "text": "---\ntitle: \"Demo\"\nstatus: todo\nwork_owner: multica\n---\n# Body\n"
+}

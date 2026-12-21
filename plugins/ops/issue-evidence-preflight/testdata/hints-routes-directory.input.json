@@ -1,0 +1,6 @@
+{
+  "missing_paths": [
+    "src/routes/page.md"
+  ],
+  "op": "split_hints"
+}

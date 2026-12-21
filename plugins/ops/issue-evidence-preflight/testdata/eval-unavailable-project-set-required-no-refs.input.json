@@ -1,0 +1,20 @@
+{
+  "evidence_facts": {
+    "existing_paths": [],
+    "orphaned_paths": [],
+    "rename_map": {}
+  },
+  "issue": {
+    "description": "needs repo metadata",
+    "metadata": {
+      "project_key": "synnoia"
+    }
+  },
+  "op": "evaluate",
+  "project": {
+    "project_key": "synnoia",
+    "workspace_path": null
+  },
+  "source": "issue_description",
+  "text": "needs repo metadata"
+}

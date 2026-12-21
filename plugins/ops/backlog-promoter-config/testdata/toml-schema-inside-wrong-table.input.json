@@ -1,0 +1,5 @@
+{
+  "op": "load_config",
+  "toml_text": "[x]\nschema_version = \"agentmesh-backlog-promoter-config.v0\"\n",
+  "home": "/home/synthetic"
+}

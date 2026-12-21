@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "invalid_request",
+    "message": "cache_staleness_seconds must be a number"
+  }
+}

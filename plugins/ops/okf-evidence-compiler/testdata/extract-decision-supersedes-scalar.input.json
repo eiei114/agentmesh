@@ -1,0 +1,5 @@
+{
+  "kind": "Decision",
+  "op": "extract_fields",
+  "text": "---\nsupersedes: old-1\n---\n# T\n"
+}

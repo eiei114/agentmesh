@@ -1,0 +1,10 @@
+{
+  "op": "update_frontmatter_scalars",
+  "text": "---\nplain line\nkey: v\n# comment\n---\n",
+  "updates": [
+    [
+      "key",
+      "w"
+    ]
+  ]
+}

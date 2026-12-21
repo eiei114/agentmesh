@@ -1,0 +1,13 @@
+{
+  "op": "record_operator_note_metadata",
+  "kind": "note",
+  "body": "b",
+  "source": "s",
+  "generated_at": "2026-06-30T00:00:00+00:00",
+  "extra_metadata": [
+    [
+      "operator_note_kind",
+      "override"
+    ]
+  ]
+}

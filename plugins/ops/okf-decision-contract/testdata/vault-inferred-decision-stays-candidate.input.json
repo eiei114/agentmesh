@@ -1,0 +1,7 @@
+{
+  "frontmatter": {
+    "decision_status": "candidate",
+    "recorded_by": "ai"
+  },
+  "op": "normalize_decision_metadata"
+}

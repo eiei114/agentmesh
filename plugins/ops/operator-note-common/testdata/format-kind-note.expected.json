@@ -1,0 +1,3 @@
+{
+  "comment": "Operator note (non-triggering): `note`\n\nbody text\n\n- source: `test`\n- recorded_at: `2026-06-30T00:00:00+00:00`\n\nThis is operator evidence only. It is not a work request and must not re-trigger the previous assignee.\n"
+}

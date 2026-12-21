@@ -1,0 +1,15 @@
+{
+  "admit": false,
+  "reason": "same_runtime_active_controller",
+  "controller_key": "todo-runner",
+  "runtime_lane": "spark-router",
+  "valve_tick_start_jst": "2026-07-11T08:00:00+09:00",
+  "active_controllers": [
+    "Schedule - Local Issue Import Seeder"
+  ],
+  "same_runtime_concurrency_limit": 1,
+  "scheduled_controllers_in_tick": [
+    "Schedule - Local Issue Import Seeder",
+    "Schedule - Todo Runner"
+  ]
+}

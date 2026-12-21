@@ -1,0 +1,100 @@
+[
+  {
+    "code": "documented_command_not_implemented",
+    "detail": "docs declare command that implementation contract does not expose: gh pr checks --watch",
+    "documented": "gh pr checks --watch",
+    "implemented": null,
+    "subject": "gh pr checks --watch"
+  },
+  {
+    "code": "implemented_command_not_documented",
+    "detail": "implementation exposes command that docs contract omits: multica issue status",
+    "documented": null,
+    "implemented": "multica issue status",
+    "subject": "multica issue status"
+  },
+  {
+    "code": "documented_option_not_implemented",
+    "detail": "docs declare option that implementation contract does not expose: --content-stdin",
+    "documented": "--content-stdin",
+    "implemented": null,
+    "subject": "multica issue comment add --content-stdin"
+  },
+  {
+    "code": "implemented_option_not_documented",
+    "detail": "implementation exposes option that docs contract omits: --content-file",
+    "documented": null,
+    "implemented": "--content-file",
+    "subject": "multica issue comment add --content-file"
+  },
+  {
+    "code": "implemented_precondition_not_documented",
+    "detail": "implementation exposes precondition that docs contract omits: utf8_body_file",
+    "documented": null,
+    "implemented": "utf8_body_file",
+    "subject": "multica issue comment add requires utf8_body_file"
+  },
+  {
+    "code": "documented_field_not_implemented",
+    "detail": "docs declare field that implementation contract does not expose: raw_session_log",
+    "documented": "raw_session_log",
+    "implemented": null,
+    "subject": "raw_session_log"
+  },
+  {
+    "code": "implemented_field_not_documented",
+    "detail": "implementation exposes field that docs contract omits: pr_head_sha",
+    "documented": null,
+    "implemented": "pr_head_sha",
+    "subject": "pr_head_sha"
+  },
+  {
+    "code": "implemented_precondition_not_documented",
+    "detail": "implementation exposes precondition that docs contract omits: working_tree_clean",
+    "documented": null,
+    "implemented": "working_tree_clean",
+    "subject": "working_tree_clean"
+  },
+  {
+    "code": "documented_target_not_implemented",
+    "detail": "docs declare target that implementation contract does not expose: macos",
+    "documented": "macos",
+    "implemented": null,
+    "subject": "macos"
+  },
+  {
+    "code": "implemented_target_not_documented",
+    "detail": "implementation exposes target that docs contract omits: windows-powershell",
+    "documented": null,
+    "implemented": "windows-powershell",
+    "subject": "windows-powershell"
+  },
+  {
+    "code": "documented_route_not_implemented",
+    "detail": "docs declare route that implementation contract does not expose: Pi GLM Builder",
+    "documented": "Pi GLM Builder",
+    "implemented": null,
+    "subject": "Pi GLM Builder"
+  },
+  {
+    "code": "implemented_route_not_documented",
+    "detail": "implementation exposes route that docs contract omits: Cursor Composer Builder",
+    "documented": null,
+    "implemented": "Cursor Composer Builder",
+    "subject": "Cursor Composer Builder"
+  },
+  {
+    "code": "implemented_count_not_documented",
+    "detail": "implementation exposes count that docs contract omits: max_expanded_comment_threads",
+    "documented": null,
+    "implemented": 30,
+    "subject": "max_expanded_comment_threads"
+  },
+  {
+    "code": "count_mismatch",
+    "detail": "docs declare count 2 but implementation exposes 1",
+    "documented": 2,
+    "implemented": 1,
+    "subject": "comment_per_run"
+  }
+]

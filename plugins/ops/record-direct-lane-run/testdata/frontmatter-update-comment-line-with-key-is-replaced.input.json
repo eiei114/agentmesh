@@ -1,0 +1,10 @@
+{
+  "op": "update_frontmatter_scalars",
+  "text": "---\n#work_owner: old\nwork_owner: x\n---\n",
+  "updates": [
+    [
+      "work_owner",
+      "new"
+    ]
+  ]
+}

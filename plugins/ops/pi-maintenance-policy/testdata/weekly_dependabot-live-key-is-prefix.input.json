@@ -1,0 +1,13 @@
+{
+  "key": "pi-",
+  "op": "weekly_dependabot",
+  "policy": {
+    "dependabot_weekly": {
+      "day": "monday",
+      "enabled": true
+    },
+    "new_work": false,
+    "project_key_prefix": "pi-",
+    "schema_version": 1
+  }
+}

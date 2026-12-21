@@ -1,0 +1,5 @@
+{
+  "mode": "evidence",
+  "op": "extract_references",
+  "text": "## Evidence\n`pi-extension-template/a.ts` `PI-Extension-Template/b.ts` `pi-extension-template@1/c.ts` `pi-extension-templates/d.ts`"
+}

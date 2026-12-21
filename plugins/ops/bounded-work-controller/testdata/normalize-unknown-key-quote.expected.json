@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "invalid_request",
+    "message": "contract has unsupported keys: [\"it's\"]"
+  }
+}

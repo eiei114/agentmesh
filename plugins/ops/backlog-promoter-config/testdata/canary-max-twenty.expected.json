@@ -1,0 +1,24 @@
+{
+  "config": {
+    "agentmesh_cli": "",
+    "agentmesh_root": "/synthetic/agentmesh",
+    "allow_select_snapshot_fallback": true,
+    "app_manifest": "/synthetic/agentmesh/apps/backlog-promoter/agentmesh-app.toml",
+    "authority_mode": "python",
+    "canary_project_keys": [],
+    "current_commit_sha": "0123456789abcdef0123456789abcdef01234567",
+    "current_release_manifest_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa0123456789abcdef0123456789abcdef",
+    "current_tag": "v0.1.0",
+    "current_target": "x86_64-pc-windows-msvc",
+    "dual_run_enabled": false,
+    "max_normal_promotions_per_run": 20,
+    "pin_file": "/synthetic/agentmesh/pins/agentmesh.pin",
+    "prefer_app_run": true,
+    "previous_tag": "",
+    "schema_version": "agentmesh-backlog-promoter-config.v0",
+    "shadow_enabled": false,
+    "sidecar_subdir": ".pi/tmp/agentmesh/sidecars",
+    "snapshot_subdir": ".pi/tmp/agentmesh/snapshots"
+  },
+  "ok": true
+}

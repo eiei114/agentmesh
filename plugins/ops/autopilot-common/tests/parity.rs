@@ -77,6 +77,8 @@ fn binary_rejects_invalid_requests() {
         r#"{"op":"as_list"}"#,
         r#"{"op":"metadata","issue":null,"key":"test"}"#,
         r#"{"op":"metadata_keys_to_add","issue":{},"keys":[1]}"#,
+        r#"{"op":"iter_issue_pages_bounded","pages":[]}"#,
+        r#"{"op":"iter_issue_pages_bounded","pages":[{"issues":["x"]}]}"#,
     ] {
         let output = stdio(input.as_bytes());
         assert_eq!(

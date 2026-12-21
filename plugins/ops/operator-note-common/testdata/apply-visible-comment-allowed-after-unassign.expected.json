@@ -1,0 +1,12 @@
+{
+  "assignee_cleared": true,
+  "cancelled_runs": [
+    "r1"
+  ],
+  "issue_key": "SYN-1",
+  "kind": "note",
+  "metadata_only": false,
+  "recorded_at": "2026-06-30T00:00:00+00:00",
+  "visibility_reason": "unassign_first",
+  "visible_comment": true
+}

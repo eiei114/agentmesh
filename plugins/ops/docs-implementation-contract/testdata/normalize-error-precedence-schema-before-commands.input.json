@@ -1,0 +1,7 @@
+{
+  "op": "normalize_contract",
+  "contract": {
+    "schema_version": "x",
+    "commands": 5
+  }
+}

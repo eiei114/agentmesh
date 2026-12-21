@@ -1,0 +1,15 @@
+{
+  "action": "close",
+  "age": 11.26,
+  "dest": "cancelled",
+  "issue": {
+    "status": "todo"
+  },
+  "op": "comment",
+  "prs": [
+    "https://github.com/eiei114/example/pull/42",
+    "https://github.com/eiei114/example/pull/427"
+  ],
+  "reason": "todo_11d",
+  "sweep_policy": {}
+}

@@ -1,0 +1,6 @@
+{
+  "admit": true,
+  "consecutive_failures": 2,
+  "lane": "pi-glm::zai/glm-5.2",
+  "reason": null
+}

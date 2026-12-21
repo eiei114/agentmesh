@@ -1,0 +1,5 @@
+{
+  "mode": "evidence",
+  "op": "extract_references",
+  "text": "## Evidence\n`x/a.ts` `x/a.tsx` `x/a.js` `x/a.jsx` `x/a.mjs` `x/a.cjs` `x/a.svelte` `x/a.rs` `x/a.py` `x/a.go` `x/a.java` `x/a.kt` `x/a.swift` `x/a.json` `x/a.yml` `x/a.yaml` `x/a.toml`"
+}

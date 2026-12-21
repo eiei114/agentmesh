@@ -1,0 +1,57 @@
+{
+  "op": "fire_map_for_day",
+  "rows": [
+    {
+      "autopilot_id": "import-seeder",
+      "autopilot_title": "Schedule - Local Issue Import Seeder",
+      "autopilot_status": "active",
+      "controller_key": null,
+      "controller_class": true,
+      "assignee_id": "router-agent",
+      "agent_name": "Pi Spark Router",
+      "runtime_lane": "spark-router",
+      "trigger_id": "import-main",
+      "trigger_label": "pre-hotfix 08:00 import on router lane",
+      "cron_expression": "0 8 * * *",
+      "timezone": "Asia/Tokyo",
+      "last_run_at": "2026-07-11T08:02:00+09:00",
+      "last_run_status": "running",
+      "next_run_at": null
+    },
+    {
+      "autopilot_id": "todo-runner",
+      "autopilot_title": "Schedule - Todo Runner",
+      "autopilot_status": "active",
+      "controller_key": "todo-runner",
+      "controller_class": true,
+      "assignee_id": "router-agent",
+      "agent_name": "Pi Spark Router",
+      "runtime_lane": "spark-router",
+      "trigger_id": "todo-main",
+      "trigger_label": "JST every 30m 01:00-17:30 run-presence start valve",
+      "cron_expression": "0,30 1-17 * * *",
+      "timezone": "Asia/Tokyo",
+      "last_run_at": null,
+      "last_run_status": "completed",
+      "next_run_at": null
+    },
+    {
+      "autopilot_id": "backlog-promoter",
+      "autopilot_title": "Schedule - Backlog Promoter",
+      "autopilot_status": "active",
+      "controller_key": "backlog-promoter",
+      "controller_class": true,
+      "assignee_id": "router-agent",
+      "agent_name": "Pi Spark Router",
+      "runtime_lane": "spark-router",
+      "trigger_id": "promoter-sleep-dup",
+      "trigger_label": "duplicate sleep trigger (legacy)",
+      "cron_expression": "10 1-5 * * *",
+      "timezone": "Asia/Tokyo",
+      "last_run_at": null,
+      "last_run_status": "completed",
+      "next_run_at": null
+    }
+  ],
+  "day": "2026-07-11"
+}

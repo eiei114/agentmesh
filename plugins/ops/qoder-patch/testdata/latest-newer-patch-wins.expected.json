@@ -1,0 +1,15 @@
+{
+  "base_branch": "main",
+  "base_sha": "89abcdef0123456789abcdef0123456789abcdef",
+  "branch": null,
+  "closed": true,
+  "comment_at": "2026-01-05T00:00:00Z",
+  "comment_id": "c2",
+  "file_sha256": {},
+  "head_sha": null,
+  "patch": "diff --git a/b b/b\n+x\n",
+  "pr_url": null,
+  "pushed": false,
+  "qoder_result": "partial",
+  "repository": "example/repo"
+}

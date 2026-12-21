@@ -1,0 +1,5 @@
+{
+  "error": "contract has unsupported keys: ['extra']",
+  "error_code": "contract_format",
+  "ok": false
+}

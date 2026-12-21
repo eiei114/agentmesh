@@ -1,0 +1,14 @@
+{
+  "entered": "2026-11-13T16:00:00+00:00",
+  "issue": {
+    "status": "started_2"
+  },
+  "now": "2026-11-18T04:00:00+00:00",
+  "op": "decide",
+  "state": {},
+  "sweep_policy": {
+    "stale_work": {
+      "close_days": 4
+    }
+  }
+}

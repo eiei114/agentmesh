@@ -1,0 +1,74 @@
+{
+  "op": "flatten_autopilot_inventory",
+  "autopilots": [
+    {
+      "id": "todo-runner",
+      "title": "Schedule - Todo Runner",
+      "status": "active",
+      "assignee_id": "router-agent",
+      "last_run_status": "completed",
+      "triggers": [
+        {
+          "id": "todo-main",
+          "enabled": true,
+          "cron_expression": "30 1-17 * * *",
+          "timezone": "Asia/Tokyo",
+          "label": "run-presence start valve"
+        }
+      ]
+    },
+    {
+      "id": "backlog-promoter",
+      "title": "Schedule - Backlog Promoter",
+      "status": "active",
+      "assignee_id": "router-agent",
+      "last_run_status": "completed",
+      "triggers": [
+        {
+          "id": "promoter-main",
+          "enabled": true,
+          "cron_expression": "20 1-17 * * *",
+          "timezone": "Asia/Tokyo",
+          "label": "staggered promoter"
+        }
+      ]
+    },
+    {
+      "id": "import-seeder",
+      "title": "Schedule - Local Issue Import Seeder",
+      "status": "active",
+      "assignee_id": "scout-agent",
+      "last_run_status": "completed",
+      "triggers": [
+        {
+          "id": "import-main",
+          "enabled": true,
+          "cron_expression": "5 8 * * *",
+          "timezone": "Asia/Tokyo",
+          "label": "daily 08:05 JST on scout lane"
+        }
+      ]
+    },
+    {
+      "id": "coderabbit-monitor",
+      "title": "Schedule - CodeRabbit PR Fix Monitor",
+      "status": "active",
+      "assignee_id": "router-agent",
+      "last_run_status": "completed",
+      "triggers": [
+        {
+          "id": "coderabbit-main",
+          "enabled": true,
+          "cron_expression": "40 1-17 * * *",
+          "timezone": "Asia/Tokyo",
+          "label": "offset from runner"
+        }
+      ]
+    }
+  ],
+  "agent_name_by_id": {
+    "router-agent": "Pi Spark Router",
+    "scout-agent": "Pi Spark Scout"
+  },
+  "include_paused": true
+}

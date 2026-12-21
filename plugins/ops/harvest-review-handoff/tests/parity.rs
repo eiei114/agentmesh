@@ -51,6 +51,12 @@ fn stdio_rejects_missing_clock_and_invalid_request_shape() {
         r#"{"operation":"should_skip_handoff_check","issue":{},"now":"bad"}"#,
         r#"{"operation":"should_skip_handoff_check","issue":{},"now":"2026-07-06T12:00:00Z","current_pr_head_sha":123}"#,
         r#"{"operation":"handoff_cooldown_hours","issue":[]}"#,
+        r#"{"operation":"is_pr_bound_candidate","issue":{},"now":"2026-07-06T12:00:00Z"}"#,
+        r#"{"operation":"metadata_handoff_is_current","issue":{},"current_sha":5}"#,
+        r#"{"operation":"assess_handoff","issue":{}}"#,
+        r#"{"operation":"assess_handoff","issue":{},"evidence":{"inspected":"yes"}}"#,
+        r#"{"operation":"repair_fingerprint","issue_id":"a","pr_head_sha":1,"repair_reason":"r"}"#,
+        r#"{"operation":"compact_primary_handoff","repair_candidates":["x"]}"#,
     ] {
         let out = stdio(input);
         assert_eq!(out.status.code(), Some(i32::from(EXIT_INVALID_REQUEST)));

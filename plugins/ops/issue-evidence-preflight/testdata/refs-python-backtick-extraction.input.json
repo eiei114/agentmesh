@@ -1,0 +1,5 @@
+{
+  "mode": "text",
+  "op": "extract_references",
+  "text": "Evidence: `src/lib/components/Chat/ChatPanel.svelte` and `src-tauri/src/lib.rs`"
+}

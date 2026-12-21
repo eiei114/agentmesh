@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "cron timezone prefix conflicts with trigger timezone"
+  }
+}

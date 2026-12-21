@@ -1,0 +1,21 @@
+{
+  "evidence_facts": {
+    "existing_paths": [],
+    "orphaned_paths": [],
+    "rename_map": {},
+    "workspace_exists": true
+  },
+  "issue": {
+    "description": "## What to build\nAdd a testable resolver module, e.g. `src/resolve-pi.ts`.\n",
+    "metadata": {
+      "project_key": "synnoia"
+    }
+  },
+  "op": "evaluate",
+  "project": {
+    "project_key": "synnoia",
+    "workspace_path": "repo-fixture"
+  },
+  "source": "issue_description",
+  "text": "## What to build\nAdd a testable resolver module, e.g. `src/resolve-pi.ts`.\n"
+}

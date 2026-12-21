@@ -1,9 +1,11 @@
-//! Offline cooldown decisions for the review handoff harvester.
+//! Offline cooldown and handoff classification decisions for the review
+//! handoff harvester.
 
 use std::borrow::Cow;
 
 use agentmesh_ops_kit::OpsError;
 use serde_json::{json, Map, Value};
+use sha2::{Digest, Sha256};
 use time::format_description::well_known::Rfc3339;
 use time::{macros::offset, Duration, OffsetDateTime};
 
@@ -181,29 +183,459 @@ pub fn should_skip_handoff_check(
     }))
 }
 
+fn status_of(issue: &Issue) -> String {
+    text(issue.get("status").unwrap_or(&Value::Null)).into_owned()
+}
+
+fn meta_text(meta: &Value, key: &str) -> String {
+    text(&field(meta, key)).into_owned()
+}
+
+/// `harvest-review-handoff.py:has_pr_binding`.
+pub fn has_pr_binding(issue: &Issue) -> bool {
+    let meta = metadata(issue);
+    !meta_text(&meta, "pr_url").trim().is_empty()
+        || truthy(&field(&meta, "pr_number"))
+        || !meta_text(&meta, "pr_head_sha").trim().is_empty()
+}
+
+/// `harvest-review-handoff.py:is_pr_bound_candidate`; `now` is a request field.
+pub fn is_pr_bound_candidate(
+    issue: &Issue,
+    now: OffsetDateTime,
+    completed_within_hours: i64,
+) -> bool {
+    let meta = metadata(issue);
+    let status = status_of(issue);
+    if status == "in_review" && has_pr_binding(issue) {
+        return true;
+    }
+    if matches!(status.as_str(), "done" | "completed") {
+        if !truthy(&field(&meta, "pr_required")) {
+            return false;
+        }
+        let stamp = first_truthy(
+            issue.get("updated_at").unwrap_or(&Value::Null),
+            issue.get("created_at").unwrap_or(&Value::Null),
+        );
+        let updated = stamp.as_str().and_then(parse_timestamp);
+        if updated.is_some_and(|updated| now - updated > Duration::hours(completed_within_hours)) {
+            return false;
+        }
+        return has_pr_binding(issue) || truthy(&field(&meta, "source_pr_url"));
+    }
+    if meta_text(&meta, "task_kind") == "review_fix" {
+        return truthy(&field(&meta, "source_issue_id")) || truthy(&field(&meta, "source_pr_url"));
+    }
+    false
+}
+
+/// `harvest-review-handoff.py:metadata_handoff_is_current`. A missing or empty
+/// `current_sha` falls back to the issue's own `pr_head_sha`.
+pub fn metadata_handoff_is_current(issue: &Issue, current_sha: Option<&str>) -> bool {
+    let meta = metadata(issue);
+    let handoff = meta_text(&meta, "review_handoff_quality");
+    let scenario = meta_text(&meta, "verification_scenario_quality");
+    if !matches!(handoff.as_str(), "good" | "complete" | "present")
+        || !matches!(
+            scenario.as_str(),
+            "good" | "complete" | "present" | "manual_not_needed_declared"
+        )
+        || field(&meta, "review_handoff_repair_needed").as_bool() != Some(false)
+    {
+        return false;
+    }
+    let own = meta_text(&meta, "pr_head_sha");
+    let current = match current_sha {
+        Some(sha) if !sha.is_empty() => sha,
+        _ => own.as_str(),
+    };
+    let stored = meta_text(&meta, "review_handoff_pr_head_sha");
+    let (current, stored) = (current.trim(), stored.trim());
+    !current.is_empty() && !stored.is_empty() && current == stored
+}
+
+/// `harvest-review-handoff.py:repair_fingerprint`: SHA-256 of the exact
+/// `<issue_id>|<pr_head_sha>|<repair_reason>` string (not JSON).
+pub fn repair_fingerprint(issue_id: &str, pr_head_sha: &str, repair_reason: &str) -> String {
+    let raw = format!("{issue_id}|{pr_head_sha}|{repair_reason}");
+    hex::encode(Sha256::digest(raw.as_bytes()))
+}
+
+const REQUIRED_SCENARIO_HEADINGS: [&str; 5] = [
+    "確認シナリオ",
+    "操作手順",
+    "期待結果",
+    "確認コマンド",
+    "注意する失敗パターン",
+];
+
+fn assess_verification_scenario(body: &str) -> &'static str {
+    if ["手動確認不要", "manual_not_needed"]
+        .iter()
+        .any(|marker| body.contains(marker))
+    {
+        return "manual_not_needed_declared";
+    }
+    if !REQUIRED_SCENARIO_HEADINGS[..2]
+        .iter()
+        .any(|heading| body.contains(heading))
+    {
+        return "missing";
+    }
+    if REQUIRED_SCENARIO_HEADINGS
+        .iter()
+        .any(|heading| !body.contains(heading))
+    {
+        return "insufficient";
+    }
+    "good"
+}
+
+fn issue_body_text(issue: &Issue) -> String {
+    let body = text(issue.get("description").unwrap_or(&Value::Null)).into_owned();
+    if body.starts_with("---\n") {
+        if let Some((_, rest)) = body.split_once("\n---\n") {
+            return rest.to_owned();
+        }
+    }
+    body
+}
+
+/// `harvest-review-handoff.py:assess_handoff` with the evidence already
+/// resolved by the caller.
+pub fn assess_handoff(
+    issue: &Issue,
+    evidence_text: Option<&str>,
+    current_pr_head_sha: Option<&str>,
+    evidence_surfaces: Option<Vec<String>>,
+) -> Value {
+    let meta = metadata(issue);
+    let issue_key = text(first_truthy(
+        issue.get("identifier").unwrap_or(&Value::Null),
+        issue.get("id").unwrap_or(&Value::Null),
+    ))
+    .into_owned();
+    let status = status_of(issue);
+    let pr_url = {
+        let own = meta_text(&meta, "pr_url");
+        let source = meta_text(&meta, "source_pr_url");
+        if own.is_empty() { source } else { own }.trim().to_owned()
+    };
+    let pr_number = field(&meta, "pr_number").into_owned();
+    let pr_head_sha = {
+        let own = meta_text(&meta, "pr_head_sha");
+        match current_pr_head_sha {
+            Some(sha) if !sha.is_empty() => sha.trim().to_owned(),
+            _ => own.trim().to_owned(),
+        }
+    };
+    let body = evidence_text
+        .map(str::to_owned)
+        .unwrap_or_else(|| issue_body_text(issue));
+    let scenario_quality = if metadata_handoff_is_current(issue, Some(&pr_head_sha)) {
+        "good"
+    } else {
+        assess_verification_scenario(&body)
+    };
+
+    let (feedback_code, repair_needed, repair_reason, handoff_quality, result_type) =
+        if pr_url.is_empty() && !truthy(&pr_number) && pr_head_sha.is_empty() {
+            (
+                "pr_binding_missing",
+                true,
+                "missing_pr_binding",
+                "missing",
+                "repair_needed",
+            )
+        } else if scenario_quality == "missing" {
+            (
+                "scenario_missing",
+                true,
+                "missing_verification_scenario",
+                "missing",
+                "repair_needed",
+            )
+        } else if scenario_quality == "insufficient" {
+            (
+                "scenario_insufficient",
+                true,
+                "unclear_test_commands",
+                "insufficient",
+                "repair_needed",
+            )
+        } else {
+            ("clean_handoff", false, "none", "good", "clean_handoff")
+        };
+
+    let burden = if repair_needed && pr_url.is_empty() {
+        "high"
+    } else if repair_needed && matches!(scenario_quality, "missing" | "insufficient") {
+        "medium"
+    } else {
+        "low"
+    };
+    let or_null = |value: &str| {
+        if value.is_empty() {
+            Value::Null
+        } else {
+            json!(value)
+        }
+    };
+
+    let mut writeback = Map::new();
+    for (key, value) in [
+        ("feedback_last_feedback_code", json!(feedback_code)),
+        (
+            "feedback_same_scope_key",
+            if pr_url.is_empty() {
+                Value::Null
+            } else {
+                json!(format!("review-feedback-harvester:{pr_url}"))
+            },
+        ),
+        ("review_handoff_checked_at", Value::Null),
+        ("review_handoff_quality", json!(handoff_quality)),
+        ("verification_scenario_quality", json!(scenario_quality)),
+        ("review_burden_estimate", json!(burden)),
+        ("review_handoff_repair_needed", json!(repair_needed)),
+        ("review_handoff_repair_reason", json!(repair_reason)),
+        ("review_handoff_pr_head_sha", or_null(&pr_head_sha)),
+    ] {
+        writeback.insert(key.to_owned(), value);
+    }
+    if repair_needed {
+        writeback.insert(
+            "review_handoff_last_repair_pr_head_sha".to_owned(),
+            or_null(&pr_head_sha),
+        );
+        writeback.insert("review_handoff_no_action_until".to_owned(), Value::Null);
+        writeback.insert(
+            "review_handoff_repair_fingerprint".to_owned(),
+            json!(repair_fingerprint(&issue_key, &pr_head_sha, repair_reason)),
+        );
+    }
+
+    let surfaces = match evidence_surfaces {
+        Some(list) if !list.is_empty() => list,
+        _ => vec!["issue_description".to_owned()],
+    };
+    json!({
+        "issue_id": text(issue.get("id").unwrap_or(&Value::Null)),
+        "issue_key": issue_key,
+        "issue_identifier": issue_key,
+        "issue_status": status,
+        "pr_url": or_null(&pr_url),
+        "pr_number": pr_number,
+        "pr_head_sha": or_null(&pr_head_sha),
+        "verification_scenario_quality": scenario_quality,
+        "review_handoff_quality": handoff_quality,
+        "review_burden_estimate": burden,
+        "repair_needed": repair_needed,
+        "repair_reason": repair_reason,
+        "feedback_code": feedback_code,
+        "result_type": result_type,
+        "rerun_allowed": !matches!(status.as_str(), "done" | "completed" | "cancelled" | "closed"),
+        "routed_agent": field(&meta, "routed_agent").into_owned(),
+        "evidence_surfaces": surfaces,
+        "metadata_writeback": writeback,
+    })
+}
+
+const UNAVAILABLE_MESSAGE: &str = "PR URL is required to verify live HEAD and PR body";
+
+/// Classify a handoff from stored metadata plus bounded live PR evidence, as
+/// `discover` does after `fetch_pr_handoff_evidence`. An uninspected PR (or one
+/// without a head) is a distinct `skipped` outcome, never a pass or a failure.
+fn assess_with_evidence(issue: &Issue, evidence: &Map<String, Value>) -> Result<Value, OpsError> {
+    let issue_key = text(first_truthy(
+        issue.get("identifier").unwrap_or(&Value::Null),
+        issue.get("id").unwrap_or(&Value::Null),
+    ))
+    .into_owned();
+    let skipped = |code: String, message: &str| {
+        json!({
+            "outcome": "skipped",
+            "warning": {"code": code, "issue_key": issue_key, "message": message},
+            "skipped": {"issue_key": issue_key, "reason": if code == "pr_head_sha_unavailable" {
+                "pr_head_sha_unavailable"
+            } else {
+                "pr_handoff_evidence_unavailable"
+            }},
+        })
+    };
+    let inspected = match evidence.get("inspected") {
+        Some(Value::Bool(flag)) => *flag,
+        _ => {
+            return Err(OpsError::invalid_request(
+                "evidence.inspected must be a boolean",
+            ))
+        }
+    };
+    let optional_str = |key: &str| match evidence.get(key) {
+        None | Some(Value::Null) => Ok(None),
+        Some(Value::String(value)) => Ok(Some(value.as_str())),
+        _ => Err(OpsError::invalid_request(format!(
+            "evidence.{key} must be a string or null"
+        ))),
+    };
+    if !inspected {
+        let reason = optional_str("unavailable_reason")?
+            .filter(|reason| !reason.is_empty())
+            .unwrap_or("pr_handoff_evidence_unavailable");
+        return Ok(skipped(reason.to_owned(), UNAVAILABLE_MESSAGE));
+    }
+    let head = optional_str("head_ref_oid")?.unwrap_or("").trim();
+    if head.is_empty() {
+        return Ok(skipped(
+            "pr_head_sha_unavailable".to_owned(),
+            "gh pr view returned no headRefOid",
+        ));
+    }
+    let pr_body = optional_str("body")?.unwrap_or("");
+    let combined = format!("{}\n{pr_body}", issue_body_text(issue));
+    Ok(json!({
+        "outcome": "assessed",
+        "assessment": assess_handoff(
+            issue,
+            Some(&combined),
+            Some(head),
+            Some(vec!["issue_description".to_owned(), "pr_body".to_owned()]),
+        ),
+    }))
+}
+
+/// `harvest-review-handoff.py:compact_primary_handoff`.
+pub fn compact_primary_handoff(
+    repair_candidates: &[Value],
+    clean_handoffs: &[Value],
+) -> Result<Value, OpsError> {
+    let candidates = if repair_candidates.is_empty() {
+        clean_handoffs
+    } else {
+        repair_candidates
+    };
+    let Some(first) = candidates.first() else {
+        return Ok(json!({}));
+    };
+    let item = first
+        .as_object()
+        .ok_or_else(|| OpsError::invalid_request("handoff items must be objects"))?;
+    let mut compact = Map::new();
+    for key in [
+        "issue_id",
+        "issue_key",
+        "issue_identifier",
+        "issue_status",
+        "pr_url",
+        "pr_number",
+        "pr_head_sha",
+        "verification_scenario_quality",
+        "review_handoff_quality",
+        "review_burden_estimate",
+        "repair_needed",
+        "repair_reason",
+        "feedback_code",
+        "result_type",
+        "rerun_allowed",
+        "routed_agent",
+    ] {
+        let Some(value) = item.get(key) else { continue };
+        let empty = match value {
+            Value::Null => true,
+            Value::String(s) => s.is_empty(),
+            Value::Array(a) => a.is_empty(),
+            Value::Object(o) => o.is_empty(),
+            _ => false,
+        };
+        if !empty {
+            compact.insert(key.to_owned(), value.clone());
+        }
+    }
+    Ok(Value::Object(compact))
+}
+
+fn request_now(request: &Value) -> Result<OffsetDateTime, OpsError> {
+    request
+        .get("now")
+        .and_then(Value::as_str)
+        .and_then(parse_timestamp)
+        .ok_or_else(|| OpsError::invalid_request("now must be an RFC 3339 timestamp"))
+}
+
+fn request_str<'a>(request: &'a Value, key: &str) -> Result<&'a str, OpsError> {
+    request
+        .get(key)
+        .and_then(Value::as_str)
+        .ok_or_else(|| OpsError::invalid_request(format!("{key} must be a string")))
+}
+
+fn request_list<'a>(request: &'a Value, key: &str) -> Result<&'a [Value], OpsError> {
+    match request.get(key) {
+        None | Some(Value::Null) => Ok(&[]),
+        Some(Value::Array(items)) => Ok(items),
+        _ => Err(OpsError::invalid_request(format!("{key} must be an array"))),
+    }
+}
+
 pub fn handle(request: Value) -> Result<Value, OpsError> {
+    let operation = request.get("operation").and_then(Value::as_str);
+    match operation {
+        Some("repair_fingerprint") => {
+            return Ok(json!(repair_fingerprint(
+                request_str(&request, "issue_id")?,
+                request_str(&request, "pr_head_sha")?,
+                request_str(&request, "repair_reason")?,
+            )))
+        }
+        Some("compact_primary_handoff") => {
+            return compact_primary_handoff(
+                request_list(&request, "repair_candidates")?,
+                request_list(&request, "clean_handoffs")?,
+            )
+        }
+        _ => {}
+    }
     let issue = request
         .get("issue")
         .and_then(Value::as_object)
         .ok_or_else(|| OpsError::invalid_request("issue must be an object"))?;
-    match request.get("operation").and_then(Value::as_str) {
+    let optional_sha = |key: &str| match request.get(key) {
+        None | Some(Value::Null) => Ok(None),
+        Some(Value::String(sha)) => Ok(Some(sha.as_str())),
+        _ => Err(OpsError::invalid_request(format!(
+            "{key} must be a string or null"
+        ))),
+    };
+    match operation {
         Some("handoff_cooldown_hours") => Ok(json!(handoff_cooldown_hours(issue))),
         Some("should_skip_handoff_check") => {
-            let now = request
-                .get("now")
-                .and_then(Value::as_str)
-                .and_then(parse_timestamp)
-                .ok_or_else(|| OpsError::invalid_request("now must be an RFC 3339 timestamp"))?;
-            let head = match request.get("current_pr_head_sha") {
-                None | Some(Value::Null) => None,
-                Some(Value::String(sha)) => Some(sha.as_str()),
-                _ => {
-                    return Err(OpsError::invalid_request(
-                        "current_pr_head_sha must be a string or null",
-                    ))
-                }
-            };
+            let now = request_now(&request)?;
+            let head = optional_sha("current_pr_head_sha")?;
             Ok(should_skip_handoff_check(issue, now, head).unwrap_or(Value::Null))
+        }
+        Some("has_pr_binding") => Ok(json!(has_pr_binding(issue))),
+        Some("is_pr_bound_candidate") => {
+            let now = request_now(&request)?;
+            let hours = request
+                .get("completed_within_hours")
+                .and_then(Value::as_i64)
+                .filter(|hours| hours.abs() <= 100_000_000)
+                .ok_or_else(|| {
+                    OpsError::invalid_request("completed_within_hours must be a bounded integer")
+                })?;
+            Ok(json!(is_pr_bound_candidate(issue, now, hours)))
+        }
+        Some("metadata_handoff_is_current") => Ok(json!(metadata_handoff_is_current(
+            issue,
+            optional_sha("current_sha")?
+        ))),
+        Some("assess_handoff") => {
+            let evidence = request
+                .get("evidence")
+                .and_then(Value::as_object)
+                .ok_or_else(|| OpsError::invalid_request("evidence must be an object"))?;
+            assess_with_evidence(issue, evidence)
         }
         _ => Err(OpsError::invalid_request("unsupported operation")),
     }

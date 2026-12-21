@@ -1,0 +1,16 @@
+[
+  {
+    "code": "documented_command_not_implemented",
+    "detail": "docs declare command that implementation contract does not expose: docs",
+    "documented": "docs",
+    "implemented": null,
+    "subject": "docs"
+  },
+  {
+    "code": "implemented_command_not_documented",
+    "detail": "implementation exposes command that docs contract omits: impl",
+    "documented": null,
+    "implemented": "impl",
+    "subject": "impl"
+  }
+]

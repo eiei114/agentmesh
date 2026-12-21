@@ -1,0 +1,106 @@
+{
+  "claims": [
+    {
+      "claim": "decision: Use   the\nlocal adapter.",
+      "claim_id": "decision",
+      "evidence_refs": [
+        "ev-462d63625f90",
+        "ev-cfaaff33e05e"
+      ],
+      "support_status": "supported"
+    },
+    {
+      "claim": "record_status: adopted",
+      "claim_id": "record_status",
+      "evidence_refs": [
+        "ev-462d63625f90",
+        "ev-cfaaff33e05e"
+      ],
+      "support_status": "supported"
+    },
+    {
+      "claim": "rationale: Why.",
+      "claim_id": "rationale",
+      "evidence_refs": [
+        "ev-462d63625f90",
+        "ev-cfaaff33e05e"
+      ],
+      "support_status": "supported"
+    },
+    {
+      "claim": "alternatives: Alt.",
+      "claim_id": "alternatives",
+      "evidence_refs": [
+        "ev-462d63625f90",
+        "ev-cfaaff33e05e"
+      ],
+      "support_status": "supported"
+    }
+  ],
+  "decision_scope": "current",
+  "duration_ms": 7,
+  "evidence": [
+    {
+      "adoption_mode": "human",
+      "anchor": null,
+      "content_hash": "sha256:dbe3e2a21f95f89c4450ec501d377d6b36228a76304a9ab85955c37a5339ecc4",
+      "decision_status": "adopted",
+      "evidence_id": "ev-462d63625f90",
+      "excerpt": "Use   the\nlocal adapter.",
+      "freshness": "fresh",
+      "heading": null,
+      "impact": "normal",
+      "record_status": "adopted",
+      "recorded_by": "human",
+      "review_status": "reviewed",
+      "sensitivity": "internal",
+      "source_hash": "sha256:dbe3e2a21f95f89c4450ec501d377d6b36228a76304a9ab85955c37a5339ecc4",
+      "source_path": "4_Project/Demo/a.md",
+      "source_type": "Decision"
+    },
+    {
+      "adoption_mode": "human",
+      "anchor": null,
+      "content_hash": "sha256:19da5cdba61e759f06d620b4a115bb4f648cce2d7cd8f29451ac87bd3e44a3b0",
+      "decision_status": "adopted",
+      "evidence_id": "ev-cfaaff33e05e",
+      "excerpt": "use THE local   adapter.",
+      "freshness": "fresh",
+      "heading": null,
+      "impact": "normal",
+      "record_status": "adopted",
+      "recorded_by": "human",
+      "review_status": "reviewed",
+      "sensitivity": "internal",
+      "source_hash": "sha256:19da5cdba61e759f06d620b4a115bb4f648cce2d7cd8f29451ac87bd3e44a3b0",
+      "source_path": "4_Project/Demo/b.md",
+      "source_type": "Decision"
+    }
+  ],
+  "fallback_reason": null,
+  "generated_at": "2026-01-02T03:04:05Z",
+  "health": {
+    "cache_fresh": false,
+    "graph_fresh": false,
+    "provenance_complete": true,
+    "qmd_available": true
+  },
+  "mode_used": "hybrid",
+  "namespace": "project:demo",
+  "packet_kind": "Decision",
+  "relations": [],
+  "schema_version": "evidence-packet.v1",
+  "status": "complete",
+  "summary": "Decision evidence: 4/4 required fields supported",
+  "trace": {
+    "stages": [
+      {
+        "duration_ms": 0,
+        "input_count": 2,
+        "output_count": 2,
+        "reason_codes": [],
+        "stage": "filter"
+      }
+    ]
+  }
+}

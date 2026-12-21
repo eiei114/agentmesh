@@ -1,0 +1,26 @@
+{
+  "evidence_facts": {
+    "existing_paths": [],
+    "orphaned_paths": [],
+    "rename_map": {
+      "src/lib/components/Chat/ChatPanel.svelte": {
+        "implements_acceptance": true,
+        "to": "src/lib/components/Chat/ChatDrawer.svelte"
+      }
+    },
+    "workspace_exists": true
+  },
+  "issue": {
+    "description": "## Evidence\n`src/lib/components/Chat/ChatPanel.svelte` `docs-site/gone/Elsewhere.ts`\n\n## Acceptance criteria\n- [ ] `ChatPanel` renders `DiffCard` for proposal messages\n- [ ] `accept_proposal` executes tool calls\n- [ ] `reject_proposal` discards proposals\n",
+    "metadata": {
+      "project_key": "synnoia"
+    }
+  },
+  "op": "evaluate",
+  "project": {
+    "project_key": "synnoia",
+    "workspace_path": "repo-fixture"
+  },
+  "source": "issue_description",
+  "text": "## Evidence\n`src/lib/components/Chat/ChatPanel.svelte` `docs-site/gone/Elsewhere.ts`\n\n## Acceptance criteria\n- [ ] `ChatPanel` renders `DiffCard` for proposal messages\n- [ ] `accept_proposal` executes tool calls\n- [ ] `reject_proposal` discards proposals\n"
+}

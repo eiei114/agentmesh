@@ -1,0 +1,5 @@
+{
+  "mode": "evidence",
+  "op": "extract_references",
+  "text": "## What to build\nAdd a testable resolver module, e.g. `src/resolve-pi.ts`.\n"
+}

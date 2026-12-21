@@ -1,0 +1,4 @@
+{
+  "drift": true,
+  "message": "docs/implementation contract drift (12): documented_field_not_implemented:a; documented_field_not_implemented:b; documented_field_not_implemented:c; documented_field_not_implemented:d; documented_field_not_implemented:e; documented_field_not_implemented:f; implemented_target_not_documented:g; implemented_target_not_documented:h"
+}

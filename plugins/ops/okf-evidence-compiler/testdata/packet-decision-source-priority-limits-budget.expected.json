@@ -1,0 +1,120 @@
+{
+  "claims": [
+    {
+      "claim": "decision: D.",
+      "claim_id": "decision",
+      "evidence_refs": [
+        "ev-ef33e409d7dc",
+        "ev-1bedbca338b2",
+        "ev-901176be39b2"
+      ],
+      "support_status": "conflicting"
+    },
+    {
+      "claim": "record_status: adopted",
+      "claim_id": "record_status",
+      "evidence_refs": [
+        "ev-ef33e409d7dc",
+        "ev-1bedbca338b2",
+        "ev-901176be39b2"
+      ],
+      "support_status": "supported"
+    },
+    {
+      "claim": "rationale: not recorded",
+      "claim_id": "rationale",
+      "evidence_refs": [],
+      "support_status": "unresolved"
+    },
+    {
+      "claim": "alternatives: not recorded",
+      "claim_id": "alternatives",
+      "evidence_refs": [],
+      "support_status": "unresolved"
+    }
+  ],
+  "decision_scope": "current",
+  "duration_ms": 7,
+  "evidence": [
+    {
+      "adoption_mode": "human",
+      "anchor": null,
+      "content_hash": "sha256:b99b28029b4043266fde20023c77e7f9ddc28bc9a9f0b237a843cde103dcc551",
+      "decision_status": "adopted",
+      "evidence_id": "ev-ef33e409d7dc",
+      "excerpt": "D.",
+      "freshness": "fresh",
+      "heading": null,
+      "impact": "normal",
+      "record_status": "adopted",
+      "recorded_by": "human",
+      "review_status": "reviewed",
+      "sensitivity": "internal",
+      "source_hash": "sha256:b99b28029b4043266fde20023c77e7f9ddc28bc9a9f0b237a843cde103dcc551",
+      "source_path": "4_Project/Demo/Design/d.md",
+      "source_type": "Decision"
+    },
+    {
+      "adoption_mode": "human",
+      "anchor": null,
+      "content_hash": "sha256:a97305731403cb0b0c8f3bbe58493564172f25412c81de5059cce827daeee009",
+      "decision_status": "adopted",
+      "evidence_id": "ev-1bedbca338b2",
+      "excerpt": "A.",
+      "freshness": "fresh",
+      "heading": null,
+      "impact": "normal",
+      "record_status": "adopted",
+      "recorded_by": "human",
+      "review_status": "reviewed",
+      "sensitivity": "internal",
+      "source_hash": "sha256:a97305731403cb0b0c8f3bbe58493564172f25412c81de5059cce827daeee009",
+      "source_path": "4_Project/Demo/Docs/ADR/a.md",
+      "source_type": "Decision"
+    },
+    {
+      "adoption_mode": "human",
+      "anchor": null,
+      "content_hash": "sha256:dcee5f9142d124b6f49b37c0cb255c4db7edd33774c584a5de5ab5b1baa57bd7",
+      "decision_status": "adopted",
+      "evidence_id": "ev-901176be39b2",
+      "excerpt": "X.",
+      "freshness": "fresh",
+      "heading": null,
+      "impact": "normal",
+      "record_status": "adopted",
+      "recorded_by": "human",
+      "review_status": "reviewed",
+      "sensitivity": "internal",
+      "source_hash": "sha256:dcee5f9142d124b6f49b37c0cb255c4db7edd33774c584a5de5ab5b1baa57bd7",
+      "source_path": "4_Project/Demo/Decision/x.md",
+      "source_type": "Decision"
+    }
+  ],
+  "fallback_reason": null,
+  "generated_at": "2026-01-02T03:04:05Z",
+  "health": {
+    "cache_fresh": false,
+    "graph_fresh": false,
+    "provenance_complete": true,
+    "qmd_available": true
+  },
+  "mode_used": "hybrid",
+  "namespace": "project:demo",
+  "packet_kind": "Decision",
+  "relations": [],
+  "schema_version": "evidence-packet.v1",
+  "status": "partial",
+  "summary": "Decision evidence: 1/4 required fields supported",
+  "trace": {
+    "stages": [
+      {
+        "duration_ms": 0,
+        "input_count": 10,
+        "output_count": 10,
+        "reason_codes": [],
+        "stage": "filter"
+      }
+    ]
+  }
+}

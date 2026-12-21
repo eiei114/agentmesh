@@ -1,0 +1,10 @@
+{
+  "close_after_restart_days": 3,
+  "close_days": 4,
+  "enabled": true,
+  "max_actions_per_tick": 5,
+  "restart_blocked_days": 7,
+  "steps": [
+    "todo"
+  ]
+}

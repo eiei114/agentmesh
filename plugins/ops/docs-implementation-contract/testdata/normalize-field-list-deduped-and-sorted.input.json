@@ -1,0 +1,12 @@
+{
+  "op": "normalize_contract",
+  "contract": {
+    "fields": [
+      "b",
+      " a ",
+      "b",
+      "é",
+      "B"
+    ]
+  }
+}

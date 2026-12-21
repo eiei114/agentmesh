@@ -1,0 +1,9 @@
+{
+  "allow": true,
+  "fallback_used": false,
+  "reason": null,
+  "reroute_reason": "provider_capacity_circuit_breaker:glm_spillover_lane",
+  "source_lane": "pi-ace::zai/glm-5.2",
+  "target_agent": "Pi Spark Scout",
+  "target_lane": "spark-scout::unknown"
+}

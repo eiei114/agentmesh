@@ -1,0 +1,56 @@
+{
+  "agent_name_by_id": {
+    "agent-cursor": "Cursor Composer Builder",
+    "agent-patch": "Cursor Patch Runner"
+  },
+  "issue": {
+    "id": "issue-id-1",
+    "identifier": "SYN-900",
+    "metadata": {
+      "high_cost_admission_mode": "after_cheaper_failures",
+      "high_cost_failure_evidence": null,
+      "task_kind": "implementation"
+    },
+    "title": "Fix CI regression"
+  },
+  "op": "evaluate_high_cost_admission",
+  "policy": {
+    "agents": {
+      "Codex Release Engineer": {
+        "allowed_admission_modes": [
+          "after_cheaper_failures",
+          "explicit_override"
+        ],
+        "fallback_agents": [
+          "Cursor Composer Builder"
+        ],
+        "required_failed_agents": [
+          "Cursor Composer Builder",
+          "Cursor Patch Runner"
+        ]
+      }
+    },
+    "schema_version": 1
+  },
+  "runs": [
+    {
+      "agent_id": "agent-cursor",
+      "created_at": "2026-08-30T00:00:00Z",
+      "id": "run-cursor",
+      "result": {
+        "failure_code": "code_a"
+      },
+      "status": "failed"
+    },
+    {
+      "agent_id": "agent-patch",
+      "created_at": "2026-08-30T00:00:00Z",
+      "id": "run-patch",
+      "result": {
+        "failure_code": "code_b"
+      },
+      "status": "failed"
+    }
+  ],
+  "suggested_agent": "Codex Release Engineer"
+}

@@ -1,0 +1,76 @@
+{
+  "calls": [
+    {
+      "argv": [
+        "autopilot",
+        "list",
+        "--output",
+        "json"
+      ],
+      "tool": "api"
+    }
+  ],
+  "result": {
+    "apply": true,
+    "closed": [],
+    "error": "autopilot_list_failed: zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+    "errors": [],
+    "held": 0,
+    "ok": false,
+    "opened": []
+  },
+  "state": {
+    "gated": {},
+    "repos": {}
+  },
+  "triggers": {
+    "ap-a": [
+      {
+        "cron_expression": "31 1,5,7,15 * * *",
+        "enabled": true,
+        "id": "t-a1",
+        "kind": "schedule",
+        "label": null,
+        "timezone": "Asia/Tokyo"
+      },
+      {
+        "cron_expression": "31 1,5,7,15 * * *",
+        "enabled": false,
+        "id": "t-a2",
+        "kind": "schedule",
+        "label": null,
+        "timezone": "Asia/Tokyo"
+      }
+    ],
+    "ap-b": [
+      {
+        "cron_expression": "31 1,5,7,15 * * *",
+        "enabled": true,
+        "id": "t-b1",
+        "kind": "schedule",
+        "label": null,
+        "timezone": "Asia/Tokyo"
+      }
+    ],
+    "ap-ops": [
+      {
+        "cron_expression": "31 1,5,7,15 * * *",
+        "enabled": true,
+        "id": "t-o1",
+        "kind": "schedule",
+        "label": null,
+        "timezone": "Asia/Tokyo"
+      }
+    ],
+    "ap-x": [
+      {
+        "cron_expression": "31 1,5,7,15 * * *",
+        "enabled": true,
+        "id": "t-x1",
+        "kind": "schedule",
+        "label": null,
+        "timezone": "Asia/Tokyo"
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "op": "append_body_note",
+  "text": "# 見出し\n\n本文です。\n",
+  "note_line": "- Direct Session Lane run: result=done; at=2026-08-22; session=日本語.jsonl."
+}

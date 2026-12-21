@@ -1,0 +1,27 @@
+{
+  "commands": {
+    "a": {
+      "options": [
+        "--y"
+      ],
+      "preconditions": []
+    },
+    "b": {
+      "options": [
+        "--x"
+      ],
+      "preconditions": []
+    },
+    "c": {
+      "options": [],
+      "preconditions": []
+    }
+  },
+  "counts": {},
+  "fields": [],
+  "name": "",
+  "preconditions": [],
+  "routes": [],
+  "schema_version": "docs-implementation-contract.v1",
+  "targets": []
+}

@@ -1,0 +1,9 @@
+{
+  "allow": false,
+  "fallback_used": false,
+  "reason": "fallback_target_lane_circuit_open",
+  "reroute_reason": "provider_capacity_circuit_breaker:pi_glm_builder_cooldown_guard",
+  "source_lane": "pi-glm::zai/glm-5.2",
+  "target_agent": "Cursor Composer Builder",
+  "target_lane": "pi-glm::zai/glm-5.2"
+}

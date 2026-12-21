@@ -1,0 +1,5 @@
+{
+  "agent_name": "Cursor Composer Builder",
+  "failure_code": "provider_capacity",
+  "op": "fallback_for_agent"
+}

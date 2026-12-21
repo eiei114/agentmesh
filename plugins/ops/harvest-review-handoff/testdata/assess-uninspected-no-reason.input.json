@@ -1,0 +1,15 @@
+{
+  "operation": "assess_handoff",
+  "issue": {
+    "id": "synth-id-1",
+    "identifier": "SYNTH-4",
+    "status": "in_review",
+    "metadata": {}
+  },
+  "evidence": {
+    "body": "",
+    "head_ref_oid": null,
+    "inspected": false,
+    "unavailable_reason": null
+  }
+}

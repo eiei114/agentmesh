@@ -1,0 +1,14 @@
+{
+  "applied": [],
+  "checked": 1,
+  "enabled": true,
+  "errors": [],
+  "plans": [],
+  "policy": {
+    "close_after_restart_days": 3,
+    "close_days": 10,
+    "max_actions_per_tick": 5,
+    "restart_blocked_days": 7
+  },
+  "skipped": {}
+}

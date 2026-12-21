@@ -1,0 +1,6 @@
+{
+  "op": "patch_source_issue",
+  "text": "---\ntitle: \"Demo slice\"\nready_for_multica: true\nstatus: todo\nproject_key: demo-repo\nwork_owner: Multica\n---\n\n# Demo slice\n\nDo one bounded thing.\n",
+  "result": "done",
+  "ts": "2026-08-22T10:00:00+09:00"
+}

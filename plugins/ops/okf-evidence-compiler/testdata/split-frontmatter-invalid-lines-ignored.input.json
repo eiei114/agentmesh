@@ -1,0 +1,4 @@
+{
+  "op": "split_note",
+  "text": "---\nnot a key\n- item\nkey with space: v\nok-key_1: v\n: v\n---\n"
+}

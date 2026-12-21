@@ -5,6 +5,12 @@ use std::collections::{BTreeMap, HashMap};
 use agentmesh_ops_kit::OpsError;
 use serde_json::{json, Map, Number, Value};
 
+mod scan_budget;
+
+pub use scan_budget::{
+    decayed_usage, last_scan_age_hours, SCAN_ENTRY_USAGE_CAP, SCAN_REQUEST_BUDGET,
+};
+
 // Optional flags in the Python reporter use truthiness, not boolean equality.
 fn truthy(value: &Value) -> bool {
     match value {
@@ -177,13 +183,20 @@ pub fn queue_summary(
     }))
 }
 
-/// Wire handler. Defaults match the Python keyword arguments.
+/// Wire handler. A request with an `op` runs that scan-budget decision;
+/// otherwise it is a queue summary. Defaults match the Python keyword arguments.
 pub fn handle(request: Value) -> Result<Value, OpsError> {
     let invalid = || OpsError::invalid_request("invalid review queue summary request");
     let mut request = match request {
         Value::Object(fields) => fields,
         _ => return Err(invalid()),
     };
+    if let Some(op) = request.get("op") {
+        let op = op
+            .as_str()
+            .ok_or_else(|| OpsError::invalid_request("op must be a string"))?;
+        return scan_budget::handle_op(op, &request);
+    }
     let complete = match request.get("complete") {
         Some(value) => value.as_bool().ok_or_else(invalid)?,
         None => true,

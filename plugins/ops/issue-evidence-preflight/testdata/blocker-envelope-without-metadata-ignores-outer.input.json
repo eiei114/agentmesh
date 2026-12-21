@@ -1,0 +1,13 @@
+{
+  "issue": {
+    "issue": {
+      "title": "t"
+    },
+    "metadata": {
+      "blocked_by_local": [
+        "x"
+      ]
+    }
+  },
+  "op": "blocker_state"
+}

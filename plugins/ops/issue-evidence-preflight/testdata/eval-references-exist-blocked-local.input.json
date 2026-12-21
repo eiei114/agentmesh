@@ -1,0 +1,26 @@
+{
+  "evidence_facts": {
+    "existing_paths": [
+      "src/a.ts"
+    ],
+    "orphaned_paths": [],
+    "rename_map": {},
+    "workspace_exists": true
+  },
+  "issue": {
+    "description": "## Evidence\n`src/a.ts`",
+    "metadata": {
+      "blocked_by_local": [
+        "x"
+      ],
+      "project_key": "synnoia"
+    }
+  },
+  "op": "evaluate",
+  "project": {
+    "project_key": "synnoia",
+    "workspace_path": "repo-fixture"
+  },
+  "source": "issue_description",
+  "text": "## Evidence\n`src/a.ts`"
+}

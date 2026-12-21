@@ -1,0 +1,8 @@
+{
+  "operation": "record",
+  "record": {
+    "result": "blocked",
+    "ts": "2026-08-22T10:00:00+09:00"
+  },
+  "schema_version": "lane-run-ledger-input.v0"
+}

@@ -1,0 +1,5 @@
+{
+  "kind": "Decision",
+  "reason": "decision_evidence_intent",
+  "route": "agentmesh_evidence"
+}

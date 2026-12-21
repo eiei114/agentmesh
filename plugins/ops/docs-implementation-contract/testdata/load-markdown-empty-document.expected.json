@@ -1,0 +1,5 @@
+{
+  "error": "empty.md must be JSON or contain exactly one docs-implementation-contract-json fenced block",
+  "error_code": "contract_format",
+  "ok": false
+}

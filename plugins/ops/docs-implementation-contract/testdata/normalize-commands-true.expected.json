@@ -1,0 +1,5 @@
+{
+  "error": "commands must be an object or list of command strings",
+  "error_code": "contract_format",
+  "ok": false
+}

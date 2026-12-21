@@ -1,0 +1,5 @@
+{
+  "kind": "Decision",
+  "op": "extract_fields",
+  "text": "---\ndecision: From front\nrationale: Front why\nalternatives: Front alt\nconsequences: Front cost\n---\n# T\n\n## Decision\n\nFrom heading.\n\n## Rationale\n\nHeading why.\n"
+}

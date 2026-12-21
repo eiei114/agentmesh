@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "path_escape: path escapes vault root: /etc/passwd"
+  }
+}

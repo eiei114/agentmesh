@@ -1,0 +1,16 @@
+{
+  "adoption_mode": "human",
+  "decision_kind": null,
+  "decision_status": "adopted",
+  "impact": "normal",
+  "recorded_by": "human",
+  "review_status": "reviewed",
+  "source_refs": [],
+  "supersedes": [
+    "v1",
+    "t1",
+    "p1",
+    "v2",
+    "t3"
+  ]
+}

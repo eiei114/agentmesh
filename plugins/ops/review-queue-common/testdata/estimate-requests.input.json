@@ -1,0 +1,48 @@
+{
+  "op": "estimate_scan_requests",
+  "rows": [
+    {
+      "issue": "a",
+      "pr_heads": [
+        {
+          "url": "https://example.invalid/pr/0",
+          "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ]
+    },
+    {
+      "issue": "b",
+      "pr_heads": []
+    },
+    {
+      "issue": "c",
+      "role": "child",
+      "pr_heads": [
+        {
+          "url": "https://example.invalid/pr/0",
+          "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        {
+          "url": "https://example.invalid/pr/1",
+          "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ]
+    },
+    {
+      "issue": "d",
+      "reason": "unresolved_review_threads",
+      "pr_heads": [
+        {
+          "url": "https://example.invalid/pr/0",
+          "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ]
+    },
+    {
+      "issue": "e",
+      "role": "child",
+      "reason": "unresolved_review_threads",
+      "pr_heads": null
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "code": "documented_command_not_implemented",
+    "detail": "docs declare command that implementation contract does not expose: only-docs",
+    "documented": "only-docs",
+    "implemented": null,
+    "subject": "only-docs"
+  },
+  {
+    "code": "implemented_command_not_documented",
+    "detail": "implementation exposes command that docs contract omits: only-impl",
+    "documented": null,
+    "implemented": "only-impl",
+    "subject": "only-impl"
+  }
+]

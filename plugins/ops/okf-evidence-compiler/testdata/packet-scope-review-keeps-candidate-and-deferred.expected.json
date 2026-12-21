@@ -1,0 +1,102 @@
+{
+  "claims": [
+    {
+      "claim": "decision: C.",
+      "claim_id": "decision",
+      "evidence_refs": [
+        "ev-af16fac67ef9",
+        "ev-17c59edf9764"
+      ],
+      "support_status": "conflicting"
+    },
+    {
+      "claim": "record_status: candidate",
+      "claim_id": "record_status",
+      "evidence_refs": [
+        "ev-af16fac67ef9",
+        "ev-17c59edf9764"
+      ],
+      "support_status": "conflicting"
+    },
+    {
+      "claim": "rationale: not recorded",
+      "claim_id": "rationale",
+      "evidence_refs": [],
+      "support_status": "unresolved"
+    },
+    {
+      "claim": "alternatives: not recorded",
+      "claim_id": "alternatives",
+      "evidence_refs": [],
+      "support_status": "unresolved"
+    }
+  ],
+  "decision_scope": "review",
+  "duration_ms": 7,
+  "evidence": [
+    {
+      "adoption_mode": "candidate",
+      "anchor": null,
+      "content_hash": "sha256:710af0f497258d9bc9bca84d39f0a744eca4e8ac472632c93c8d045da1db1ba5",
+      "decision_status": "candidate",
+      "evidence_id": "ev-af16fac67ef9",
+      "excerpt": "C.",
+      "freshness": "fresh",
+      "heading": null,
+      "impact": "normal",
+      "record_status": "candidate",
+      "recorded_by": "human",
+      "review_status": "reviewed",
+      "sensitivity": "internal",
+      "source_hash": "sha256:710af0f497258d9bc9bca84d39f0a744eca4e8ac472632c93c8d045da1db1ba5",
+      "source_path": "4_Project/Demo/c.md",
+      "source_type": "Decision"
+    },
+    {
+      "adoption_mode": "human",
+      "anchor": null,
+      "content_hash": "sha256:a29ad2e2c000bc1da567d73eb57df1027d8d7454d5d291417b2954e0aef59ac8",
+      "decision_status": "deferred",
+      "evidence_id": "ev-17c59edf9764",
+      "excerpt": "D.",
+      "freshness": "fresh",
+      "heading": null,
+      "impact": "normal",
+      "record_status": "deferred",
+      "recorded_by": "human",
+      "review_status": "reviewed",
+      "sensitivity": "internal",
+      "source_hash": "sha256:a29ad2e2c000bc1da567d73eb57df1027d8d7454d5d291417b2954e0aef59ac8",
+      "source_path": "4_Project/Demo/d.md",
+      "source_type": "Decision"
+    }
+  ],
+  "fallback_reason": null,
+  "generated_at": "2026-01-02T03:04:05Z",
+  "health": {
+    "cache_fresh": false,
+    "graph_fresh": false,
+    "provenance_complete": true,
+    "qmd_available": true
+  },
+  "mode_used": "hybrid",
+  "namespace": "project:demo",
+  "packet_kind": "Decision",
+  "relations": [],
+  "schema_version": "evidence-packet.v1",
+  "status": "partial",
+  "summary": "Decision evidence: 0/4 required fields supported",
+  "trace": {
+    "stages": [
+      {
+        "duration_ms": 0,
+        "input_count": 5,
+        "output_count": 5,
+        "reason_codes": [
+          "non_serving_decision"
+        ],
+        "stage": "filter"
+      }
+    ]
+  }
+}

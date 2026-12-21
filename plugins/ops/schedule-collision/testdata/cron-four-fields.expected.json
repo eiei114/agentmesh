@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "cron requires exactly five fields after optional timezone prefix"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "fallback_required": true,
+  "reason": "agentmesh_start_failed",
+  "route": "qmd"
+}

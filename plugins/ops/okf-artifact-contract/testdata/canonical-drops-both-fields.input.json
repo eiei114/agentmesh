@@ -1,0 +1,10 @@
+{
+  "graph": {
+    "edges": [],
+    "generated_at": "t",
+    "nodes": [],
+    "normalized_graph_hash": "sha256:x",
+    "schema_version": "okf-derived-graph.v2"
+  },
+  "op": "canonical_graph_payload"
+}

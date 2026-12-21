@@ -1,0 +1,44 @@
+{
+  "op": "input_fingerprint",
+  "issue": {
+    "id": "s",
+    "project_id": "p",
+    "description": "actual scope",
+    "metadata": "{\"sdk_versions\": \"{\\\"a\\\": 1}\"}"
+  },
+  "view": {
+    "headRefOid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "baseRefOid": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "statusCheckRollup": [
+      {
+        "name": "Windows",
+        "conclusion": "SUCCESS"
+      },
+      {
+        "name": "Linux",
+        "conclusion": "SUCCESS"
+      }
+    ]
+  },
+  "runs": [
+    {
+      "id": "old",
+      "started_at": "2026-01-01",
+      "status": "completed"
+    },
+    {
+      "id": "new",
+      "created_at": "2026-01-02",
+      "status": "running",
+      "completed_at": null
+    }
+  ],
+  "repairs": [
+    {
+      "id": "b"
+    },
+    {
+      "id": "a"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "kind": "AgentRun",
+  "op": "extract_fields",
+  "text": "---\nevidence: log.txt\nartifact: pr-1\n---\n# Run\n"
+}

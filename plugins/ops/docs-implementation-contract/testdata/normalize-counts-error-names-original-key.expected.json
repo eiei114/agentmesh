@@ -1,0 +1,5 @@
+{
+  "error": "counts. k  must be an integer",
+  "error_code": "contract_format",
+  "ok": false
+}

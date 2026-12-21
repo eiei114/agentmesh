@@ -1,0 +1,5 @@
+{
+  "op": "load_config",
+  "toml_text": "schema_version = \"agentmesh-backlog-promoter-config.v0\"\r\n\r\n[pins]\r\ncurrent_tag = \"v0.1.0\"\r\ncurrent_commit_sha = \"0123456789abcdef0123456789abcdef01234567\"\r\ncurrent_target = \"x86_64-pc-windows-msvc\"\r\ncurrent_release_manifest_sha256 = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa0123456789abcdef0123456789abcdef\"\r\n\r\n[paths]\r\nagentmesh_root = \"/synthetic/agentmesh\"\r\npin_file = \"pins/agentmesh.pin\"\r\n\r\n",
+  "home": "/home/synthetic"
+}

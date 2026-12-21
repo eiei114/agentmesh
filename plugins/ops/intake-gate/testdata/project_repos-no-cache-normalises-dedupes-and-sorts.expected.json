@@ -1,0 +1,31 @@
+{
+  "calls": [
+    {
+      "argv": [
+        "project",
+        "resource",
+        "list",
+        "p-a",
+        "--output",
+        "json"
+      ],
+      "tool": "api"
+    }
+  ],
+  "repos": [
+    "eiei114/pi-a",
+    "eiei114/pi-c"
+  ],
+  "state": {
+    "gated": {},
+    "repos": {
+      "p-a": {
+        "at": "2026-12-05T10:00:00+00:00",
+        "repos": [
+          "eiei114/pi-a",
+          "eiei114/pi-c"
+        ]
+      }
+    }
+  }
+}

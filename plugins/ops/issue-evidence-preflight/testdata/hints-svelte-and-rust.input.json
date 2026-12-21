@@ -1,0 +1,7 @@
+{
+  "missing_paths": [
+    "a.svelte",
+    "b.rs"
+  ],
+  "op": "split_hints"
+}

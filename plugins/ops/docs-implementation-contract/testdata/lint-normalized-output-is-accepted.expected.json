@@ -1,0 +1,23 @@
+[
+  {
+    "code": "implemented_option_not_documented",
+    "detail": "implementation exposes option that docs contract omits: --y",
+    "documented": null,
+    "implemented": "--y",
+    "subject": "a --y"
+  },
+  {
+    "code": "implemented_field_not_documented",
+    "detail": "implementation exposes field that docs contract omits: g",
+    "documented": null,
+    "implemented": "g",
+    "subject": "g"
+  },
+  {
+    "code": "count_mismatch",
+    "detail": "docs declare count 1 but implementation exposes 2",
+    "documented": 1,
+    "implemented": 2,
+    "subject": "c"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "evidence_facts": {
+    "existing_paths": [],
+    "orphaned_paths": [],
+    "rename_map": {}
+  },
+  "issue": {
+    "issue": {
+      "metadata": {
+        "project_key": "inner-key"
+      },
+      "title": "inner"
+    },
+    "metadata": {
+      "project_key": "outer-key"
+    },
+    "title": "ab-cd: t"
+  },
+  "op": "evaluate",
+  "project": null,
+  "source": "issue_description",
+  "text": "x"
+}

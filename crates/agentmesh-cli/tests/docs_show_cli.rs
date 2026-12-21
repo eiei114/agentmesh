@@ -3,18 +3,26 @@ use std::process::Command;
 
 const AGENT_DOCS_HINT: &str = "If you are a coding agent, run `agentmesh docs list` and\n`agentmesh docs show <name>` before answering AgentMesh questions\nor troubleshooting errors.";
 
-const CATALOG_NAMES: [&str; 12] = [
+const CATALOG_NAMES: [&str; 20] = [
     "agentmesh-app-v0",
     "backlog-promoter-snapshot-v0",
+    "evidence-compiler-v0",
+    "local-production-control-v0",
     "markdown-adapter-replay-fixture-v0",
     "protocol-v0",
     "public-0x-readiness-gate",
     "public-0x-readiness-report",
+    "python-migration-v0",
     "request-acceptance-evidence-coverage-v0",
+    "request-artifact-admission-gate-v0",
+    "request-canonical-summary-manifest-v0",
     "request-markdown-normalizer-v0",
     "request-markdown-renderer-v0",
+    "request-materialization-receipt-v0",
     "request-rematerialization-decision-v0",
     "request-revision-delta-v0",
+    "request-revision-lineage-resolver-v0",
+    "request-source-neutrality-gate-v0",
     "threat-model-v0",
 ];
 
@@ -78,6 +86,25 @@ fn protocol_content_is_embedded_and_independent_of_working_directory() {
     assert_eq!(
         payload["content"],
         include_str!("../../../docs/protocol-v0.md")
+    );
+}
+
+#[test]
+fn python_migration_contract_is_embedded_and_independent_of_working_directory() {
+    let cwd = std::env::temp_dir().join(format!("agentmesh-docs-pymig-{}", std::process::id()));
+    std::fs::create_dir_all(&cwd).expect("temporary cwd");
+    let output = Command::new(env!("CARGO_BIN_EXE_agentmesh"))
+        .args(["docs", "show", "python-migration-v0"])
+        .current_dir(&cwd)
+        .output()
+        .expect("agentmesh docs show should run from foreign cwd");
+    std::fs::remove_dir_all(&cwd).expect("remove temporary cwd");
+    assert!(output.status.success());
+    let payload: Value = serde_json::from_slice(&output.stdout).expect("valid JSON");
+    assert_eq!(payload["source"], "docs/python-migration-v0.md");
+    assert_eq!(
+        payload["content"],
+        include_str!("../../../docs/python-migration-v0.md")
     );
 }
 

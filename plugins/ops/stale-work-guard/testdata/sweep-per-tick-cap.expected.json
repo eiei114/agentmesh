@@ -1,0 +1,254 @@
+{
+  "applied": [
+    {
+      "action": "close",
+      "key": "DOT-a1",
+      "to": "cancelled"
+    },
+    {
+      "action": "close",
+      "key": "DOT-a2",
+      "to": "cancelled"
+    },
+    {
+      "action": "close",
+      "key": "DOT-a3",
+      "to": "cancelled"
+    },
+    {
+      "action": "close",
+      "key": "DOT-a4",
+      "to": "cancelled"
+    },
+    {
+      "action": "close",
+      "key": "DOT-a5",
+      "to": "cancelled"
+    }
+  ],
+  "checked": 6,
+  "enabled": true,
+  "errors": [],
+  "plans": [
+    {
+      "action": "close",
+      "age_days": 11.0,
+      "deferred": "source_run_active",
+      "entered_at": "2026-11-07T04:00:00+00:00",
+      "issue": "a0",
+      "key": "DOT-a0",
+      "reason": "todo_11d",
+      "status": "todo",
+      "title": "Implement bounded tests"
+    },
+    {
+      "action": "close",
+      "age_days": 11.0,
+      "commands": [
+        [
+          "issue",
+          "comment",
+          "add",
+          "a1",
+          "--content",
+          "放置防止（Stale Work Guard）: `todo` のまま 11.0 日たったので、キャンセルしました（todo_11d）。\n\n本人指示（2026-12-02）「10日以上放置されたままにしない」による自動の回収です。\n\nまだ必要な作業なら、保守 seed planner が origin/main の現状から作り直します。この issue を再開する必要はありません。"
+        ],
+        [
+          "issue",
+          "metadata",
+          "set",
+          "a1",
+          "--key",
+          "stale_auto_closed",
+          "--value",
+          "2026-11-18T04:00:00+00:00",
+          "--type",
+          "string"
+        ],
+        [
+          "issue",
+          "status",
+          "a1",
+          "cancelled",
+          "--no-start"
+        ]
+      ],
+      "entered_at": "2026-11-07T04:00:00+00:00",
+      "issue": "a1",
+      "key": "DOT-a1",
+      "open_prs": [],
+      "reason": "todo_11d",
+      "status": "todo",
+      "title": "Implement bounded tests"
+    },
+    {
+      "action": "close",
+      "age_days": 11.0,
+      "commands": [
+        [
+          "issue",
+          "comment",
+          "add",
+          "a2",
+          "--content",
+          "放置防止（Stale Work Guard）: `todo` のまま 11.0 日たったので、キャンセルしました（todo_11d）。\n\n本人指示（2026-12-02）「10日以上放置されたままにしない」による自動の回収です。\n\nまだ必要な作業なら、保守 seed planner が origin/main の現状から作り直します。この issue を再開する必要はありません。"
+        ],
+        [
+          "issue",
+          "metadata",
+          "set",
+          "a2",
+          "--key",
+          "stale_auto_closed",
+          "--value",
+          "2026-11-18T04:00:00+00:00",
+          "--type",
+          "string"
+        ],
+        [
+          "issue",
+          "status",
+          "a2",
+          "cancelled",
+          "--no-start"
+        ]
+      ],
+      "entered_at": "2026-11-07T04:00:00+00:00",
+      "issue": "a2",
+      "key": "DOT-a2",
+      "open_prs": [],
+      "reason": "todo_11d",
+      "status": "todo",
+      "title": "Implement bounded tests"
+    },
+    {
+      "action": "close",
+      "age_days": 11.0,
+      "commands": [
+        [
+          "issue",
+          "comment",
+          "add",
+          "a3",
+          "--content",
+          "放置防止（Stale Work Guard）: `todo` のまま 11.0 日たったので、キャンセルしました（todo_11d）。\n\n本人指示（2026-12-02）「10日以上放置されたままにしない」による自動の回収です。\n\nまだ必要な作業なら、保守 seed planner が origin/main の現状から作り直します。この issue を再開する必要はありません。"
+        ],
+        [
+          "issue",
+          "metadata",
+          "set",
+          "a3",
+          "--key",
+          "stale_auto_closed",
+          "--value",
+          "2026-11-18T04:00:00+00:00",
+          "--type",
+          "string"
+        ],
+        [
+          "issue",
+          "status",
+          "a3",
+          "cancelled",
+          "--no-start"
+        ]
+      ],
+      "entered_at": "2026-11-07T04:00:00+00:00",
+      "issue": "a3",
+      "key": "DOT-a3",
+      "open_prs": [],
+      "reason": "todo_11d",
+      "status": "todo",
+      "title": "Implement bounded tests"
+    },
+    {
+      "action": "close",
+      "age_days": 11.0,
+      "commands": [
+        [
+          "issue",
+          "comment",
+          "add",
+          "a4",
+          "--content",
+          "放置防止（Stale Work Guard）: `todo` のまま 11.0 日たったので、キャンセルしました（todo_11d）。\n\n本人指示（2026-12-02）「10日以上放置されたままにしない」による自動の回収です。\n\nまだ必要な作業なら、保守 seed planner が origin/main の現状から作り直します。この issue を再開する必要はありません。"
+        ],
+        [
+          "issue",
+          "metadata",
+          "set",
+          "a4",
+          "--key",
+          "stale_auto_closed",
+          "--value",
+          "2026-11-18T04:00:00+00:00",
+          "--type",
+          "string"
+        ],
+        [
+          "issue",
+          "status",
+          "a4",
+          "cancelled",
+          "--no-start"
+        ]
+      ],
+      "entered_at": "2026-11-07T04:00:00+00:00",
+      "issue": "a4",
+      "key": "DOT-a4",
+      "open_prs": [],
+      "reason": "todo_11d",
+      "status": "todo",
+      "title": "Implement bounded tests"
+    },
+    {
+      "action": "close",
+      "age_days": 11.0,
+      "commands": [
+        [
+          "issue",
+          "comment",
+          "add",
+          "a5",
+          "--content",
+          "放置防止（Stale Work Guard）: `todo` のまま 11.0 日たったので、キャンセルしました（todo_11d）。\n\n本人指示（2026-12-02）「10日以上放置されたままにしない」による自動の回収です。\n\nまだ必要な作業なら、保守 seed planner が origin/main の現状から作り直します。この issue を再開する必要はありません。"
+        ],
+        [
+          "issue",
+          "metadata",
+          "set",
+          "a5",
+          "--key",
+          "stale_auto_closed",
+          "--value",
+          "2026-11-18T04:00:00+00:00",
+          "--type",
+          "string"
+        ],
+        [
+          "issue",
+          "status",
+          "a5",
+          "cancelled",
+          "--no-start"
+        ]
+      ],
+      "entered_at": "2026-11-07T04:00:00+00:00",
+      "issue": "a5",
+      "key": "DOT-a5",
+      "open_prs": [],
+      "reason": "todo_11d",
+      "status": "todo",
+      "title": "Implement bounded tests"
+    }
+  ],
+  "policy": {
+    "close_after_restart_days": 3,
+    "close_days": 10,
+    "max_actions_per_tick": 5,
+    "restart_blocked_days": 7
+  },
+  "skipped": {
+    "per_tick_cap": 2
+  }
+}

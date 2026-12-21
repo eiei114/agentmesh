@@ -1,0 +1,17 @@
+{
+  "controller": "session",
+  "event_type": "direct_session_lane_run",
+  "feedback_code": "direct_lane_split_required",
+  "feedback_note": "direct-session-lane result=split_required repo=demo-repo source_issue=Issues/01-demo.md scope=demo-repo:02 pr=https://example.test/pr/3 needs split",
+  "feedback_version": 1,
+  "lane": "direct",
+  "pr_url": "https://example.test/pr/3",
+  "project_key": "demo-repo",
+  "repo": "demo-repo",
+  "result_type": "split_required",
+  "run_source": "cli",
+  "scope_key": "demo-repo:02",
+  "session_file": "C:/tmp/s3.jsonl",
+  "source_issue": "Issues/01-demo.md",
+  "ts": "2026-08-22T10:00:00+09:00"
+}

@@ -1,0 +1,7 @@
+{
+  "error": {
+    "message": "unsupported pins.current_target: X86_64-PC-WINDOWS-MSVC",
+    "type": "ConfigError"
+  },
+  "ok": false
+}

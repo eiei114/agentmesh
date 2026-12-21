@@ -1,0 +1,20 @@
+{
+  "evidence_facts": {
+    "existing_paths": [],
+    "orphaned_paths": [],
+    "rename_map": {}
+  },
+  "issue": {
+    "description": "Check `package.json` metadata",
+    "metadata": {
+      "blocked_by_issue_ids": [
+        "open"
+      ],
+      "project_key": "synnoia"
+    }
+  },
+  "op": "evaluate",
+  "project": null,
+  "source": "issue_description",
+  "text": "Check `package.json` metadata"
+}

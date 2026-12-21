@@ -1,0 +1,37 @@
+{
+  "op": "input_fingerprint",
+  "issue": {
+    "id": "s",
+    "project_id": "p",
+    "description": "actual scope",
+    "metadata": {
+      "completion_receipt_bundle_id": "actual-seal"
+    }
+  },
+  "view": {
+    "headRefOid": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "baseRefOid": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "statusCheckRollup": [
+      {
+        "name": "Windows",
+        "conclusion": "SUCCESS"
+      },
+      {
+        "name": "Linux",
+        "conclusion": "SUCCESS"
+      }
+    ]
+  },
+  "runs": [
+    {
+      "id": "run",
+      "status": "completed"
+    }
+  ],
+  "repairs": [
+    {
+      "id": "child",
+      "run": "repair"
+    }
+  ]
+}

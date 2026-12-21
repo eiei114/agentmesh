@@ -1,0 +1,6 @@
+[
+  "(src/a.ts",
+  "[src/b.ts",
+  ".src/c.ts",
+  "..src/d.ts"
+]

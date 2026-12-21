@@ -1,0 +1,69 @@
+{
+  "contract_text": "# Contract\n```yaml\nevidence_compiler_contract:\n  schema_version: okf-evidence-contract.v2\n  namespace_registry:\n    - namespace: project:demo\n      roots:\n        - 4_Project/Demo\n      default_sensitivity: internal\n  restricted_path_fragments:\n    - secret\n    - token\n  evaluation:\n    source_contract: fixture.md\n    fixture_ids: [Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19, Q20]\n    agent_run_fixture_ids: [Q18, Q19, Q20]\n```\n",
+  "discovery": {
+    "seeds": [
+      "4_Project/Demo/zz-other.md",
+      "4_Project/Demo/Issues/i.md",
+      "4_Project/Demo/Research/r.md",
+      "4_Project/Demo/Design/d.md",
+      "4_Project/Demo/Docs/ADR/a.md",
+      "4_Project/Demo/Decision/x.md",
+      "4_Project/Demo/Decisions/y.md",
+      "4_Project/Demo/CONTEXT.md",
+      "4_Project/Demo/sub/Context.md",
+      "4_Project/Demo/plain.md"
+    ]
+  },
+  "duration_ms": 7,
+  "generated_at": "2026-01-02T03:04:05Z",
+  "graph": null,
+  "notes": [
+    {
+      "path": "4_Project/Demo/zz-other.md",
+      "text": "---\ndecision_status: adopted\n---\n# Other\n\n## Decision\n\nO.\n"
+    },
+    {
+      "path": "4_Project/Demo/Issues/i.md",
+      "text": "---\ndecision_status: adopted\n---\n# Issue\n\n## Decision\n\nI.\n"
+    },
+    {
+      "path": "4_Project/Demo/Research/r.md",
+      "text": "---\ndecision_status: adopted\n---\n# Research\n\n## Decision\n\nR.\n"
+    },
+    {
+      "path": "4_Project/Demo/Design/d.md",
+      "text": "---\ndecision_status: adopted\n---\n# Design\n\n## Decision\n\nD.\n"
+    },
+    {
+      "path": "4_Project/Demo/Docs/ADR/a.md",
+      "text": "---\ndecision_status: adopted\n---\n# ADR\n\n## Decision\n\nA.\n"
+    },
+    {
+      "path": "4_Project/Demo/Decision/x.md",
+      "text": "---\ndecision_status: adopted\n---\n# Decision dir\n\n## Decision\n\nX.\n"
+    },
+    {
+      "path": "4_Project/Demo/Decisions/y.md",
+      "text": "---\ndecision_status: adopted\n---\n# Decisions dir\n\n## Decision\n\nY.\n"
+    },
+    {
+      "path": "4_Project/Demo/CONTEXT.md",
+      "text": "---\ndecision_status: adopted\n---\n# Context\n\n## Decision\n\nC.\n"
+    },
+    {
+      "path": "4_Project/Demo/sub/Context.md",
+      "text": "---\ndecision_status: adopted\n---\n# Sub context\n\n## Decision\n\nSC.\n"
+    },
+    {
+      "path": "4_Project/Demo/plain.md",
+      "text": "---\ndecision_status: adopted\n---\n# Plain\n\n## Decision\n\nP.\n"
+    }
+  ],
+  "op": "compile_packet",
+  "request": {
+    "kind": "Decision",
+    "max_sources": 12,
+    "namespace": "project:demo",
+    "query": "local JSON"
+  }
+}

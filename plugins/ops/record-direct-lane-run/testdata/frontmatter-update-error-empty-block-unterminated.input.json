@@ -1,0 +1,10 @@
+{
+  "op": "update_frontmatter_scalars",
+  "text": "---\n---\n",
+  "updates": [
+    [
+      "a",
+      "1"
+    ]
+  ]
+}

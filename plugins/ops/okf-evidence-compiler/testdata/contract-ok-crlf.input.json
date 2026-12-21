@@ -1,0 +1,4 @@
+{
+  "op": "load_contract",
+  "text": "# Contract\r\n```yaml\r\nevidence_compiler_contract:\r\n  schema_version: okf-evidence-contract.v2\r\n  namespace_registry:\r\n    - namespace: project:demo\r\n      roots:\r\n        - 4_Project/Demo\r\n      default_sensitivity: internal\r\n  restricted_path_fragments:\r\n    - secret\r\n    - token\r\n  evaluation:\r\n    source_contract: fixture.md\r\n    fixture_ids: [Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19, Q20]\r\n    agent_run_fixture_ids: [Q18, Q19, Q20]\r\n```\r\n"
+}

@@ -1,0 +1,27 @@
+{
+  "graph": {
+    "edges": [],
+    "extra": {
+      "a": 2,
+      "b": 1
+    },
+    "nodes": [
+      {
+        "id": "a",
+        "meta": {
+          "a": null,
+          "m": false,
+          "z": [
+            1,
+            {
+              "x": "q\"\\\n\t\u0001",
+              "y": 1
+            }
+          ]
+        }
+      }
+    ],
+    "schema_version": "okf-derived-graph.v2"
+  },
+  "op": "normalized_graph_hash"
+}

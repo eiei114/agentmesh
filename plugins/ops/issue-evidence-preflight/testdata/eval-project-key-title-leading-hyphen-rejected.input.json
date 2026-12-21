@@ -1,0 +1,16 @@
+{
+  "evidence_facts": {
+    "existing_paths": [],
+    "orphaned_paths": [],
+    "rename_map": {}
+  },
+  "issue": {
+    "description": "x",
+    "metadata": {},
+    "title": "-one-two: t"
+  },
+  "op": "evaluate",
+  "project": null,
+  "source": "issue_description",
+  "text": "x"
+}

@@ -1,0 +1,72 @@
+{
+  "result": {
+    "assignee_cleared": true,
+    "cancelled_runs": [
+      "r1",
+      "r3"
+    ],
+    "issue_key": "SYN-1",
+    "kind": "note",
+    "metadata_only": false,
+    "recorded_at": "2026-06-30T00:00:00+00:00",
+    "visibility_reason": "unassign_first",
+    "visible_comment": true
+  },
+  "steps": [
+    {
+      "issue_id": "issue-1",
+      "run_id": "r1",
+      "step": "cancel_task"
+    },
+    {
+      "issue_id": "issue-1",
+      "run_id": "r3",
+      "step": "cancel_task"
+    },
+    {
+      "issue_key": "SYN-1",
+      "step": "unassign"
+    },
+    {
+      "issue_key": "SYN-1",
+      "key": "operator_note_last_at",
+      "step": "metadata_set",
+      "value": "2026-06-30T00:00:00+00:00"
+    },
+    {
+      "issue_key": "SYN-1",
+      "key": "operator_note_kind",
+      "step": "metadata_set",
+      "value": "note"
+    },
+    {
+      "issue_key": "SYN-1",
+      "key": "operator_note_body",
+      "step": "metadata_set",
+      "value": "  scope drift  "
+    },
+    {
+      "issue_key": "SYN-1",
+      "key": "operator_note_source",
+      "step": "metadata_set",
+      "value": "test"
+    },
+    {
+      "issue_key": "SYN-1",
+      "key": "safe_stop",
+      "step": "metadata_set",
+      "value": "yes"
+    },
+    {
+      "issue_key": "SYN-1",
+      "key": "operator_note_previous_assignee",
+      "step": "metadata_set",
+      "value": "agent-1"
+    },
+    {
+      "body": "Operator note (non-triggering): `note`\n\nscope drift\n\n- source: `test`\n- recorded_at: `2026-06-30T00:00:00+00:00`\n- stop: `requested`\n\nThis is operator evidence only. It is not a work request and must not re-trigger the previous assignee.\n",
+      "issue_key": "SYN-1",
+      "step": "comment_add"
+    }
+  ]
+}

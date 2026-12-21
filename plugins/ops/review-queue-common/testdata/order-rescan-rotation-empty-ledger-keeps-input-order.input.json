@@ -1,0 +1,29 @@
+{
+  "op": "ordered_queue",
+  "rows": [
+    {
+      "issue": "heavy",
+      "key": "heavy",
+      "project": "p",
+      "status": "in_review",
+      "role": "source",
+      "reason": null,
+      "independent_reviewed": false,
+      "sdk_baseline": false,
+      "issue_age_hours": 50
+    },
+    {
+      "issue": "light",
+      "key": "light",
+      "project": "p",
+      "status": "in_review",
+      "role": "source",
+      "reason": null,
+      "independent_reviewed": false,
+      "sdk_baseline": false,
+      "issue_age_hours": 50
+    }
+  ],
+  "ledger": {},
+  "now": "2026-01-02T12:00:00+09:00"
+}

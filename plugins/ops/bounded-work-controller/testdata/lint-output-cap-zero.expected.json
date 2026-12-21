@@ -1,0 +1,8 @@
+[
+  {
+    "code": "output_cap_unbounded",
+    "detail": "controller must cap emitted or persisted output items separately from input",
+    "subject": "output_cap",
+    "value": 0
+  }
+]

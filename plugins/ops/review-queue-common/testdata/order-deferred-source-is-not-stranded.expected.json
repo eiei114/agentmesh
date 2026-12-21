@@ -1,0 +1,24 @@
+[
+  {
+    "issue": "fresh",
+    "key": "fresh",
+    "project": "p",
+    "status": "in_review",
+    "role": "source",
+    "reason": null,
+    "independent_reviewed": false,
+    "sdk_baseline": false,
+    "issue_age_hours": 1
+  },
+  {
+    "issue": "starved",
+    "key": "starved",
+    "project": "p",
+    "status": "in_review",
+    "role": "source",
+    "reason": null,
+    "independent_reviewed": false,
+    "sdk_baseline": false,
+    "issue_age_hours": 1
+  }
+]

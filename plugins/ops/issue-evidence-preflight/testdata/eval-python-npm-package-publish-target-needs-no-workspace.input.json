@@ -1,0 +1,16 @@
+{
+  "evidence_facts": {
+    "existing_paths": [],
+    "orphaned_paths": [],
+    "rename_map": {}
+  },
+  "issue": {
+    "description": "version_bump_reason: no npm package publish target",
+    "metadata": {},
+    "title": "vault maintenance"
+  },
+  "op": "evaluate",
+  "project": null,
+  "source": "issue_description",
+  "text": "version_bump_reason: no npm package publish target"
+}

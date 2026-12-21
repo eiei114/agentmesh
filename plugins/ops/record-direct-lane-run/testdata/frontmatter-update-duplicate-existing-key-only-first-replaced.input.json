@@ -1,0 +1,10 @@
+{
+  "op": "update_frontmatter_scalars",
+  "text": "---\nwork_owner: multica\nother: 1\nwork_owner: second\n---\nbody\n",
+  "updates": [
+    [
+      "work_owner",
+      "direct-session"
+    ]
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "op": "release_reservations",
+  "state": {
+    "keep": 1,
+    "native_cycles": {
+      "a": {
+        "status": "assessing"
+      },
+      "b": {
+        "status": "done"
+      }
+    }
+  }
+}

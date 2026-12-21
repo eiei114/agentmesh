@@ -1,0 +1,6 @@
+{
+  "op": "validate_policy",
+  "policy": {
+    "schema_version": 1
+  }
+}

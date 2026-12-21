@@ -1,0 +1,5 @@
+{
+  "error": "found 'PR Link Binding Rule:' without boundary 'Work-agent git safety rule:'",
+  "error_code": "compaction",
+  "ok": false
+}

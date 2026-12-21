@@ -1,0 +1,17 @@
+{
+  "blocker_state": "no_blockers",
+  "missing_paths": [],
+  "ok": true,
+  "project_key": "synnoia",
+  "reason_code": "references_exist",
+  "referenced_paths": [
+    "src/a.ts",
+    "src/b.ts",
+    "crates/x/src/lib.rs"
+  ],
+  "renamed_surfaces": [],
+  "requires_repo_workspace": false,
+  "source": "issue_description",
+  "split_hints": [],
+  "workspace_path": "repo-fixture"
+}

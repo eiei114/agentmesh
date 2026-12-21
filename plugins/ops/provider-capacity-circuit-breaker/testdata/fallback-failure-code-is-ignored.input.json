@@ -1,0 +1,5 @@
+{
+  "agent_name": "Docs Writer",
+  "failure_code": "pi_boot",
+  "op": "fallback_for_agent"
+}

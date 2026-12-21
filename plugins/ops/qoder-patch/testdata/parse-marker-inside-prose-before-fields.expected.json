@@ -1,0 +1,13 @@
+{
+  "base_branch": null,
+  "base_sha": null,
+  "branch": null,
+  "closed": false,
+  "file_sha256": {},
+  "head_sha": null,
+  "patch": " inline.\nQODER_RESULT: success\nQODER_PATCH_BEGIN\ndiff --git a/src/lib.rs b/src/lib.rs\n--- a/src/lib.rs\n+++ b/src/lib.rs\n@@ -1 +1 @@\n-old\n+new\n",
+  "pr_url": null,
+  "pushed": false,
+  "qoder_result": null,
+  "repository": null
+}

@@ -1,0 +1,14 @@
+{
+  "op": "update_frontmatter_scalars",
+  "text": "---\r\ntitle: Demo\r\nwork_owner: multica\r\n---\r\n\r\n# Body\r\n",
+  "updates": [
+    [
+      "work_owner",
+      "direct-session"
+    ],
+    [
+      "x",
+      "1"
+    ]
+  ]
+}

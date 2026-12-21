@@ -1,0 +1,18 @@
+{
+  "backoff_seconds": [
+    1,
+    2,
+    4
+  ],
+  "cache_key": "review-signals:repo:{repo}:since:{since}",
+  "cache_staleness_seconds": 900.0,
+  "cleanup_failure_policy": "surface_error",
+  "early_stop_reason_field": "stop_reason",
+  "input_cap": 500,
+  "max_retries": 3,
+  "name": "review-signal-prefilter",
+  "output_cap": 120,
+  "respect_retry_after": true,
+  "schema_version": "bounded-work-controller.v1",
+  "timeout_seconds": 0.5
+}

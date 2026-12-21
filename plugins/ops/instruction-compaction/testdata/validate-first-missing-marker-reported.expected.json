@@ -1,0 +1,5 @@
+{
+  "error": "domain invariant missing for agent-a: Second missing:",
+  "error_code": "compaction",
+  "ok": false
+}

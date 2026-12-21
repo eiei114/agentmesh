@@ -1,0 +1,39 @@
+{
+  "op": "lint_docs_implementation_contract",
+  "documented": {
+    "schema_version": "docs-implementation-contract.v1",
+    "name": "n",
+    "commands": {
+      "a": {
+        "options": [
+          "--x"
+        ],
+        "preconditions": []
+      }
+    },
+    "counts": {
+      "c": 1
+    },
+    "fields": [
+      "f"
+    ],
+    "preconditions": [],
+    "targets": [],
+    "routes": []
+  },
+  "implemented": {
+    "fields": [
+      "f",
+      "g"
+    ],
+    "commands": {
+      "a": [
+        "--x",
+        "--y"
+      ]
+    },
+    "counts": {
+      "c": 2
+    }
+  }
+}

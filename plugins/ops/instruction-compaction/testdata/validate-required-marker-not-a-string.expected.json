@@ -1,0 +1,5 @@
+{
+  "error": "required markers missing from policy: agent-a",
+  "error_code": "compaction",
+  "ok": false
+}

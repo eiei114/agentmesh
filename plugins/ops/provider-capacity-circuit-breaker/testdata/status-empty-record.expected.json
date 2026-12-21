@@ -1,0 +1,12 @@
+{
+  "circuit_expires_at": null,
+  "circuit_open": false,
+  "circuit_reason": null,
+  "consecutive_failures": 0,
+  "fallback_lane": null,
+  "fallback_used": false,
+  "lane": null,
+  "last_failure_at": null,
+  "last_failure_code": null,
+  "last_success_at": null
+}

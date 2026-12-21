@@ -1,0 +1,14 @@
+{
+  "op": "normalize_contract",
+  "contract": {
+    "commands": {
+      " b ": [
+        "--x"
+      ],
+      "a": [
+        "--y"
+      ],
+      "   c": null
+    }
+  }
+}

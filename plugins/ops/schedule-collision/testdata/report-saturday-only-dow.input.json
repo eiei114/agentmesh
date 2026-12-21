@@ -1,0 +1,23 @@
+{
+  "op": "build_schedule_collision_report",
+  "rows": [
+    {
+      "autopilot_id": "backlog-promoter",
+      "autopilot_title": "Schedule - Backlog Promoter",
+      "autopilot_status": "active",
+      "controller_key": "backlog-promoter",
+      "controller_class": true,
+      "assignee_id": "router-agent",
+      "agent_name": "Pi Spark Router",
+      "runtime_lane": "spark-router",
+      "trigger_id": "promoter-main",
+      "trigger_label": "staggered promoter",
+      "cron_expression": "0 9 * * 1",
+      "timezone": "Asia/Tokyo",
+      "last_run_at": null,
+      "last_run_status": "completed",
+      "next_run_at": null
+    }
+  ],
+  "day": "2026-07-11"
+}

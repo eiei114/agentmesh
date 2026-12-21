@@ -1,0 +1,7 @@
+{
+  "op": "normalize_contract",
+  "contract": {
+    "counts": 5,
+    "fields": 5
+  }
+}

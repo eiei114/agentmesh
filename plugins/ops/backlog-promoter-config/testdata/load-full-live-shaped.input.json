@@ -1,0 +1,5 @@
+{
+  "op": "load_config",
+  "toml_text": "schema_version = \"agentmesh-backlog-promoter-config.v0\"\nauthority_mode = \"shadow\"\nshadow_enabled = true\n\n[pins]\ncurrent_tag = \"v0.1.0\"\ncurrent_commit_sha = \"0123456789abcdef0123456789abcdef01234567\"\ncurrent_target = \"x86_64-pc-windows-msvc\"\ncurrent_release_manifest_sha256 = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa0123456789abcdef0123456789abcdef\"\nprevious_tag = \"v0.0.9\"\n\n[paths]\nagentmesh_root = \"~/agentmesh\"\npin_file = \"pins/agentmesh.pin\"\napp_manifest = \"apps/backlog-promoter/custom-app.toml\"\nagentmesh_cli = \"  bin/agentmesh  \"\n\n[shadow]\nprefer_app_run = false\nallow_select_snapshot_fallback = false\nsidecar_subdir = \"state/sidecars\"\nsnapshot_subdir = \"state/snapshots\"\n\n[canary]\nproject_keys = [\"alpha\", \"beta\"]\nmax_normal_promotions_per_run = 5\n\n",
+  "home": "/home/synthetic"
+}

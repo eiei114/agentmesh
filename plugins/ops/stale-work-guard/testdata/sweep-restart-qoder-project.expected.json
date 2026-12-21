@@ -1,0 +1,64 @@
+{
+  "applied": [
+    {
+      "action": "restart",
+      "key": "DOT-q1",
+      "to": "qoder_patch"
+    }
+  ],
+  "checked": 1,
+  "enabled": true,
+  "errors": [],
+  "plans": [
+    {
+      "action": "restart",
+      "age_days": 8.0,
+      "commands": [
+        [
+          "issue",
+          "comment",
+          "add",
+          "q1",
+          "--content",
+          "放置防止（Stale Work Guard）: `blocked` のまま 8.0 日たったので、止まった理由のメモを外して qoder_patch に戻しました。担当が最初からやり直します。もう一度 blocked になり 3 日たつと、自動でキャンセルします。"
+        ],
+        [
+          "issue",
+          "metadata",
+          "delete",
+          "q1",
+          "--key",
+          "blocked_reason"
+        ],
+        [
+          "issue",
+          "metadata",
+          "delete",
+          "q1",
+          "--key",
+          "next_owner_action"
+        ],
+        [
+          "issue",
+          "status",
+          "q1",
+          "qoder_patch"
+        ]
+      ],
+      "entered_at": "2026-11-10T04:00:00+00:00",
+      "issue": "q1",
+      "key": "DOT-q1",
+      "open_prs": [],
+      "reason": "blocked_8d_first_restart",
+      "status": "blocked",
+      "title": "Implement bounded tests"
+    }
+  ],
+  "policy": {
+    "close_after_restart_days": 3,
+    "close_days": 10,
+    "max_actions_per_tick": 5,
+    "restart_blocked_days": 7
+  },
+  "skipped": {}
+}

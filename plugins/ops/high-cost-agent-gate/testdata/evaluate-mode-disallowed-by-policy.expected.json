@@ -1,0 +1,12 @@
+{
+  "admission_mode": "after_cheaper_failures",
+  "admitted": false,
+  "applicable": true,
+  "fallback_agents": [
+    "Cursor Composer Builder"
+  ],
+  "reason": "high_cost_admission_mode_not_allowed",
+  "requested_agent": "Codex Release Engineer",
+  "required_failed_agents": [],
+  "suggested_agent": "Cursor Composer Builder"
+}

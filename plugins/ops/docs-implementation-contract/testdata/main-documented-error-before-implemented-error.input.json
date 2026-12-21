@@ -1,0 +1,9 @@
+{
+  "op": "main",
+  "documented": {
+    "bogus": 1
+  },
+  "implemented": {
+    "bogus": 2
+  }
+}

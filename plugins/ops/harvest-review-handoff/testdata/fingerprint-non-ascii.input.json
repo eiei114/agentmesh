@@ -1,0 +1,6 @@
+{
+  "operation": "repair_fingerprint",
+  "issue_id": "SYNTH-é",
+  "pr_head_sha": "a|b",
+  "repair_reason": "x"
+}

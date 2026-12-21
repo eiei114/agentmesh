@@ -1,0 +1,15 @@
+{
+  "op": "lint_docs_implementation_contract",
+  "documented": {
+    "routes": [
+      "Docs Only",
+      "Both"
+    ]
+  },
+  "implemented": {
+    "routes": [
+      "Impl Only",
+      "Both"
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+[
+  ".github/workflows/publish.yml",
+  ".changeset/config.json"
+]

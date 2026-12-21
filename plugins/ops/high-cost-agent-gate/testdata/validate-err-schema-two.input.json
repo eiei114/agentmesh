@@ -1,0 +1,21 @@
+{
+  "op": "validate_policy",
+  "policy": {
+    "agents": {
+      "Codex Release Engineer": {
+        "allowed_admission_modes": [
+          "after_cheaper_failures",
+          "explicit_override"
+        ],
+        "fallback_agents": [
+          "Cursor Composer Builder"
+        ],
+        "required_failed_agents": [
+          "Cursor Composer Builder",
+          "Cursor Patch Runner"
+        ]
+      }
+    },
+    "schema_version": 2
+  }
+}

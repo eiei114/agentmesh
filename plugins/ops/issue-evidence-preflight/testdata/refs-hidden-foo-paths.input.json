@@ -1,0 +1,5 @@
+{
+  "mode": "evidence",
+  "op": "extract_references",
+  "text": "## Evidence\n`.foo/bar.ts` `.foo` `.foo/` `src/.hidden` `src/.hidden.ts` `.github/workflows/x.yml`"
+}

@@ -1,0 +1,6 @@
+{
+  "op": "release_reservations",
+  "state": {
+    "attempts": []
+  }
+}

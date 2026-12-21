@@ -1,0 +1,74 @@
+{
+  "claims": [
+    {
+      "claim": "source_issue: not recorded",
+      "claim_id": "source_issue",
+      "evidence_refs": [],
+      "support_status": "unresolved"
+    },
+    {
+      "claim": "run_id: ## Outcome\n\nok",
+      "claim_id": "run_id",
+      "evidence_refs": [
+        "ev-90f41dac79c4"
+      ],
+      "support_status": "supported"
+    },
+    {
+      "claim": "artifact: not recorded",
+      "claim_id": "artifact",
+      "evidence_refs": [],
+      "support_status": "unresolved"
+    },
+    {
+      "claim": "outcome: ok",
+      "claim_id": "outcome",
+      "evidence_refs": [
+        "ev-90f41dac79c4"
+      ],
+      "support_status": "supported"
+    }
+  ],
+  "decision_scope": null,
+  "duration_ms": 7,
+  "evidence": [
+    {
+      "anchor": null,
+      "content_hash": "sha256:76a8a731e2f2b1dfb736bc85688a5e94674125fcef1e1608b579496e64c768a0",
+      "evidence_id": "ev-90f41dac79c4",
+      "excerpt": "ok",
+      "freshness": "fresh",
+      "heading": null,
+      "sensitivity": "internal",
+      "source_hash": "sha256:76a8a731e2f2b1dfb736bc85688a5e94674125fcef1e1608b579496e64c768a0",
+      "source_path": "4_Project/Demo/run.md",
+      "source_type": "AgentRun"
+    }
+  ],
+  "fallback_reason": null,
+  "generated_at": "2026-01-02T03:04:05Z",
+  "health": {
+    "cache_fresh": false,
+    "graph_fresh": false,
+    "provenance_complete": true,
+    "qmd_available": true
+  },
+  "mode_used": "hybrid",
+  "namespace": "project:demo",
+  "packet_kind": "AgentRun",
+  "relations": [],
+  "schema_version": "evidence-packet.v1",
+  "status": "partial",
+  "summary": "AgentRun evidence: 2/4 required fields supported",
+  "trace": {
+    "stages": [
+      {
+        "duration_ms": 0,
+        "input_count": 1,
+        "output_count": 1,
+        "reason_codes": [],
+        "stage": "filter"
+      }
+    ]
+  }
+}

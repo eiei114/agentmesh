@@ -1,0 +1,4 @@
+{
+  "changed": true,
+  "text": "---\nwork_owner: direct-session\nimplementation_lane: direct-session\ndirect_run_result: done\ndirect_run_at: 2026-08-22\n---\n\nbody\n\n## Notes\n\n- Direct Session Lane run: result=done; at=2026-08-22T10:00:00+09:00.\n\nold\n"
+}

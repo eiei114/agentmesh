@@ -1,0 +1,6 @@
+[
+  "qoder_result:failure",
+  "patch_not_closed",
+  "empty_patch",
+  "missing_base_sha"
+]

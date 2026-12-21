@@ -1,0 +1,5 @@
+{
+  "mode": "text",
+  "op": "extract_references",
+  "text": "Workflow: `.github/workflows/publish.yml` and `.changeset/config.json`"
+}

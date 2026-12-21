@@ -1,0 +1,5 @@
+{
+  "mode": "evidence",
+  "op": "extract_references",
+  "text": "## Evidence\n`x/a.md` `x/a.txt` `x/a.c` `x/a.h` `x/a.cpp` `x/a.sh` `x/a.lock` `x/a.tar.gz` `x/a`"
+}

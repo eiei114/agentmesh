@@ -1,0 +1,35 @@
+{
+  "op": "ordered_queue",
+  "rows": [
+    {
+      "issue": "fresh",
+      "key": "fresh",
+      "project": "p",
+      "status": "in_review",
+      "role": "source",
+      "reason": null,
+      "independent_reviewed": false,
+      "sdk_baseline": false,
+      "issue_age_hours": 1
+    },
+    {
+      "issue": "starved",
+      "key": "starved",
+      "project": "p",
+      "status": "in_review",
+      "role": "source",
+      "reason": null,
+      "independent_reviewed": false,
+      "sdk_baseline": false,
+      "issue_age_hours": 1
+    }
+  ],
+  "now": "2026-01-02T12:00:00+09:00",
+  "ledger": {
+    "starved": {
+      "usage": 300.0,
+      "at": "2026-01-02T12:00:00+09:00",
+      "scans": 40
+    }
+  }
+}

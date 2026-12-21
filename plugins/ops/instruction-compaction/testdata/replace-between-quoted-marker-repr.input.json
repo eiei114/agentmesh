@@ -1,0 +1,7 @@
+{
+  "end_marker": "Y\\n",
+  "op": "replace_between",
+  "replacement": "",
+  "start_marker": "it's:",
+  "text": "a\n\nit's:\n- no end"
+}

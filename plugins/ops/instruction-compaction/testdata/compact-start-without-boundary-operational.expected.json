@@ -1,0 +1,5 @@
+{
+  "error": "found 'Operational note:' without boundary 'Multica spine rule:'",
+  "error_code": "compaction",
+  "ok": false
+}

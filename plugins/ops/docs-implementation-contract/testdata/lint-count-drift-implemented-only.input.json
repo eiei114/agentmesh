@@ -1,0 +1,9 @@
+{
+  "op": "lint_docs_implementation_contract",
+  "documented": {},
+  "implemented": {
+    "counts": {
+      "impl_only": 4
+    }
+  }
+}

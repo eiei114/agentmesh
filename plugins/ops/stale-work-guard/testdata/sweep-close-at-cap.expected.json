@@ -1,0 +1,108 @@
+{
+  "applied": [
+    {
+      "action": "close",
+      "key": "DOT-t1",
+      "to": "cancelled"
+    },
+    {
+      "action": "close",
+      "key": "DOT-r1",
+      "to": "cancelled"
+    }
+  ],
+  "checked": 2,
+  "enabled": true,
+  "errors": [],
+  "plans": [
+    {
+      "action": "close",
+      "age_days": 11.0,
+      "commands": [
+        [
+          "issue",
+          "comment",
+          "add",
+          "t1",
+          "--content",
+          "放置防止（Stale Work Guard）: `todo` のまま 11.0 日たったので、キャンセルしました（todo_11d）。\n\n本人指示（2026-12-02）「10日以上放置されたままにしない」による自動の回収です。\n\n紐づく PR は閉じていません: https://github.com/eiei114/example/pull/42\n\nまだ必要な作業なら、保守 seed planner が origin/main の現状から作り直します。この issue を再開する必要はありません。"
+        ],
+        [
+          "issue",
+          "metadata",
+          "set",
+          "t1",
+          "--key",
+          "stale_auto_closed",
+          "--value",
+          "2026-11-18T04:00:00+00:00",
+          "--type",
+          "string"
+        ],
+        [
+          "issue",
+          "status",
+          "t1",
+          "cancelled",
+          "--no-start"
+        ]
+      ],
+      "entered_at": "2026-11-07T04:00:00+00:00",
+      "issue": "t1",
+      "key": "DOT-t1",
+      "open_prs": [
+        "https://github.com/eiei114/example/pull/42"
+      ],
+      "reason": "todo_11d",
+      "status": "todo",
+      "title": "Implement bounded tests"
+    },
+    {
+      "action": "close",
+      "age_days": 11.0,
+      "commands": [
+        [
+          "issue",
+          "comment",
+          "add",
+          "r1",
+          "--content",
+          "放置防止（Stale Work Guard）: `レビュー待ち` のまま 11.0 日たったので、キャンセルしました（in_review_11d）。\n\n本人指示（2026-12-02）「10日以上放置されたままにしない」による自動の回収です。\n\nまだ必要な作業なら、保守 seed planner が origin/main の現状から作り直します。この issue を再開する必要はありません。"
+        ],
+        [
+          "issue",
+          "metadata",
+          "set",
+          "r1",
+          "--key",
+          "stale_auto_closed",
+          "--value",
+          "2026-11-18T04:00:00+00:00",
+          "--type",
+          "string"
+        ],
+        [
+          "issue",
+          "status",
+          "r1",
+          "cancelled",
+          "--no-start"
+        ]
+      ],
+      "entered_at": "2026-11-07T04:00:00+00:00",
+      "issue": "r1",
+      "key": "DOT-r1",
+      "open_prs": [],
+      "reason": "in_review_11d",
+      "status": "in_review",
+      "title": "Implement bounded tests"
+    }
+  ],
+  "policy": {
+    "close_after_restart_days": 3,
+    "close_days": 10,
+    "max_actions_per_tick": 5,
+    "restart_blocked_days": 7
+  },
+  "skipped": {}
+}

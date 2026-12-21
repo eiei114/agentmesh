@@ -1,0 +1,9 @@
+{
+  "error": {
+    "cause": "invalid_namespace",
+    "code": "invalid_namespace",
+    "fix": "Choose a namespace from the reviewed contract.",
+    "problem": "unknown namespace: "
+  },
+  "ok": false
+}

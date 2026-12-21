@@ -1,0 +1,64 @@
+{
+  "applied": [
+    {
+      "action": "close",
+      "key": "DOT-b2",
+      "to": "cancelled"
+    }
+  ],
+  "checked": 1,
+  "enabled": true,
+  "errors": [],
+  "plans": [
+    {
+      "action": "close",
+      "age_days": 3.5,
+      "commands": [
+        [
+          "issue",
+          "comment",
+          "add",
+          "b2",
+          "--content",
+          "放置防止（Stale Work Guard）: `blocked` のまま 3.5 日たったので、キャンセルしました（blocked_again_after_stale_restart）。\n\n本人指示（2026-12-02）「10日以上放置されたままにしない」による自動の回収です。\n\n紐づく PR は閉じていません: https://github.com/eiei114/example/pull/42, https://github.com/eiei114/example/pull/421\n\nまだ必要な作業なら、保守 seed planner が origin/main の現状から作り直します。この issue を再開する必要はありません。"
+        ],
+        [
+          "issue",
+          "metadata",
+          "set",
+          "b2",
+          "--key",
+          "stale_auto_closed",
+          "--value",
+          "2026-11-18T04:00:00+00:00",
+          "--type",
+          "string"
+        ],
+        [
+          "issue",
+          "status",
+          "b2",
+          "cancelled",
+          "--no-start"
+        ]
+      ],
+      "entered_at": "2026-11-14T16:00:00+00:00",
+      "issue": "b2",
+      "key": "DOT-b2",
+      "open_prs": [
+        "https://github.com/eiei114/example/pull/42",
+        "https://github.com/eiei114/example/pull/421"
+      ],
+      "reason": "blocked_again_after_stale_restart",
+      "status": "blocked",
+      "title": "Implement bounded tests"
+    }
+  ],
+  "policy": {
+    "close_after_restart_days": 3,
+    "close_days": 10,
+    "max_actions_per_tick": 5,
+    "restart_blocked_days": 7
+  },
+  "skipped": {}
+}

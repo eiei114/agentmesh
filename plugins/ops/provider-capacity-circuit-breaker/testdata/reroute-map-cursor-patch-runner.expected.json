@@ -1,0 +1,9 @@
+{
+  "allow": true,
+  "fallback_used": false,
+  "reason": null,
+  "reroute_reason": "provider_capacity_circuit_breaker:cursor_to_spark_fallback",
+  "source_lane": "cursor-patch-runner::cursor/x",
+  "target_agent": "Codex Spark Patch Runner",
+  "target_lane": "codex::unknown"
+}

@@ -1,0 +1,15 @@
+{
+  "op": "cancel_non_terminal_runs",
+  "runs": [
+    null,
+    {},
+    0,
+    "",
+    false,
+    [],
+    {
+      "id": "r1",
+      "status": "running"
+    }
+  ]
+}

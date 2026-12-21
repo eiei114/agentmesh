@@ -1,0 +1,30 @@
+[
+  {
+    "code": "documented_count_not_implemented",
+    "detail": "docs declare count that implementation contract does not expose: zero",
+    "documented": 0,
+    "implemented": null,
+    "subject": "zero"
+  },
+  {
+    "code": "implemented_count_not_documented",
+    "detail": "implementation exposes count that docs contract omits: other",
+    "documented": null,
+    "implemented": 7,
+    "subject": "other"
+  },
+  {
+    "code": "count_mismatch",
+    "detail": "docs declare count 9007199254740993 but implementation exposes 9007199254740992",
+    "documented": 9007199254740993,
+    "implemented": 9007199254740992,
+    "subject": "big"
+  },
+  {
+    "code": "count_mismatch",
+    "detail": "docs declare count -5 but implementation exposes -6",
+    "documented": -5,
+    "implemented": -6,
+    "subject": "neg"
+  }
+]

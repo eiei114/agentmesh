@@ -1,0 +1,25 @@
+{
+  "blocker_state": "no_blockers",
+  "missing_paths": [
+    "src/a.svelte",
+    "src-tauri/src/lib.rs",
+    "src/state.ts"
+  ],
+  "ok": false,
+  "project_key": "synnoia",
+  "reason_code": "missing_repo_paths",
+  "referenced_paths": [
+    "src/a.svelte",
+    "src-tauri/src/lib.rs",
+    "src/state.ts"
+  ],
+  "renamed_surfaces": [],
+  "requires_repo_workspace": false,
+  "source": "issue_description",
+  "split_hints": [
+    "ui/rendering",
+    "protocol/backend",
+    "command/state integration"
+  ],
+  "workspace_path": "repo-fixture"
+}

@@ -1,0 +1,23 @@
+{
+  "exclude_ids": [
+    "agent-a",
+    "agent-b",
+    "agent-c"
+  ],
+  "include_ids": [],
+  "op": "select_targets",
+  "targets": [
+    {
+      "agent_id": "agent-a",
+      "name": "a"
+    },
+    {
+      "agent_id": "agent-b",
+      "name": "b"
+    },
+    {
+      "agent_id": "agent-c",
+      "name": "c"
+    }
+  ]
+}

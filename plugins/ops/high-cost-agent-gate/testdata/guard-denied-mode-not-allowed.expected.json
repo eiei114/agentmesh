@@ -1,0 +1,21 @@
+{
+  "alternative_agents": [],
+  "high_cost_admission": {
+    "admission_mode": "rubber_stamp",
+    "admitted": false,
+    "applicable": true,
+    "fallback_agents": [
+      "Cursor Composer Builder"
+    ],
+    "reason": "high_cost_admission_mode_not_allowed",
+    "requested_agent": "Codex Release Engineer",
+    "required_failed_agents": [
+      "Cursor Composer Builder",
+      "Cursor Patch Runner"
+    ],
+    "suggested_agent": "Cursor Composer Builder"
+  },
+  "high_cost_admission_blocked": true,
+  "route_reason": "high_cost_gate:high_cost_admission_mode_not_allowed",
+  "suggested_agent": "Cursor Composer Builder"
+}

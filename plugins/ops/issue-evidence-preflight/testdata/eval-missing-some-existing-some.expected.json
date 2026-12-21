@@ -1,0 +1,24 @@
+{
+  "blocker_state": "no_blockers",
+  "missing_paths": [
+    "src/gone.ts",
+    "src/gone2.svelte"
+  ],
+  "ok": false,
+  "project_key": "synnoia",
+  "reason_code": "missing_repo_paths",
+  "referenced_paths": [
+    "src/keep.ts",
+    "src/gone.ts",
+    "src/keep2.ts",
+    "src/gone2.svelte"
+  ],
+  "renamed_surfaces": [],
+  "requires_repo_workspace": false,
+  "source": "issue_description",
+  "split_hints": [
+    "command/state integration",
+    "ui/rendering"
+  ],
+  "workspace_path": "repo-fixture"
+}

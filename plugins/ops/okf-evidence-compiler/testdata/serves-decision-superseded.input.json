@@ -1,0 +1,7 @@
+{
+  "node": {
+    "status": "superseded",
+    "type": "Decision"
+  },
+  "op": "node_serves_default"
+}

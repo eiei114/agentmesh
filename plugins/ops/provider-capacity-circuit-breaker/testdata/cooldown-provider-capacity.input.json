@@ -1,0 +1,4 @@
+{
+  "failure_code": "provider_capacity",
+  "op": "cooldown_minutes_for"
+}

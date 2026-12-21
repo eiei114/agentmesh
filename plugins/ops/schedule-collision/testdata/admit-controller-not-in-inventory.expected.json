@@ -1,0 +1,6 @@
+{
+  "admit": true,
+  "reason": "controller_not_in_inventory",
+  "controller_key": "todo-runner",
+  "warning": "controller row missing from inventory"
+}

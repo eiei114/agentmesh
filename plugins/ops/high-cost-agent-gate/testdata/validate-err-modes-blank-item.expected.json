@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "high-cost policy Codex Release Engineer.allowed_admission_modes must be a non-empty list"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "op": "lint_docs_implementation_contract",
+  "documented": {
+    "commands": {
+      "run": [
+        "--docs",
+        "--both"
+      ]
+    }
+  },
+  "implemented": {
+    "commands": {
+      "run": [
+        "--impl",
+        "--both"
+      ]
+    }
+  }
+}

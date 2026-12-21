@@ -1,0 +1,12 @@
+{
+  "adoption_mode": "human",
+  "alternatives": "Front alt",
+  "consequences": "Front cost",
+  "decision": "From front",
+  "decision_status": "adopted",
+  "impact": "normal",
+  "rationale": "Front why",
+  "record_status": "adopted",
+  "recorded_by": "human",
+  "review_status": "reviewed"
+}

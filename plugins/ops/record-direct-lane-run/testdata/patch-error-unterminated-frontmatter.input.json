@@ -1,0 +1,6 @@
+{
+  "op": "patch_source_issue",
+  "text": "---\ntitle: x\n",
+  "result": "done",
+  "ts": "2026-08-22T10:00:00+09:00"
+}

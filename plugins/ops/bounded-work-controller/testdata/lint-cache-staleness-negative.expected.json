@@ -1,0 +1,8 @@
+[
+  {
+    "code": "cache_staleness_missing",
+    "detail": "cache reuse must declare positive staleness bounds",
+    "subject": "cache_staleness_seconds",
+    "value": -5.0
+  }
+]

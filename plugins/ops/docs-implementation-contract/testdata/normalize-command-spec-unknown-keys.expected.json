@@ -1,0 +1,5 @@
+{
+  "error": "commands.run has unsupported keys: ['aa', 'zz']",
+  "error_code": "contract_format",
+  "ok": false
+}

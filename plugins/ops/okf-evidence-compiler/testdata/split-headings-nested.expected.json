@@ -1,0 +1,25 @@
+{
+  "front": {},
+  "headings": [
+    [
+      "A",
+      "text a\n## B\ntext b\n### C\ntext c\n## D\ntext d"
+    ],
+    [
+      "B",
+      "text b\n### C\ntext c"
+    ],
+    [
+      "C",
+      "text c"
+    ],
+    [
+      "D",
+      "text d"
+    ],
+    [
+      "E",
+      "text e"
+    ]
+  ]
+}

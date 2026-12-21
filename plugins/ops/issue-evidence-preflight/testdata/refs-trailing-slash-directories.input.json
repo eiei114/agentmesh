@@ -1,0 +1,5 @@
+{
+  "mode": "evidence",
+  "op": "extract_references",
+  "text": "## Evidence\n`src/` `src/components/` `x/a.ts/` `x/dir/`"
+}

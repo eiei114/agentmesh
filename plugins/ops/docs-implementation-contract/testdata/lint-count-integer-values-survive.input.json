@@ -1,0 +1,17 @@
+{
+  "op": "lint_docs_implementation_contract",
+  "documented": {
+    "counts": {
+      "big": 9007199254740993,
+      "neg": -5,
+      "zero": 0
+    }
+  },
+  "implemented": {
+    "counts": {
+      "big": 9007199254740992,
+      "neg": -6,
+      "other": 7
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "op": "ordered_queue",
+  "now": "2026-01-02T12:00:00+09:00",
+  "rows": [
+    {
+      "issue": "empty",
+      "key": "empty",
+      "project": "p",
+      "status": "in_review",
+      "role": "source",
+      "reason": "",
+      "independent_reviewed": false,
+      "sdk_baseline": false,
+      "issue_age_hours": 1
+    },
+    {
+      "issue": "threads",
+      "key": "threads",
+      "project": "p",
+      "status": "in_review",
+      "role": "source",
+      "reason": "unresolved_review_threads",
+      "independent_reviewed": false,
+      "sdk_baseline": false,
+      "issue_age_hours": 30
+    },
+    {
+      "issue": "changes",
+      "key": "changes",
+      "project": "p",
+      "status": "in_review",
+      "role": "source",
+      "reason": "independent_changes_requested",
+      "independent_reviewed": false,
+      "sdk_baseline": false,
+      "issue_age_hours": 70
+    },
+    {
+      "issue": "other",
+      "key": "other",
+      "project": "p",
+      "status": "in_review",
+      "role": "source",
+      "reason": "merge_conflict",
+      "independent_reviewed": false,
+      "sdk_baseline": false,
+      "issue_age_hours": 1
+    },
+    {
+      "issue": "noaction",
+      "key": "noaction",
+      "project": "p",
+      "status": "in_review",
+      "role": "source",
+      "reason": "no_action_requires_review",
+      "independent_reviewed": false,
+      "sdk_baseline": false,
+      "issue_age_hours": null
+    }
+  ]
+}

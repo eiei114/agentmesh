@@ -1,0 +1,19 @@
+{
+  "parsed": {
+    "base_branch": "main",
+    "base_sha": "89abcdef0123456789abcdef0123456789abcdef",
+    "branch": "feature/z",
+    "closed": true,
+    "comment_at": "2026-01-01T00:00:00Z",
+    "comment_id": "c1",
+    "file_sha256": {},
+    "head_sha": "0123456789abcdef0123456789abcdef01234567",
+    "patch": "",
+    "pr_url": "https://example.invalid/pr/3",
+    "pushed": true,
+    "qoder_result": "success",
+    "repository": "example/repo"
+  },
+  "reasons": [],
+  "usable": true
+}

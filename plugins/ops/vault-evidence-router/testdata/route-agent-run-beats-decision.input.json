@@ -1,0 +1,11 @@
+{
+  "agentmesh_available": true,
+  "contract_exists": true,
+  "op": "evaluate_route",
+  "query": "decision rationale for the okf agent run",
+  "runner": {
+    "outcome": "completed",
+    "returncode": 0,
+    "stdout": "{\"mode_used\": \"lexical\", \"evidence\": [1]}"
+  }
+}

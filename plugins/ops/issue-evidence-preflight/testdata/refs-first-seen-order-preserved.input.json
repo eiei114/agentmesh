@@ -1,0 +1,5 @@
+{
+  "mode": "evidence",
+  "op": "extract_references",
+  "text": "## Evidence\n`z/c.ts` `a/b.ts` `m/a.ts` `a/b.ts`"
+}

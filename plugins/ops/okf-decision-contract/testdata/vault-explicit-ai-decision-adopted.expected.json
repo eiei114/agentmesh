@@ -1,0 +1,12 @@
+{
+  "adoption_mode": "auto",
+  "decision_kind": "tool",
+  "decision_status": "adopted",
+  "impact": "production",
+  "recorded_by": "ai",
+  "review_status": "unreviewed",
+  "source_refs": [
+    "Demo/Issues/1.md"
+  ],
+  "supersedes": []
+}

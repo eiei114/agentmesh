@@ -20,6 +20,8 @@ The Markdown request validator App (`agentmesh-markdown-request-validator`) is t
 
 The request Markdown normalizer App (`agentmesh-request-markdown-normalizer`) emits canonical request projections with deterministic section order, normalized bullets/whitespace, canonical requirement ordering, and stable title-derived slug metadata for local runners.
 
+The request canonical summary manifest App (`agentmesh-request-canonical-summary-manifest`) emits one deterministic, bounded summary digest contract for downstream adapter-neutral admission, receipt, lineage, replay, and materialization checks without exposing request prose or tracker metadata.
+
 The request Markdown renderer App (`agentmesh-request-markdown-renderer`) renders one validated canonical request summary back into canonical `agentmesh-request.v0` Markdown, reports normalized adapter-owned diagnostics instead of embedding them, and proves round-trip fidelity with an explicit canonical digest comparison.
 
 The request acceptance evidence coverage App (`agentmesh-request-acceptance-evidence-coverage`) maps bounded evidence references onto each criterion in a validated canonical request summary and returns a deterministic report with uncovered ordinals and normalized findings.
@@ -49,6 +51,16 @@ The public 0.x rollback replay App (`agentmesh-public-0x-rollback-replay`) consu
 The public 0.x readiness report App (`agentmesh-public-0x-readiness-report`) consumes retained request evidence digests and adapter evidence envelopes after dogfood/repair cycles, then emits a deterministic coverage/freshness/adapter-consistency report for local and non-Multica workflows.
 
 Still out of scope: Todo Runner parity, live Multica credentials/production cutover (foundation uses fakes for CLI contract tests), daemon/TUI, WorkItem promotion into core, polyglot evidence.
+
+## Python port workspace (plugins/ops)
+
+The crates under [`plugins/ops/`](plugins/ops) are deterministic Rust ports of the vault's Python controller modules. One Python module (or one function group of a large module) becomes one crate `plugins/ops/<module-kebab>/`. Python stays authoritative; no controller has switched authority.
+
+Crate layout, stdio JSON shape, parity fixtures and checks are in [`docs/python-migration-v0.md`](docs/python-migration-v0.md); the shared harness is [`plugins/ops/kit`](plugins/ops/kit).
+
+Parallel rule: a port PR touches only its own `plugins/ops/<crate>/` plus its own `Cargo.lock` entries; root `Cargo.toml`, `deny.toml`, CI workflows, `docs/` and `plugins/ops/kit` are serial changes.
+
+Every crate is `publish = false` and is reached through the vault dispatcher later, so nothing here is published to crates.io.
 
 ## Supported targets (exact)
 
@@ -188,6 +200,7 @@ Apps / packaging (version-controlled, not `default-members`):
 - `apps/markdown-request-validator/` — tool-neutral request validator manifest + IO schemas
 - `apps/request-dry-run-summary/` — deterministic request dry-run Markdown preview + evidence schemas
 - `apps/request-fingerprint-manifest/` — deterministic request fingerprint JSON/Markdown manifest + hash schemas
+- `apps/request-canonical-summary-manifest/` — deterministic bounded request summary digest manifest + IO schemas
 - `apps/request-materialization-audit/` — deterministic request materialization + same-scope dedupe audit manifest + IO schemas
 - `apps/request-materialization-receipt/` — deterministic post-write request correspondence receipt manifest + IO schemas
 - `apps/request-rematerialization-decision/` — deterministic request re-materialization decision manifest + IO schemas
@@ -239,6 +252,7 @@ Internal / test-only:
 - `agentmesh-adapter-evidence-traceability` — deterministic adapter evidence traceability binary (`adapter-metadata-canonicalizer` package)
 - `agentmesh-adapter-error-contract` — shared adapter error boundary contract binary (`markdown-request-validator` package)
 - `agentmesh-request-fingerprint-manifest` — deterministic request fingerprint manifest binary (`markdown-request-validator` package)
+- `agentmesh-request-canonical-summary-manifest` — deterministic canonical request summary manifest binary (`markdown-request-validator` package)
 - `agentmesh-request-materialization-audit` — deterministic request materialization + same-scope dedupe audit binary (`markdown-request-validator` package)
 - `agentmesh-request-materialization-receipt` — deterministic post-write request correspondence receipt binary (`markdown-request-validator` package)
 - `agentmesh-request-rematerialization-decision` — deterministic request re-materialization decision binary (`markdown-request-validator` package)

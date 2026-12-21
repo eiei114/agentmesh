@@ -1,0 +1,7 @@
+{
+  "contract": {
+    "cleanup_failure_policy": "silent",
+    "name": "bare"
+  },
+  "op": "assert"
+}

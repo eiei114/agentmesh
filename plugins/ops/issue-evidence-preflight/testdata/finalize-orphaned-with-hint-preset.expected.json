@@ -1,0 +1,14 @@
+{
+  "missing_paths": [
+    "src/b.svelte"
+  ],
+  "ok": false,
+  "reason_code": "orphaned_component_reference",
+  "referenced_paths": [
+    "src/a.ts",
+    "src/b.svelte"
+  ],
+  "split_hints": [
+    "ui/rendering"
+  ]
+}

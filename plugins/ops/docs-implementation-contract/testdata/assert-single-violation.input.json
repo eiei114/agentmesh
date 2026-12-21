@@ -1,0 +1,9 @@
+{
+  "op": "assert_docs_implementation_contract",
+  "documented": {
+    "fields": [
+      "a"
+    ]
+  },
+  "implemented": {}
+}

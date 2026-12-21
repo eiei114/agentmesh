@@ -1,0 +1,40 @@
+{
+  "op": "ordered_queue",
+  "now": "2026-01-02T12:00:00+09:00",
+  "rows": [
+    {
+      "issue": "spent",
+      "key": "spent",
+      "project": "p",
+      "status": "in_review",
+      "role": "source",
+      "reason": null,
+      "independent_reviewed": false,
+      "sdk_baseline": false,
+      "issue_age_hours": 50
+    },
+    {
+      "issue": "unspent",
+      "key": "unspent",
+      "project": "p",
+      "status": "in_review",
+      "role": "source",
+      "reason": null,
+      "independent_reviewed": false,
+      "sdk_baseline": false,
+      "issue_age_hours": 50
+    }
+  ],
+  "ledger": {
+    "spent": {
+      "usage": 90,
+      "at": "2026-01-02T12:00:00+09:00",
+      "scans": 1
+    },
+    "unspent": {
+      "usage": 0,
+      "at": "2026-01-02T12:00:00+09:00",
+      "scans": 1
+    }
+  }
+}

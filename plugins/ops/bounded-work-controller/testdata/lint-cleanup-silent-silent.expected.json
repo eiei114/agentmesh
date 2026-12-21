@@ -1,0 +1,8 @@
+[
+  {
+    "code": "cleanup_failure_silent",
+    "detail": "cleanup failures must not be swallowed silently",
+    "subject": "cleanup_failure_policy",
+    "value": "silent"
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "code": "documented_route_not_implemented",
+    "detail": "docs declare route that implementation contract does not expose: Docs Only",
+    "documented": "Docs Only",
+    "implemented": null,
+    "subject": "Docs Only"
+  },
+  {
+    "code": "implemented_route_not_documented",
+    "detail": "implementation exposes route that docs contract omits: Impl Only",
+    "documented": null,
+    "implemented": "Impl Only",
+    "subject": "Impl Only"
+  }
+]

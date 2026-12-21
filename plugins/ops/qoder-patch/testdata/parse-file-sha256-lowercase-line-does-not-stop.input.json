@@ -1,0 +1,4 @@
+{
+  "op": "parse",
+  "text": "QODER_RESULT: success\nREPOSITORY: example/repo\nBASE_BRANCH: main\nBASE_SHA: 89abcdef0123456789abcdef0123456789abcdef\nBRANCH: none\nHEAD_SHA: none\nPR_URL: none\nFILE_SHA256:\naaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  a.rs\nnote: x\nb0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0  b.rs\nQODER_PATCH_BEGIN\n```diff\ndiff --git a/src/lib.rs b/src/lib.rs\n--- a/src/lib.rs\n+++ b/src/lib.rs\n@@ -1 +1 @@\n-old\n+new\n```\nQODER_PATCH_END\n"
+}

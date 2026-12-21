@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "invalid_request",
+    "message": "contract markdown must contain one bounded-work-controller-json fence"
+  }
+}

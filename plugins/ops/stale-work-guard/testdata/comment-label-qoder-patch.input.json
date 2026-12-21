@@ -1,0 +1,12 @@
+{
+  "action": "close",
+  "age": 10.05,
+  "dest": "cancelled",
+  "issue": {
+    "status": "qoder_patch"
+  },
+  "op": "comment",
+  "prs": [],
+  "reason": "qoder_patch_10d",
+  "sweep_policy": {}
+}

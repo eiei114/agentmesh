@@ -1,0 +1,5 @@
+{
+  "kind": "AgentRun",
+  "op": "extract_fields",
+  "text": "---\nrun_id: front\n---\n# Run\n\n## Run\n\nheading\n"
+}
