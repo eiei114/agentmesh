@@ -12,7 +12,11 @@ directory:
   returned by `blocked.py::fingerprint(issue, dependencies, runs, prs)`. The one
   exception is `fingerprint-missing-id`: Python raises `KeyError` on
   `issue["id"]`, so its expected file is the port's `invalid_request` error
-  document, written by the generator as fixed text.
+  document, which the generator produces by calling Python and translating the
+  `KeyError` on `id`.
+- Known limit: request numbers pass through `serde_json` in `plugins/ops/kit`,
+  so integers beyond `u64` and integer `-0` are not preserved exactly. This
+  slice stays inside its crate and does not cover them.
 
 The generator calls the original functions; the exact command that produced
 every `.expected.json` is the one below.

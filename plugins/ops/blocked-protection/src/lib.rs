@@ -255,6 +255,20 @@ fn number_text(number: &Number) -> String {
     }
 }
 
+/// Shortest round-trip digits as `d.ddde<exp>`. Python picks, among the
+/// shortest strings that round-trip, the one closest to the true value, which
+/// is the correctly rounded decimal at the smallest sufficient precision. Rust's
+/// `{:e}` can break such ties differently, so search precisions explicitly.
+fn shortest_scientific(value: f64) -> String {
+    for precision in 0..=16 {
+        let candidate = format!("{value:.precision$e}");
+        if candidate.parse::<f64>().is_ok_and(|back| back == value) {
+            return candidate;
+        }
+    }
+    format!("{value:e}")
+}
+
 /// Python `repr(float)`: shortest round-trip digits, fixed notation for
 /// decimal exponents -4..=15 and `e+XX` notation outside it.
 fn python_float_repr(value: f64) -> String {
@@ -262,7 +276,7 @@ fn python_float_repr(value: f64) -> String {
     if value.is_sign_negative() {
         out.push('-');
     }
-    let scientific = format!("{:e}", value.abs());
+    let scientific = shortest_scientific(value.abs());
     let (mantissa, exponent) = scientific
         .split_once('e')
         .unwrap_or((scientific.as_str(), "0"));

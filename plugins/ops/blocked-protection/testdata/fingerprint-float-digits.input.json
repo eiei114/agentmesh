@@ -1,0 +1,19 @@
+{
+  "op": "fingerprint",
+  "issue": {
+    "id": "issue-0010",
+    "title": "float digits",
+    "status": "blocked"
+  },
+  "dependencies": [
+    2.9802322387695312e-08,
+    1.5,
+    1e+22,
+    1e-05,
+    0.1,
+    1.2345678901234568e+17,
+    5e-324
+  ],
+  "runs": [],
+  "prs": []
+}
