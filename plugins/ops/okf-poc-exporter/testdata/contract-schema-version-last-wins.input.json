@@ -1,0 +1,4 @@
+{
+  "markdown": "```yaml\nokf_poc_contract:\n  schema_version: first\n  include:\n    - glob: docs/**\n  exclude:\n    - glob: .git/**\n  schema_version: second\n```\n",
+  "op": "load_contract"
+}

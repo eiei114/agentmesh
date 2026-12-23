@@ -1,0 +1,59 @@
+{
+  "contract": {
+    "exclude_globs": [
+      ".git/**",
+      ".pi/**",
+      "1_Fleeting/Memo_*.md",
+      "**/*secret*"
+    ],
+    "include_globs": [
+      "CONTEXT-MAP.md",
+      "**/CONTEXT.md",
+      "4_Project/**/docs/adr/**/*.md",
+      "4_Project/**/Decision/**/*.md",
+      "4_Project/**/Design/**/*.md",
+      "4_Project/**/Issues/**/*.md",
+      "4_Project/Multica-Agent-Strategy/Research/**/*.md",
+      "Notes/**/*.md"
+    ],
+    "schema_version": "okf-poc-contract.v1",
+    "status_vocabulary": [
+      "draft",
+      "candidate",
+      "adopted",
+      "active",
+      "imported",
+      "in_progress",
+      "in_review",
+      "done",
+      "blocked",
+      "stale",
+      "archived",
+      "superseded",
+      "deprecated"
+    ],
+    "type_vocabulary": [
+      "Project",
+      "Decision",
+      "Issue",
+      "Concept",
+      "Reference",
+      "Playbook",
+      "AgentRun",
+      "Source",
+      "Status"
+    ]
+  },
+  "generated_at": "2026-08-03T00:00:00Z",
+  "op": "plan_bundle",
+  "sources": [
+    {
+      "rel_path": "CONTEXT-MAP.md",
+      "text": "---\ntitle: Context Map\ntags:\n  - type/project\n---\n# Context Map\nSee [[4_Project/Demo/Design/My Note|the design]].\n"
+    },
+    {
+      "rel_path": "4_Project/Demo/Design/My Note.md",
+      "text": "---\ntitle: My Design\nstatus: approved\n---\n# My Design\nBody.\n"
+    }
+  ]
+}

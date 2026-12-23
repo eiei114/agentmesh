@@ -1,0 +1,9 @@
+{
+  "indent": "    ",
+  "items": [
+    "a",
+    "b\"c",
+    "d\\e"
+  ],
+  "op": "yaml_list"
+}

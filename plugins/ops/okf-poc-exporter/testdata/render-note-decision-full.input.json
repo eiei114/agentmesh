@@ -1,0 +1,35 @@
+{
+  "generated_at": "2026-08-03T00:00:00Z",
+  "note": {
+    "content_hash": "sha256:cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+    "converted_body": "Body\n",
+    "links": [],
+    "source": {
+      "adoption_mode": "auto",
+      "decision_kind": "tool",
+      "impact": "security",
+      "okf_id": "decision--d",
+      "okf_type": "Decision",
+      "output_rel": "types/Decision/d.md",
+      "record_status": "adopted",
+      "recorded_by": "ai",
+      "rel_path": "4_Project/Demo/Decision/d.md",
+      "review_status": "unreviewed",
+      "source_hash": "sha256:abababababababababababababababababababababababababababababababab",
+      "source_refs": [
+        "Issue-1",
+        "q\"uote"
+      ],
+      "status": "adopted",
+      "supersedes": [
+        "ADR-1"
+      ],
+      "tags": [
+        "t1",
+        "t2"
+      ],
+      "title": "D"
+    }
+  },
+  "op": "render_exported_note"
+}

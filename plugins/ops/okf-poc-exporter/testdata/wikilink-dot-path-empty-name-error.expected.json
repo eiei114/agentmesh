@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "PurePosixPath('.') has an empty name"
+  }
+}

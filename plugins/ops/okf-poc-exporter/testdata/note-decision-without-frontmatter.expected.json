@@ -1,0 +1,21 @@
+{
+  "adoption_mode": "human",
+  "body": "# Plain\n",
+  "decision_kind": null,
+  "frontmatter": {},
+  "impact": "normal",
+  "okf_id": "decision--notes-decisions-plain",
+  "okf_type": "Decision",
+  "output_rel": "types/Decision/notes-decisions-plain.md",
+  "record_status": "adopted",
+  "recorded_by": "human",
+  "rel_path": "Notes/decisions/plain.md",
+  "review_status": "reviewed",
+  "source_hash": "sha256:9d6dc8a23dc8c4f6fa6a808668530dda7ec277b2ccc74b3c2e987aa4c90a9e1e",
+  "source_refs": [],
+  "status": "adopted",
+  "supersedes": [],
+  "tags": [],
+  "text": "# Plain\n",
+  "title": "Plain"
+}

@@ -1,0 +1,23 @@
+{
+  "exclude_globs": [
+    ".git/**"
+  ],
+  "include_globs": [
+    "docs/**"
+  ],
+  "schema_version": "okf-poc-contract.v1",
+  "status_vocabulary": [
+    "solo"
+  ],
+  "type_vocabulary": [
+    "Project",
+    "Decision",
+    "Issue",
+    "Concept",
+    "Reference",
+    "Playbook",
+    "AgentRun",
+    "Source",
+    "Status"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "exclude_globs": [
+    ".git/**"
+  ],
+  "include_globs": [
+    "docs/**"
+  ],
+  "schema_version": "v-single",
+  "status_vocabulary": [
+    "draft",
+    "candidate",
+    "adopted",
+    "active",
+    "imported",
+    "in_progress",
+    "in_review",
+    "done",
+    "blocked",
+    "stale",
+    "archived",
+    "superseded",
+    "deprecated"
+  ],
+  "type_vocabulary": [
+    "Project",
+    "Decision",
+    "Issue",
+    "Concept",
+    "Reference",
+    "Playbook",
+    "AgentRun",
+    "Source",
+    "Status"
+  ]
+}

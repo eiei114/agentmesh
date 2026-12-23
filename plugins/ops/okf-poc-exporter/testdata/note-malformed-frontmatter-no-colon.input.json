@@ -1,0 +1,50 @@
+{
+  "contract": {
+    "exclude_globs": [
+      ".git/**",
+      ".pi/**",
+      "1_Fleeting/Memo_*.md",
+      "**/*secret*"
+    ],
+    "include_globs": [
+      "CONTEXT-MAP.md",
+      "**/CONTEXT.md",
+      "4_Project/**/docs/adr/**/*.md",
+      "4_Project/**/Decision/**/*.md",
+      "4_Project/**/Design/**/*.md",
+      "4_Project/**/Issues/**/*.md",
+      "4_Project/Multica-Agent-Strategy/Research/**/*.md",
+      "Notes/**/*.md"
+    ],
+    "schema_version": "okf-poc-contract.v1",
+    "status_vocabulary": [
+      "draft",
+      "candidate",
+      "adopted",
+      "active",
+      "imported",
+      "in_progress",
+      "in_review",
+      "done",
+      "blocked",
+      "stale",
+      "archived",
+      "superseded",
+      "deprecated"
+    ],
+    "type_vocabulary": [
+      "Project",
+      "Decision",
+      "Issue",
+      "Concept",
+      "Reference",
+      "Playbook",
+      "AgentRun",
+      "Source",
+      "Status"
+    ]
+  },
+  "op": "note_from_text",
+  "rel_path": "Notes/a.md",
+  "text": "---\njust text\n---\n"
+}

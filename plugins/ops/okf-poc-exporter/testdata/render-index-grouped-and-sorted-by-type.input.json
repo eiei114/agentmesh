@@ -1,0 +1,124 @@
+{
+  "contract": {
+    "exclude_globs": [
+      ".git/**",
+      ".pi/**",
+      "1_Fleeting/Memo_*.md",
+      "**/*secret*"
+    ],
+    "include_globs": [
+      "CONTEXT-MAP.md",
+      "**/CONTEXT.md",
+      "4_Project/**/docs/adr/**/*.md",
+      "4_Project/**/Decision/**/*.md",
+      "4_Project/**/Design/**/*.md",
+      "4_Project/**/Issues/**/*.md",
+      "4_Project/Multica-Agent-Strategy/Research/**/*.md",
+      "Notes/**/*.md"
+    ],
+    "schema_version": "okf-poc-contract.v1",
+    "status_vocabulary": [
+      "draft",
+      "candidate",
+      "adopted",
+      "active",
+      "imported",
+      "in_progress",
+      "in_review",
+      "done",
+      "blocked",
+      "stale",
+      "archived",
+      "superseded",
+      "deprecated"
+    ],
+    "type_vocabulary": [
+      "Project",
+      "Decision",
+      "Issue",
+      "Concept",
+      "Reference",
+      "Playbook",
+      "AgentRun",
+      "Source",
+      "Status"
+    ]
+  },
+  "exported": [
+    {
+      "content_hash": "sha256:cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+      "converted_body": "Body\n",
+      "links": [],
+      "source": {
+        "okf_id": "concept--notes--a",
+        "okf_type": "Project",
+        "output_rel": "types/Project/context-map.md",
+        "rel_path": "CONTEXT-MAP.md",
+        "source_hash": "sha256:pp",
+        "status": "draft",
+        "title": "日本語 プロジェクト"
+      }
+    },
+    {
+      "content_hash": "sha256:cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+      "converted_body": "Body\n",
+      "links": [],
+      "source": {
+        "adoption_mode": "auto",
+        "decision_kind": "tool",
+        "impact": "security",
+        "okf_id": "decision--d",
+        "okf_type": "Decision",
+        "output_rel": "types/Decision/d.md",
+        "record_status": "adopted",
+        "recorded_by": "ai",
+        "rel_path": "Decision/d.md",
+        "review_status": "unreviewed",
+        "source_hash": "sha256:dd",
+        "source_refs": [
+          "Issue-1",
+          "q\"uote"
+        ],
+        "status": "adopted",
+        "supersedes": [
+          "ADR-1"
+        ],
+        "tags": [
+          "t1",
+          "t2"
+        ],
+        "title": "D"
+      }
+    },
+    {
+      "content_hash": "sha256:cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+      "converted_body": "Body\n",
+      "links": [],
+      "source": {
+        "okf_id": "concept--notes--b",
+        "okf_type": "Concept",
+        "output_rel": "types/Concept/notes--b.md",
+        "rel_path": "Notes/b.md",
+        "source_hash": "sha256:bb",
+        "status": "draft",
+        "title": "Beta [x]"
+      }
+    },
+    {
+      "content_hash": "sha256:cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+      "converted_body": "Body\n",
+      "links": [],
+      "source": {
+        "okf_id": "concept--notes--a",
+        "okf_type": "Concept",
+        "output_rel": "types/Concept/notes--a.md",
+        "rel_path": "Notes/a.md",
+        "source_hash": "sha256:aa",
+        "status": "draft",
+        "title": "Alpha"
+      }
+    }
+  ],
+  "generated_at": "2026-08-03T00:00:00Z",
+  "op": "render_index"
+}

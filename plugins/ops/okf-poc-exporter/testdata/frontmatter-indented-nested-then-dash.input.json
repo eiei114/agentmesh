@@ -1,0 +1,5 @@
+{
+  "op": "parse_frontmatter",
+  "rel_path": "docs/a.md",
+  "text": "---\nk:\n  a: 1\n  - b\n---\nB\n"
+}

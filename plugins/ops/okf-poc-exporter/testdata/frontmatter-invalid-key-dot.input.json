@@ -1,0 +1,5 @@
+{
+  "op": "parse_frontmatter",
+  "rel_path": "docs/a.md",
+  "text": "---\nbad.key: x\n---\nB\n"
+}

@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "excluded path rejected: 1_Fleeting/Memo_0101.md matches 1_Fleeting/Memo_*.md"
+  }
+}

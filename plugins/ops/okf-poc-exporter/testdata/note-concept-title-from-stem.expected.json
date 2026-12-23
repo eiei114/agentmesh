@@ -1,0 +1,21 @@
+{
+  "adoption_mode": null,
+  "body": "Plain body without heading\n",
+  "decision_kind": null,
+  "frontmatter": {},
+  "impact": null,
+  "okf_id": "concept--notes-my-note",
+  "okf_type": "Concept",
+  "output_rel": "types/Concept/notes-my-note.md",
+  "record_status": null,
+  "recorded_by": null,
+  "rel_path": "Notes/My Note.md",
+  "review_status": null,
+  "source_hash": "sha256:6a1edb3aac4b2b25335bd05c4e5ba356f84165170e1ff3ff820021d5cac43e0c",
+  "source_refs": [],
+  "status": "draft",
+  "supersedes": [],
+  "tags": [],
+  "text": "Plain body without heading\n",
+  "title": "My Note"
+}

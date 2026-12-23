@@ -1,0 +1,4 @@
+{
+  "op": "parse_scalar",
+  "value": "https://example.com/a?b=c#d"
+}

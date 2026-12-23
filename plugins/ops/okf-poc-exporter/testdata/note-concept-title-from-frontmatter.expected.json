@@ -1,0 +1,31 @@
+{
+  "adoption_mode": null,
+  "body": "# Heading\nBody\n",
+  "decision_kind": null,
+  "frontmatter": {
+    "status": "ready",
+    "tags": [
+      "x",
+      "y"
+    ],
+    "title": "Front Title"
+  },
+  "impact": null,
+  "okf_id": "concept--notes-a",
+  "okf_type": "Concept",
+  "output_rel": "types/Concept/notes-a.md",
+  "record_status": null,
+  "recorded_by": null,
+  "rel_path": "Notes/a.md",
+  "review_status": null,
+  "source_hash": "sha256:afd156434abc4080887e8e78765ac8d602507feb8ef15c16aaefa91d0663e8b8",
+  "source_refs": [],
+  "status": "candidate",
+  "supersedes": [],
+  "tags": [
+    "x",
+    "y"
+  ],
+  "text": "---\ntitle: Front Title\nstatus: ready\ntags: [x, y]\n---\n# Heading\nBody\n",
+  "title": "Front Title"
+}

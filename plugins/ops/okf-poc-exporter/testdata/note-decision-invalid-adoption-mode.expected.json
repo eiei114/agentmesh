@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "invalid Decision Record metadata in 4_Project/Demo/docs/adr/bad-mode.md: invalid adoption_mode: whenever"
+  }
+}

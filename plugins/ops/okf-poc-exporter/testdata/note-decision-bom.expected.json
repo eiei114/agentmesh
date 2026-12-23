@@ -1,0 +1,23 @@
+{
+  "adoption_mode": "human",
+  "body": "# Bom\n",
+  "decision_kind": null,
+  "frontmatter": {
+    "decision_status": "adopted"
+  },
+  "impact": "normal",
+  "okf_id": "decision--notes-decisions-bom",
+  "okf_type": "Decision",
+  "output_rel": "types/Decision/notes-decisions-bom.md",
+  "record_status": "adopted",
+  "recorded_by": "human",
+  "rel_path": "Notes/decisions/bom.md",
+  "review_status": "reviewed",
+  "source_hash": "sha256:6a0bfef195e046e7a28e40f58a2b3f7b4c72f8c8773e671883eb19e6d64fadd6",
+  "source_refs": [],
+  "status": "adopted",
+  "supersedes": [],
+  "tags": [],
+  "text": "---\ndecision_status: adopted\n---\n# Bom\n",
+  "title": "Bom"
+}

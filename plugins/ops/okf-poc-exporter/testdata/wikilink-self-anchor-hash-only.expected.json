@@ -1,0 +1,10 @@
+[
+  "Jump [#](#) now.",
+  [
+    {
+      "label": "#",
+      "source": "#",
+      "target": "types/Concept/notes-links.md"
+    }
+  ]
+]

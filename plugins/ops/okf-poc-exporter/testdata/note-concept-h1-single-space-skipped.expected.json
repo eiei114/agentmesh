@@ -1,0 +1,21 @@
+{
+  "adoption_mode": null,
+  "body": "# \n# Real\n",
+  "decision_kind": null,
+  "frontmatter": {},
+  "impact": null,
+  "okf_id": "concept--notes-stemmed",
+  "okf_type": "Concept",
+  "output_rel": "types/Concept/notes-stemmed.md",
+  "record_status": null,
+  "recorded_by": null,
+  "rel_path": "Notes/stemmed.md",
+  "review_status": null,
+  "source_hash": "sha256:230fd87e23347ac2c087fa4c591f5ca7bf5142747898741136d91b572346fb75",
+  "source_refs": [],
+  "status": "draft",
+  "supersedes": [],
+  "tags": [],
+  "text": "# \n# Real\n",
+  "title": "Real"
+}

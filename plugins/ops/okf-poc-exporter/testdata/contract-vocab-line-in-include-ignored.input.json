@@ -1,0 +1,4 @@
+{
+  "markdown": "```yaml\nokf_poc_contract:\n  include:\n    - glob: a/**\n    Project: not a type here\n    - draft\n  exclude:\n    - glob: b/**\n```\n",
+  "op": "load_contract"
+}

@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "invalid Decision Record metadata in 4_Project/Demo/docs/adr/bad-combo.md: candidate Decision Record must use adoption_mode: candidate"
+  }
+}

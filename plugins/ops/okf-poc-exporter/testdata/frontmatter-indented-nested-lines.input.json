@@ -1,0 +1,5 @@
+{
+  "op": "parse_frontmatter",
+  "rel_path": "docs/a.md",
+  "text": "---\ngenerated:\n  exporter: x\n  version: 'v2'\n---\nB\n"
+}

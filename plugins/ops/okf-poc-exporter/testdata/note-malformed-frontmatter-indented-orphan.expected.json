@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "malformed frontmatter in Notes/a.md: indented value without key"
+  }
+}

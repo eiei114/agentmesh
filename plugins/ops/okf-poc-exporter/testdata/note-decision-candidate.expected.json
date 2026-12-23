@@ -1,0 +1,25 @@
+{
+  "adoption_mode": "candidate",
+  "body": "# Inferred choice\n",
+  "decision_kind": null,
+  "frontmatter": {
+    "decision_status": "candidate",
+    "recorded_by": "ai",
+    "title": "Inferred choice"
+  },
+  "impact": "normal",
+  "okf_id": "decision--4_project-demo-decision-inferred",
+  "okf_type": "Decision",
+  "output_rel": "types/Decision/4_project-demo-decision-inferred.md",
+  "record_status": "candidate",
+  "recorded_by": "ai",
+  "rel_path": "4_Project/Demo/Decision/inferred.md",
+  "review_status": "unreviewed",
+  "source_hash": "sha256:ac3098b875864674c8dd161659301bed784eb960ddf3ba38f678b08b019779b4",
+  "source_refs": [],
+  "status": "candidate",
+  "supersedes": [],
+  "tags": [],
+  "text": "---\ntitle: Inferred choice\ndecision_status: candidate\nrecorded_by: ai\n---\n# Inferred choice\n",
+  "title": "Inferred choice"
+}

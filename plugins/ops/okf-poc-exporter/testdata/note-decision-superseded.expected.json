@@ -1,0 +1,28 @@
+{
+  "adoption_mode": "human",
+  "body": "# S\n",
+  "decision_kind": null,
+  "frontmatter": {
+    "decision_status": "superseded",
+    "supersedes": [
+      "x"
+    ]
+  },
+  "impact": "normal",
+  "okf_id": "decision--4_project-demo-docs-adr-superseded",
+  "okf_type": "Decision",
+  "output_rel": "types/Decision/4_project-demo-docs-adr-superseded.md",
+  "record_status": "superseded",
+  "recorded_by": "human",
+  "rel_path": "4_Project/Demo/docs/adr/superseded.md",
+  "review_status": "reviewed",
+  "source_hash": "sha256:fdb6ec84b091460b71b078328544da51f533e2154bce2a5ced0b558f9663c442",
+  "source_refs": [],
+  "status": "superseded",
+  "supersedes": [
+    "x"
+  ],
+  "tags": [],
+  "text": "---\ndecision_status: superseded\nsupersedes: [x]\n---\n# S\n",
+  "title": "S"
+}

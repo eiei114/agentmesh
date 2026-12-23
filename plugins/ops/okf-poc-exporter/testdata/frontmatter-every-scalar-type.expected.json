@@ -1,0 +1,17 @@
+[
+  {
+    "a": null,
+    "b": null,
+    "c": true,
+    "d": false,
+    "e": "single",
+    "f": "double",
+    "g": [
+      "x",
+      "y"
+    ],
+    "h": "plain",
+    "i": "5"
+  },
+  "B\n"
+]
