@@ -1,0 +1,12 @@
+{
+  "op": "run_outcome",
+  "run": {
+    "status": "completed",
+    "result": [
+      1,
+      true,
+      null,
+      "fine"
+    ]
+  }
+}

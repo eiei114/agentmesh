@@ -1,0 +1,10 @@
+{
+  "ap-in_progress": {
+    "id": "job-in_progressap-in_progress",
+    "status": "in_progress",
+    "metadata": {
+      "scheduled_task_family": "autopilot-self-repair-v1",
+      "source_autopilot_id": "ap-in_progress"
+    }
+  }
+}

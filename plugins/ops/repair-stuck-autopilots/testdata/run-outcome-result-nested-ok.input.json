@@ -1,0 +1,14 @@
+{
+  "op": "run_outcome",
+  "run": {
+    "status": "completed",
+    "result": {
+      "a": [
+        {
+          "b": "all good"
+        }
+      ],
+      "n": 3
+    }
+  }
+}

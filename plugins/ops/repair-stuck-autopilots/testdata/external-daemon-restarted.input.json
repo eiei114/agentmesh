@@ -1,0 +1,4 @@
+{
+  "op": "external_failure_class",
+  "failure_reason": "daemon restarted while task was in flight"
+}

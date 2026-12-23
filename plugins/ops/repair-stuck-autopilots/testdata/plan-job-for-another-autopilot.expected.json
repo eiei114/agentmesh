@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "apply": false,
+  "stuck": [
+    "A",
+    "B"
+  ],
+  "dispatched": [
+    {
+      "autopilot": "A",
+      "agent_id": "lane-a"
+    }
+  ],
+  "skipped": {
+    "job_open": 1
+  },
+  "errors": []
+}

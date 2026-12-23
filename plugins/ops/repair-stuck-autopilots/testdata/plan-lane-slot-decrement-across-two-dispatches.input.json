@@ -1,0 +1,103 @@
+{
+  "op": "plan_repair",
+  "autopilots_response": {
+    "autopilots": [
+      {
+        "id": "ap1",
+        "title": "A",
+        "status": "active"
+      },
+      {
+        "id": "ap2",
+        "title": "B",
+        "status": "active"
+      },
+      {
+        "id": "ap3",
+        "title": "C",
+        "status": "active"
+      }
+    ]
+  },
+  "runs_by_autopilot": {
+    "ap1": {
+      "runs": [
+        {
+          "id": "run-2026-11-01",
+          "created_at": "2026-11-01T00:00:00Z",
+          "status": "completed",
+          "result": {
+            "output": "stopped. ```json\n{\"status\":\"blocked\",\"reason\":\"no fixed host command\"}\n```"
+          }
+        },
+        {
+          "id": "run-2026-11-08",
+          "created_at": "2026-11-08T00:00:00Z",
+          "status": "completed",
+          "result": {
+            "output": "stopped. ```json\n{\"status\":\"blocked\",\"reason\":\"no fixed host command\"}\n```"
+          }
+        }
+      ]
+    },
+    "ap2": {
+      "runs": [
+        {
+          "id": "run-2026-11-01",
+          "created_at": "2026-11-01T00:00:00Z",
+          "status": "completed",
+          "result": {
+            "output": "stopped. ```json\n{\"status\":\"blocked\",\"reason\":\"no fixed host command\"}\n```"
+          }
+        },
+        {
+          "id": "run-2026-11-08",
+          "created_at": "2026-11-08T00:00:00Z",
+          "status": "completed",
+          "result": {
+            "output": "stopped. ```json\n{\"status\":\"blocked\",\"reason\":\"no fixed host command\"}\n```"
+          }
+        }
+      ]
+    },
+    "ap3": {
+      "runs": [
+        {
+          "id": "run-2026-11-01",
+          "created_at": "2026-11-01T00:00:00Z",
+          "status": "completed",
+          "result": {
+            "output": "stopped. ```json\n{\"status\":\"blocked\",\"reason\":\"no fixed host command\"}\n```"
+          }
+        },
+        {
+          "id": "run-2026-11-08",
+          "created_at": "2026-11-08T00:00:00Z",
+          "status": "completed",
+          "result": {
+            "output": "stopped. ```json\n{\"status\":\"blocked\",\"reason\":\"no fixed host command\"}\n```"
+          }
+        }
+      ]
+    }
+  },
+  "issues": [],
+  "attempts": {},
+  "now": "2026-11-15T12:00:00Z",
+  "project_response": {
+    "project": {}
+  },
+  "workflow_response": {
+    "workflow": {}
+  },
+  "lane_slots": [
+    {
+      "lane": "lane-a",
+      "slots": 2
+    },
+    {
+      "lane": "lane-b",
+      "slots": 1
+    }
+  ]
+}

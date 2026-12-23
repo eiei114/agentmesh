@@ -1,0 +1,4 @@
+{
+  "op": "external_failure_class",
+  "failure_reason": "400 {\"type\":\"error\",\"error\":{\"type\":\"api_error\",\"message\":\"You've hit your weekly limit · resets 2pm (Asia/Tokyo)\"}}"
+}

@@ -1,0 +1,10 @@
+{
+  "ap-todo": {
+    "id": "job-todoap-todo",
+    "status": "todo",
+    "metadata": {
+      "scheduled_task_family": "autopilot-self-repair-v1",
+      "source_autopilot_id": "ap-todo"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "op": "job_body",
+  "autopilot": {
+    "id": "ap1",
+    "title": "Schedule - Review Feedback Harvester",
+    "execution_mode": "run_only"
+  },
+  "evidence": [
+    {
+      "id": "run-9",
+      "created_at": "2026-12-01T00:00:00Z",
+      "status": "failed",
+      "failure_reason": "boom",
+      "result_text": "{\"output\": \"different\"}"
+    }
+  ]
+}

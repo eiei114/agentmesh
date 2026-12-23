@@ -1,0 +1,24 @@
+{
+  "op": "plan_repair",
+  "autopilots_response": [
+    {
+      "id": "ap1",
+      "title": "Runs key missing",
+      "status": "active"
+    }
+  ],
+  "runs_by_autopilot": {
+    "ap1": {}
+  },
+  "issues": [],
+  "attempts": {},
+  "now": "2026-11-15T12:00:00Z",
+  "project_response": {},
+  "workflow_response": {},
+  "lane_slots": [
+    {
+      "lane": "lane-a",
+      "slots": 2
+    }
+  ]
+}
