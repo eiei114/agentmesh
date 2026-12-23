@@ -798,6 +798,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-qoder-dispatch"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "serde",
+ "serde_json",
+ "time",
+]
+
+[[package]]
 name = "agentmesh-ops-qoder-patch"
 version = "0.1.0"
 dependencies = [

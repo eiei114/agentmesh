@@ -1,0 +1,14 @@
+{
+  "actions": [
+    {
+      "action": "skip_assigned",
+      "source": "DOT-1",
+      "source_id": "s1"
+    }
+  ],
+  "agent_id": "peak",
+  "busy": 0,
+  "cap": 1,
+  "paid_walled": false,
+  "window": "peak"
+}

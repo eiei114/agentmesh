@@ -1,0 +1,17 @@
+{
+  "messages_response": {
+    "messages": [
+      {
+        "content": "QODER_RESULT: failed",
+        "seq": 1,
+        "type": "text"
+      },
+      {
+        "content": "QODER_RESULT: success",
+        "seq": 9,
+        "type": "thinking"
+      }
+    ]
+  },
+  "op": "qoder_result"
+}
