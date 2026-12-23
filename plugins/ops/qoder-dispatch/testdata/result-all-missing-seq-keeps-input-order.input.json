@@ -1,0 +1,15 @@
+{
+  "messages_response": {
+    "messages": [
+      {
+        "content": "QODER_RESULT: first",
+        "type": "text"
+      },
+      {
+        "content": "QODER_RESULT: second",
+        "type": "text"
+      }
+    ]
+  },
+  "op": "qoder_result"
+}

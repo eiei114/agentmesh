@@ -1,0 +1,14 @@
+{
+  "actions": [
+    {
+      "action": "wait_qoder",
+      "source": "DOT-2",
+      "source_id": "s2"
+    }
+  ],
+  "agent_id": "peak",
+  "busy": 1,
+  "cap": 1,
+  "paid_walled": false,
+  "window": "peak"
+}

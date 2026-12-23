@@ -1,0 +1,17 @@
+{
+  "messages_response": {
+    "messages": [
+      {
+        "content": "working",
+        "seq": 1,
+        "type": "text"
+      },
+      {
+        "content": "still working",
+        "seq": 2,
+        "type": "text"
+      }
+    ]
+  },
+  "op": "qoder_result"
+}

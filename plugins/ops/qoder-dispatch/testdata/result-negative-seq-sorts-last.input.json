@@ -1,0 +1,16 @@
+{
+  "messages_response": {
+    "messages": [
+      {
+        "content": "QODER_RESULT: neg",
+        "seq": -5,
+        "type": "text"
+      },
+      {
+        "content": "QODER_RESULT: zero",
+        "type": "text"
+      }
+    ]
+  },
+  "op": "qoder_result"
+}

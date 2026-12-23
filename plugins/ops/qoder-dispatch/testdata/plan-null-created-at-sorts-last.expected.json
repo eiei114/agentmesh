@@ -1,0 +1,16 @@
+{
+  "actions": [
+    {
+      "action": "return",
+      "result": "success",
+      "run_id": "dated",
+      "source": "DOT-1",
+      "source_id": "s1"
+    }
+  ],
+  "agent_id": "peak",
+  "busy": 1,
+  "cap": 1,
+  "paid_walled": false,
+  "window": "peak"
+}
