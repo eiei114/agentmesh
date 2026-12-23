@@ -14,3 +14,4 @@ workspace = true
 agentmesh-ops-autopilot-common = { path = "../autopilot-common" }
 agentmesh-ops-kit = { path = "../kit" }
 serde_json.workspace = true
+sha2.workspace = true

@@ -1,9 +1,25 @@
 # Python parity fixtures
 
-Each input is one synthetic issue object. The expected document is the exact
-reason string or `null` returned by `blocked.py::protected_reason`. `null`
-means no protection matched, not authorization to take a recovery action.
-The fixture generator calls the original classifier with no live issue data.
+All fixtures are synthetic; no live issue data is used. Two kinds share this
+directory:
+
+- Inputs without an `op` key are one issue object. The expected document is the
+  exact reason string or `null` returned by `blocked.py::protected_reason`.
+  `null` means no protection matched, not authorization to take a recovery
+  action.
+- `fingerprint-*.input.json` are `{"op": "fingerprint", "issue", "dependencies",
+  "runs", "prs"}` requests. The expected document is the 24-character string
+  returned by `blocked.py::fingerprint(issue, dependencies, runs, prs)`. The one
+  exception is `fingerprint-missing-id`: Python raises `KeyError` on
+  `issue["id"]`, so its expected file is the port's `invalid_request` error
+  document, which the generator produces by calling Python and translating the
+  `KeyError` on `id`.
+- Known limit: request numbers pass through `serde_json` in `plugins/ops/kit`,
+  so integers beyond `u64` and integer `-0` are not preserved exactly. This
+  slice stays inside its crate and does not cover them.
+
+The generator calls the original functions; the exact command that produced
+every `.expected.json` is the one below.
 
 From the repository root, set `VAULT_ROOT` to the notes checkout and run:
 

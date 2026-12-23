@@ -1,0 +1,21 @@
+{
+  "op": "fingerprint",
+  "issue": {
+    "id": "issue-0001",
+    "project_id": "project-0001",
+    "status": "blocked",
+    "title": "Sample blocked issue",
+    "description": "Synthetic description.",
+    "assignee_id": "agent-0001",
+    "assignee_type": "agent",
+    "metadata": {
+      "work_owner": "ai",
+      "pr_allowed": true,
+      "waiting_on": "blocked_dependency",
+      "task_kind": "implementation"
+    }
+  },
+  "dependencies": [],
+  "runs": [],
+  "prs": []
+}
