@@ -1,0 +1,6 @@
+{
+  "files": {
+    "index.md": "a\nB\n"
+  },
+  "op": "normalized_bundle_hash"
+}

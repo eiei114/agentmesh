@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "excluded path rejected: .pi/secret.md matches .pi/**"
+  }
+}

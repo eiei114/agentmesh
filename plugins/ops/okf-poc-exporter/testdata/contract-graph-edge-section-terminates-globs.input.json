@@ -1,0 +1,4 @@
+{
+  "markdown": "```yaml\nokf_poc_contract:\n  include:\n    - glob: docs/**\n  exclude:\n    - glob: .git/**\n  graph_edge_required_fields: [a]\n    - glob: late/**\n```\n",
+  "op": "load_contract"
+}

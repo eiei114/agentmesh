@@ -1,0 +1,5 @@
+{
+  "op": "parse_frontmatter",
+  "rel_path": "docs/a.md",
+  "text": "---\n# comment\n\n   \ntitle: x\n  # indented comment\n---\nB\n"
+}

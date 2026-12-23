@@ -1,0 +1,14 @@
+{
+  "files": {
+    "index.md": "---\nschema_version: \"okf-poc-contract.v1\"\nexporter_version: \"okf-poc-exporter.v2\"\ngenerated_at: \"2026-08-03T00:00:00Z\"\nsource_count: 1\n---\n\n# OKF PoC bundle index\n\nThis is a deterministic derived bundle. Do not edit source vault notes from this output.\n\n## Issue\n\n- [Boring](types/Issue/4_project-demo-issues-boring.md) — `4_Project/Demo/Issues/boring.md`\n",
+    "log.md": "---\nschema_version: \"okf-poc-contract.v1\"\nexporter_version: \"okf-poc-exporter.v2\"\ngenerated_at: \"2026-08-03T00:00:00Z\"\nsource_count: 1\n---\n\n# OKF PoC export log\n\nGenerated timestamp is intentionally isolated in `generated_at` fields so normalized bundle hashes remain repeatable.\n\n## Sources\n\n- `4_Project/Demo/Issues/boring.md` — `sha256:08ebb8d1ce1c9a41db7de136d207669917f6accf5cc3ce3db2db629c3729202e` → `types/Issue/4_project-demo-issues-boring.md`\n\n## Allowlist contract\n\n- schema_version: `okf-poc-contract.v1`\n- include_globs: 8\n- exclude_globs: 4\n",
+    "types/Issue/4_project-demo-issues-boring.md": "---\nokf_id: \"issue--4_project-demo-issues-boring\"\ntype: \"Issue\"\ntitle: \"Boring\"\nsource_path: \"4_Project/Demo/Issues/boring.md\"\nsource_hash: \"sha256:08ebb8d1ce1c9a41db7de136d207669917f6accf5cc3ce3db2db629c3729202e\"\ncontent_hash: \"sha256:43f525cc68bb8f8fe5cf022c6fcc599b6a6ac39433010041a01345ab3ea96996\"\nsources:\n  - source_path: \"4_Project/Demo/Issues/boring.md\"\n    source_hash: \"sha256:08ebb8d1ce1c9a41db7de136d207669917f6accf5cc3ce3db2db629c3729202e\"\ngenerated:\n  exporter: \"okf-poc-exporter\"\n  version: \"okf-poc-exporter.v2\"\n  generated_at: \"2026-08-03T00:00:00Z\"\nverified:\n  status: unverified\nstatus: \"draft\"\nstale_after: null\ntags: []\nlinks: []\n---\n\n# Boring\n\n> Source: `4_Project/Demo/Issues/boring.md`\n> Source hash: `sha256:08ebb8d1ce1c9a41db7de136d207669917f6accf5cc3ce3db2db629c3729202e`\n\n# Boring\n"
+  },
+  "files_written": [
+    "index.md",
+    "log.md",
+    "types/Issue/4_project-demo-issues-boring.md"
+  ],
+  "normalized_bundle_hash": "sha256:80c2f2cfcbc853e5d93c240cf030dd07e702c235415f60e84bbbd1ba8f156a0d",
+  "source_count": 1
+}

@@ -1,0 +1,10 @@
+[
+  "Jump [alias](#alias) now.",
+  [
+    {
+      "label": "alias",
+      "source": "|alias",
+      "target": "types/Concept/notes-links.md"
+    }
+  ]
+]

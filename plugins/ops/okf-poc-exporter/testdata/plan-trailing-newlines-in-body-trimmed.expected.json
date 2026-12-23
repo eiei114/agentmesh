@@ -1,0 +1,14 @@
+{
+  "files": {
+    "index.md": "---\nschema_version: \"okf-poc-contract.v1\"\nexporter_version: \"okf-poc-exporter.v2\"\ngenerated_at: \"2026-08-03T00:00:00Z\"\nsource_count: 1\n---\n\n# OKF PoC bundle index\n\nThis is a deterministic derived bundle. Do not edit source vault notes from this output.\n\n## Concept\n\n- [T](types/Concept/notes-t.md) — `Notes/t.md`\n",
+    "log.md": "---\nschema_version: \"okf-poc-contract.v1\"\nexporter_version: \"okf-poc-exporter.v2\"\ngenerated_at: \"2026-08-03T00:00:00Z\"\nsource_count: 1\n---\n\n# OKF PoC export log\n\nGenerated timestamp is intentionally isolated in `generated_at` fields so normalized bundle hashes remain repeatable.\n\n## Sources\n\n- `Notes/t.md` — `sha256:81d1817a1a633c7fa434be4f3d055f1af559e24509748052a0e47220f3cad587` → `types/Concept/notes-t.md`\n\n## Allowlist contract\n\n- schema_version: `okf-poc-contract.v1`\n- include_globs: 8\n- exclude_globs: 4\n",
+    "types/Concept/notes-t.md": "---\nokf_id: \"concept--notes-t\"\ntype: \"Concept\"\ntitle: \"T\"\nsource_path: \"Notes/t.md\"\nsource_hash: \"sha256:81d1817a1a633c7fa434be4f3d055f1af559e24509748052a0e47220f3cad587\"\ncontent_hash: \"sha256:81d1817a1a633c7fa434be4f3d055f1af559e24509748052a0e47220f3cad587\"\nsources:\n  - source_path: \"Notes/t.md\"\n    source_hash: \"sha256:81d1817a1a633c7fa434be4f3d055f1af559e24509748052a0e47220f3cad587\"\ngenerated:\n  exporter: \"okf-poc-exporter\"\n  version: \"okf-poc-exporter.v2\"\n  generated_at: \"2026-08-03T00:00:00Z\"\nverified:\n  status: unverified\nstatus: \"draft\"\nstale_after: null\ntags: []\nlinks: []\n---\n\n# T\n\n> Source: `Notes/t.md`\n> Source hash: `sha256:81d1817a1a633c7fa434be4f3d055f1af559e24509748052a0e47220f3cad587`\n\n# T\n"
+  },
+  "files_written": [
+    "index.md",
+    "log.md",
+    "types/Concept/notes-t.md"
+  ],
+  "normalized_bundle_hash": "sha256:3937b83f6e0569714409778fbc4e82b2561ec4310d5a9998e72d067e515b8b35",
+  "source_count": 1
+}

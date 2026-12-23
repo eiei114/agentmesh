@@ -1,0 +1,5 @@
+{
+  "op": "parse_frontmatter",
+  "rel_path": "docs/a.md",
+  "text": "---\ntags:\n\t- one\n---\nB\n"
+}

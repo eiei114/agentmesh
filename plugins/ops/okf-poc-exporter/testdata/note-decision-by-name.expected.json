@@ -1,0 +1,23 @@
+{
+  "adoption_mode": "candidate",
+  "body": "# D\n",
+  "decision_kind": null,
+  "frontmatter": {
+    "status": "ready"
+  },
+  "impact": "normal",
+  "okf_id": "decision--notes-decision",
+  "okf_type": "Decision",
+  "output_rel": "types/Decision/notes-decision.md",
+  "record_status": "candidate",
+  "recorded_by": "human",
+  "rel_path": "Notes/DECISION.md",
+  "review_status": "reviewed",
+  "source_hash": "sha256:35edd7b50b483379c9a6314006784380997e996f76e4fcc84364e930e189ad96",
+  "source_refs": [],
+  "status": "candidate",
+  "supersedes": [],
+  "tags": [],
+  "text": "---\nstatus: ready\n---\n# D\n",
+  "title": "D"
+}

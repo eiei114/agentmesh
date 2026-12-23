@@ -1,0 +1,21 @@
+{
+  "adoption_mode": null,
+  "body": "# Demo\n",
+  "decision_kind": null,
+  "frontmatter": {},
+  "impact": null,
+  "okf_id": "project--4_project-demo-context",
+  "okf_type": "Project",
+  "output_rel": "types/Project/4_project-demo-context.md",
+  "record_status": null,
+  "recorded_by": null,
+  "rel_path": "4_Project/Demo/CONTEXT.md",
+  "review_status": null,
+  "source_hash": "sha256:31ca6c61ca3fcc54029a62bd082448b88718b913d24e195794969dd2d123b990",
+  "source_refs": [],
+  "status": "active",
+  "supersedes": [],
+  "tags": [],
+  "text": "# Demo\n",
+  "title": "Demo"
+}

@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "contract allowlist include/exclude globs were not parsed"
+  }
+}

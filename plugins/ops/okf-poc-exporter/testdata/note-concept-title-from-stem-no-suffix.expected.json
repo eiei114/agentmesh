@@ -1,0 +1,21 @@
+{
+  "adoption_mode": null,
+  "body": "no heading\n",
+  "decision_kind": null,
+  "frontmatter": {},
+  "impact": null,
+  "okf_id": "concept--notes-.hidden",
+  "okf_type": "Concept",
+  "output_rel": "types/Concept/notes-.hidden.md",
+  "record_status": null,
+  "recorded_by": null,
+  "rel_path": "Notes/.hidden.md",
+  "review_status": null,
+  "source_hash": "sha256:79800c468e87b7b66cd791ff1c6f6f022ca567ce32e83190cb1676a8cb7e2465",
+  "source_refs": [],
+  "status": "draft",
+  "supersedes": [],
+  "tags": [],
+  "text": "no heading\n",
+  "title": ".hidden"
+}

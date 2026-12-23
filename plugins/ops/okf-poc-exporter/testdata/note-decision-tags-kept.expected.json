@@ -1,0 +1,29 @@
+{
+  "adoption_mode": "human",
+  "body": "# T\n",
+  "decision_kind": null,
+  "frontmatter": {
+    "tags": [
+      "type/decision",
+      "x"
+    ]
+  },
+  "impact": "normal",
+  "okf_id": "decision--4_project-demo-docs-adr-tags",
+  "okf_type": "Decision",
+  "output_rel": "types/Decision/4_project-demo-docs-adr-tags.md",
+  "record_status": "adopted",
+  "recorded_by": "human",
+  "rel_path": "4_Project/Demo/docs/adr/tags.md",
+  "review_status": "reviewed",
+  "source_hash": "sha256:ea8bae63694038a828f1f845142d614a11acb0b62cbe0bf68008f40cdcdbfb57",
+  "source_refs": [],
+  "status": "adopted",
+  "supersedes": [],
+  "tags": [
+    "type/decision",
+    "x"
+  ],
+  "text": "---\ntags: [type/decision, x]\n---\n# T\n",
+  "title": "T"
+}

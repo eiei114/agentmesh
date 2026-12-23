@@ -1,0 +1,5 @@
+{
+  "op": "path_matches",
+  "pattern": "docs/日本*.md",
+  "rel_path": "docs/日本語.md"
+}

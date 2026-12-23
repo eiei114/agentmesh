@@ -1,0 +1,15 @@
+{
+  "files": {
+    "index.md": "---\nschema_version: \"okf-poc-contract.v1\"\nexporter_version: \"okf-poc-exporter.v2\"\ngenerated_at: \"2026-08-03T00:00:00Z\"\nsource_count: 2\n---\n\n# OKF PoC bundle index\n\nThis is a deterministic derived bundle. Do not edit source vault notes from this output.\n\n## Concept\n\n- [Space](types/Concept/notes-a-b.md) — `Notes/a b.md`\n- [Dash](types/Concept/notes-a-b.md) — `Notes/a-b.md`\n",
+    "log.md": "---\nschema_version: \"okf-poc-contract.v1\"\nexporter_version: \"okf-poc-exporter.v2\"\ngenerated_at: \"2026-08-03T00:00:00Z\"\nsource_count: 2\n---\n\n# OKF PoC export log\n\nGenerated timestamp is intentionally isolated in `generated_at` fields so normalized bundle hashes remain repeatable.\n\n## Sources\n\n- `Notes/a b.md` — `sha256:66e8d34743f16a40f0269f06997ddfd55822c65968c75bd9160bf67a809abd05` → `types/Concept/notes-a-b.md`\n- `Notes/a-b.md` — `sha256:6f6c4e804934f25cdbfb56f03532adb9d5170c4fd35bcf141aa46e57e25af732` → `types/Concept/notes-a-b.md`\n\n## Allowlist contract\n\n- schema_version: `okf-poc-contract.v1`\n- include_globs: 8\n- exclude_globs: 4\n",
+    "types/Concept/notes-a-b.md": "---\nokf_id: \"concept--notes-a-b\"\ntype: \"Concept\"\ntitle: \"Dash\"\nsource_path: \"Notes/a-b.md\"\nsource_hash: \"sha256:6f6c4e804934f25cdbfb56f03532adb9d5170c4fd35bcf141aa46e57e25af732\"\ncontent_hash: \"sha256:6f6c4e804934f25cdbfb56f03532adb9d5170c4fd35bcf141aa46e57e25af732\"\nsources:\n  - source_path: \"Notes/a-b.md\"\n    source_hash: \"sha256:6f6c4e804934f25cdbfb56f03532adb9d5170c4fd35bcf141aa46e57e25af732\"\ngenerated:\n  exporter: \"okf-poc-exporter\"\n  version: \"okf-poc-exporter.v2\"\n  generated_at: \"2026-08-03T00:00:00Z\"\nverified:\n  status: unverified\nstatus: \"draft\"\nstale_after: null\ntags: []\nlinks: []\n---\n\n# Dash\n\n> Source: `Notes/a-b.md`\n> Source hash: `sha256:6f6c4e804934f25cdbfb56f03532adb9d5170c4fd35bcf141aa46e57e25af732`\n\n# Dash\n"
+  },
+  "files_written": [
+    "index.md",
+    "log.md",
+    "types/Concept/notes-a-b.md",
+    "types/Concept/notes-a-b.md"
+  ],
+  "normalized_bundle_hash": "sha256:5ba4c421ee2de6985357ddf12e2048d6972f4017122f8a5c5a560fc041a02712",
+  "source_count": 2
+}

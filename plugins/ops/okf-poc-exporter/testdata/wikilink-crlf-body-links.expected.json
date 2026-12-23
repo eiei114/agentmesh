@@ -1,0 +1,10 @@
+[
+  "line1\n[target-one](notes-target-one.md)\nline3\n",
+  [
+    {
+      "label": "target-one",
+      "source": "target-one",
+      "target": "types/Concept/notes-target-one.md"
+    }
+  ]
+]

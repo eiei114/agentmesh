@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "path is outside OKF PoC allowlist: 4_project/Demo/Issues/x.md"
+  }
+}

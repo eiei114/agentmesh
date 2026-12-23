@@ -1,0 +1,14 @@
+{
+  "files": {
+    "index.md": "---\nschema_version: \"okf-poc-contract.v1\"\nexporter_version: \"okf-poc-exporter.v2\"\ngenerated_at: \"2026-08-03T00:00:00Z\"\nsource_count: 1\n---\n\n# OKF PoC bundle index\n\nThis is a deterministic derived bundle. Do not edit source vault notes from this output.\n\n## Concept\n\n- [Solo](types/Concept/notes-solo.md) — `Notes/solo.md`\n",
+    "log.md": "---\nschema_version: \"okf-poc-contract.v1\"\nexporter_version: \"okf-poc-exporter.v2\"\ngenerated_at: \"2026-08-03T00:00:00Z\"\nsource_count: 1\n---\n\n# OKF PoC export log\n\nGenerated timestamp is intentionally isolated in `generated_at` fields so normalized bundle hashes remain repeatable.\n\n## Sources\n\n- `Notes/solo.md` — `sha256:a9506a5486e1a8af9f8399ede016f88fcc551179f80a1ead78e06db652bc505a` → `types/Concept/notes-solo.md`\n\n## Allowlist contract\n\n- schema_version: `okf-poc-contract.v1`\n- include_globs: 8\n- exclude_globs: 4\n",
+    "types/Concept/notes-solo.md": "---\nokf_id: \"concept--notes-solo\"\ntype: \"Concept\"\ntitle: \"Solo\"\nsource_path: \"Notes/solo.md\"\nsource_hash: \"sha256:a9506a5486e1a8af9f8399ede016f88fcc551179f80a1ead78e06db652bc505a\"\ncontent_hash: \"sha256:a9506a5486e1a8af9f8399ede016f88fcc551179f80a1ead78e06db652bc505a\"\nsources:\n  - source_path: \"Notes/solo.md\"\n    source_hash: \"sha256:a9506a5486e1a8af9f8399ede016f88fcc551179f80a1ead78e06db652bc505a\"\ngenerated:\n  exporter: \"okf-poc-exporter\"\n  version: \"okf-poc-exporter.v2\"\n  generated_at: \"2026-08-03T00:00:00Z\"\nverified:\n  status: unverified\nstatus: \"draft\"\nstale_after: null\ntags: []\nlinks: []\n---\n\n# Solo\n\n> Source: `Notes/solo.md`\n> Source hash: `sha256:a9506a5486e1a8af9f8399ede016f88fcc551179f80a1ead78e06db652bc505a`\n\n# Solo\n"
+  },
+  "files_written": [
+    "index.md",
+    "log.md",
+    "types/Concept/notes-solo.md"
+  ],
+  "normalized_bundle_hash": "sha256:4e51665f02df2883b56cd68da943b5ce89796fd5491baad8f03b664a8cd1b327",
+  "source_count": 1
+}

@@ -1,0 +1,5 @@
+{
+  "op": "parse_frontmatter",
+  "rel_path": "docs/a.md",
+  "text": "---\ntags:\n  - one\n  - \"two\"\n  - [a, b]\n  - null\n  - true\n---\nB\n"
+}

@@ -1,0 +1,10 @@
+[
+  "[padded alias](notes-target-one.md)",
+  [
+    {
+      "label": "padded alias",
+      "source": "target-one  |  padded alias",
+      "target": "types/Concept/notes-target-one.md"
+    }
+  ]
+]

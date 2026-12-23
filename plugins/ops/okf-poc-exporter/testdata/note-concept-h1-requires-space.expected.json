@@ -1,0 +1,21 @@
+{
+  "adoption_mode": null,
+  "body": "#NoSpace\n## Sub\n",
+  "decision_kind": null,
+  "frontmatter": {},
+  "impact": null,
+  "okf_id": "concept--notes-stemmed",
+  "okf_type": "Concept",
+  "output_rel": "types/Concept/notes-stemmed.md",
+  "record_status": null,
+  "recorded_by": null,
+  "rel_path": "Notes/stemmed.md",
+  "review_status": null,
+  "source_hash": "sha256:698e69c90ad5a9aa8f22f6bb683a80a822cd44600cab865a3c503c86a7c3f4f5",
+  "source_refs": [],
+  "status": "draft",
+  "supersedes": [],
+  "tags": [],
+  "text": "#NoSpace\n## Sub\n",
+  "title": "stemmed"
+}

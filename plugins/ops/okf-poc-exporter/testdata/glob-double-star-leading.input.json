@@ -1,0 +1,5 @@
+{
+  "op": "path_matches",
+  "pattern": "**/CONTEXT.md",
+  "rel_path": "a/b/CONTEXT.md"
+}

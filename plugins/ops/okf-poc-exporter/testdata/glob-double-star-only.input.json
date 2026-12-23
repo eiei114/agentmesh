@@ -1,0 +1,5 @@
+{
+  "op": "path_matches",
+  "pattern": "**",
+  "rel_path": "a/b/c.md"
+}

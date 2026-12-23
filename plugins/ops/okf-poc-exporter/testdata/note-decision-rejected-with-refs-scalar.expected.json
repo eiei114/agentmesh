@@ -1,0 +1,29 @@
+{
+  "adoption_mode": "human",
+  "body": "# R\n",
+  "decision_kind": null,
+  "frontmatter": {
+    "decision_status": "rejected",
+    "source_refs": "Issue-1",
+    "supersedes": "ADR-1"
+  },
+  "impact": "normal",
+  "okf_id": "decision--4_project-demo-docs-adr-rejected",
+  "okf_type": "Decision",
+  "output_rel": "types/Decision/4_project-demo-docs-adr-rejected.md",
+  "record_status": "rejected",
+  "recorded_by": "human",
+  "rel_path": "4_Project/Demo/docs/adr/rejected.md",
+  "review_status": "reviewed",
+  "source_hash": "sha256:a71199689083be63795fc1eafa3ad78d9b4d28ec65d96ecb39b5faf3d47a23b9",
+  "source_refs": [
+    "Issue-1"
+  ],
+  "status": "rejected",
+  "supersedes": [
+    "ADR-1"
+  ],
+  "tags": [],
+  "text": "---\ndecision_status: rejected\nsource_refs: Issue-1\nsupersedes: ADR-1\n---\n# R\n",
+  "title": "R"
+}

@@ -1,0 +1,65 @@
+{
+  "contract": {
+    "exclude_globs": [
+      ".git/**",
+      ".pi/**",
+      "1_Fleeting/Memo_*.md",
+      "**/*secret*"
+    ],
+    "include_globs": [
+      "CONTEXT-MAP.md",
+      "**/CONTEXT.md",
+      "4_Project/**/docs/adr/**/*.md",
+      "4_Project/**/Decision/**/*.md",
+      "4_Project/**/Design/**/*.md",
+      "4_Project/**/Issues/**/*.md",
+      "4_Project/Multica-Agent-Strategy/Research/**/*.md",
+      "Notes/**/*.md"
+    ],
+    "schema_version": "v\"1",
+    "status_vocabulary": [
+      "draft",
+      "candidate",
+      "adopted",
+      "active",
+      "imported",
+      "in_progress",
+      "in_review",
+      "done",
+      "blocked",
+      "stale",
+      "archived",
+      "superseded",
+      "deprecated"
+    ],
+    "type_vocabulary": [
+      "Project",
+      "Decision",
+      "Issue",
+      "Concept",
+      "Reference",
+      "Playbook",
+      "AgentRun",
+      "Source",
+      "Status"
+    ]
+  },
+  "exported": [
+    {
+      "content_hash": "sha256:cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+      "converted_body": "Body\n",
+      "links": [],
+      "source": {
+        "okf_id": "concept--notes--a",
+        "okf_type": "Concept",
+        "output_rel": "types/Concept/notes--a.md",
+        "rel_path": "Notes/a.md",
+        "source_hash": "sha256:aa",
+        "status": "draft",
+        "title": "Alpha"
+      }
+    }
+  ],
+  "generated_at": "t\"s",
+  "op": "render_index"
+}

@@ -687,6 +687,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "agentmesh-ops-okf-poc-exporter"
+version = "0.1.0"
+dependencies = [
+ "agentmesh-ops-kit",
+ "agentmesh-ops-okf-decision-contract",
+ "hex",
+ "serde",
+ "serde_json",
+ "sha2",
+]
+
+[[package]]
 name = "agentmesh-ops-okf-poc-graph-importer"
 version = "0.1.0"
 dependencies = [

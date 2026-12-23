@@ -1,0 +1,5 @@
+{
+  "op": "path_matches",
+  "pattern": "v[0-9]/a.md",
+  "rel_path": "v7/a.md"
+}

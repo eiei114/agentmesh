@@ -1,0 +1,5 @@
+{
+  "from_output_rel": "types/Concept/a.md",
+  "op": "markdown_rel_link",
+  "to_output_rel": "types/Concept/b.md"
+}

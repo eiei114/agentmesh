@@ -1,0 +1,24 @@
+{
+  "adoption_mode": "candidate",
+  "body": "# P\n",
+  "decision_kind": null,
+  "frontmatter": {
+    "status": "proposed",
+    "title": "Proposed"
+  },
+  "impact": "normal",
+  "okf_id": "decision--4_project-demo-docs-adr-proposed",
+  "okf_type": "Decision",
+  "output_rel": "types/Decision/4_project-demo-docs-adr-proposed.md",
+  "record_status": "candidate",
+  "recorded_by": "human",
+  "rel_path": "4_Project/Demo/docs/adr/proposed.md",
+  "review_status": "reviewed",
+  "source_hash": "sha256:e297c17fff9a9b9643dd2a74903deca50f9fafb73351e8cd03259d947622e053",
+  "source_refs": [],
+  "status": "candidate",
+  "supersedes": [],
+  "tags": [],
+  "text": "---\ntitle: Proposed\nstatus: proposed\n---\n# P\n",
+  "title": "Proposed"
+}

@@ -1,0 +1,5 @@
+{
+  "op": "path_matches",
+  "pattern": "docs/a.b.md",
+  "rel_path": "docs/aXb.md"
+}

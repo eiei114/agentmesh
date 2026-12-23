@@ -1,0 +1,38 @@
+{
+  "exclude_globs": [
+    "x"
+  ],
+  "include_globs": [
+    "a/**",
+    "b/**",
+    "c/**",
+    "d/**"
+  ],
+  "schema_version": "okf-poc-contract.v1",
+  "status_vocabulary": [
+    "draft",
+    "candidate",
+    "adopted",
+    "active",
+    "imported",
+    "in_progress",
+    "in_review",
+    "done",
+    "blocked",
+    "stale",
+    "archived",
+    "superseded",
+    "deprecated"
+  ],
+  "type_vocabulary": [
+    "Project",
+    "Decision",
+    "Issue",
+    "Concept",
+    "Reference",
+    "Playbook",
+    "AgentRun",
+    "Source",
+    "Status"
+  ]
+}
