@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "apply": false,
+  "stuck": [
+    "Seed planner"
+  ],
+  "dispatched": [],
+  "skipped": {
+    "job_open": 1
+  },
+  "errors": []
+}

@@ -1,0 +1,14 @@
+{
+  "op": "stuck_evidence",
+  "runs": [
+    {
+      "id": "run-2026-11-05",
+      "created_at": "2026-11-05",
+      "status": "completed",
+      "result": {
+        "output": "stopped. ```json\n{\"status\":\"blocked\",\"reason\":\"no fixed host command\"}\n```"
+      }
+    }
+  ],
+  "needed": 0
+}

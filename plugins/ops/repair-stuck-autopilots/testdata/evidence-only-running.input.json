@@ -1,0 +1,13 @@
+{
+  "op": "stuck_evidence",
+  "runs": [
+    {
+      "status": "running",
+      "created_at": "2026-11-15"
+    },
+    {
+      "status": "running",
+      "created_at": "2026-11-16"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "op": "run_outcome",
+  "run": {
+    "status": 123,
+    "result": {}
+  }
+}

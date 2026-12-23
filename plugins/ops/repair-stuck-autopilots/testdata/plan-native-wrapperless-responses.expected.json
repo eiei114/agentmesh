@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "apply": false,
+  "stuck": [
+    "Unwrapped"
+  ],
+  "dispatched": [
+    {
+      "autopilot": "Unwrapped",
+      "agent_id": "lead-1"
+    }
+  ],
+  "skipped": {},
+  "errors": []
+}

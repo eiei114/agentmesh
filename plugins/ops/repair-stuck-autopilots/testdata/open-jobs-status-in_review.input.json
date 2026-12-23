@@ -1,0 +1,13 @@
+{
+  "op": "open_jobs",
+  "issues": [
+    {
+      "id": "job-in_reviewap-in_review",
+      "status": "in_review",
+      "metadata": {
+        "scheduled_task_family": "autopilot-self-repair-v1",
+        "source_autopilot_id": "ap-in_review"
+      }
+    }
+  ]
+}

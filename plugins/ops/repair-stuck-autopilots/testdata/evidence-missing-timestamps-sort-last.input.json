@@ -1,0 +1,19 @@
+{
+  "op": "stuck_evidence",
+  "runs": [
+    {
+      "id": "a",
+      "status": "failed"
+    },
+    {
+      "id": "c",
+      "status": "failed",
+      "created_at": "2026-01-01"
+    },
+    {
+      "id": "b",
+      "status": "failed",
+      "created_at": ""
+    }
+  ]
+}

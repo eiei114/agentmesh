@@ -1,0 +1,59 @@
+{
+  "op": "plan_repair",
+  "autopilots_response": {
+    "autopilots": [
+      {
+        "id": "ap1",
+        "title": "Intake",
+        "status": "active"
+      }
+    ]
+  },
+  "runs_by_autopilot": {
+    "ap1": {
+      "runs": [
+        {
+          "id": "run-a",
+          "created_at": "a",
+          "status": "failed",
+          "failure_reason": "Codex error: The usage limit has been reached"
+        },
+        {
+          "id": "run-b",
+          "created_at": "b",
+          "status": "failed",
+          "failure_reason": "Codex error: The usage limit has been reached"
+        }
+      ]
+    }
+  },
+  "issues": [
+    {
+      "id": "job-todoap1",
+      "status": "todo",
+      "metadata": {
+        "scheduled_task_family": "autopilot-self-repair-v1",
+        "source_autopilot_id": "ap1"
+      }
+    }
+  ],
+  "attempts": {
+    "ap1": {
+      "count": 3,
+      "created_at": "2026-11-15T11:00:00+00:00"
+    }
+  },
+  "now": "2026-11-15T12:00:00Z",
+  "project_response": {
+    "project": {}
+  },
+  "workflow_response": {
+    "workflow": {}
+  },
+  "lane_slots": [
+    {
+      "lane": "lane-a",
+      "slots": 2
+    }
+  ]
+}

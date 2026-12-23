@@ -1,0 +1,49 @@
+{
+  "op": "plan_repair",
+  "autopilots_response": {
+    "autopilots": [
+      {
+        "id": "ap1",
+        "title": "x",
+        "status": "active"
+      }
+    ]
+  },
+  "runs_by_autopilot": {
+    "ap1": {
+      "runs": [
+        {
+          "id": "run-a",
+          "created_at": "a",
+          "status": "completed",
+          "result": {
+            "output": "stopped. ```json\n{\"status\":\"blocked\",\"reason\":\"no fixed host command\"}\n```"
+          }
+        },
+        {
+          "id": "run-b",
+          "created_at": "b",
+          "status": "completed",
+          "result": {
+            "output": "stopped. ```json\n{\"status\":\"blocked\",\"reason\":\"no fixed host command\"}\n```"
+          }
+        }
+      ]
+    }
+  },
+  "issues": [],
+  "attempts": {},
+  "now": "2026-11-15T12:00:00Z",
+  "project_response": {
+    "project": {}
+  },
+  "workflow_response": {
+    "workflow": {}
+  },
+  "lane_slots": [
+    {
+      "lane": "lane-a",
+      "slots": 2
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "ap-blocked": {
+    "id": "job-blockedap-blocked",
+    "status": "blocked",
+    "metadata": {
+      "scheduled_task_family": "autopilot-self-repair-v1",
+      "source_autopilot_id": "ap-blocked"
+    }
+  }
+}

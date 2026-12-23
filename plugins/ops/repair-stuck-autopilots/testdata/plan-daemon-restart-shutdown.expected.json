@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "apply": false,
+  "stuck": [
+    "Harvester"
+  ],
+  "dispatched": [],
+  "skipped": {
+    "daemon_interrupted": 1
+  },
+  "errors": []
+}

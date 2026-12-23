@@ -1,0 +1,4 @@
+{
+  "op": "external_failure_class",
+  "failure_reason": "wrapped: agent_error.provider_quota_limit: retry"
+}
