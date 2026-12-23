@@ -1,0 +1,14 @@
+{
+  "op": "graph_payload",
+  "bundle_files": {
+    "index.md": "# OKF PoC bundle index\n\n## Issue\n\n- [node](types/decision/adopted.md) — `source`\n- [node](types/decision/candidate.md) — `source`\n",
+    "types/decision/adopted.md": "---\nokf_id: \"decision--adopted\"\ntype: \"Decision\"\ntitle: \"Adopted\"\nsource_path: \"docs/adopted.md\"\nsource_hash: \"sha256:5e03df23c114afa551be248b93d29d6a0f43ac1c7654aee632c87a3d804287ab\"\ncontent_hash: \"sha256:content\"\nsources:\n  - source_path: \"docs/adopted.md\"\n    source_hash: \"sha256:5e03df23c114afa551be248b93d29d6a0f43ac1c7654aee632c87a3d804287ab\"\ngenerated:\n  exporter: \"okf-poc-exporter\"\n  version: \"okf-poc-exporter.v1\"\n  generated_at: \"2026-08-03T00:00:00Z\"\nverified:\n  status: unverified\nstatus: \"candidate\"\nstale_after: null\ntags: []\nrecord_status: \"adopted\"\ndecision_status: \"adopted\"\nlinks: []\n---\n\n# Adopted\n\nSee [candidate](candidate.md).\n",
+    "types/decision/candidate.md": "---\nokf_id: \"decision--candidate\"\ntype: \"Decision\"\ntitle: \"Candidate\"\nsource_path: \"docs/candidate.md\"\nsource_hash: \"sha256:4e3a7adf2f7e132adfcbd2028a086ef2c318a72cd9941d02247d79188789b204\"\ncontent_hash: \"sha256:content\"\nsources:\n  - source_path: \"docs/candidate.md\"\n    source_hash: \"sha256:4e3a7adf2f7e132adfcbd2028a086ef2c318a72cd9941d02247d79188789b204\"\ngenerated:\n  exporter: \"okf-poc-exporter\"\n  version: \"okf-poc-exporter.v1\"\n  generated_at: \"2026-08-03T00:00:00Z\"\nverified:\n  status: unverified\nstatus: \"candidate\"\nstale_after: null\ntags: []\nrecord_status: \"candidate\"\ndecision_status: \"candidate\"\nsupersedes:\n  - \"types/decision/adopted.md\"\nlinks:\n  - target: \"types/decision/adopted.md\"\n---\n\n# Candidate\n\nSee [adopted](adopted.md).\n"
+  },
+  "source_files": {
+    "docs/adopted.md": "# Adopted\n",
+    "docs/candidate.md": "# Candidate\n"
+  },
+  "generated_at": "2026-08-03T00:00:00Z",
+  "bundle_path": "bundle"
+}

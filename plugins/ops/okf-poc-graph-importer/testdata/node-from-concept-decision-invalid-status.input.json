@@ -1,0 +1,7 @@
+{
+  "op": "node_from_concept",
+  "bundle_files": {
+    "types/decision/d.md": "---\nokf_id: \"decision--d\"\ntype: \"Decision\"\ntitle: \"D\"\nsource_path: \"docs/a.md\"\nsource_hash: \"sha256:aa1237b773c38dbddef583c4868aaea7a44c5237ea7923aecca5513764b42d80\"\ncontent_hash: \"sha256:content\"\nsources:\n  - source_path: \"docs/a.md\"\n    source_hash: \"sha256:aa1237b773c38dbddef583c4868aaea7a44c5237ea7923aecca5513764b42d80\"\ngenerated:\n  exporter: \"okf-poc-exporter\"\n  version: \"okf-poc-exporter.v1\"\n  generated_at: \"2026-08-03T00:00:00Z\"\nverified:\n  status: unverified\nstatus: \"candidate\"\nstale_after: null\ntags: []\ndecision_status: \"bogus\"\nlinks: []\n---\n\n# D\n\nBody.\n"
+  },
+  "bundle_rel": "types/decision/d.md"
+}

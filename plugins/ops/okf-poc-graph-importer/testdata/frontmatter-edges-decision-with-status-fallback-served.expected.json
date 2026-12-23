@@ -1,0 +1,19 @@
+[
+  [
+    {
+      "confidence": 1.0,
+      "edge_id": "edge--2da9cfdade58dac24001f8d9",
+      "evidence_anchor": "frontmatter.links[0]",
+      "extractor": "okf-poc-graph-importer.v2",
+      "from_id": "decision--legacy",
+      "generated_at": "2026-08-03T00:00:00Z",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "source_hash": "sha256:decision--legacy",
+      "source_path": "docs/legacy.md",
+      "to_id": "issue--b"
+    }
+  ],
+  []
+]

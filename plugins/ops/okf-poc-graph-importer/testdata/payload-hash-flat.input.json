@@ -1,0 +1,7 @@
+{
+  "op": "normalized_payload_hash",
+  "payload": {
+    "b": 1,
+    "a": "x"
+  }
+}

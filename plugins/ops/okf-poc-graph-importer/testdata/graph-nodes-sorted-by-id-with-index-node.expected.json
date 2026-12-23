@@ -1,0 +1,147 @@
+{
+  "bundle_hash": "sha256:0e29c44d020e91d73284265d098e820b7eaf416549fd506ab9a1c027ee34b07c",
+  "bundle_path": "bundle",
+  "candidate_relation_policy": {
+    "embedding_candidate": {
+      "accepted_without_human_review": false,
+      "canonical_write_allowed": false,
+      "may_affect_ranking": false,
+      "may_be_displayed": true
+    },
+    "explicit": {
+      "canonical_write_allowed": false,
+      "may_affect_ranking": true,
+      "may_be_displayed": true,
+      "review_status_default": "accepted"
+    },
+    "llm_candidate": {
+      "accepted_without_human_review": false,
+      "canonical_write_allowed": false,
+      "may_affect_ranking": false,
+      "may_be_displayed": true
+    }
+  },
+  "edge_count": 3,
+  "edges": [
+    {
+      "confidence": 1.0,
+      "edge_id": "edge--84f319cc562e21ae200e64c6",
+      "evidence_anchor": "index.md:line:6",
+      "extractor": "okf-poc-graph-importer.v2",
+      "from_id": "source--okf-bundle-index",
+      "generated_at": "2026-08-03T00:00:00Z",
+      "origin": "explicit",
+      "relation_type": "documents",
+      "review_status": "accepted",
+      "source_hash": "sha256:eaa66eafa36b81497c5e28b2b1e7cb34df0053baddad8a4c1263a4e842360a94",
+      "source_path": "index.md",
+      "to_id": "alpha"
+    },
+    {
+      "confidence": 1.0,
+      "edge_id": "edge--aece3a92bc0400a2ee2efcc5",
+      "evidence_anchor": "index.md:line:5",
+      "extractor": "okf-poc-graph-importer.v2",
+      "from_id": "source--okf-bundle-index",
+      "generated_at": "2026-08-03T00:00:00Z",
+      "origin": "explicit",
+      "relation_type": "documents",
+      "review_status": "accepted",
+      "source_hash": "sha256:eaa66eafa36b81497c5e28b2b1e7cb34df0053baddad8a4c1263a4e842360a94",
+      "source_path": "index.md",
+      "to_id": "zeta"
+    },
+    {
+      "confidence": 1.0,
+      "edge_id": "edge--f9cdd0e622f144f355ed1d7e",
+      "evidence_anchor": "index.md:line:7",
+      "extractor": "okf-poc-graph-importer.v2",
+      "from_id": "source--okf-bundle-index",
+      "generated_at": "2026-08-03T00:00:00Z",
+      "origin": "explicit",
+      "relation_type": "documents",
+      "review_status": "accepted",
+      "source_hash": "sha256:eaa66eafa36b81497c5e28b2b1e7cb34df0053baddad8a4c1263a4e842360a94",
+      "source_path": "index.md",
+      "to_id": "source--okf-bundle-index-after"
+    }
+  ],
+  "generated_at": "2026-08-03T00:00:00Z",
+  "importer": "okf-poc-graph-importer",
+  "importer_version": "okf-poc-graph-importer.v2",
+  "node_count": 4,
+  "nodes": [
+    {
+      "adoption_mode": null,
+      "bundle_path": "types/issue/b.md",
+      "content_hash": "sha256:content",
+      "decision_kind": null,
+      "id": "alpha",
+      "impact": null,
+      "record_status": null,
+      "recorded_by": null,
+      "review_status": null,
+      "source_hash": "sha256:6351825030155836664876686dcff61b6a91254a0458537072a1b26ad151b5ce",
+      "source_path": "docs/al.md",
+      "status": "candidate",
+      "supersedes": [],
+      "title": "A",
+      "type": "Issue"
+    },
+    {
+      "adoption_mode": null,
+      "bundle_path": "index.md",
+      "content_hash": "sha256:eaa66eafa36b81497c5e28b2b1e7cb34df0053baddad8a4c1263a4e842360a94",
+      "decision_kind": null,
+      "id": "source--okf-bundle-index",
+      "impact": null,
+      "record_status": null,
+      "recorded_by": null,
+      "review_status": null,
+      "source_hash": "sha256:eaa66eafa36b81497c5e28b2b1e7cb34df0053baddad8a4c1263a4e842360a94",
+      "source_path": "index.md",
+      "status": "active",
+      "supersedes": [],
+      "title": "OKF PoC bundle index",
+      "type": "Source"
+    },
+    {
+      "adoption_mode": null,
+      "bundle_path": "types/issue/c.md",
+      "content_hash": "sha256:content",
+      "decision_kind": null,
+      "id": "source--okf-bundle-index-after",
+      "impact": null,
+      "record_status": null,
+      "recorded_by": null,
+      "review_status": null,
+      "source_hash": "sha256:2e7d2c03a9507ae265ecf5b5356885a53393a2029d241394997265a1a25aefc6",
+      "source_path": "docs/c.md",
+      "status": "candidate",
+      "supersedes": [],
+      "title": "C",
+      "type": "Issue"
+    },
+    {
+      "adoption_mode": null,
+      "bundle_path": "types/issue/a.md",
+      "content_hash": "sha256:content",
+      "decision_kind": null,
+      "id": "zeta",
+      "impact": null,
+      "record_status": null,
+      "recorded_by": null,
+      "review_status": null,
+      "source_hash": "sha256:594e519ae499312b29433b7dd8a97ff068defcba9755b6d5d00e84c524d67b06",
+      "source_path": "docs/z.md",
+      "status": "candidate",
+      "supersedes": [],
+      "title": "Z",
+      "type": "Issue"
+    }
+  ],
+  "normalized_graph_hash": "sha256:8f17373751baebab535d9604f23cc957802fe3ade637f0ea6925663cb71fa0ba",
+  "schema_version": "okf-derived-graph.v1",
+  "warning_count": 0,
+  "warnings": []
+}

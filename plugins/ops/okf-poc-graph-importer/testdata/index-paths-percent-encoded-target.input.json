@@ -1,0 +1,7 @@
+{
+  "op": "extract_index_concept_paths",
+  "bundle_files": {
+    "index.md": "[a](types/my%20note.md)\n",
+    "types/my note.md": "x"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "op": "resolve_metadata_target",
+  "raw_target": "types/issue/a.md",
+  "nodes": [
+    {
+      "id": "x",
+      "type": "Issue",
+      "title": "X",
+      "bundle_path": "types/issue/a.md",
+      "source_path": "docs/a.md",
+      "source_hash": "sha256:x",
+      "content_hash": null,
+      "status": null,
+      "record_status": null,
+      "decision_kind": null,
+      "recorded_by": null,
+      "review_status": null,
+      "adoption_mode": null,
+      "impact": null,
+      "supersedes": []
+    },
+    {
+      "id": "y",
+      "type": "Issue",
+      "title": "Y",
+      "bundle_path": "other.md",
+      "source_path": "types/issue/a.md",
+      "source_hash": "sha256:y",
+      "content_hash": null,
+      "status": null,
+      "record_status": null,
+      "decision_kind": null,
+      "recorded_by": null,
+      "review_status": null,
+      "adoption_mode": null,
+      "impact": null,
+      "supersedes": []
+    }
+  ]
+}

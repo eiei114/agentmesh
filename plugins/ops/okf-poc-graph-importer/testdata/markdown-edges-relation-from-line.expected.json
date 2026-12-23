@@ -1,0 +1,33 @@
+[
+  [
+    {
+      "confidence": 1.0,
+      "edge_id": "edge--5a1f5d9b49855c4d0c358d99",
+      "evidence_anchor": "line:4",
+      "extractor": "okf-poc-graph-importer.v2",
+      "from_id": "issue--a",
+      "generated_at": "2026-08-03T00:00:00Z",
+      "origin": "explicit",
+      "relation_type": "depends_on",
+      "review_status": "accepted",
+      "source_hash": "sha256:a",
+      "source_path": "docs/a.md",
+      "to_id": "issue--b"
+    },
+    {
+      "confidence": 1.0,
+      "edge_id": "edge--c010ab1b684a915c285e0346",
+      "evidence_anchor": "line:5",
+      "extractor": "okf-poc-graph-importer.v2",
+      "from_id": "issue--a",
+      "generated_at": "2026-08-03T00:00:00Z",
+      "origin": "explicit",
+      "relation_type": "verifies",
+      "review_status": "accepted",
+      "source_hash": "sha256:a",
+      "source_path": "docs/a.md",
+      "to_id": "issue--c"
+    }
+  ],
+  []
+]

@@ -1,0 +1,17 @@
+{
+  "adoption_mode": null,
+  "bundle_path": "types/issue/b.md",
+  "content_hash": null,
+  "decision_kind": null,
+  "id": "b",
+  "impact": null,
+  "record_status": null,
+  "recorded_by": null,
+  "review_status": null,
+  "source_hash": "sha256:b",
+  "source_path": "docs/b.md",
+  "status": null,
+  "supersedes": [],
+  "title": "B",
+  "type": "Issue"
+}

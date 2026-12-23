@@ -1,0 +1,9 @@
+{
+  "op": "graph_payload",
+  "bundle_files": {
+    "index.md": "# OKF PoC bundle index\n\n## Issue\n\n- [node](types/issue/gone.md) — `source`\n"
+  },
+  "source_files": {},
+  "generated_at": "2026-08-03T00:00:00Z",
+  "bundle_path": "bundle"
+}

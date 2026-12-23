@@ -1,0 +1,7 @@
+{
+  "op": "extract_index_concept_paths",
+  "bundle_files": {
+    "index.md": "[ノート](types/日本語.md)\n",
+    "types/日本語.md": "x"
+  }
+}

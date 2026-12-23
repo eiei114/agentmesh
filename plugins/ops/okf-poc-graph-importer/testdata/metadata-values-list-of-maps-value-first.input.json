@@ -1,0 +1,10 @@
+{
+  "op": "metadata_values",
+  "value": [
+    {
+      "value": "v.md",
+      "target": "t.md",
+      "path": "p.md"
+    }
+  ]
+}

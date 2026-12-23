@@ -1,0 +1,9 @@
+{
+  "op": "extract_index_concept_paths",
+  "bundle_files": {
+    "index.md": "[a](types/a.md) and [b](types/b.md) and [c](types/c.md)\n",
+    "types/a.md": "x",
+    "types/b.md": "x",
+    "types/c.md": "x"
+  }
+}

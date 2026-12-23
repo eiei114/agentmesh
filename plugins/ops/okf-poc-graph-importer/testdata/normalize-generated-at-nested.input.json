@@ -1,0 +1,15 @@
+{
+  "op": "normalize_generated_at_for_hash",
+  "value": {
+    "x": {
+      "generated_at": "t",
+      "y": [
+        {
+          "generated_at": "u",
+          "z": 1
+        },
+        2
+      ]
+    }
+  }
+}

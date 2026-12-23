@@ -1,0 +1,23 @@
+[
+  [
+    "types/issue/a.md"
+  ],
+  [
+    {
+      "actual_hash": null,
+      "bundle_path": "types/issue/gone.md",
+      "code": "missing_index_target",
+      "expected_hash": null,
+      "message": "index.md line 6 points to missing concept file: types/issue/gone.md",
+      "source_path": "index.md"
+    },
+    {
+      "actual_hash": null,
+      "bundle_path": "types/issue/gone.md",
+      "code": "missing_index_target",
+      "expected_hash": null,
+      "message": "index.md line 7 points to missing concept file: types/issue/gone.md",
+      "source_path": "index.md"
+    }
+  ]
+]

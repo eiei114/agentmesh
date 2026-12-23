@@ -1,0 +1,21 @@
+[
+  [],
+  [
+    {
+      "actual_hash": null,
+      "bundle_path": "types/issue/a.md",
+      "code": "missing_markdown_link_target",
+      "expected_hash": null,
+      "message": "body line 4 points to missing target: gone.md",
+      "source_path": "docs/a.md"
+    },
+    {
+      "actual_hash": null,
+      "bundle_path": "types/issue/a.md",
+      "code": "missing_markdown_link_target",
+      "expected_hash": null,
+      "message": "body line 6 points to missing target: ../x/gone.md#sec",
+      "source_path": "docs/a.md"
+    }
+  ]
+]

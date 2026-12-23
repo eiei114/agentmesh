@@ -1,0 +1,10 @@
+{
+  "op": "make_edge",
+  "from_id": "a",
+  "to_id": "b",
+  "relation_type": "related_candidate",
+  "source_path": "docs/a.md",
+  "source_hash": "sha256:aa",
+  "evidence_anchor": "line:2",
+  "generated_at": "2026-08-03T00:00:00Z"
+}

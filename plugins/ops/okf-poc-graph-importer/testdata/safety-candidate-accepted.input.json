@@ -1,0 +1,19 @@
+{
+  "op": "validate_edge_safety",
+  "edges": [
+    {
+      "edge_id": "edge--bad",
+      "from_id": "a",
+      "to_id": "b",
+      "relation_type": "references",
+      "source_path": "s.md",
+      "source_hash": "sha256:s",
+      "evidence_anchor": null,
+      "generated_at": "2026-08-03T00:00:00Z",
+      "confidence": 0.5,
+      "origin": "embedding_candidate",
+      "review_status": "accepted",
+      "extractor": "okf-poc-graph-importer.v2"
+    }
+  ]
+}

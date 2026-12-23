@@ -1,0 +1,36 @@
+[
+  {
+    "adoption_mode": null,
+    "bundle_path": "index.md",
+    "content_hash": "sha256:9112a8c441808675d06ca298107de7e02bc508c4b44c98535aec4874cebdb161",
+    "decision_kind": null,
+    "id": "source--okf-bundle-index",
+    "impact": null,
+    "record_status": null,
+    "recorded_by": null,
+    "review_status": null,
+    "source_hash": "sha256:9112a8c441808675d06ca298107de7e02bc508c4b44c98535aec4874cebdb161",
+    "source_path": "index.md",
+    "status": "active",
+    "supersedes": [],
+    "title": "OKF PoC bundle index",
+    "type": "Source"
+  },
+  [
+    {
+      "confidence": 1.0,
+      "edge_id": "edge--5d855c9da63db5edb8f020ef",
+      "evidence_anchor": "index.md:line:2",
+      "extractor": "okf-poc-graph-importer.v2",
+      "from_id": "source--okf-bundle-index",
+      "generated_at": "2026-08-03T00:00:00Z",
+      "origin": "explicit",
+      "relation_type": "documents",
+      "review_status": "accepted",
+      "source_hash": "sha256:9112a8c441808675d06ca298107de7e02bc508c4b44c98535aec4874cebdb161",
+      "source_path": "index.md",
+      "to_id": "issue--a"
+    }
+  ],
+  []
+]

@@ -1,0 +1,6 @@
+{
+  "op": "extract_index_concept_paths",
+  "bundle_files": {
+    "types/issue/a.md": "x"
+  }
+}

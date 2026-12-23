@@ -1,0 +1,8 @@
+{
+  "op": "extract_index_concept_paths",
+  "bundle_files": {
+    "index.md": "# OKF PoC bundle index\n\n## Issue\n\n- [node](types/issue/b.md) — `source`\n- [node](./types/issue/a.md) — `source`\n- [node](types/issue/a.md#sec) — `source`\n- [node](types/x/../issue/a.md) — `source`\n",
+    "types/issue/a.md": "x",
+    "types/issue/b.md": "x"
+  }
+}

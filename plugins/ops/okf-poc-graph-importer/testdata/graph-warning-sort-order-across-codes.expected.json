@@ -1,0 +1,197 @@
+{
+  "bundle_hash": "sha256:fe9ee8bc7022f5a996a035927b84a4cde1e9720b25cf48d0e783db2a785b8839",
+  "bundle_path": "bundle",
+  "candidate_relation_policy": {
+    "embedding_candidate": {
+      "accepted_without_human_review": false,
+      "canonical_write_allowed": false,
+      "may_affect_ranking": false,
+      "may_be_displayed": true
+    },
+    "explicit": {
+      "canonical_write_allowed": false,
+      "may_affect_ranking": true,
+      "may_be_displayed": true,
+      "review_status_default": "accepted"
+    },
+    "llm_candidate": {
+      "accepted_without_human_review": false,
+      "canonical_write_allowed": false,
+      "may_affect_ranking": false,
+      "may_be_displayed": true
+    }
+  },
+  "edge_count": 2,
+  "edges": [
+    {
+      "confidence": 1.0,
+      "edge_id": "edge--22aceeeec7a4215cf4d639b2",
+      "evidence_anchor": "index.md:line:7",
+      "extractor": "okf-poc-graph-importer.v2",
+      "from_id": "source--okf-bundle-index",
+      "generated_at": "2026-08-03T00:00:00Z",
+      "origin": "explicit",
+      "relation_type": "documents",
+      "review_status": "accepted",
+      "source_hash": "sha256:be414f95edbdaa782fa2a0eed606e4b21e6d2d3807d63418e663d3b623e00c95",
+      "source_path": "index.md",
+      "to_id": "issue--a"
+    },
+    {
+      "confidence": 1.0,
+      "edge_id": "edge--25a8c3d8fa983328990f5504",
+      "evidence_anchor": "index.md:line:5",
+      "extractor": "okf-poc-graph-importer.v2",
+      "from_id": "source--okf-bundle-index",
+      "generated_at": "2026-08-03T00:00:00Z",
+      "origin": "explicit",
+      "relation_type": "documents",
+      "review_status": "accepted",
+      "source_hash": "sha256:be414f95edbdaa782fa2a0eed606e4b21e6d2d3807d63418e663d3b623e00c95",
+      "source_path": "index.md",
+      "to_id": "issue--z"
+    }
+  ],
+  "generated_at": "2026-08-03T00:00:00Z",
+  "importer": "okf-poc-graph-importer",
+  "importer_version": "okf-poc-graph-importer.v2",
+  "node_count": 3,
+  "nodes": [
+    {
+      "adoption_mode": null,
+      "bundle_path": "types/issue/a.md",
+      "content_hash": "sha256:content",
+      "decision_kind": null,
+      "id": "issue--a",
+      "impact": null,
+      "record_status": null,
+      "recorded_by": null,
+      "review_status": null,
+      "source_hash": "sha256:ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb",
+      "source_path": "docs/a.md",
+      "status": "candidate",
+      "supersedes": [],
+      "title": "A",
+      "type": "Issue"
+    },
+    {
+      "adoption_mode": null,
+      "bundle_path": "types/issue/z.md",
+      "content_hash": "sha256:content",
+      "decision_kind": null,
+      "id": "issue--z",
+      "impact": null,
+      "record_status": null,
+      "recorded_by": null,
+      "review_status": null,
+      "source_hash": "sha256:594e519ae499312b29433b7dd8a97ff068defcba9755b6d5d00e84c524d67b06",
+      "source_path": "docs/z.md",
+      "status": "candidate",
+      "supersedes": [],
+      "title": "Z",
+      "type": "Issue"
+    },
+    {
+      "adoption_mode": null,
+      "bundle_path": "index.md",
+      "content_hash": "sha256:be414f95edbdaa782fa2a0eed606e4b21e6d2d3807d63418e663d3b623e00c95",
+      "decision_kind": null,
+      "id": "source--okf-bundle-index",
+      "impact": null,
+      "record_status": null,
+      "recorded_by": null,
+      "review_status": null,
+      "source_hash": "sha256:be414f95edbdaa782fa2a0eed606e4b21e6d2d3807d63418e663d3b623e00c95",
+      "source_path": "index.md",
+      "status": "active",
+      "supersedes": [],
+      "title": "OKF PoC bundle index",
+      "type": "Source"
+    }
+  ],
+  "normalized_graph_hash": "sha256:766e2245f4b291355815547924d2e0bd62f695989d594ed690118a0629d379fe",
+  "schema_version": "okf-derived-graph.v1",
+  "warning_count": 10,
+  "warnings": [
+    {
+      "actual_hash": null,
+      "bundle_path": "types/issue/z.md",
+      "code": "missing_frontmatter_link_target",
+      "expected_hash": null,
+      "message": "frontmatter.links[0] points to missing target: types/issue/ghost.md",
+      "source_path": "docs/z.md"
+    },
+    {
+      "actual_hash": null,
+      "bundle_path": "types/issue/also-gone.md",
+      "code": "missing_index_edge_target",
+      "expected_hash": null,
+      "message": "index.md line 8 points to missing target: types/issue/also-gone.md",
+      "source_path": "index.md"
+    },
+    {
+      "actual_hash": null,
+      "bundle_path": "types/issue/gone.md",
+      "code": "missing_index_edge_target",
+      "expected_hash": null,
+      "message": "index.md line 6 points to missing target: types/issue/gone.md",
+      "source_path": "index.md"
+    },
+    {
+      "actual_hash": null,
+      "bundle_path": "types/issue/also-gone.md",
+      "code": "missing_index_target",
+      "expected_hash": null,
+      "message": "index.md line 8 points to missing concept file: types/issue/also-gone.md",
+      "source_path": "index.md"
+    },
+    {
+      "actual_hash": null,
+      "bundle_path": "types/issue/gone.md",
+      "code": "missing_index_target",
+      "expected_hash": null,
+      "message": "index.md line 6 points to missing concept file: types/issue/gone.md",
+      "source_path": "index.md"
+    },
+    {
+      "actual_hash": null,
+      "bundle_path": "types/issue/a.md",
+      "code": "missing_markdown_link_target",
+      "expected_hash": null,
+      "message": "body line 4 points to missing target: also-nope.md",
+      "source_path": "docs/a.md"
+    },
+    {
+      "actual_hash": null,
+      "bundle_path": "types/issue/z.md",
+      "code": "missing_markdown_link_target",
+      "expected_hash": null,
+      "message": "body line 4 points to missing target: nope.md",
+      "source_path": "docs/z.md"
+    },
+    {
+      "actual_hash": null,
+      "bundle_path": "types/issue/a.md",
+      "code": "missing_source",
+      "expected_hash": "sha256:ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb",
+      "message": "source note is missing for issue--a",
+      "source_path": "docs/a.md"
+    },
+    {
+      "actual_hash": null,
+      "bundle_path": "types/issue/z.md",
+      "code": "missing_supersedes_target",
+      "expected_hash": null,
+      "message": "supersedes[0] points to missing target: types/issue/ghost2.md",
+      "source_path": "docs/z.md"
+    },
+    {
+      "actual_hash": "sha256:8cbb61022c6e1577ae9dd5954bd7dba909a9541274ddcee0f5810f2c999d6745",
+      "bundle_path": "types/issue/z.md",
+      "code": "stale_source_hash",
+      "expected_hash": "sha256:594e519ae499312b29433b7dd8a97ff068defcba9755b6d5d00e84c524d67b06",
+      "message": "source hash differs for issue--z",
+      "source_path": "docs/z.md"
+    }
+  ]
+}

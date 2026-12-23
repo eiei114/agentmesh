@@ -1,0 +1,25 @@
+{
+  "op": "verify_source_hashes",
+  "nodes": [
+    {
+      "id": "c",
+      "type": "Issue",
+      "title": "C",
+      "bundle_path": "types/c.md",
+      "source_path": "docs/c.md",
+      "source_hash": "sha256:911169ddaaf146aff539f58c26c489af3b892dff0fe283c1c264c65ae5aa59a2",
+      "content_hash": null,
+      "status": null,
+      "record_status": null,
+      "decision_kind": null,
+      "recorded_by": null,
+      "review_status": null,
+      "adoption_mode": null,
+      "impact": null,
+      "supersedes": []
+    }
+  ],
+  "source_files": {
+    "docs/c.md": "a\r\nb\r\n"
+  }
+}

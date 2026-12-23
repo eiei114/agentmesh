@@ -1,0 +1,40 @@
+{
+  "op": "resolve_metadata_target",
+  "raw_target": "shared.md",
+  "nodes": [
+    {
+      "id": "first",
+      "type": "Issue",
+      "title": "FIRST",
+      "bundle_path": "types/a.md",
+      "source_path": "shared.md",
+      "source_hash": "sha256:first",
+      "content_hash": null,
+      "status": null,
+      "record_status": null,
+      "decision_kind": null,
+      "recorded_by": null,
+      "review_status": null,
+      "adoption_mode": null,
+      "impact": null,
+      "supersedes": []
+    },
+    {
+      "id": "second",
+      "type": "Issue",
+      "title": "SECOND",
+      "bundle_path": "types/b.md",
+      "source_path": "./shared.md",
+      "source_hash": "sha256:second",
+      "content_hash": null,
+      "status": null,
+      "record_status": null,
+      "decision_kind": null,
+      "recorded_by": null,
+      "review_status": null,
+      "adoption_mode": null,
+      "impact": null,
+      "supersedes": []
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "op": "normalize_bundle_rel",
+  "rel": "a/../b.md"
+}
