@@ -1,0 +1,4 @@
+{
+  "op": "parse_frontmatter_block",
+  "frontmatter": "items:\n  - \n  - a: 1\n"
+}

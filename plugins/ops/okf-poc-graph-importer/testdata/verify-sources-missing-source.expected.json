@@ -1,0 +1,10 @@
+[
+  {
+    "actual_hash": null,
+    "bundle_path": "types/b.md",
+    "code": "missing_source",
+    "expected_hash": "sha256:a81d3fbddd441e2d690b9c03c18251323a295c8eb8ebbfb81ca45b63bf8d5a06",
+    "message": "source note is missing for b",
+    "source_path": "docs/b.md"
+  }
+]

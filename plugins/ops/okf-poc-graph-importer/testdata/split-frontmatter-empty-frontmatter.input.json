@@ -1,0 +1,5 @@
+{
+  "op": "split_frontmatter",
+  "text": "---\n---\nBody",
+  "rel_path": "types/a.md"
+}

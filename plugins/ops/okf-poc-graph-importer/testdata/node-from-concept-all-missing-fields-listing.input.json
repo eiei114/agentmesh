@@ -1,0 +1,7 @@
+{
+  "op": "node_from_concept",
+  "bundle_files": {
+    "types/issue/a.md": "---\nx: 1\n---\nBody\n"
+  },
+  "bundle_rel": "types/issue/a.md"
+}

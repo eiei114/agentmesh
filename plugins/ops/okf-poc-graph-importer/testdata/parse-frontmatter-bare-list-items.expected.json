@@ -1,0 +1,10 @@
+{
+  "supersedes": [
+    {
+      "value": "types/a.md"
+    },
+    {
+      "value": "types/b.md"
+    }
+  ]
+}

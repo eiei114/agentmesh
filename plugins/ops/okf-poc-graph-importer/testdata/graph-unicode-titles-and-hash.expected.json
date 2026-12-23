@@ -1,0 +1,104 @@
+{
+  "bundle_hash": "sha256:007610d8a72b2438fae1c29db8f3adf57e997adfcb7009b731db24024e447d31",
+  "bundle_path": "bundle",
+  "candidate_relation_policy": {
+    "embedding_candidate": {
+      "accepted_without_human_review": false,
+      "canonical_write_allowed": false,
+      "may_affect_ranking": false,
+      "may_be_displayed": true
+    },
+    "explicit": {
+      "canonical_write_allowed": false,
+      "may_affect_ranking": true,
+      "may_be_displayed": true,
+      "review_status_default": "accepted"
+    },
+    "llm_candidate": {
+      "accepted_without_human_review": false,
+      "canonical_write_allowed": false,
+      "may_affect_ranking": false,
+      "may_be_displayed": true
+    }
+  },
+  "edge_count": 2,
+  "edges": [
+    {
+      "confidence": 1.0,
+      "edge_id": "edge--e595161f751f9e667a7b71b4",
+      "evidence_anchor": "index.md:line:5",
+      "extractor": "okf-poc-graph-importer.v2",
+      "from_id": "source--okf-bundle-index",
+      "generated_at": "2026-08-03T00:00:00Z",
+      "origin": "explicit",
+      "relation_type": "documents",
+      "review_status": "accepted",
+      "source_hash": "sha256:6de7346b6990a9d95a7b8b92ccd4bd15d04122837cb2b0e8d4a874d3eb690100",
+      "source_path": "index.md",
+      "to_id": "issue--jp"
+    },
+    {
+      "confidence": 1.0,
+      "edge_id": "edge--f013b1376527c32db9dd8c2e",
+      "evidence_anchor": "line:4",
+      "extractor": "okf-poc-graph-importer.v2",
+      "from_id": "issue--jp",
+      "generated_at": "2026-08-03T00:00:00Z",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "source_hash": "sha256:a43d56ae90ff2daebd847bf06f9c0a7b416f48f89b6e9dbefe7886540c94b550",
+      "source_path": "docs/日本語.md",
+      "to_id": "issue--jp"
+    }
+  ],
+  "generated_at": "2026-08-03T00:00:00Z",
+  "importer": "okf-poc-graph-importer",
+  "importer_version": "okf-poc-graph-importer.v2",
+  "node_count": 2,
+  "nodes": [
+    {
+      "adoption_mode": null,
+      "bundle_path": "types/日本語.md",
+      "content_hash": "sha256:content",
+      "decision_kind": null,
+      "id": "issue--jp",
+      "impact": null,
+      "namespace": "project:日本",
+      "record_status": null,
+      "recorded_by": null,
+      "review_status": null,
+      "sensitivity": "internal",
+      "source_hash": "sha256:a43d56ae90ff2daebd847bf06f9c0a7b416f48f89b6e9dbefe7886540c94b550",
+      "source_path": "docs/日本語.md",
+      "status": "candidate",
+      "supersedes": [],
+      "title": "日本語のタイトル ☃",
+      "type": "Issue"
+    },
+    {
+      "adoption_mode": null,
+      "bundle_path": "index.md",
+      "content_hash": "sha256:6de7346b6990a9d95a7b8b92ccd4bd15d04122837cb2b0e8d4a874d3eb690100",
+      "decision_kind": null,
+      "id": "source--okf-bundle-index",
+      "impact": null,
+      "namespace": "project:日本",
+      "record_status": null,
+      "recorded_by": null,
+      "review_status": null,
+      "sensitivity": "internal",
+      "source_hash": "sha256:6de7346b6990a9d95a7b8b92ccd4bd15d04122837cb2b0e8d4a874d3eb690100",
+      "source_path": "index.md",
+      "status": "active",
+      "supersedes": [],
+      "title": "OKF PoC bundle index",
+      "type": "Source"
+    }
+  ],
+  "normalized_graph_hash": "sha256:0cc487cf4200ae458332d29d951788285d715e1f55e6b2000e3c88e13880b013",
+  "schema_version": "okf-derived-graph.v2",
+  "serving_valid": true,
+  "warning_count": 0,
+  "warnings": []
+}

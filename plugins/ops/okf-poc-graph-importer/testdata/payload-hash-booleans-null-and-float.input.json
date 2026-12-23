@@ -1,0 +1,11 @@
+{
+  "op": "normalized_payload_hash",
+  "payload": {
+    "t": true,
+    "f": false,
+    "n": null,
+    "c": 1.0,
+    "h": 0.5,
+    "i": 10
+  }
+}

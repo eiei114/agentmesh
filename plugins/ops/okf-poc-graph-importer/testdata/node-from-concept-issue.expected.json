@@ -1,0 +1,17 @@
+{
+  "adoption_mode": null,
+  "bundle_path": "types/issue/a.md",
+  "content_hash": "sha256:content",
+  "decision_kind": null,
+  "id": "issue--a",
+  "impact": null,
+  "record_status": null,
+  "recorded_by": null,
+  "review_status": null,
+  "source_hash": "sha256:aa1237b773c38dbddef583c4868aaea7a44c5237ea7923aecca5513764b42d80",
+  "source_path": "docs/a.md",
+  "status": "candidate",
+  "supersedes": [],
+  "title": "A \"quoted\" title",
+  "type": "Issue"
+}

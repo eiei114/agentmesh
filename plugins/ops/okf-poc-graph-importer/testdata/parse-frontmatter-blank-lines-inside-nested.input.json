@@ -1,0 +1,4 @@
+{
+  "op": "parse_frontmatter_block",
+  "frontmatter": "m:\n  a: 1\n\n  b: 2\nz: 3\n"
+}

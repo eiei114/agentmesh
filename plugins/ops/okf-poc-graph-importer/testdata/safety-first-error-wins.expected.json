@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "explicit edge must be accepted in this deterministic graph: edge--first"
+  }
+}

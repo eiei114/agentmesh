@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "v2 graph output requires --namespace and --sensitivity"
+  }
+}

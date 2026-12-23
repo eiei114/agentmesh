@@ -1,0 +1,5 @@
+{
+  "op": "resolve_bundle_link",
+  "from_rel": "types/issue/a.md",
+  "href": "../../../outside.md"
+}

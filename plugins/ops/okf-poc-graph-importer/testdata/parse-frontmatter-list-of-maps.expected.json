@@ -1,0 +1,13 @@
+{
+  "after": "ok",
+  "links": [
+    {
+      "label": "A",
+      "target": "a.md"
+    },
+    {
+      "source": "B",
+      "target": "b.md"
+    }
+  ]
+}

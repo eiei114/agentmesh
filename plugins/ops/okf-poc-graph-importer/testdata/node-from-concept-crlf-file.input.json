@@ -1,0 +1,7 @@
+{
+  "op": "node_from_concept",
+  "bundle_files": {
+    "types/issue/a.md": "---\r\nokf_id: \"issue--a\"\r\ntype: \"Issue\"\r\ntitle: \"A \\\"quoted\\\" title\"\r\nsource_path: \"docs/a.md\"\r\nsource_hash: \"sha256:aa1237b773c38dbddef583c4868aaea7a44c5237ea7923aecca5513764b42d80\"\r\ncontent_hash: \"sha256:content\"\r\nsources:\r\n  - source_path: \"docs/a.md\"\r\n    source_hash: \"sha256:aa1237b773c38dbddef583c4868aaea7a44c5237ea7923aecca5513764b42d80\"\r\ngenerated:\r\n  exporter: \"okf-poc-exporter\"\r\n  version: \"okf-poc-exporter.v1\"\r\n  generated_at: \"2026-08-03T00:00:00Z\"\r\nverified:\r\n  status: unverified\r\nstatus: \"candidate\"\r\nstale_after: null\r\ntags: []\r\nlinks: []\r\n---\r\n\r\n# A \\\"quoted\\\" title\r\n\r\nBody.\r\n"
+  },
+  "bundle_rel": "types/issue/a.md"
+}

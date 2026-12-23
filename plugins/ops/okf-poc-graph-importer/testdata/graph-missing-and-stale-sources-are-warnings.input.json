@@ -1,0 +1,13 @@
+{
+  "op": "graph_payload",
+  "bundle_files": {
+    "index.md": "# OKF PoC bundle index\n\n## Issue\n\n- [node](types/issue/stale.md) — `source`\n- [node](types/issue/missing.md) — `source`\n",
+    "types/issue/stale.md": "---\nokf_id: \"issue--stale\"\ntype: \"Issue\"\ntitle: \"Stale\"\nsource_path: \"4_project/demo/issues/01-a.md\"\nsource_hash: \"sha256:aa1237b773c38dbddef583c4868aaea7a44c5237ea7923aecca5513764b42d80\"\ncontent_hash: \"sha256:content\"\nsources:\n  - source_path: \"4_project/demo/issues/01-a.md\"\n    source_hash: \"sha256:aa1237b773c38dbddef583c4868aaea7a44c5237ea7923aecca5513764b42d80\"\ngenerated:\n  exporter: \"okf-poc-exporter\"\n  version: \"okf-poc-exporter.v1\"\n  generated_at: \"2026-08-03T00:00:00Z\"\nverified:\n  status: unverified\nstatus: \"candidate\"\nstale_after: null\ntags: []\nlinks: []\n---\n\n# Stale\n\nBody.\n",
+    "types/issue/missing.md": "---\nokf_id: \"issue--missing\"\ntype: \"Issue\"\ntitle: \"Missing\"\nsource_path: \"4_project/demo/issues/missing.md\"\nsource_hash: \"sha256:missing\"\ncontent_hash: \"sha256:content\"\nsources:\n  - source_path: \"4_project/demo/issues/missing.md\"\n    source_hash: \"sha256:missing\"\ngenerated:\n  exporter: \"okf-poc-exporter\"\n  version: \"okf-poc-exporter.v1\"\n  generated_at: \"2026-08-03T00:00:00Z\"\nverified:\n  status: unverified\nstatus: \"candidate\"\nstale_after: null\ntags: []\nlinks: []\n---\n\n# Missing\n\nBody.\n"
+  },
+  "source_files": {
+    "4_project/demo/issues/01-a.md": "# changed\n"
+  },
+  "generated_at": "2026-08-03T00:00:00Z",
+  "bundle_path": "bundle"
+}

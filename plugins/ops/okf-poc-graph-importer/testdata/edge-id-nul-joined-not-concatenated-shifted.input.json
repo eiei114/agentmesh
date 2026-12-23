@@ -1,0 +1,8 @@
+{
+  "op": "edge_id_for",
+  "from_id": "a",
+  "to_id": "bc",
+  "relation_type": "references",
+  "source_path": "s",
+  "evidence_anchor": null
+}

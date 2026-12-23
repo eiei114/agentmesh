@@ -1,0 +1,12 @@
+{
+  "op": "graph_payload",
+  "bundle_files": {
+    "index.md": "# OKF PoC bundle index\n\n## Issue\n\n- [node](types/decision/d.md) — `source`\n",
+    "types/decision/d.md": "---\nokf_id: \"decision--d\"\ntype: \"Decision\"\ntitle: \"D\"\nsource_path: \"docs/d.md\"\nsource_hash: \"sha256:18ac3e7343f016890c510e93f935261169d9e3f565436429830faf0934f4f8e4\"\ncontent_hash: \"sha256:content\"\nsources:\n  - source_path: \"docs/d.md\"\n    source_hash: \"sha256:18ac3e7343f016890c510e93f935261169d9e3f565436429830faf0934f4f8e4\"\ngenerated:\n  exporter: \"okf-poc-exporter\"\n  version: \"okf-poc-exporter.v1\"\n  generated_at: \"2026-08-03T00:00:00Z\"\nverified:\n  status: unverified\nstatus: \"candidate\"\nstale_after: null\ntags: []\ndecision_status: \"bogus\"\nlinks: []\n---\n\n# D\n\nBody.\n"
+  },
+  "source_files": {
+    "docs/d.md": "d"
+  },
+  "generated_at": "2026-08-03T00:00:00Z",
+  "bundle_path": "bundle"
+}

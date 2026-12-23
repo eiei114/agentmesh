@@ -1,0 +1,4 @@
+{
+  "op": "parse_frontmatter_block",
+  "frontmatter": "a: \"x\"\nb: 'y'\nc: plain\nd:   spaced   \n"
+}
