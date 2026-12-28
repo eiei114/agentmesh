@@ -1,0 +1,4 @@
+{
+  "op": "parse_frontmatter_block",
+  "frontmatter": "supersedes:\n  - types/a.md\n  - \"types/b.md\"\n"
+}

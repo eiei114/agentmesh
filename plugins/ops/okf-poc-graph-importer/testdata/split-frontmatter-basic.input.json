@@ -1,0 +1,5 @@
+{
+  "op": "split_frontmatter",
+  "text": "---\na: 1\nb: 2\n---\n\n# Title\n\nBody\n",
+  "rel_path": "types/a.md"
+}

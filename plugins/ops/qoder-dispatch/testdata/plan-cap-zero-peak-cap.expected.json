@@ -1,0 +1,30 @@
+{
+  "actions": [
+    {
+      "action": "wait_capacity",
+      "busy": 0,
+      "cap": 0,
+      "source": "DOT-1",
+      "source_id": "s1"
+    },
+    {
+      "action": "wait_capacity",
+      "busy": 0,
+      "cap": 0,
+      "source": "DOT-2",
+      "source_id": "s2"
+    },
+    {
+      "action": "wait_capacity",
+      "busy": 0,
+      "cap": 0,
+      "source": "DOT-3",
+      "source_id": "s3"
+    }
+  ],
+  "agent_id": "peak",
+  "busy": 0,
+  "cap": 0,
+  "paid_walled": false,
+  "window": "peak"
+}

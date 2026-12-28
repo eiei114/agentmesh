@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "apply": false,
+  "stuck": [
+    "A",
+    "Ext"
+  ],
+  "dispatched": [],
+  "skipped": {
+    "provider_quota": 1,
+    "no_free_lane": 1
+  },
+  "errors": []
+}

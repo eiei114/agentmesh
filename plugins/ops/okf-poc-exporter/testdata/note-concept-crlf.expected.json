@@ -1,0 +1,28 @@
+{
+  "adoption_mode": null,
+  "body": "# H\nBody\n",
+  "decision_kind": null,
+  "frontmatter": {
+    "tags": [
+      "a"
+    ],
+    "title": "Crlf Note"
+  },
+  "impact": null,
+  "okf_id": "concept--notes-a",
+  "okf_type": "Concept",
+  "output_rel": "types/Concept/notes-a.md",
+  "record_status": null,
+  "recorded_by": null,
+  "rel_path": "Notes/a.md",
+  "review_status": null,
+  "source_hash": "sha256:dde4c4feb703983617d8bf41ba57144bf0c441214dbfe3e8e692e7917f65d8e6",
+  "source_refs": [],
+  "status": "draft",
+  "supersedes": [],
+  "tags": [
+    "a"
+  ],
+  "text": "---\r\ntitle: Crlf Note\r\ntags:\r\n  - a\r\n---\r\n# H\r\nBody\r\n",
+  "title": "Crlf Note"
+}

@@ -1,0 +1,5 @@
+{
+  "op": "parse_frontmatter",
+  "rel_path": "docs/a.md",
+  "text": "---\na: null\nb: ~\nc: true\nd: False\ne: 'single'\nf: \"double\"\ng: [x, 'y']\nh: plain\ni: 5\n---\nB\n"
+}

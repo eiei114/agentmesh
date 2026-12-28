@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "invalid Decision Record metadata in types/decision/d.md: invalid adoption_mode: magic"
+  }
+}

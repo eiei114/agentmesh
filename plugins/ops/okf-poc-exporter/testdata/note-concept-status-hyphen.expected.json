@@ -1,0 +1,23 @@
+{
+  "adoption_mode": null,
+  "body": "B\n",
+  "decision_kind": null,
+  "frontmatter": {
+    "status": "in-review"
+  },
+  "impact": null,
+  "okf_id": "concept--notes-a",
+  "okf_type": "Concept",
+  "output_rel": "types/Concept/notes-a.md",
+  "record_status": null,
+  "recorded_by": null,
+  "rel_path": "Notes/a.md",
+  "review_status": null,
+  "source_hash": "sha256:fc3a76047cfbc99fd32525cc45fbc3018edd2974672f8e3d58383750c1b73cde",
+  "source_refs": [],
+  "status": "in_review",
+  "supersedes": [],
+  "tags": [],
+  "text": "---\nstatus: in-review\n---\nB\n",
+  "title": "a"
+}

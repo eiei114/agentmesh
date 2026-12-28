@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "concept file has no frontmatter: types/decision/cand.md"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "op": "normalized_payload_hash",
+  "payload": {
+    "s": "quote\" backslash\\ newline\n tab\t control\u0001 del slash/"
+  }
+}

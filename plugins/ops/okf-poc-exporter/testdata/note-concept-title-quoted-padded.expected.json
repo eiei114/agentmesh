@@ -1,0 +1,23 @@
+{
+  "adoption_mode": null,
+  "body": "body\n",
+  "decision_kind": null,
+  "frontmatter": {
+    "title": "  padded  "
+  },
+  "impact": null,
+  "okf_id": "concept--notes-a",
+  "okf_type": "Concept",
+  "output_rel": "types/Concept/notes-a.md",
+  "record_status": null,
+  "recorded_by": null,
+  "rel_path": "Notes/a.md",
+  "review_status": null,
+  "source_hash": "sha256:1e6ecceae02a894955def24004978f88bd186e9f2e5d7691cdd29e24c43b2e79",
+  "source_refs": [],
+  "status": "draft",
+  "supersedes": [],
+  "tags": [],
+  "text": "---\ntitle: \"  padded  \"\n---\nbody\n",
+  "title": "padded"
+}

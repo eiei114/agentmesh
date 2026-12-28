@@ -1,0 +1,7 @@
+{
+  "op": "normalized_payload_hash",
+  "payload": {
+    "title": "日本語 ☃ 😀",
+    "日本": "語"
+  }
+}

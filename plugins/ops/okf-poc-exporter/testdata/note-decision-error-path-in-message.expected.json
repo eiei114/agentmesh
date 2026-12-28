@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "invalid Decision Record metadata in 4_Project/Demo/Decision/日本.md: invalid decision_status: maybe"
+  }
+}

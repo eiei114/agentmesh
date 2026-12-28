@@ -1,0 +1,66 @@
+{
+  "assignee_responses": {
+    "cheap": {
+      "issues": [
+        {
+          "assignee_id": "cheap",
+          "id": "s1",
+          "identifier": "FROM-CHEAP",
+          "project_id": "p1",
+          "status": "in_review"
+        }
+      ]
+    },
+    "peak": {
+      "issues": [
+        {
+          "assignee_id": "peak",
+          "id": "s1",
+          "identifier": "FROM-PEAK",
+          "project_id": "p1",
+          "status": "in_review"
+        }
+      ]
+    }
+  },
+  "config": {
+    "cap_offpeak": 3,
+    "cap_peak": 5,
+    "child_timeout_minutes": 90,
+    "offpeak_agent_id": "cheap",
+    "offpeak_utc": [
+      14,
+      24
+    ],
+    "peak_agent_id": "peak",
+    "workflow_id": "wf"
+  },
+  "messages_by_run": {},
+  "now": "2026-12-02T03:00:00+00:00",
+  "op": "plan",
+  "paid_walled": false,
+  "runs_by_source": {
+    "s1": {
+      "runs": [
+        {
+          "agent_id": "cheap",
+          "created_at": "2026-12-02T03:00:00+00:00",
+          "id": "r1",
+          "started_at": "2026-12-02T03:00:00+00:00",
+          "status": "running"
+        }
+      ]
+    }
+  },
+  "todo_response": {
+    "issues": []
+  },
+  "workflow_response": {
+    "workflow": {
+      "id": "wf",
+      "project_ids": [
+        "p1"
+      ]
+    }
+  }
+}

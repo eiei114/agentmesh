@@ -1,0 +1,7 @@
+{
+  "op": "node_from_concept",
+  "bundle_files": {
+    "types/issue/a.md": "---\nokf_id: \"issue--jp\"\ntype: \"Issue\"\ntitle: \"日本語\"\nsource_path: \"docs/a.md\"\nsource_hash: \"sha256:aa1237b773c38dbddef583c4868aaea7a44c5237ea7923aecca5513764b42d80\"\ncontent_hash: \"sha256:content\"\nsources:\n  - source_path: \"docs/a.md\"\n    source_hash: \"sha256:aa1237b773c38dbddef583c4868aaea7a44c5237ea7923aecca5513764b42d80\"\ngenerated:\n  exporter: \"okf-poc-exporter\"\n  version: \"okf-poc-exporter.v1\"\n  generated_at: \"2026-08-03T00:00:00Z\"\nverified:\n  status: unverified\nstatus: \"candidate\"\nstale_after: null\ntags: []\nlinks: []\n---\n\n# 日本語\n\nBody.\n"
+  },
+  "bundle_rel": "types/issue/a.md"
+}

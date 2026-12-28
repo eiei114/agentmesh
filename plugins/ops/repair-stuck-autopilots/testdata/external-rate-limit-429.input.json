@@ -1,0 +1,4 @@
+{
+  "op": "external_failure_class",
+  "failure_reason": "429: {\"type\":\"rate_limit_error\",\"message\":\"Rate limit exceeded. Please try again later.\"}"
+}

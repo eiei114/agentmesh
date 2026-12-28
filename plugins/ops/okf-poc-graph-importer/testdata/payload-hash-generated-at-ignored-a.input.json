@@ -1,0 +1,10 @@
+{
+  "op": "normalized_payload_hash",
+  "payload": {
+    "generated_at": "2026-01-01T00:00:00Z",
+    "n": [
+      1,
+      2
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "adoption_mode": null,
+  "body": "# Map\n",
+  "decision_kind": null,
+  "frontmatter": {
+    "title": "Map"
+  },
+  "impact": null,
+  "okf_id": "project--context-map",
+  "okf_type": "Project",
+  "output_rel": "types/Project/context-map.md",
+  "record_status": null,
+  "recorded_by": null,
+  "rel_path": "CONTEXT-MAP.md",
+  "review_status": null,
+  "source_hash": "sha256:cd1d7e8db4d79d3921ad0d959db90e2fd9c6a3100d136eb3ebf7521ac5473b41",
+  "source_refs": [],
+  "status": "active",
+  "supersedes": [],
+  "tags": [],
+  "text": "---\ntitle: Map\n---\n# Map\n",
+  "title": "Map"
+}

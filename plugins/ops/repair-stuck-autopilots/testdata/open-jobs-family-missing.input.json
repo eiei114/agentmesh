@@ -1,0 +1,12 @@
+{
+  "op": "open_jobs",
+  "issues": [
+    {
+      "id": "job-todoap1",
+      "status": "todo",
+      "metadata": {
+        "source_autopilot_id": "ap1"
+      }
+    }
+  ]
+}

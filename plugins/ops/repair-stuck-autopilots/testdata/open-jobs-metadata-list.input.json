@@ -1,0 +1,12 @@
+{
+  "op": "open_jobs",
+  "issues": [
+    {
+      "id": "j",
+      "status": "todo",
+      "metadata": [
+        "scheduled_task_family"
+      ]
+    }
+  ]
+}

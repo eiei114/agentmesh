@@ -1,0 +1,19 @@
+[package]
+name = "agentmesh-ops-okf-poc-exporter"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+rust-version.workspace = true
+description = "OKF PoC bundle exporter core port (unstable)"
+
+[lints]
+workspace = true
+
+[dependencies]
+agentmesh-ops-kit = { path = "../kit" }
+agentmesh-ops-okf-decision-contract = { path = "../okf-decision-contract" }
+hex.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true

@@ -1,0 +1,7 @@
+{
+  "op": "bundle_hash",
+  "bundle_files": {
+    "types/a/x.md": "1",
+    "types/a.md": "2"
+  }
+}

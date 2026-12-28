@@ -1,0 +1,4 @@
+{
+  "markdown": "```yaml\nokf_poc_contract:\n  schema_version: x\n```\n",
+  "op": "load_contract"
+}

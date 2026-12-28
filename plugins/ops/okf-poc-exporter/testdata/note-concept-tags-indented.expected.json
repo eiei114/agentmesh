@@ -1,0 +1,31 @@
+{
+  "adoption_mode": null,
+  "body": "B\n",
+  "decision_kind": null,
+  "frontmatter": {
+    "tags": [
+      "alpha",
+      null,
+      true
+    ]
+  },
+  "impact": null,
+  "okf_id": "concept--notes-a",
+  "okf_type": "Concept",
+  "output_rel": "types/Concept/notes-a.md",
+  "record_status": null,
+  "recorded_by": null,
+  "rel_path": "Notes/a.md",
+  "review_status": null,
+  "source_hash": "sha256:8b3e60c248d5837550152e7eed22225b03468721cae5e23ac9e6961caf61079e",
+  "source_refs": [],
+  "status": "draft",
+  "supersedes": [],
+  "tags": [
+    "alpha",
+    "None",
+    "True"
+  ],
+  "text": "---\ntags:\n  - alpha\n  - null\n  - true\n---\nB\n",
+  "title": "a"
+}

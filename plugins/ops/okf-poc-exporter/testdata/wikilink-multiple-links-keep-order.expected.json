@@ -1,0 +1,20 @@
+[
+  "A [target-two](notes-sub-target-two.md) B missing C [x](notes-target-one.md) D [Self](#self)",
+  [
+    {
+      "label": "target-two",
+      "source": "target-two",
+      "target": "types/Concept/notes-sub-target-two.md"
+    },
+    {
+      "label": "x",
+      "source": "target-one|x",
+      "target": "types/Concept/notes-target-one.md"
+    },
+    {
+      "label": "Self",
+      "source": "#Self",
+      "target": "types/Concept/notes-links.md"
+    }
+  ]
+]

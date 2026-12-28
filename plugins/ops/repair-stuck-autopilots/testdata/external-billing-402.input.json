@@ -1,0 +1,4 @@
+{
+  "op": "external_failure_class",
+  "failure_reason": "402: {\"code\":\"insufficient_balance\",\"details\":{\"coding_plan_exhausted\":true},\"message\":\"Coding Plan quota is exhausted\"}"
+}

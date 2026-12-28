@@ -1,0 +1,9 @@
+{
+  "frontmatter": {
+    "tags": [
+      "type/project"
+    ]
+  },
+  "op": "infer_type",
+  "rel_path": "Notes/x.md"
+}

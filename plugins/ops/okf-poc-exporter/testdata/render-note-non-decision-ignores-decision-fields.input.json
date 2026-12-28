@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-08-03T00:00:00Z",
+  "note": {
+    "content_hash": "sha256:cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+    "converted_body": "Body\n",
+    "links": [],
+    "source": {
+      "impact": "legal",
+      "okf_id": "concept--notes--a",
+      "okf_type": "Concept",
+      "output_rel": "types/Concept/notes--a.md",
+      "recorded_by": "ai",
+      "rel_path": "Notes/a.md",
+      "source_hash": "sha256:abababababababababababababababababababababababababababababababab",
+      "status": "draft",
+      "title": "A"
+    }
+  },
+  "op": "render_exported_note"
+}

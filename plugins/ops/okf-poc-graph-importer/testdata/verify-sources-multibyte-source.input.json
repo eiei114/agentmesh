@@ -1,0 +1,25 @@
+{
+  "op": "verify_source_hashes",
+  "nodes": [
+    {
+      "id": "j",
+      "type": "Issue",
+      "title": "J",
+      "bundle_path": "types/j.md",
+      "source_path": "docs/j.md",
+      "source_hash": "sha256:a43d56ae90ff2daebd847bf06f9c0a7b416f48f89b6e9dbefe7886540c94b550",
+      "content_hash": null,
+      "status": null,
+      "record_status": null,
+      "decision_kind": null,
+      "recorded_by": null,
+      "review_status": null,
+      "adoption_mode": null,
+      "impact": null,
+      "supersedes": []
+    }
+  ],
+  "source_files": {
+    "docs/j.md": "日本語\n"
+  }
+}

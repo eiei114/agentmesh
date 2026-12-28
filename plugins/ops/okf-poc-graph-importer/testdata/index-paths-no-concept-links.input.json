@@ -1,0 +1,6 @@
+{
+  "op": "extract_index_concept_paths",
+  "bundle_files": {
+    "index.md": "# Index\n\nNothing here. [site](https://example.test/page.html) [pic](img.png)\n"
+  }
+}

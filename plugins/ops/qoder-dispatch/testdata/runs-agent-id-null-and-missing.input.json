@@ -1,0 +1,25 @@
+{
+  "agents": [
+    "peak",
+    "cheap"
+  ],
+  "op": "qoder_runs",
+  "runs_response": {
+    "runs": [
+      {
+        "agent_id": null,
+        "id": "a"
+      },
+      {
+        "id": "b"
+      },
+      {
+        "agent_id": "peak",
+        "created_at": "2026-12-02T03:00:00+00:00",
+        "id": "c",
+        "started_at": "2026-12-02T03:00:00+00:00",
+        "status": "running"
+      }
+    ]
+  }
+}

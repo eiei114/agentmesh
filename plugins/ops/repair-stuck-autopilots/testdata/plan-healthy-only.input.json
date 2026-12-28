@@ -1,0 +1,49 @@
+{
+  "op": "plan_repair",
+  "autopilots_response": {
+    "autopilots": [
+      {
+        "id": "ap1",
+        "title": "Autopilot 1",
+        "status": "active"
+      }
+    ]
+  },
+  "runs_by_autopilot": {
+    "ap1": {
+      "runs": [
+        {
+          "id": "run-2026-11-01",
+          "created_at": "2026-11-01",
+          "status": "completed",
+          "result": {
+            "output": "{\"status\":\"ok\",\"created\":2}"
+          }
+        },
+        {
+          "id": "run-2026-11-08",
+          "created_at": "2026-11-08",
+          "status": "completed",
+          "result": {
+            "output": "{\"status\":\"ok\",\"created\":2}"
+          }
+        }
+      ]
+    }
+  },
+  "issues": [],
+  "attempts": {},
+  "now": "2026-11-15T12:00:00Z",
+  "project_response": {
+    "project": {}
+  },
+  "workflow_response": {
+    "workflow": {}
+  },
+  "lane_slots": [
+    {
+      "lane": "lane-a",
+      "slots": 2
+    }
+  ]
+}

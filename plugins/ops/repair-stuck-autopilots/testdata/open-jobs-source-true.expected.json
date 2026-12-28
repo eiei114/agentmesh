@@ -1,0 +1,10 @@
+{
+  "True": {
+    "id": "job-todoTrue",
+    "status": "todo",
+    "metadata": {
+      "scheduled_task_family": "autopilot-self-repair-v1",
+      "source_autopilot_id": true
+    }
+  }
+}

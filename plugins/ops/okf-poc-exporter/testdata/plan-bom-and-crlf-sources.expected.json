@@ -1,0 +1,16 @@
+{
+  "files": {
+    "index.md": "---\nschema_version: \"okf-poc-contract.v1\"\nexporter_version: \"okf-poc-exporter.v2\"\ngenerated_at: \"2026-08-03T00:00:00Z\"\nsource_count: 2\n---\n\n# OKF PoC bundle index\n\nThis is a deterministic derived bundle. Do not edit source vault notes from this output.\n\n## Concept\n\n- [Bom](types/Concept/notes-bom.md) — `Notes/bom.md`\n- [Crlf](types/Concept/notes-crlf.md) — `Notes/crlf.md`\n",
+    "log.md": "---\nschema_version: \"okf-poc-contract.v1\"\nexporter_version: \"okf-poc-exporter.v2\"\ngenerated_at: \"2026-08-03T00:00:00Z\"\nsource_count: 2\n---\n\n# OKF PoC export log\n\nGenerated timestamp is intentionally isolated in `generated_at` fields so normalized bundle hashes remain repeatable.\n\n## Sources\n\n- `Notes/bom.md` — `sha256:e3fe69f0c4390be6aac917c0e5625153f1ded199ffb218842a01eee341dcb3eb` → `types/Concept/notes-bom.md`\n- `Notes/crlf.md` — `sha256:93446eea4c477ec26ed904a8b8b8a3a66230538ff8448bd3f78540cb2e3c9836` → `types/Concept/notes-crlf.md`\n\n## Allowlist contract\n\n- schema_version: `okf-poc-contract.v1`\n- include_globs: 8\n- exclude_globs: 4\n",
+    "types/Concept/notes-bom.md": "---\nokf_id: \"concept--notes-bom\"\ntype: \"Concept\"\ntitle: \"Bom\"\nsource_path: \"Notes/bom.md\"\nsource_hash: \"sha256:e3fe69f0c4390be6aac917c0e5625153f1ded199ffb218842a01eee341dcb3eb\"\ncontent_hash: \"sha256:421dc617d921c24f41441973d8476605718a14a5c2228b8344cc1d6d816e8d39\"\nsources:\n  - source_path: \"Notes/bom.md\"\n    source_hash: \"sha256:e3fe69f0c4390be6aac917c0e5625153f1ded199ffb218842a01eee341dcb3eb\"\ngenerated:\n  exporter: \"okf-poc-exporter\"\n  version: \"okf-poc-exporter.v2\"\n  generated_at: \"2026-08-03T00:00:00Z\"\nverified:\n  status: unverified\nstatus: \"draft\"\nstale_after: null\ntags: []\nlinks: []\n---\n\n# Bom\n\n> Source: `Notes/bom.md`\n> Source hash: `sha256:e3fe69f0c4390be6aac917c0e5625153f1ded199ffb218842a01eee341dcb3eb`\n\nBody\n",
+    "types/Concept/notes-crlf.md": "---\nokf_id: \"concept--notes-crlf\"\ntype: \"Concept\"\ntitle: \"Crlf\"\nsource_path: \"Notes/crlf.md\"\nsource_hash: \"sha256:93446eea4c477ec26ed904a8b8b8a3a66230538ff8448bd3f78540cb2e3c9836\"\ncontent_hash: \"sha256:ac98c501f944c7948e6d3b004c195429c1c560027d9f96284ec2d6028d72381b\"\nsources:\n  - source_path: \"Notes/crlf.md\"\n    source_hash: \"sha256:93446eea4c477ec26ed904a8b8b8a3a66230538ff8448bd3f78540cb2e3c9836\"\ngenerated:\n  exporter: \"okf-poc-exporter\"\n  version: \"okf-poc-exporter.v2\"\n  generated_at: \"2026-08-03T00:00:00Z\"\nverified:\n  status: unverified\nstatus: \"draft\"\nstale_after: null\ntags: []\nlinks: []\n---\n\n# Crlf\n\n> Source: `Notes/crlf.md`\n> Source hash: `sha256:93446eea4c477ec26ed904a8b8b8a3a66230538ff8448bd3f78540cb2e3c9836`\n\nLine one\nLine two\n"
+  },
+  "files_written": [
+    "index.md",
+    "log.md",
+    "types/Concept/notes-bom.md",
+    "types/Concept/notes-crlf.md"
+  ],
+  "normalized_bundle_hash": "sha256:01c21638ca39542d14962523d6f2bf94a360ca00f524e40e13cf4493793d4d38",
+  "source_count": 2
+}

@@ -1,0 +1,9 @@
+{
+  "files": {
+    "index.md": "i",
+    "log.md": "l",
+    "types/Concept/y.md": "y",
+    "types/Decision/x.md": "x"
+  },
+  "op": "normalized_bundle_hash"
+}

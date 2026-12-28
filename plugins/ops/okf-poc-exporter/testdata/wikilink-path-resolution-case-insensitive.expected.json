@@ -1,0 +1,10 @@
+[
+  "[TARGET-TWO](notes-sub-target-two.md)",
+  [
+    {
+      "label": "TARGET-TWO",
+      "source": "notes/sub/TARGET-TWO",
+      "target": "types/Concept/notes-sub-target-two.md"
+    }
+  ]
+]

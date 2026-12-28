@@ -1,0 +1,42 @@
+[
+  [
+    {
+      "confidence": 1.0,
+      "edge_id": "edge--f19ce2519299523aeb95db1b",
+      "evidence_anchor": "line:4",
+      "extractor": "okf-poc-graph-importer.v2",
+      "from_id": "issue--a",
+      "generated_at": "2026-08-03T00:00:00Z",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "source_hash": "sha256:a",
+      "source_path": "docs/a.md",
+      "to_id": "issue--b"
+    },
+    {
+      "confidence": 1.0,
+      "edge_id": "edge--9fa6a07740bfd2978e8e0cda",
+      "evidence_anchor": "line:4",
+      "extractor": "okf-poc-graph-importer.v2",
+      "from_id": "issue--a",
+      "generated_at": "2026-08-03T00:00:00Z",
+      "origin": "explicit",
+      "relation_type": "references",
+      "review_status": "accepted",
+      "source_hash": "sha256:a",
+      "source_path": "docs/a.md",
+      "to_id": "issue--c"
+    }
+  ],
+  [
+    {
+      "actual_hash": null,
+      "bundle_path": "types/issue/a.md",
+      "code": "missing_markdown_link_target",
+      "expected_hash": null,
+      "message": "body line 4 points to missing target: gone.md",
+      "source_path": "docs/a.md"
+    }
+  ]
+]

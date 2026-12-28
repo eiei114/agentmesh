@@ -1,0 +1,4 @@
+{
+  "markdown": "```python\nokf_poc_contract:\n```\n\n```yaml\nokf_poc_contract:\n  allowlist:\n    include:\n      - glob: \"docs/**\"\n    exclude:\n      - glob: \".git/**\"\n```\n",
+  "op": "load_contract"
+}

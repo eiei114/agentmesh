@@ -1,0 +1,23 @@
+{
+  "adoption_mode": null,
+  "body": "body\n",
+  "decision_kind": null,
+  "frontmatter": {
+    "title": "2026"
+  },
+  "impact": null,
+  "okf_id": "concept--notes-a",
+  "okf_type": "Concept",
+  "output_rel": "types/Concept/notes-a.md",
+  "record_status": null,
+  "recorded_by": null,
+  "rel_path": "Notes/a.md",
+  "review_status": null,
+  "source_hash": "sha256:ee94e37ef299bc0a4bd28a259ae7742468a7c037a2a536c122a4221f33239916",
+  "source_refs": [],
+  "status": "draft",
+  "supersedes": [],
+  "tags": [],
+  "text": "---\ntitle: 2026\n---\nbody\n",
+  "title": "2026"
+}

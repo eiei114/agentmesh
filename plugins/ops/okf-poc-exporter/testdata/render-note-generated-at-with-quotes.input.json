@@ -1,0 +1,18 @@
+{
+  "generated_at": "a\"b\\c",
+  "note": {
+    "content_hash": "sha256:cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+    "converted_body": "Body\n",
+    "links": [],
+    "source": {
+      "okf_id": "concept--notes--a",
+      "okf_type": "Concept",
+      "output_rel": "types/Concept/notes--a.md",
+      "rel_path": "Notes/a.md",
+      "source_hash": "sha256:abababababababababababababababababababababababababababababababab",
+      "status": "draft",
+      "title": "A"
+    }
+  },
+  "op": "render_exported_note"
+}

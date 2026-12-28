@@ -1,0 +1,5 @@
+{
+  "op": "path_matches",
+  "pattern": "4_Project/**/Issues/**/*.md",
+  "rel_path": "4_Project/Demo/Issues/2026/x.md"
+}

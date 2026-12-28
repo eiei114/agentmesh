@@ -1,0 +1,12 @@
+{
+  "messages_response": {
+    "messages": [
+      {
+        "content": "QODER_RESULT: no_change2",
+        "seq": 1,
+        "type": "text"
+      }
+    ]
+  },
+  "op": "qoder_result"
+}

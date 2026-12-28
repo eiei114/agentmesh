@@ -1,0 +1,23 @@
+{
+  "adoption_mode": null,
+  "body": "# Design\n",
+  "decision_kind": null,
+  "frontmatter": {
+    "status": "draft"
+  },
+  "impact": null,
+  "okf_id": "concept--4_project-demo-design-x",
+  "okf_type": "Concept",
+  "output_rel": "types/Concept/4_project-demo-design-x.md",
+  "record_status": null,
+  "recorded_by": null,
+  "rel_path": "4_Project/Demo/Design/x.md",
+  "review_status": null,
+  "source_hash": "sha256:001317129505461decfc2b927330cd3ed3689e243eadca3e55e8a27eac2d62df",
+  "source_refs": [],
+  "status": "draft",
+  "supersedes": [],
+  "tags": [],
+  "text": "---\nstatus: draft\n---\n# Design\n",
+  "title": "Design"
+}

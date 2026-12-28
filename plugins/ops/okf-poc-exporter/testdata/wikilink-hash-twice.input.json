@@ -1,0 +1,87 @@
+{
+  "contract": {
+    "exclude_globs": [
+      ".git/**",
+      ".pi/**",
+      "1_Fleeting/Memo_*.md",
+      "**/*secret*"
+    ],
+    "include_globs": [
+      "CONTEXT-MAP.md",
+      "**/CONTEXT.md",
+      "4_Project/**/docs/adr/**/*.md",
+      "4_Project/**/Decision/**/*.md",
+      "4_Project/**/Design/**/*.md",
+      "4_Project/**/Issues/**/*.md",
+      "4_Project/Multica-Agent-Strategy/Research/**/*.md",
+      "Notes/**/*.md"
+    ],
+    "schema_version": "okf-poc-contract.v1",
+    "status_vocabulary": [
+      "draft",
+      "candidate",
+      "adopted",
+      "active",
+      "imported",
+      "in_progress",
+      "in_review",
+      "done",
+      "blocked",
+      "stale",
+      "archived",
+      "superseded",
+      "deprecated"
+    ],
+    "type_vocabulary": [
+      "Project",
+      "Decision",
+      "Issue",
+      "Concept",
+      "Reference",
+      "Playbook",
+      "AgentRun",
+      "Source",
+      "Status"
+    ]
+  },
+  "op": "convert_wikilinks",
+  "rel_path": "Notes/links.md",
+  "sources": [
+    {
+      "rel_path": "Notes/target-one.md",
+      "text": "# T\nbody\n"
+    },
+    {
+      "rel_path": "Notes/Sub/target-two.md",
+      "text": "# T\nbody\n"
+    },
+    {
+      "rel_path": "Notes/Sub/dup.md",
+      "text": "# T\nbody\n"
+    },
+    {
+      "rel_path": "Notes/Other/dup.md",
+      "text": "# T\nbody\n"
+    },
+    {
+      "rel_path": "Notes/Spaced Name.md",
+      "text": "# T\nbody\n"
+    },
+    {
+      "rel_path": "Notes/日本語.md",
+      "text": "# T\nbody\n"
+    },
+    {
+      "rel_path": "4_Project/Demo/Design/My Note.md",
+      "text": "---\nstatus: approved\n---\n# My Design\n"
+    },
+    {
+      "rel_path": "Notes/deep/Case Test.md",
+      "text": "# T\nbody\n"
+    },
+    {
+      "rel_path": "Notes/links.md",
+      "text": "---\ntitle: Links\n---\n[[target-one#a#b]]"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+[
+  [
+    {
+      "confidence": 1.0,
+      "edge_id": "edge--91ac01209146cb43f8cc4267",
+      "evidence_anchor": "frontmatter.supersedes[0]",
+      "extractor": "okf-poc-graph-importer.v2",
+      "from_id": "issue--a",
+      "generated_at": "2026-08-03T00:00:00Z",
+      "origin": "explicit",
+      "relation_type": "supersedes",
+      "review_status": "accepted",
+      "source_hash": "sha256:a",
+      "source_path": "docs/a.md",
+      "to_id": "issue--b"
+    }
+  ],
+  [
+    {
+      "actual_hash": null,
+      "bundle_path": "types/issue/a.md",
+      "code": "missing_supersedes_target",
+      "expected_hash": null,
+      "message": "supersedes[1] points to missing target: types/issue/gone.md",
+      "source_path": "docs/a.md"
+    }
+  ]
+]

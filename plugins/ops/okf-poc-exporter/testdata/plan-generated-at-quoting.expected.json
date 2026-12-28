@@ -1,0 +1,14 @@
+{
+  "files": {
+    "index.md": "---\nschema_version: \"okf-poc-contract.v1\"\nexporter_version: \"okf-poc-exporter.v2\"\ngenerated_at: \"quote \\\" and \\\\ backslash\"\nsource_count: 1\n---\n\n# OKF PoC bundle index\n\nThis is a deterministic derived bundle. Do not edit source vault notes from this output.\n\n## Decision\n\n- [Repeatable](types/Decision/4_project-demo-design-repeatable.md) — `4_Project/Demo/Design/repeatable.md`\n",
+    "log.md": "---\nschema_version: \"okf-poc-contract.v1\"\nexporter_version: \"okf-poc-exporter.v2\"\ngenerated_at: \"quote \\\" and \\\\ backslash\"\nsource_count: 1\n---\n\n# OKF PoC export log\n\nGenerated timestamp is intentionally isolated in `generated_at` fields so normalized bundle hashes remain repeatable.\n\n## Sources\n\n- `4_Project/Demo/Design/repeatable.md` — `sha256:7d251c1e43533ed6e40c8910bccf322617caca1850d7055d6353d0d6d8409a8b` → `types/Decision/4_project-demo-design-repeatable.md`\n\n## Allowlist contract\n\n- schema_version: `okf-poc-contract.v1`\n- include_globs: 8\n- exclude_globs: 4\n",
+    "types/Decision/4_project-demo-design-repeatable.md": "---\nokf_id: \"decision--4_project-demo-design-repeatable\"\ntype: \"Decision\"\ntitle: \"Repeatable\"\nsource_path: \"4_Project/Demo/Design/repeatable.md\"\nsource_hash: \"sha256:7d251c1e43533ed6e40c8910bccf322617caca1850d7055d6353d0d6d8409a8b\"\ncontent_hash: \"sha256:d4b4d3dc3faf7f1fd208c5014752f63d97821e1e1f0c43cb4dd896857a7d710c\"\nsources:\n  - source_path: \"4_Project/Demo/Design/repeatable.md\"\n    source_hash: \"sha256:7d251c1e43533ed6e40c8910bccf322617caca1850d7055d6353d0d6d8409a8b\"\ngenerated:\n  exporter: \"okf-poc-exporter\"\n  version: \"okf-poc-exporter.v2\"\n  generated_at: \"quote \\\" and \\\\ backslash\"\nverified:\n  status: unverified\nstatus: \"adopted\"\nstale_after: null\nrecord_status: \"adopted\"\ndecision_status: \"adopted\"\nrecorded_by: \"human\"\nreview_status: \"reviewed\"\nadoption_mode: \"human\"\nimpact: \"normal\"\ndecision_kind: null\nsource_refs: []\nsupersedes: []\ntags: []\nlinks:\n  - target: \"types/Decision/4_project-demo-design-repeatable.md\"\n    label: \"self\"\n    source: \"Repeatable#Anchor|self\"\n---\n\n# Repeatable\n\n> Source: `4_Project/Demo/Design/repeatable.md`\n> Source hash: `sha256:7d251c1e43533ed6e40c8910bccf322617caca1850d7055d6353d0d6d8409a8b`\n\n# Repeatable\n[self](4_project-demo-design-repeatable.md#anchor)\n"
+  },
+  "files_written": [
+    "index.md",
+    "log.md",
+    "types/Decision/4_project-demo-design-repeatable.md"
+  ],
+  "normalized_bundle_hash": "sha256:489cabad597224ca3934b6313410aa67bfa6574265a88af797916db2f65368cc",
+  "source_count": 1
+}

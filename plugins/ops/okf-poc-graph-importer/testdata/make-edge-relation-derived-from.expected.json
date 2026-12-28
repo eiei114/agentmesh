@@ -1,0 +1,14 @@
+{
+  "confidence": 1.0,
+  "edge_id": "edge--13b5bacfa0ccbe5c4af8440a",
+  "evidence_anchor": "line:2",
+  "extractor": "okf-poc-graph-importer.v2",
+  "from_id": "a",
+  "generated_at": "2026-08-03T00:00:00Z",
+  "origin": "explicit",
+  "relation_type": "derived_from",
+  "review_status": "accepted",
+  "source_hash": "sha256:aa",
+  "source_path": "docs/a.md",
+  "to_id": "b"
+}

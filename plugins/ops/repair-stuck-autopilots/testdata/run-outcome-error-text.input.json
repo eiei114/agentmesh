@@ -1,0 +1,9 @@
+{
+  "op": "run_outcome",
+  "run": {
+    "status": "completed",
+    "result": {
+      "output": "{\"status\":\"error\",\"why\":\"x\"}"
+    }
+  }
+}

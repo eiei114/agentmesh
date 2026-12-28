@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "invalid Decision Record metadata in types/decision/d.md: adopted Decision Record cannot use adoption_mode: candidate"
+  }
+}

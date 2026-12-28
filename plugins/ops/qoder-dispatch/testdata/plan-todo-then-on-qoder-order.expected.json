@@ -1,0 +1,33 @@
+{
+  "actions": [
+    {
+      "action": "dispatch",
+      "agent_id": "peak",
+      "source": "DOT-3",
+      "source_id": "s3",
+      "window": "peak"
+    },
+    {
+      "action": "dispatch",
+      "agent_id": "peak",
+      "source": "DOT-4",
+      "source_id": "s4",
+      "window": "peak"
+    },
+    {
+      "action": "wait_qoder",
+      "source": "DOT-1",
+      "source_id": "s1"
+    },
+    {
+      "action": "wait_qoder",
+      "source": "DOT-2",
+      "source_id": "s2"
+    }
+  ],
+  "agent_id": "peak",
+  "busy": 4,
+  "cap": 9,
+  "paid_walled": false,
+  "window": "peak"
+}

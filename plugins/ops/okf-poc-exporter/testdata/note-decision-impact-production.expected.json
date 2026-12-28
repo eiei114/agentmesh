@@ -1,0 +1,26 @@
+{
+  "adoption_mode": "human",
+  "body": "# P\n",
+  "decision_kind": null,
+  "frontmatter": {
+    "adoption_mode": "human",
+    "decision_status": "adopted",
+    "impact": "production",
+    "recorded_by": "human"
+  },
+  "impact": "production",
+  "okf_id": "decision--4_project-demo-docs-adr-prod",
+  "okf_type": "Decision",
+  "output_rel": "types/Decision/4_project-demo-docs-adr-prod.md",
+  "record_status": "adopted",
+  "recorded_by": "human",
+  "rel_path": "4_Project/Demo/docs/adr/prod.md",
+  "review_status": "reviewed",
+  "source_hash": "sha256:8e70c855d57ab518c20694c28e20e7a91e1825bfb890b0af8b93e1180be52601",
+  "source_refs": [],
+  "status": "adopted",
+  "supersedes": [],
+  "tags": [],
+  "text": "---\ndecision_status: adopted\nimpact: production\nadoption_mode: human\nrecorded_by: human\n---\n# P\n",
+  "title": "P"
+}

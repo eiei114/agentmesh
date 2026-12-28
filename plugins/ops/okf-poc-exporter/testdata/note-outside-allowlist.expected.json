@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "path is outside OKF PoC allowlist: 2_Literature/private-reference.md"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "adoption_mode": null,
+  "body": "# Issue\n",
+  "decision_kind": null,
+  "frontmatter": {
+    "ready_for_multica": true,
+    "status": "ready"
+  },
+  "impact": null,
+  "okf_id": "issue--4_project-demo-issues-2026-01-01-x",
+  "okf_type": "Issue",
+  "output_rel": "types/Issue/4_project-demo-issues-2026-01-01-x.md",
+  "record_status": null,
+  "recorded_by": null,
+  "rel_path": "4_Project/Demo/Issues/2026-01-01-x.md",
+  "review_status": null,
+  "source_hash": "sha256:6252f209c1ca4ff05b617ae391dffe67f9dc81a93d5e8d8b601fce9f0b544a8d",
+  "source_refs": [],
+  "status": "candidate",
+  "supersedes": [],
+  "tags": [],
+  "text": "---\nstatus: ready\nready_for_multica: true\n---\n# Issue\n",
+  "title": "Issue"
+}

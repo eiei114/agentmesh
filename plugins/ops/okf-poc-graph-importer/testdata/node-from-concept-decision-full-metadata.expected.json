@@ -1,0 +1,20 @@
+{
+  "adoption_mode": "auto",
+  "bundle_path": "types/decision/d.md",
+  "content_hash": "sha256:content",
+  "decision_kind": "non_goal",
+  "id": "decision--d",
+  "impact": "security",
+  "record_status": "adopted",
+  "recorded_by": "ai",
+  "review_status": "corrected",
+  "source_hash": "sha256:aa1237b773c38dbddef583c4868aaea7a44c5237ea7923aecca5513764b42d80",
+  "source_path": "docs/a.md",
+  "status": "candidate",
+  "supersedes": [
+    "types/decision/old.md",
+    "types/decision/older.md"
+  ],
+  "title": "D",
+  "type": "Decision"
+}

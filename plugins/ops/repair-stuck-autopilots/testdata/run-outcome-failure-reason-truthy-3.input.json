@@ -1,0 +1,12 @@
+{
+  "op": "run_outcome",
+  "run": {
+    "status": "completed",
+    "result": {
+      "output": "{\"status\":\"ok\",\"created\":2}"
+    },
+    "failure_reason": [
+      0
+    ]
+  }
+}

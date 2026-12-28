@@ -1,0 +1,4 @@
+{
+  "op": "external_failure_class",
+  "failure_reason": "skipped: Agent runtime is offline at dispatch time (runtime r1)"
+}

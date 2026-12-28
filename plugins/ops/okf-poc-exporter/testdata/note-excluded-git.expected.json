@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "excluded path rejected: .git/info.md matches .git/**"
+  }
+}

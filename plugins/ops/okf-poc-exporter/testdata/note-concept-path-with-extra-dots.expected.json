@@ -1,0 +1,21 @@
+{
+  "adoption_mode": null,
+  "body": "x\n",
+  "decision_kind": null,
+  "frontmatter": {},
+  "impact": null,
+  "okf_id": "concept--notes-a.b.c",
+  "okf_type": "Concept",
+  "output_rel": "types/Concept/notes-a.b.c.md",
+  "record_status": null,
+  "recorded_by": null,
+  "rel_path": "Notes/a.b.c.md",
+  "review_status": null,
+  "source_hash": "sha256:73cb3858a687a8494ca3323053016282f3dad39d42cf62ca4e79dda2aac7d9ac",
+  "source_refs": [],
+  "status": "draft",
+  "supersedes": [],
+  "tags": [],
+  "text": "x\n",
+  "title": "a.b.c"
+}

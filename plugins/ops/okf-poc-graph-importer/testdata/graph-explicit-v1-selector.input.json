@@ -1,0 +1,15 @@
+{
+  "op": "graph_payload",
+  "bundle_files": {
+    "index.md": "# OKF PoC bundle index\n\n## Issue\n\n- [node](types/issue/a.md) — `source`\n- [node](types/issue/b.md) — `source`\n",
+    "types/issue/a.md": "---\nokf_id: \"issue--a\"\ntype: \"Issue\"\ntitle: \"A\"\nsource_path: \"4_project/demo/issues/01-a.md\"\nsource_hash: \"sha256:aa1237b773c38dbddef583c4868aaea7a44c5237ea7923aecca5513764b42d80\"\ncontent_hash: \"sha256:content\"\nsources:\n  - source_path: \"4_project/demo/issues/01-a.md\"\n    source_hash: \"sha256:aa1237b773c38dbddef583c4868aaea7a44c5237ea7923aecca5513764b42d80\"\ngenerated:\n  exporter: \"okf-poc-exporter\"\n  version: \"okf-poc-exporter.v1\"\n  generated_at: \"2026-08-03T00:00:00Z\"\nverified:\n  status: unverified\nstatus: \"candidate\"\nstale_after: null\ntags: []\nlinks:\n  - target: \"types/issue/b.md\"\n    label: \"B\"\n    source: \"B\"\n---\n\n# A\n\n## Blocked by\n\n- [B](b.md)\n",
+    "types/issue/b.md": "---\nokf_id: \"issue--b\"\ntype: \"Issue\"\ntitle: \"B\"\nsource_path: \"4_project/demo/issues/02-b.md\"\nsource_hash: \"sha256:a81d3fbddd441e2d690b9c03c18251323a295c8eb8ebbfb81ca45b63bf8d5a06\"\ncontent_hash: \"sha256:content\"\nsources:\n  - source_path: \"4_project/demo/issues/02-b.md\"\n    source_hash: \"sha256:a81d3fbddd441e2d690b9c03c18251323a295c8eb8ebbfb81ca45b63bf8d5a06\"\ngenerated:\n  exporter: \"okf-poc-exporter\"\n  version: \"okf-poc-exporter.v1\"\n  generated_at: \"2026-08-03T00:00:00Z\"\nverified:\n  status: unverified\nstatus: \"candidate\"\nstale_after: null\ntags: []\nlinks: []\n---\n\n# B\n\nBody.\n"
+  },
+  "source_files": {
+    "4_project/demo/issues/01-a.md": "# A\n",
+    "4_project/demo/issues/02-b.md": "# B\n"
+  },
+  "generated_at": "2026-08-03T00:00:00Z",
+  "bundle_path": "bundle",
+  "graph_schema": "v1"
+}

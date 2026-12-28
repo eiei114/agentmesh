@@ -1,0 +1,11 @@
+{
+  "op": "normalize_generated_at_for_hash",
+  "value": {
+    "generated_at": {
+      "deep": 1
+    },
+    "other": {
+      "generated_at": null
+    }
+  }
+}

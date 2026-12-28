@@ -1,0 +1,5 @@
+{
+  "op": "relation_from_context",
+  "context": "see also",
+  "fallback": "documents"
+}

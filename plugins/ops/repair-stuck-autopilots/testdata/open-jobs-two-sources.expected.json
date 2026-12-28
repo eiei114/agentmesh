@@ -1,0 +1,18 @@
+{
+  "a": {
+    "id": "job-todoa",
+    "status": "todo",
+    "metadata": {
+      "scheduled_task_family": "autopilot-self-repair-v1",
+      "source_autopilot_id": "a"
+    }
+  },
+  "b": {
+    "id": "job-in_reviewb",
+    "status": "in_review",
+    "metadata": {
+      "scheduled_task_family": "autopilot-self-repair-v1",
+      "source_autopilot_id": "b"
+    }
+  }
+}

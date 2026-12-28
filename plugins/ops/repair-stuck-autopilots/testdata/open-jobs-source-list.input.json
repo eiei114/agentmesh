@@ -1,0 +1,16 @@
+{
+  "op": "open_jobs",
+  "issues": [
+    {
+      "id": "job-todo['a', 'b']",
+      "status": "todo",
+      "metadata": {
+        "scheduled_task_family": "autopilot-self-repair-v1",
+        "source_autopilot_id": [
+          "a",
+          "b"
+        ]
+      }
+    }
+  ]
+}

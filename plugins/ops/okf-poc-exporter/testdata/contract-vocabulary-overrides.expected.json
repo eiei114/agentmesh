@@ -1,0 +1,18 @@
+{
+  "exclude_globs": [
+    ".git/**"
+  ],
+  "include_globs": [
+    "docs/**"
+  ],
+  "schema_version": "okf-poc-contract.v1",
+  "status_vocabulary": [
+    "open",
+    "closed",
+    "parked"
+  ],
+  "type_vocabulary": [
+    "Alpha",
+    "Beta_2"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "malformed frontmatter in Notes/a.md: expected `key: value`, got `just text`"
+  }
+}

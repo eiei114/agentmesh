@@ -1,0 +1,21 @@
+[
+  {
+    "adoption_mode": null,
+    "bundle_path": "index.md",
+    "content_hash": "sha256:dc97fe1a6b018ef4b04d924fa8ac9849a427ffdda346acf046727f1d06ffa81d",
+    "decision_kind": null,
+    "id": "source--okf-bundle-index",
+    "impact": null,
+    "record_status": null,
+    "recorded_by": null,
+    "review_status": null,
+    "source_hash": "sha256:dc97fe1a6b018ef4b04d924fa8ac9849a427ffdda346acf046727f1d06ffa81d",
+    "source_path": "index.md",
+    "status": "active",
+    "supersedes": [],
+    "title": "OKF PoC bundle index",
+    "type": "Source"
+  },
+  [],
+  []
+]

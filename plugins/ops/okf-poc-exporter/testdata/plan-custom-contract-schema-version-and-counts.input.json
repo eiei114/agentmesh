@@ -1,0 +1,47 @@
+{
+  "contract": {
+    "exclude_globs": [
+      "x",
+      "y",
+      "z"
+    ],
+    "include_globs": [
+      "Only/**"
+    ],
+    "schema_version": "custom-v7",
+    "status_vocabulary": [
+      "draft",
+      "candidate",
+      "adopted",
+      "active",
+      "imported",
+      "in_progress",
+      "in_review",
+      "done",
+      "blocked",
+      "stale",
+      "archived",
+      "superseded",
+      "deprecated"
+    ],
+    "type_vocabulary": [
+      "Project",
+      "Decision",
+      "Issue",
+      "Concept",
+      "Reference",
+      "Playbook",
+      "AgentRun",
+      "Source",
+      "Status"
+    ]
+  },
+  "generated_at": "2026-08-03T00:00:00Z",
+  "op": "plan_bundle",
+  "sources": [
+    {
+      "rel_path": "Only/a.md",
+      "text": "# A\n"
+    }
+  ]
+}

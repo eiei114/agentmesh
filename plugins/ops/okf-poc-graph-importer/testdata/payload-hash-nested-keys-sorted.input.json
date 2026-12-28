@@ -1,0 +1,18 @@
+{
+  "op": "normalized_payload_hash",
+  "payload": {
+    "z": {
+      "b": 1,
+      "a": {
+        "d": 1,
+        "c": 2
+      }
+    },
+    "a": [
+      {
+        "y": 1,
+        "x": 2
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+[
+  "Jump [Local Heading](#local-heading).",
+  [
+    {
+      "label": "Local Heading",
+      "source": "#Local Heading",
+      "target": "types/Concept/notes-links.md"
+    }
+  ]
+]

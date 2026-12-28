@@ -1,0 +1,4 @@
+{
+  "markdown": "```yaml\nokf_poc_contract:\n  include:\n    - glob: docs/**\n  exclude:\n    - glob: .git/**\n  type_vocabulary:\n    Alpha: first\n    Beta_2: second\n    Gamma:\n    Bad-name: skipped\n    9lives: skipped\n  status_vocabulary:\n    - open\n    - \"closed\"\n    - 'parked'\n    -\n    - \n```\n",
+  "op": "load_contract"
+}

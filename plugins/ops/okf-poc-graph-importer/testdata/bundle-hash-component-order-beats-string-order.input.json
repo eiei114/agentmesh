@@ -1,0 +1,8 @@
+{
+  "op": "bundle_hash",
+  "bundle_files": {
+    "a.md": "1",
+    "a/b.md": "2",
+    "a-b.md": "3"
+  }
+}

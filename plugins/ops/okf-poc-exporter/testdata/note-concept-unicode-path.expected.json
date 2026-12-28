@@ -1,0 +1,23 @@
+{
+  "adoption_mode": null,
+  "body": "本文\n",
+  "decision_kind": null,
+  "frontmatter": {
+    "title": "ノート"
+  },
+  "impact": null,
+  "okf_id": "concept--notes-u65e5u672cu8a9e-u30ceu30fcu30c8",
+  "okf_type": "Concept",
+  "output_rel": "types/Concept/notes-u65e5u672cu8a9e-u30ceu30fcu30c8.md",
+  "record_status": null,
+  "recorded_by": null,
+  "rel_path": "Notes/日本語 ノート.md",
+  "review_status": null,
+  "source_hash": "sha256:598c50eadec034d4549d36a646119563212e44991ae0c38cc360e8d1e4c0e6d7",
+  "source_refs": [],
+  "status": "draft",
+  "supersedes": [],
+  "tags": [],
+  "text": "---\ntitle: ノート\n---\n本文\n",
+  "title": "ノート"
+}

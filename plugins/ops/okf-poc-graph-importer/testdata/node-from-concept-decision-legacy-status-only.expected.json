@@ -1,0 +1,17 @@
+{
+  "adoption_mode": "human",
+  "bundle_path": "types/decision/d.md",
+  "content_hash": "sha256:content",
+  "decision_kind": null,
+  "id": "decision--d",
+  "impact": "normal",
+  "record_status": "adopted",
+  "recorded_by": "human",
+  "review_status": "reviewed",
+  "source_hash": "sha256:aa1237b773c38dbddef583c4868aaea7a44c5237ea7923aecca5513764b42d80",
+  "source_path": "docs/a.md",
+  "status": "approved",
+  "supersedes": [],
+  "title": "D",
+  "type": "Decision"
+}

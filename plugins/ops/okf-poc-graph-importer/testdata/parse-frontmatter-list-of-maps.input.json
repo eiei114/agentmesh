@@ -1,0 +1,4 @@
+{
+  "op": "parse_frontmatter_block",
+  "frontmatter": "links:\n  - target: \"a.md\"\n    label: \"A\"\n  - target: \"b.md\"\n    source: \"B\"\nafter: ok\n"
+}

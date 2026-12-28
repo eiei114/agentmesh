@@ -1,0 +1,12 @@
+{
+  "messages_response": {
+    "messages": [
+      {
+        "content": "Final answer\nQODER_RESULT: no_change\nBRANCH: x",
+        "seq": 1,
+        "type": "text"
+      }
+    ]
+  },
+  "op": "qoder_result"
+}

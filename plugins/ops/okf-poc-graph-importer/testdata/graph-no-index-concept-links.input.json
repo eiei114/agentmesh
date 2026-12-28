@@ -1,0 +1,9 @@
+{
+  "op": "graph_payload",
+  "bundle_files": {
+    "index.md": "# Empty\n"
+  },
+  "source_files": {},
+  "generated_at": "2026-08-03T00:00:00Z",
+  "bundle_path": "bundle"
+}

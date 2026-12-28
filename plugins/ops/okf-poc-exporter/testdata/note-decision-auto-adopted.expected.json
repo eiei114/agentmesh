@@ -1,0 +1,32 @@
+{
+  "adoption_mode": "auto",
+  "body": "# Use the local tool\n\n## Decision\n\nUse the local tool.\n",
+  "decision_kind": "tool",
+  "frontmatter": {
+    "decision_kind": "tool",
+    "decision_status": "adopted",
+    "recorded_by": "ai",
+    "review_status": "unreviewed",
+    "source_refs": [
+      "4_Project/Demo/Issues/1.md"
+    ],
+    "title": "Use the local tool"
+  },
+  "impact": "normal",
+  "okf_id": "decision--4_project-demo-decision-auto-tool",
+  "okf_type": "Decision",
+  "output_rel": "types/Decision/4_project-demo-decision-auto-tool.md",
+  "record_status": "adopted",
+  "recorded_by": "ai",
+  "rel_path": "4_Project/Demo/Decision/auto-tool.md",
+  "review_status": "unreviewed",
+  "source_hash": "sha256:9d68044bfbeb1dcb89c0c820d4d7120780bd0c9a8ca629e83892b6515ec78bb2",
+  "source_refs": [
+    "4_Project/Demo/Issues/1.md"
+  ],
+  "status": "adopted",
+  "supersedes": [],
+  "tags": [],
+  "text": "---\ntitle: Use the local tool\ndecision_status: adopted\ndecision_kind: tool\nrecorded_by: ai\nsource_refs:\n  - 4_Project/Demo/Issues/1.md\nreview_status: unreviewed\n---\n# Use the local tool\n\n## Decision\n\nUse the local tool.\n",
+  "title": "Use the local tool"
+}

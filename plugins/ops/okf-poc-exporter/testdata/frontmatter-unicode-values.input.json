@@ -1,0 +1,5 @@
+{
+  "op": "parse_frontmatter",
+  "rel_path": "docs/a.md",
+  "text": "---\ntitle: 日本語タイトル\ntags: [α, β]\n---\n本文\n"
+}

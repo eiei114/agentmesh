@@ -1,0 +1,7 @@
+{
+  "op": "bundle_hash",
+  "bundle_files": {
+    "types/日本語.md": "本文\n",
+    "index.md": "索引\n"
+  }
+}

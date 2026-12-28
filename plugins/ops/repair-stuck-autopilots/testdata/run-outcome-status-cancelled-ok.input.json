@@ -1,0 +1,9 @@
+{
+  "op": "run_outcome",
+  "run": {
+    "status": "cancelled",
+    "result": {
+      "output": "{\"status\":\"ok\",\"created\":2}"
+    }
+  }
+}

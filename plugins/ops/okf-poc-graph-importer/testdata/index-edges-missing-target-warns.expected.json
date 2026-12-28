@@ -1,0 +1,45 @@
+[
+  {
+    "adoption_mode": null,
+    "bundle_path": "index.md",
+    "content_hash": "sha256:b059baece7f2bbe01104860c1b82c6580921b76ed45a5984db6dd98b01d6495a",
+    "decision_kind": null,
+    "id": "source--okf-bundle-index",
+    "impact": null,
+    "record_status": null,
+    "recorded_by": null,
+    "review_status": null,
+    "source_hash": "sha256:b059baece7f2bbe01104860c1b82c6580921b76ed45a5984db6dd98b01d6495a",
+    "source_path": "index.md",
+    "status": "active",
+    "supersedes": [],
+    "title": "OKF PoC bundle index",
+    "type": "Source"
+  },
+  [
+    {
+      "confidence": 1.0,
+      "edge_id": "edge--b5880d17467450f98d5fb5b0",
+      "evidence_anchor": "index.md:line:5",
+      "extractor": "okf-poc-graph-importer.v2",
+      "from_id": "source--okf-bundle-index",
+      "generated_at": "2026-08-03T00:00:00Z",
+      "origin": "explicit",
+      "relation_type": "documents",
+      "review_status": "accepted",
+      "source_hash": "sha256:b059baece7f2bbe01104860c1b82c6580921b76ed45a5984db6dd98b01d6495a",
+      "source_path": "index.md",
+      "to_id": "issue--a"
+    }
+  ],
+  [
+    {
+      "actual_hash": null,
+      "bundle_path": "types/issue/gone.md",
+      "code": "missing_index_edge_target",
+      "expected_hash": null,
+      "message": "index.md line 6 points to missing target: types/issue/gone.md",
+      "source_path": "index.md"
+    }
+  ]
+]

@@ -1,0 +1,24 @@
+{
+  "adoption_mode": "human",
+  "body": "# Legacy\n\n## Decision\nKeep it.\n",
+  "decision_kind": null,
+  "frontmatter": {
+    "status": "approved",
+    "title": "Legacy"
+  },
+  "impact": "normal",
+  "okf_id": "decision--4_project-demo-docs-adr-legacy",
+  "okf_type": "Decision",
+  "output_rel": "types/Decision/4_project-demo-docs-adr-legacy.md",
+  "record_status": "adopted",
+  "recorded_by": "human",
+  "rel_path": "4_Project/Demo/docs/adr/legacy.md",
+  "review_status": "reviewed",
+  "source_hash": "sha256:9c463486c8609fec37d7f834dabde5392107c15d2536be8f57eeaf6a4f08b746",
+  "source_refs": [],
+  "status": "adopted",
+  "supersedes": [],
+  "tags": [],
+  "text": "---\ntitle: Legacy\nstatus: approved\n---\n# Legacy\n\n## Decision\nKeep it.\n",
+  "title": "Legacy"
+}

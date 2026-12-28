@@ -1,0 +1,4 @@
+{
+  "markdown": "```yaml\nother_contract:\n  include:\n    - glob: a\n```\n",
+  "op": "load_contract"
+}

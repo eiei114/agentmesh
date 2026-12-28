@@ -1,0 +1,44 @@
+[
+  {
+    "confidence": 1.0,
+    "edge_id": "edge--a",
+    "evidence_anchor": null,
+    "extractor": "okf-poc-graph-importer.v2",
+    "from_id": "a",
+    "generated_at": "2026-08-03T00:00:00Z",
+    "origin": "explicit",
+    "relation_type": "references",
+    "review_status": "accepted",
+    "source_hash": "sha256:s",
+    "source_path": "s.md",
+    "to_id": "b"
+  },
+  {
+    "confidence": 1.0,
+    "edge_id": "edge--b",
+    "evidence_anchor": null,
+    "extractor": "okf-poc-graph-importer.v2",
+    "from_id": "a",
+    "generated_at": "2026-08-03T00:00:00Z",
+    "origin": "explicit",
+    "relation_type": "references",
+    "review_status": "accepted",
+    "source_hash": "sha256:s",
+    "source_path": "s.md",
+    "to_id": "b"
+  },
+  {
+    "confidence": 1.0,
+    "edge_id": "edge--c",
+    "evidence_anchor": null,
+    "extractor": "okf-poc-graph-importer.v2",
+    "from_id": "a",
+    "generated_at": "2026-08-03T00:00:00Z",
+    "origin": "explicit",
+    "relation_type": "references",
+    "review_status": "accepted",
+    "source_hash": "sha256:s",
+    "source_path": "s.md",
+    "to_id": "b"
+  }
+]

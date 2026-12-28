@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "contract yaml block containing okf_poc_contract was not found"
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "op": "parse_frontmatter_block",
+  "frontmatter": "title: \"日本語のタイトル\"\n"
+}

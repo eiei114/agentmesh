@@ -1,0 +1,10 @@
+[
+  "[日本語 見出し](notes-target-one.md#%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E5%87%BA%E3%81%97)",
+  [
+    {
+      "label": "日本語 見出し",
+      "source": "target-one#日本語 見出し",
+      "target": "types/Concept/notes-target-one.md"
+    }
+  ]
+]

@@ -1,0 +1,16 @@
+{
+  "op": "graph_payload",
+  "bundle_files": {
+    "index.md": "# OKF PoC bundle index\n\n## Issue\n\n- [node](types/issue/a.md) — `source`\n- [node](types/issue/b.md) — `source`\n- [node](types/issue/c.md) — `source`\n",
+    "types/issue/a.md": "---\nokf_id: \"zeta\"\ntype: \"Issue\"\ntitle: \"Z\"\nsource_path: \"docs/z.md\"\nsource_hash: \"sha256:594e519ae499312b29433b7dd8a97ff068defcba9755b6d5d00e84c524d67b06\"\ncontent_hash: \"sha256:content\"\nsources:\n  - source_path: \"docs/z.md\"\n    source_hash: \"sha256:594e519ae499312b29433b7dd8a97ff068defcba9755b6d5d00e84c524d67b06\"\ngenerated:\n  exporter: \"okf-poc-exporter\"\n  version: \"okf-poc-exporter.v1\"\n  generated_at: \"2026-08-03T00:00:00Z\"\nverified:\n  status: unverified\nstatus: \"candidate\"\nstale_after: null\ntags: []\nlinks: []\n---\n\n# Z\n\nBody.\n",
+    "types/issue/b.md": "---\nokf_id: \"alpha\"\ntype: \"Issue\"\ntitle: \"A\"\nsource_path: \"docs/al.md\"\nsource_hash: \"sha256:6351825030155836664876686dcff61b6a91254a0458537072a1b26ad151b5ce\"\ncontent_hash: \"sha256:content\"\nsources:\n  - source_path: \"docs/al.md\"\n    source_hash: \"sha256:6351825030155836664876686dcff61b6a91254a0458537072a1b26ad151b5ce\"\ngenerated:\n  exporter: \"okf-poc-exporter\"\n  version: \"okf-poc-exporter.v1\"\n  generated_at: \"2026-08-03T00:00:00Z\"\nverified:\n  status: unverified\nstatus: \"candidate\"\nstale_after: null\ntags: []\nlinks: []\n---\n\n# A\n\nBody.\n",
+    "types/issue/c.md": "---\nokf_id: \"source--okf-bundle-index-after\"\ntype: \"Issue\"\ntitle: \"C\"\nsource_path: \"docs/c.md\"\nsource_hash: \"sha256:2e7d2c03a9507ae265ecf5b5356885a53393a2029d241394997265a1a25aefc6\"\ncontent_hash: \"sha256:content\"\nsources:\n  - source_path: \"docs/c.md\"\n    source_hash: \"sha256:2e7d2c03a9507ae265ecf5b5356885a53393a2029d241394997265a1a25aefc6\"\ngenerated:\n  exporter: \"okf-poc-exporter\"\n  version: \"okf-poc-exporter.v1\"\n  generated_at: \"2026-08-03T00:00:00Z\"\nverified:\n  status: unverified\nstatus: \"candidate\"\nstale_after: null\ntags: []\nlinks: []\n---\n\n# C\n\nBody.\n"
+  },
+  "source_files": {
+    "docs/z.md": "z",
+    "docs/al.md": "al",
+    "docs/c.md": "c"
+  },
+  "generated_at": "2026-08-03T00:00:00Z",
+  "bundle_path": "bundle"
+}

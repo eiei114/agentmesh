@@ -1,0 +1,10 @@
+[
+  "[target-one](notes-target-one.md)",
+  [
+    {
+      "label": "target-one",
+      "source": "./Notes/target-one",
+      "target": "types/Concept/notes-target-one.md"
+    }
+  ]
+]

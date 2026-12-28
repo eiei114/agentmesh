@@ -1,0 +1,13 @@
+{
+  "op": "open_jobs",
+  "issues": [
+    {
+      "id": "job-started_2ap-x",
+      "status": "started_2",
+      "metadata": {
+        "scheduled_task_family": "autopilot-self-repair-v1",
+        "source_autopilot_id": "ap-x"
+      }
+    }
+  ]
+}

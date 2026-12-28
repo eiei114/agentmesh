@@ -1,0 +1,29 @@
+{
+  "op": "stuck_evidence",
+  "runs": [
+    {
+      "id": "old-ok",
+      "created_at": "2026-11-01",
+      "status": "completed",
+      "result": {
+        "output": "{\"status\":\"ok\",\"created\":2}"
+      }
+    },
+    {
+      "id": "b",
+      "created_at": "2026-11-05",
+      "status": "completed",
+      "result": {
+        "output": "stopped. ```json\n{\"status\":\"blocked\",\"reason\":\"no fixed host command\"}\n```"
+      }
+    },
+    {
+      "id": "a",
+      "created_at": "2026-11-08",
+      "status": "completed",
+      "result": {
+        "output": "stopped. ```json\n{\"status\":\"blocked\",\"reason\":\"no fixed host command\"}\n```"
+      }
+    }
+  ]
+}

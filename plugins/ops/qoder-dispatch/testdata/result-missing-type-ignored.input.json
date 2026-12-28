@@ -1,0 +1,11 @@
+{
+  "messages_response": {
+    "messages": [
+      {
+        "content": "QODER_RESULT: success",
+        "seq": 1
+      }
+    ]
+  },
+  "op": "qoder_result"
+}

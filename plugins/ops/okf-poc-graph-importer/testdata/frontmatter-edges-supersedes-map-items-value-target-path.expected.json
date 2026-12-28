@@ -1,0 +1,47 @@
+[
+  [
+    {
+      "confidence": 1.0,
+      "edge_id": "edge--91ac01209146cb43f8cc4267",
+      "evidence_anchor": "frontmatter.supersedes[0]",
+      "extractor": "okf-poc-graph-importer.v2",
+      "from_id": "issue--a",
+      "generated_at": "2026-08-03T00:00:00Z",
+      "origin": "explicit",
+      "relation_type": "supersedes",
+      "review_status": "accepted",
+      "source_hash": "sha256:a",
+      "source_path": "docs/a.md",
+      "to_id": "issue--b"
+    },
+    {
+      "confidence": 1.0,
+      "edge_id": "edge--05a800d0ab928a1132e358f4",
+      "evidence_anchor": "frontmatter.supersedes[1]",
+      "extractor": "okf-poc-graph-importer.v2",
+      "from_id": "issue--a",
+      "generated_at": "2026-08-03T00:00:00Z",
+      "origin": "explicit",
+      "relation_type": "supersedes",
+      "review_status": "accepted",
+      "source_hash": "sha256:a",
+      "source_path": "docs/a.md",
+      "to_id": "issue--b"
+    },
+    {
+      "confidence": 1.0,
+      "edge_id": "edge--d1b98565046e94405844d3c3",
+      "evidence_anchor": "frontmatter.supersedes[2]",
+      "extractor": "okf-poc-graph-importer.v2",
+      "from_id": "issue--a",
+      "generated_at": "2026-08-03T00:00:00Z",
+      "origin": "explicit",
+      "relation_type": "supersedes",
+      "review_status": "accepted",
+      "source_hash": "sha256:a",
+      "source_path": "docs/a.md",
+      "to_id": "issue--b"
+    }
+  ],
+  []
+]

@@ -1,0 +1,10 @@
+{
+  "op": "open_jobs",
+  "issues": [
+    {
+      "id": "j",
+      "status": "todo",
+      "metadata": "not json"
+    }
+  ]
+}

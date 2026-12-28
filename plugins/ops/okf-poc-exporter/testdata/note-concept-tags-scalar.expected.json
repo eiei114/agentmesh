@@ -1,0 +1,25 @@
+{
+  "adoption_mode": null,
+  "body": "B\n",
+  "decision_kind": null,
+  "frontmatter": {
+    "tags": "solo"
+  },
+  "impact": null,
+  "okf_id": "concept--notes-a",
+  "okf_type": "Concept",
+  "output_rel": "types/Concept/notes-a.md",
+  "record_status": null,
+  "recorded_by": null,
+  "rel_path": "Notes/a.md",
+  "review_status": null,
+  "source_hash": "sha256:b12e8d0173faa3c4871f4c2813b1fbeb01f7db504c0dbe93e8a98d48573cc9f7",
+  "source_refs": [],
+  "status": "draft",
+  "supersedes": [],
+  "tags": [
+    "solo"
+  ],
+  "text": "---\ntags: solo\n---\nB\n",
+  "title": "a"
+}

@@ -1,0 +1,8 @@
+{
+  "op": "normalize_generated_at_for_hash",
+  "value": {
+    "a": {},
+    "b": [],
+    "generated_at": []
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "op": "graph_payload",
+  "bundle_files": {
+    "index.md": "# OKF PoC bundle index\n\n## Issue\n\n- [node](types/日本語.md) — `source`\n",
+    "types/日本語.md": "---\nokf_id: \"issue--jp\"\ntype: \"Issue\"\ntitle: \"日本語のタイトル ☃\"\nsource_path: \"docs/日本語.md\"\nsource_hash: \"sha256:a43d56ae90ff2daebd847bf06f9c0a7b416f48f89b6e9dbefe7886540c94b550\"\ncontent_hash: \"sha256:content\"\nsources:\n  - source_path: \"docs/日本語.md\"\n    source_hash: \"sha256:a43d56ae90ff2daebd847bf06f9c0a7b416f48f89b6e9dbefe7886540c94b550\"\ngenerated:\n  exporter: \"okf-poc-exporter\"\n  version: \"okf-poc-exporter.v1\"\n  generated_at: \"2026-08-03T00:00:00Z\"\nverified:\n  status: unverified\nstatus: \"candidate\"\nstale_after: null\ntags: []\nlinks: []\n---\n\n# 日本語のタイトル ☃\n\n本文 [自分](日本語.md)\n"
+  },
+  "source_files": {
+    "docs/日本語.md": "日本語\n"
+  },
+  "generated_at": "2026-08-03T00:00:00Z",
+  "bundle_path": "bundle",
+  "graph_schema": "v2",
+  "namespace": "project:日本",
+  "sensitivity": "internal"
+}

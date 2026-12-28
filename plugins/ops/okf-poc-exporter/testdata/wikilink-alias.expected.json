@@ -1,0 +1,10 @@
+[
+  "See [the first](notes-target-one.md).",
+  [
+    {
+      "label": "the first",
+      "source": "Notes/target-one|the first",
+      "target": "types/Concept/notes-target-one.md"
+    }
+  ]
+]

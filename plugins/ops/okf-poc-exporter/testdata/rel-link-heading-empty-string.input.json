@@ -1,0 +1,6 @@
+{
+  "from_output_rel": "types/Concept/a.md",
+  "heading": "",
+  "op": "markdown_rel_link",
+  "to_output_rel": "types/Decision/b.md"
+}

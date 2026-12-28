@@ -1,0 +1,6 @@
+{
+  "op": "bundle_hash",
+  "bundle_files": {
+    "index.md": "a\r\nb\r\n"
+  }
+}

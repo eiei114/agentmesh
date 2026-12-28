@@ -1,0 +1,13 @@
+{
+  "op": "graph_payload",
+  "bundle_files": {
+    "index.md": "# OKF PoC bundle index\n\n## Issue\n\n- [node](types/issue/z.md) — `source`\n- [node](types/issue/gone.md) — `source`\n- [node](types/issue/a.md) — `source`\n[x](types/issue/also-gone.md)\n",
+    "types/issue/z.md": "---\nokf_id: \"issue--z\"\ntype: \"Issue\"\ntitle: \"Z\"\nsource_path: \"docs/z.md\"\nsource_hash: \"sha256:594e519ae499312b29433b7dd8a97ff068defcba9755b6d5d00e84c524d67b06\"\ncontent_hash: \"sha256:content\"\nsources:\n  - source_path: \"docs/z.md\"\n    source_hash: \"sha256:594e519ae499312b29433b7dd8a97ff068defcba9755b6d5d00e84c524d67b06\"\ngenerated:\n  exporter: \"okf-poc-exporter\"\n  version: \"okf-poc-exporter.v1\"\n  generated_at: \"2026-08-03T00:00:00Z\"\nverified:\n  status: unverified\nstatus: \"candidate\"\nstale_after: null\ntags: []\nlinks:\n  - target: \"types/issue/ghost.md\"\nsupersedes:\n  - \"types/issue/ghost2.md\"\n---\n\n# Z\n\n[nope](nope.md)\n",
+    "types/issue/a.md": "---\nokf_id: \"issue--a\"\ntype: \"Issue\"\ntitle: \"A\"\nsource_path: \"docs/a.md\"\nsource_hash: \"sha256:ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb\"\ncontent_hash: \"sha256:content\"\nsources:\n  - source_path: \"docs/a.md\"\n    source_hash: \"sha256:ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb\"\ngenerated:\n  exporter: \"okf-poc-exporter\"\n  version: \"okf-poc-exporter.v1\"\n  generated_at: \"2026-08-03T00:00:00Z\"\nverified:\n  status: unverified\nstatus: \"candidate\"\nstale_after: null\ntags: []\nlinks: []\n---\n\n# A\n\n[nope](also-nope.md)\n"
+  },
+  "source_files": {
+    "docs/z.md": "z changed"
+  },
+  "generated_at": "2026-08-03T00:00:00Z",
+  "bundle_path": "bundle"
+}

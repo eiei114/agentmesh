@@ -1,0 +1,45 @@
+{
+  "op": "plan_repair",
+  "autopilots_response": {
+    "autopilots": [
+      {
+        "id": "ap1",
+        "title": "Intake",
+        "status": "active"
+      }
+    ]
+  },
+  "runs_by_autopilot": {
+    "ap1": {
+      "runs": [
+        {
+          "id": "run-2026-11-21",
+          "created_at": "2026-11-21T05:53:10Z",
+          "status": "failed",
+          "failure_reason": "Codex error: The usage limit has been reached"
+        },
+        {
+          "id": "run-2026-11-21",
+          "created_at": "2026-11-21T16:53:10Z",
+          "status": "failed",
+          "failure_reason": "agent_error.provider_quota_limit"
+        }
+      ]
+    }
+  },
+  "issues": [],
+  "attempts": {},
+  "now": "2026-11-15T12:00:00Z",
+  "project_response": {
+    "project": {}
+  },
+  "workflow_response": {
+    "workflow": {}
+  },
+  "lane_slots": [
+    {
+      "lane": "lane-a",
+      "slots": 2
+    }
+  ]
+}

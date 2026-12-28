@@ -1,0 +1,10 @@
+{
+  "op": "run_outcome",
+  "run": {
+    "status": "completed",
+    "result": {
+      "a": "\"status\":",
+      "b": "\"blocked\""
+    }
+  }
+}

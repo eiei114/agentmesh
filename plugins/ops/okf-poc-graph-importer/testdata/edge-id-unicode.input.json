@@ -1,0 +1,8 @@
+{
+  "op": "edge_id_for",
+  "from_id": "日本",
+  "to_id": "語",
+  "relation_type": "documents",
+  "source_path": "docs/日本語.md",
+  "evidence_anchor": "line:1"
+}

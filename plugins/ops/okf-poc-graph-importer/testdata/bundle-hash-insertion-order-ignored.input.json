@@ -1,0 +1,8 @@
+{
+  "op": "bundle_hash",
+  "bundle_files": {
+    "types/issue/b.md": "B\n",
+    "index.md": "# Index\n",
+    "types/issue/a.md": "A\n"
+  }
+}

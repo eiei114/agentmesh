@@ -1,0 +1,23 @@
+{
+  "actions": [
+    {
+      "action": "dispatch",
+      "agent_id": "cheap",
+      "source": "DOT-1",
+      "source_id": "s1",
+      "window": "off_peak"
+    },
+    {
+      "action": "dispatch",
+      "agent_id": "cheap",
+      "source": "DOT-2",
+      "source_id": "s2",
+      "window": "off_peak"
+    }
+  ],
+  "agent_id": "cheap",
+  "busy": 2,
+  "cap": 3,
+  "paid_walled": false,
+  "window": "off_peak"
+}

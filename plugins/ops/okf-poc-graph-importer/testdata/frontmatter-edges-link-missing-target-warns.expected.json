@@ -1,0 +1,13 @@
+[
+  [],
+  [
+    {
+      "actual_hash": null,
+      "bundle_path": "types/issue/a.md",
+      "code": "missing_frontmatter_link_target",
+      "expected_hash": null,
+      "message": "frontmatter.links[0] points to missing target: types/issue/gone.md",
+      "source_path": "docs/a.md"
+    }
+  ]
+]

@@ -1,0 +1,19 @@
+[
+  [
+    {
+      "confidence": 1.0,
+      "edge_id": "edge--af207d004594866bb3f43e9c",
+      "evidence_anchor": "frontmatter.links[0]",
+      "extractor": "okf-poc-graph-importer.v2",
+      "from_id": "issue--a",
+      "generated_at": "2026-08-03T00:00:00Z",
+      "origin": "explicit",
+      "relation_type": "unblocks",
+      "review_status": "accepted",
+      "source_hash": "sha256:a",
+      "source_path": "docs/a.md",
+      "to_id": "issue--b"
+    }
+  ],
+  []
+]

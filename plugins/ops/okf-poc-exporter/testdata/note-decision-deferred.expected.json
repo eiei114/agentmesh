@@ -1,0 +1,23 @@
+{
+  "adoption_mode": "human",
+  "body": "# D\n",
+  "decision_kind": null,
+  "frontmatter": {
+    "status": "deferred"
+  },
+  "impact": "normal",
+  "okf_id": "decision--4_project-demo-docs-adr-deferred",
+  "okf_type": "Decision",
+  "output_rel": "types/Decision/4_project-demo-docs-adr-deferred.md",
+  "record_status": "deferred",
+  "recorded_by": "human",
+  "rel_path": "4_Project/Demo/docs/adr/deferred.md",
+  "review_status": "reviewed",
+  "source_hash": "sha256:b8a779d4496ab2156e6b49bdba7a12b89c2ca093762eaa1248c02a4015983fd3",
+  "source_refs": [],
+  "status": "deferred",
+  "supersedes": [],
+  "tags": [],
+  "text": "---\nstatus: deferred\n---\n# D\n",
+  "title": "D"
+}

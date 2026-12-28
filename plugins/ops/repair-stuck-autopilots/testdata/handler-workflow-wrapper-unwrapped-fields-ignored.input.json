@@ -1,0 +1,30 @@
+{
+  "op": "native_todo_handler",
+  "project_response": {
+    "workflow_id": "wf",
+    "lead_type": "agent",
+    "lead_id": "lead-1"
+  },
+  "workflow_response": {
+    "workflow": {
+      "id": "wf",
+      "steps": [
+        {
+          "status_key": "todo",
+          "handler": {
+            "type": "agent",
+            "id": "inner"
+          }
+        }
+      ]
+    },
+    "steps": [
+      {
+        "status_key": "todo",
+        "handler": {
+          "type": "none"
+        }
+      }
+    ]
+  }
+}

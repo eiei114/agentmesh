@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "malformed frontmatter in docs/a.md: expected `key: value`, got `not a pair`"
+  }
+}

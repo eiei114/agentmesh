@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "apply": false,
+  "stuck": [
+    "Seed planner"
+  ],
+  "dispatched": [],
+  "skipped": {
+    "cooldown": 1
+  },
+  "errors": []
+}

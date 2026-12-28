@@ -1,0 +1,23 @@
+{
+  "adoption_mode": "human",
+  "body": "# Design\n",
+  "decision_kind": null,
+  "frontmatter": {
+    "status": "approved"
+  },
+  "impact": "normal",
+  "okf_id": "decision--4_project-demo-design-x",
+  "okf_type": "Decision",
+  "output_rel": "types/Decision/4_project-demo-design-x.md",
+  "record_status": "adopted",
+  "recorded_by": "human",
+  "rel_path": "4_Project/Demo/Design/x.md",
+  "review_status": "reviewed",
+  "source_hash": "sha256:6112d56029d68cf5d905b1b543fdd0af4174cec08a7b1ee667a77325bbcc8f2f",
+  "source_refs": [],
+  "status": "adopted",
+  "supersedes": [],
+  "tags": [],
+  "text": "---\nstatus: approved\n---\n# Design\n",
+  "title": "Design"
+}

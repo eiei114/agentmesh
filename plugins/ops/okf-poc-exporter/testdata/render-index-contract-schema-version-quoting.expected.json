@@ -1,0 +1,1 @@
+"---\nschema_version: \"v\\\"1\"\nexporter_version: \"okf-poc-exporter.v2\"\ngenerated_at: \"t\\\"s\"\nsource_count: 1\n---\n\n# OKF PoC bundle index\n\nThis is a deterministic derived bundle. Do not edit source vault notes from this output.\n\n## Concept\n\n- [Alpha](types/Concept/notes--a.md) — `Notes/a.md`\n"

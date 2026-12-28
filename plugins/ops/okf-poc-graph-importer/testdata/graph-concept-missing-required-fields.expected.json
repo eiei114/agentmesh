@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "concept file missing required frontmatter fields ['title', 'source_path', 'source_hash']: types/issue/a.md"
+  }
+}

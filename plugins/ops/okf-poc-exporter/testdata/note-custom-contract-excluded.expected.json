@@ -1,0 +1,6 @@
+{
+  "error": {
+    "kind": "failed",
+    "message": "excluded path rejected: Only/skip/a.md matches Only/skip/**"
+  }
+}

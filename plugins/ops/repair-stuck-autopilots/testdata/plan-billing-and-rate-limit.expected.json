@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "apply": false,
+  "stuck": [
+    "Harvester"
+  ],
+  "dispatched": [],
+  "skipped": {
+    "provider_quota": 1
+  },
+  "errors": []
+}

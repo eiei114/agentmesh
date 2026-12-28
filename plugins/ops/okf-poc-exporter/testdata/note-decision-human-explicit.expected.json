@@ -1,0 +1,41 @@
+{
+  "adoption_mode": "human",
+  "body": "# Human\n",
+  "decision_kind": "process",
+  "frontmatter": {
+    "decision_kind": "process",
+    "decision_status": "adopted",
+    "impact": "security",
+    "recorded_by": "human",
+    "review_status": "reviewed",
+    "source_refs": [
+      "a",
+      "b"
+    ],
+    "supersedes": [
+      "old-1",
+      "old-2"
+    ]
+  },
+  "impact": "security",
+  "okf_id": "decision--4_project-demo-docs-adr-human",
+  "okf_type": "Decision",
+  "output_rel": "types/Decision/4_project-demo-docs-adr-human.md",
+  "record_status": "adopted",
+  "recorded_by": "human",
+  "rel_path": "4_Project/Demo/docs/adr/human.md",
+  "review_status": "reviewed",
+  "source_hash": "sha256:dd0fe3568da357c84d3e66654e868ccf29def8aa8ebc200f5d40ece3380d215c",
+  "source_refs": [
+    "a",
+    "b"
+  ],
+  "status": "adopted",
+  "supersedes": [
+    "old-1",
+    "old-2"
+  ],
+  "tags": [],
+  "text": "---\ndecision_status: adopted\nrecorded_by: human\nreview_status: reviewed\nimpact: security\ndecision_kind: process\nsource_refs: [a, b]\nsupersedes:\n  - old-1\n  - old-2\n---\n# Human\n",
+  "title": "Human"
+}

@@ -1,0 +1,7 @@
+{
+  "op": "verify_source_hashes",
+  "nodes": [],
+  "source_files": {
+    "docs/a.md": "# A\n"
+  }
+}

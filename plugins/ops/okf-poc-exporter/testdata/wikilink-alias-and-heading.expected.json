@@ -1,0 +1,10 @@
+[
+  "See [label](notes-target-one.md#some-heading).",
+  [
+    {
+      "label": "label",
+      "source": "target-one#Some Heading|label",
+      "target": "types/Concept/notes-target-one.md"
+    }
+  ]
+]

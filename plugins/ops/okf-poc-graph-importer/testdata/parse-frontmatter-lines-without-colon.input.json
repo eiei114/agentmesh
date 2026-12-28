@@ -1,0 +1,4 @@
+{
+  "op": "parse_frontmatter_block",
+  "frontmatter": "junk line\nk: v\nmore junk\n"
+}

@@ -1,0 +1,14 @@
+{
+  "files": {
+    "index.md": "---\nschema_version: \"okf-poc-contract.v1\"\nexporter_version: \"okf-poc-exporter.v2\"\ngenerated_at: \"2026-08-03T00:00:00Z\"\nsource_count: 1\n---\n\n# OKF PoC bundle index\n\nThis is a deterministic derived bundle. Do not edit source vault notes from this output.\n\n## Concept\n\n- [A [b] \"c\" \\ d](types/Concept/notes-brackets.md) — `Notes/brackets.md`\n",
+    "log.md": "---\nschema_version: \"okf-poc-contract.v1\"\nexporter_version: \"okf-poc-exporter.v2\"\ngenerated_at: \"2026-08-03T00:00:00Z\"\nsource_count: 1\n---\n\n# OKF PoC export log\n\nGenerated timestamp is intentionally isolated in `generated_at` fields so normalized bundle hashes remain repeatable.\n\n## Sources\n\n- `Notes/brackets.md` — `sha256:e590907fe351d41f17cb76755bd1753847f85bf15270adbaf9c256aac58b8f5c` → `types/Concept/notes-brackets.md`\n\n## Allowlist contract\n\n- schema_version: `okf-poc-contract.v1`\n- include_globs: 8\n- exclude_globs: 4\n",
+    "types/Concept/notes-brackets.md": "---\nokf_id: \"concept--notes-brackets\"\ntype: \"Concept\"\ntitle: \"A [b] \\\"c\\\" \\\\ d\"\nsource_path: \"Notes/brackets.md\"\nsource_hash: \"sha256:e590907fe351d41f17cb76755bd1753847f85bf15270adbaf9c256aac58b8f5c\"\ncontent_hash: \"sha256:421dc617d921c24f41441973d8476605718a14a5c2228b8344cc1d6d816e8d39\"\nsources:\n  - source_path: \"Notes/brackets.md\"\n    source_hash: \"sha256:e590907fe351d41f17cb76755bd1753847f85bf15270adbaf9c256aac58b8f5c\"\ngenerated:\n  exporter: \"okf-poc-exporter\"\n  version: \"okf-poc-exporter.v2\"\n  generated_at: \"2026-08-03T00:00:00Z\"\nverified:\n  status: unverified\nstatus: \"draft\"\nstale_after: null\ntags: []\nlinks: []\n---\n\n# A [b] \"c\" \\ d\n\n> Source: `Notes/brackets.md`\n> Source hash: `sha256:e590907fe351d41f17cb76755bd1753847f85bf15270adbaf9c256aac58b8f5c`\n\nBody\n"
+  },
+  "files_written": [
+    "index.md",
+    "log.md",
+    "types/Concept/notes-brackets.md"
+  ],
+  "normalized_bundle_hash": "sha256:fb64083a28d430bec1b487e9d3c45b7898bb879e634eac76d9bbbf1a5c3d9999",
+  "source_count": 1
+}
