@@ -1,0 +1,13 @@
+{
+  "op": "fingerprint",
+  "issue": {
+    "id": "issue-raw-0001",
+    "status": "blocked",
+    "title": "Raw integer dependency"
+  },
+  "dependencies": [
+    18446744073709551617
+  ],
+  "runs": [],
+  "prs": []
+}

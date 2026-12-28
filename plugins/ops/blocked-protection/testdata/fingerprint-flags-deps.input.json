@@ -1,0 +1,43 @@
+{
+  "op": "fingerprint",
+  "issue": {
+    "id": "issue-0001",
+    "project_id": "project-0001",
+    "status": "blocked",
+    "title": "Sample blocked issue",
+    "description": "Synthetic description.",
+    "assignee_id": "agent-0001",
+    "assignee_type": "agent",
+    "metadata": {
+      "work_owner": "ai",
+      "production_allowed": "true",
+      "security_sensitive": true,
+      "pr_allowed": false,
+      "blocked_reason": "waiting for a \"quoted\" dependency\n",
+      "blocked_by_issue_ids": [
+        "issue-0002",
+        "issue-0003"
+      ],
+      "blocked_by_local": "[]",
+      "sdk_wave_id": "wave-1",
+      "sdk_versions": {
+        "b": "2",
+        "a": "1"
+      },
+      "extra_unhashed": "ignored"
+    }
+  },
+  "dependencies": [
+    {
+      "id": "issue-0002",
+      "status": "blocked",
+      "note": "z"
+    },
+    {
+      "status": "done",
+      "id": "issue-0003"
+    }
+  ],
+  "runs": [],
+  "prs": []
+}

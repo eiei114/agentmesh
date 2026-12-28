@@ -1,0 +1,19 @@
+{
+  "op": "fingerprint",
+  "issue": {
+    "id": "issue-0011",
+    "title": "float shortest neighbors",
+    "status": "blocked"
+  },
+  "dependencies": [
+    5.960464477539063e-08,
+    2.9802322387695312e-08,
+    1.4901161193847656e-08,
+    2.2250738585072014e-308,
+    1.7976931348623157e+308,
+    0.0,
+    -0.0
+  ],
+  "runs": [],
+  "prs": []
+}

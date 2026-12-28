@@ -1,0 +1,11 @@
+{
+  "op": "fingerprint",
+  "issue": {
+    "id": "issue-raw-0005",
+    "status": "blocked",
+    "metadata": "{\"pr_allowed\": NaN, \"sdk_versions\": {\"x\": -Infinity}}"
+  },
+  "dependencies": [],
+  "runs": [],
+  "prs": []
+}

@@ -1,0 +1,11 @@
+{
+  "op": "fingerprint",
+  "issue": {
+    "id": "issue-raw-0004",
+    "status": "blocked",
+    "metadata": "{\"sdk_wave_id\": 18446744073709551616, \"sdk_versions\": {\"build\": 18446744073709551617, \"zero\": -0}, \"blocked_by_issue_ids\": [18446744073709551616]}"
+  },
+  "dependencies": [],
+  "runs": [],
+  "prs": []
+}
