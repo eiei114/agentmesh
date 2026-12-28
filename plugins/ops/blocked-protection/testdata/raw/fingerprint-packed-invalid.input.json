@@ -1,0 +1,11 @@
+{
+  "op": "fingerprint",
+  "issue": {
+    "id": "issue-raw-0006",
+    "status": "blocked",
+    "metadata": "{not json"
+  },
+  "dependencies": [],
+  "runs": [],
+  "prs": []
+}

@@ -1,0 +1,11 @@
+{
+  "op": "protected_reason",
+  "issue": {
+    "status": "blocked",
+    "assignee_type": "agent",
+    "metadata": {
+      "work_owner": "ai",
+      "pr_allowed": false
+    }
+  }
+}

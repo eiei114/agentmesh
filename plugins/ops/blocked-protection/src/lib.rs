@@ -251,7 +251,44 @@ fn to_py_value(value: &Value) -> PyValue {
     }
 }
 
+/// Nesting limit for the crate-local JSON decoder. This is a bounded-resource
+/// safety limit, not Python `json`'s recursion ceiling: Python accepts deeper
+/// documents until its interpreter recursion limit (and its metadata parser
+/// falls back to the original string past that limit), while this port rejects
+/// anything deeper than 128 levels. Exceeding this limit is never treated as
+/// malformed metadata; callers fail the request closed with `invalid_request`
+/// instead of silently dropping packed metadata. Lone surrogate escapes are
+/// rejected the same way: Python's decoder accepts them, but Rust strings
+/// cannot hold them.
 const JSON_MAX_DEPTH: usize = 128;
+
+#[derive(Debug)]
+enum PyJsonError {
+    /// Invalid JSON that Python's `json` decoder also rejects. Packed metadata
+    /// falls back to the original string for these, matching `blocked.py`'s
+    /// `parse_metadata_value`.
+    Syntax(String),
+    /// Valid JSON for Python that this bounded decoder cannot represent:
+    /// lone surrogate escapes or nesting beyond `JSON_MAX_DEPTH`. Callers must
+    /// fail closed instead of returning a fingerprint from degraded metadata.
+    Unsupported(String),
+}
+
+impl PyJsonError {
+    fn syntax(message: impl Into<String>) -> Self {
+        Self::Syntax(message.into())
+    }
+
+    fn unsupported(message: impl Into<String>) -> Self {
+        Self::Unsupported(message.into())
+    }
+
+    fn message(&self) -> &str {
+        match self {
+            Self::Syntax(message) | Self::Unsupported(message) => message,
+        }
+    }
+}
 
 fn is_digit(byte: Option<u8>) -> bool {
     byte.is_some_and(|byte| byte.is_ascii_digit())
@@ -272,11 +309,14 @@ impl<'a> PyParser<'a> {
         }
     }
 
-    fn parse(mut self) -> Result<PyValue, String> {
+    fn parse(mut self) -> Result<PyValue, PyJsonError> {
         let value = self.value()?;
         self.skip_ws();
         if self.pos != self.text.len() {
-            return Err(format!("trailing characters at byte {}", self.pos));
+            return Err(PyJsonError::syntax(format!(
+                "trailing characters at byte {}",
+                self.pos
+            )));
         }
         Ok(value)
     }
@@ -291,7 +331,7 @@ impl<'a> PyParser<'a> {
         }
     }
 
-    fn value(&mut self) -> Result<PyValue, String> {
+    fn value(&mut self) -> Result<PyValue, PyJsonError> {
         self.skip_ws();
         match self.peek() {
             Some(b'{') => self.object(),
@@ -309,25 +349,51 @@ impl<'a> PyParser<'a> {
                 self.literal("null")?;
                 Ok(PyValue::Null)
             }
-            Some(b'-' | b'0'..=b'9') => self.number(),
-            Some(_) => Err(format!("expected value at byte {}", self.pos)),
-            None => Err("unexpected end of input".to_owned()),
+            // Python's json decoder accepts these non-standard literals by
+            // default and json.dumps emits them unless allow_nan=False.
+            Some(b'N') => {
+                self.literal("NaN")?;
+                Ok(PyValue::Float(f64::NAN))
+            }
+            Some(b'I') => {
+                self.literal("Infinity")?;
+                Ok(PyValue::Float(f64::INFINITY))
+            }
+            Some(b'-') => {
+                if self.text[self.pos..].starts_with("-Infinity") {
+                    self.pos += "-Infinity".len();
+                    Ok(PyValue::Float(f64::NEG_INFINITY))
+                } else {
+                    self.number()
+                }
+            }
+            Some(b'0'..=b'9') => self.number(),
+            Some(_) => Err(PyJsonError::syntax(format!(
+                "expected value at byte {}",
+                self.pos
+            ))),
+            None => Err(PyJsonError::syntax("unexpected end of input")),
         }
     }
 
-    fn literal(&mut self, expected: &str) -> Result<(), String> {
+    fn literal(&mut self, expected: &str) -> Result<(), PyJsonError> {
         if self.text[self.pos..].starts_with(expected) {
             self.pos += expected.len();
             Ok(())
         } else {
-            Err(format!("invalid literal at byte {}", self.pos))
+            Err(PyJsonError::syntax(format!(
+                "invalid literal at byte {}",
+                self.pos
+            )))
         }
     }
 
-    fn object(&mut self) -> Result<PyValue, String> {
+    fn object(&mut self) -> Result<PyValue, PyJsonError> {
         self.depth += 1;
         if self.depth > JSON_MAX_DEPTH {
-            return Err("recursion limit exceeded".to_owned());
+            return Err(PyJsonError::unsupported(format!(
+                "nesting deeper than {JSON_MAX_DEPTH} levels"
+            )));
         }
         self.pos += 1;
         let mut fields = BTreeMap::new();
@@ -340,12 +406,18 @@ impl<'a> PyParser<'a> {
         loop {
             self.skip_ws();
             if self.peek() != Some(b'"') {
-                return Err(format!("expected object key at byte {}", self.pos));
+                return Err(PyJsonError::syntax(format!(
+                    "expected object key at byte {}",
+                    self.pos
+                )));
             }
             let key = self.string()?;
             self.skip_ws();
             if self.peek() != Some(b':') {
-                return Err(format!("expected ':' at byte {}", self.pos));
+                return Err(PyJsonError::syntax(format!(
+                    "expected ':' at byte {}",
+                    self.pos
+                )));
             }
             self.pos += 1;
             let value = self.value()?;
@@ -358,15 +430,22 @@ impl<'a> PyParser<'a> {
                     self.depth -= 1;
                     return Ok(PyValue::Object(fields));
                 }
-                _ => return Err(format!("expected ',' or '}}' at byte {}", self.pos)),
+                _ => {
+                    return Err(PyJsonError::syntax(format!(
+                        "expected ',' or '}}' at byte {}",
+                        self.pos
+                    )));
+                }
             }
         }
     }
 
-    fn array(&mut self) -> Result<PyValue, String> {
+    fn array(&mut self) -> Result<PyValue, PyJsonError> {
         self.depth += 1;
         if self.depth > JSON_MAX_DEPTH {
-            return Err("recursion limit exceeded".to_owned());
+            return Err(PyJsonError::unsupported(format!(
+                "nesting deeper than {JSON_MAX_DEPTH} levels"
+            )));
         }
         self.pos += 1;
         let mut items = Vec::new();
@@ -386,17 +465,22 @@ impl<'a> PyParser<'a> {
                     self.depth -= 1;
                     return Ok(PyValue::Array(items));
                 }
-                _ => return Err(format!("expected ',' or ']' at byte {}", self.pos)),
+                _ => {
+                    return Err(PyJsonError::syntax(format!(
+                        "expected ',' or ']' at byte {}",
+                        self.pos
+                    )));
+                }
             }
         }
     }
 
-    fn string(&mut self) -> Result<String, String> {
+    fn string(&mut self) -> Result<String, PyJsonError> {
         self.pos += 1;
         let mut out = String::new();
         loop {
             let Some(byte) = self.peek() else {
-                return Err("unterminated string".to_owned());
+                return Err(PyJsonError::syntax("unterminated string"));
             };
             match byte {
                 b'"' => {
@@ -406,7 +490,7 @@ impl<'a> PyParser<'a> {
                 b'\\' => {
                     self.pos += 1;
                     let Some(escape) = self.peek() else {
-                        return Err("unterminated escape".to_owned());
+                        return Err(PyJsonError::syntax("unterminated escape"));
                     };
                     self.pos += 1;
                     match escape {
@@ -424,47 +508,63 @@ impl<'a> PyParser<'a> {
                                 if self.peek() != Some(b'\\')
                                     || self.text.as_bytes().get(self.pos + 1).copied() != Some(b'u')
                                 {
-                                    return Err(format!(
-                                        "lone leading surrogate at byte {}",
+                                    return Err(PyJsonError::unsupported(format!(
+                                        "lone surrogate escape at byte {}",
                                         self.pos
-                                    ));
+                                    )));
                                 }
                                 self.pos += 2;
                                 let low = self.hex4()?;
                                 if !(0xDC00..=0xDFFF).contains(&low) {
-                                    return Err(format!(
-                                        "invalid low surrogate at byte {}",
+                                    // Python keeps the high surrogate as a
+                                    // lone code point before the next escape.
+                                    return Err(PyJsonError::unsupported(format!(
+                                        "lone surrogate escape at byte {}",
                                         self.pos
-                                    ));
+                                    )));
                                 }
                                 let code_point = 0x10000
                                     + ((u32::from(code) - 0xD800) << 10)
                                     + (u32::from(low) - 0xDC00);
-                                let ch = char::from_u32(code_point)
-                                    .ok_or_else(|| "invalid unicode escape".to_owned())?;
+                                let ch = char::from_u32(code_point).ok_or_else(|| {
+                                    PyJsonError::unsupported(
+                                        "surrogate pair escape cannot be represented",
+                                    )
+                                })?;
                                 out.push(ch);
                             } else if (0xDC00..=0xDFFF).contains(&code) {
-                                return Err(format!(
-                                    "lone trailing surrogate at byte {}",
+                                return Err(PyJsonError::unsupported(format!(
+                                    "lone surrogate escape at byte {}",
                                     self.pos
-                                ));
+                                )));
                             } else {
-                                let ch = char::from_u32(u32::from(code))
-                                    .ok_or_else(|| "invalid unicode escape".to_owned())?;
+                                let ch = char::from_u32(u32::from(code)).ok_or_else(|| {
+                                    PyJsonError::unsupported(format!(
+                                        "unicode escape U+{code:04X} cannot be represented"
+                                    ))
+                                })?;
                                 out.push(ch);
                             }
                         }
-                        _ => return Err(format!("invalid escape at byte {}", self.pos)),
+                        _ => {
+                            return Err(PyJsonError::syntax(format!(
+                                "invalid escape at byte {}",
+                                self.pos
+                            )));
+                        }
                     }
                 }
                 byte if byte < 0x20 => {
-                    return Err(format!("unescaped control character at byte {}", self.pos));
+                    return Err(PyJsonError::syntax(format!(
+                        "unescaped control character at byte {}",
+                        self.pos
+                    )));
                 }
                 _ => {
                     let ch = self.text[self.pos..]
                         .chars()
                         .next()
-                        .ok_or_else(|| "invalid UTF-8".to_owned())?;
+                        .ok_or_else(|| PyJsonError::syntax("invalid UTF-8"))?;
                     out.push(ch);
                     self.pos += ch.len_utf8();
                 }
@@ -472,9 +572,9 @@ impl<'a> PyParser<'a> {
         }
     }
 
-    fn hex4(&mut self) -> Result<u16, String> {
+    fn hex4(&mut self) -> Result<u16, PyJsonError> {
         let Some(bytes) = self.text.as_bytes().get(self.pos..self.pos + 4) else {
-            return Err("incomplete unicode escape".to_owned());
+            return Err(PyJsonError::syntax("incomplete unicode escape"));
         };
         let mut value = 0_u16;
         for &byte in bytes {
@@ -482,7 +582,12 @@ impl<'a> PyParser<'a> {
                 b'0'..=b'9' => byte - b'0',
                 b'a'..=b'f' => byte - b'a' + 10,
                 b'A'..=b'F' => byte - b'A' + 10,
-                _ => return Err(format!("invalid unicode escape at byte {}", self.pos)),
+                _ => {
+                    return Err(PyJsonError::syntax(format!(
+                        "invalid unicode escape at byte {}",
+                        self.pos
+                    )));
+                }
             };
             value = value * 16 + u16::from(digit);
         }
@@ -490,7 +595,7 @@ impl<'a> PyParser<'a> {
         Ok(value)
     }
 
-    fn number(&mut self) -> Result<PyValue, String> {
+    fn number(&mut self) -> Result<PyValue, PyJsonError> {
         let start = self.pos;
         if self.peek() == Some(b'-') {
             self.pos += 1;
@@ -503,14 +608,20 @@ impl<'a> PyParser<'a> {
                     self.pos += 1;
                 }
             }
-            _ => return Err(format!("invalid number at byte {start}")),
+            _ => {
+                return Err(PyJsonError::syntax(format!(
+                    "invalid number at byte {start}"
+                )));
+            }
         }
         let mut is_float = false;
         if self.peek() == Some(b'.') {
             is_float = true;
             self.pos += 1;
             if !is_digit(self.peek()) {
-                return Err(format!("invalid number at byte {start}"));
+                return Err(PyJsonError::syntax(format!(
+                    "invalid number at byte {start}"
+                )));
             }
             while is_digit(self.peek()) {
                 self.pos += 1;
@@ -523,7 +634,9 @@ impl<'a> PyParser<'a> {
                 self.pos += 1;
             }
             if !is_digit(self.peek()) {
-                return Err(format!("invalid number at byte {start}"));
+                return Err(PyJsonError::syntax(format!(
+                    "invalid number at byte {start}"
+                )));
             }
             while is_digit(self.peek()) {
                 self.pos += 1;
@@ -531,9 +644,9 @@ impl<'a> PyParser<'a> {
         }
         let token = &self.text[start..self.pos];
         if is_float {
-            let value = token
-                .parse::<f64>()
-                .map_err(|_| format!("invalid number at byte {start}"))?;
+            let value = token.parse::<f64>().map_err(|_| {
+                PyJsonError::unsupported(format!("number token cannot be decoded at byte {start}"))
+            })?;
             Ok(PyValue::Float(value))
         } else {
             Ok(PyValue::Int(if token == "-0" {
@@ -545,7 +658,7 @@ impl<'a> PyParser<'a> {
     }
 }
 
-fn parse_py_json(text: &str) -> Result<PyValue, String> {
+fn parse_py_json(text: &str) -> Result<PyValue, PyJsonError> {
     PyParser::new(text).parse()
 }
 
@@ -553,25 +666,39 @@ fn strip_metadata_text(text: &str) -> &str {
     text.trim_matches(|ch: char| ch.is_whitespace() || ('\u{1c}'..='\u{1f}').contains(&ch))
 }
 
-fn parse_metadata_value(value: &PyValue) -> PyValue {
+fn parse_metadata_value(value: &PyValue) -> Result<PyValue, OpsError> {
     let PyValue::String(text) = value else {
-        return value.clone();
+        return Ok(value.clone());
     };
     let trimmed = strip_metadata_text(text);
-    match trimmed {
+    Ok(match trimmed {
         "" => PyValue::String(String::new()),
         "true" => PyValue::Bool(true),
         "false" => PyValue::Bool(false),
         _ if trimmed.starts_with(['[', '{'])
             || (trimmed.starts_with('"') && trimmed.ends_with('"')) =>
         {
-            parse_py_json(trimmed).unwrap_or_else(|_| value.clone())
+            match parse_py_json(trimmed) {
+                // Python's parse_metadata_value catches json.loads errors and
+                // keeps the original string.
+                Ok(parsed) => parsed,
+                Err(PyJsonError::Syntax(_)) => value.clone(),
+                Err(PyJsonError::Unsupported(reason)) => {
+                    return Err(OpsError::invalid_request(format!(
+                        "unsupported metadata JSON: {reason}"
+                    )));
+                }
+            }
         }
         _ => value.clone(),
-    }
+    })
 }
 
-fn metadata_py(issue: &BTreeMap<String, PyValue>, key: &str, default: PyValue) -> PyValue {
+fn metadata_py(
+    issue: &BTreeMap<String, PyValue>,
+    key: &str,
+    default: PyValue,
+) -> Result<PyValue, OpsError> {
     let issue = issue
         .get("issue")
         .and_then(PyValue::as_object)
@@ -581,14 +708,14 @@ fn metadata_py(issue: &BTreeMap<String, PyValue>, key: &str, default: PyValue) -
             let value = values.get(key).cloned().unwrap_or(default);
             parse_metadata_value(&value)
         }
-        Some(packed @ PyValue::String(_)) => match parse_metadata_value(packed) {
+        Some(packed @ PyValue::String(_)) => match parse_metadata_value(packed)? {
             PyValue::Object(mut values) => {
                 let value = values.remove(key).unwrap_or(default);
                 parse_metadata_value(&value)
             }
-            _ => default,
+            _ => Ok(default),
         },
-        _ => default,
+        _ => Ok(default),
     }
 }
 
@@ -779,7 +906,7 @@ fn fingerprint_value(
         .map(|(flag, _)| *flag)
         .chain(FINGERPRINT_KEYS.iter().copied())
     {
-        meta.insert(key.to_owned(), metadata_py(issue, key, PyValue::Null));
+        meta.insert(key.to_owned(), metadata_py(issue, key, PyValue::Null)?);
     }
     let mut reduced = Vec::new();
     for run in runs.iter().take(3) {
@@ -855,6 +982,41 @@ fn fingerprint_request(request: &Map<String, Value>) -> Result<Value, OpsError> 
     fingerprint_request_value(&to_py_object(request))
 }
 
+const FINGERPRINT_ENVELOPE_KEYS: &[&str] = &["issue", "dependencies", "runs", "prs"];
+
+/// Select an operation envelope only when both its operation and an
+/// operation-specific envelope field are present. A bare issue object that
+/// merely carries an `op` field still goes through `protected_reason`. An outer
+/// wrapper carrying both `op` and `issue` has the same shape as the envelope,
+/// so it is necessarily treated as one.
+fn value_envelope_op(object: &Map<String, Value>) -> Option<&'static str> {
+    match object.get("op").and_then(Value::as_str) {
+        Some("fingerprint")
+            if FINGERPRINT_ENVELOPE_KEYS
+                .iter()
+                .any(|key| object.contains_key(*key)) =>
+        {
+            Some("fingerprint")
+        }
+        Some("protected_reason") if object.contains_key("issue") => Some("protected_reason"),
+        _ => None,
+    }
+}
+
+fn py_envelope_op(object: &BTreeMap<String, PyValue>) -> Option<&'static str> {
+    match object.get("op").and_then(PyValue::as_str) {
+        Some("fingerprint")
+            if FINGERPRINT_ENVELOPE_KEYS
+                .iter()
+                .any(|key| object.contains_key(*key)) =>
+        {
+            Some("fingerprint")
+        }
+        Some("protected_reason") if object.contains_key("issue") => Some("protected_reason"),
+        _ => None,
+    }
+}
+
 /// Handle one deserialized request.
 ///
 /// `{"op": "fingerprint", "issue", "dependencies", "runs", "prs"}` returns the
@@ -864,7 +1026,7 @@ pub fn handle(request: Value) -> Result<Value, OpsError> {
     let object = request
         .as_object()
         .ok_or_else(|| OpsError::invalid_request("request must be an issue object"))?;
-    match object.get("op").and_then(Value::as_str) {
+    match value_envelope_op(object) {
         Some("fingerprint") => fingerprint_request(object),
         Some("protected_reason") => {
             let issue = object
@@ -885,14 +1047,9 @@ pub fn handle(request: Value) -> Result<Value, OpsError> {
 pub fn handle_text(input: &str) -> Result<Value, OpsError> {
     match serde_json::from_str::<Value>(input) {
         Ok(value) => {
-            if value
-                .as_object()
-                .and_then(|object| object.get("op"))
-                .and_then(Value::as_str)
-                == Some("fingerprint")
-            {
+            if value.as_object().and_then(value_envelope_op) == Some("fingerprint") {
                 let raw = parse_py_json(input).map_err(|err| {
-                    OpsError::invalid_request(format!("request is not JSON: {err}"))
+                    OpsError::invalid_request(format!("request is not JSON: {}", err.message()))
                 })?;
                 let object = raw
                     .as_object()
@@ -903,10 +1060,18 @@ pub fn handle_text(input: &str) -> Result<Value, OpsError> {
             }
         }
         Err(err) => {
-            if let Ok(PyValue::Object(object)) = parse_py_json(input) {
-                if object.get("op").and_then(PyValue::as_str) == Some("fingerprint") {
-                    return fingerprint_request_value(&object);
+            match parse_py_json(input) {
+                Ok(PyValue::Object(object)) => {
+                    if py_envelope_op(&object) == Some("fingerprint") {
+                        return fingerprint_request_value(&object);
+                    }
                 }
+                Err(PyJsonError::Unsupported(reason)) => {
+                    return Err(OpsError::invalid_request(format!(
+                        "request is not JSON: unsupported JSON ({reason})"
+                    )));
+                }
+                _ => {}
             }
             Err(OpsError::invalid_request(format!(
                 "request is not JSON: {err}"

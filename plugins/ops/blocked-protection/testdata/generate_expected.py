@@ -30,6 +30,8 @@ def main():
                 if err.args != ("id",):
                     raise
                 result = MISSING_ID
+        elif isinstance(request, dict) and request.get("op") == "protected_reason":
+            result = protected_reason(request["issue"])
         else:
             result = protected_reason(request)
         target = source.with_name(source.name.replace(".input.json", ".expected.json"))

@@ -1,0 +1,11 @@
+{
+  "op": "fingerprint",
+  "issue": {
+    "id": "x"
+  },
+  "dependencies": [
+    -Infinity
+  ],
+  "runs": [],
+  "prs": []
+}
