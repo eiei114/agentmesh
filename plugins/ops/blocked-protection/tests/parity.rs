@@ -1,4 +1,7 @@
-use std::path::Path;
+use std::fs;
+use std::path::{Path, PathBuf};
+
+use agentmesh_ops_blocked_protection::handle_text;
 
 #[test]
 fn python_parity() {
@@ -28,4 +31,24 @@ fn bare_issue_and_protected_reason_op_agree() {
     .unwrap();
     assert_eq!(bare, serde_json::json!("not_blocked"));
     assert_eq!(bare, op);
+}
+
+fn testdata() -> PathBuf {
+    Path::new(env!("CARGO_MANIFEST_DIR")).join("testdata")
+}
+
+#[test]
+fn raw_stdio_matches_python_fixtures() {
+    let dir = testdata().join("raw");
+    let cases = agentmesh_ops_kit::load_parity_cases(&dir).expect("load raw parity cases");
+    assert!(!cases.is_empty());
+    for case in cases {
+        let input = fs::read(dir.join(format!("{}.input.json", case.name))).unwrap();
+        assert_eq!(
+            handle_text(std::str::from_utf8(&input).unwrap()).unwrap(),
+            case.expected,
+            "{}",
+            case.name
+        );
+    }
 }

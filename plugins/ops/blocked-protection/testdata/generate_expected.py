@@ -16,7 +16,7 @@ def main():
     sys.path.insert(0, str(Path(sys.argv[1]).resolve(strict=True)))
     from blocked import fingerprint, protected_reason
 
-    for source in sorted(Path(__file__).parent.glob("*.input.json")):
+    for source in sorted(Path(__file__).parent.rglob("*.input.json")):
         request = json.loads(source.read_text(encoding="utf-8"))
         if isinstance(request, dict) and request.get("op") == "fingerprint":
             try:

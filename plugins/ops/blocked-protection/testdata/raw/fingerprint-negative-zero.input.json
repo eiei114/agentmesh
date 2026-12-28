@@ -1,0 +1,15 @@
+{
+  "op": "fingerprint",
+  "issue": {
+    "id": "issue-raw-0003",
+    "status": "blocked",
+    "title": "Integer negative zero"
+  },
+  "dependencies": [
+    -0,
+    0,
+    -0.0
+  ],
+  "runs": [],
+  "prs": []
+}

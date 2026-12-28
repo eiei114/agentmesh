@@ -14,9 +14,13 @@ directory:
   `issue["id"]`, so its expected file is the port's `invalid_request` error
   document, which the generator produces by calling Python and translating the
   `KeyError` on `id`.
-- Known limit: request numbers pass through `serde_json` in `plugins/ops/kit`,
-  so integers beyond `u64` and integer `-0` are not preserved exactly. This
-  slice stays inside its crate and does not cover them.
+- `raw/*.input.json` / `raw/*.expected.json` are additional fingerprint cases
+  whose wire input must be read without parsing numbers into
+  `serde_json::Value`. They cover integers beyond `u64`, integer `-0`, and
+  those values inside packed metadata. The generator writes these expected
+  files from `blocked.py::fingerprint` too; `tests/parity.rs` and
+  `tests/stdio.rs` compare the raw-text and binary paths, because
+  `agentmesh_ops_kit::check_parity` compares parsed `Value` documents.
 
 The generator calls the original functions; the exact command that produced
 every `.expected.json` is the one below.
